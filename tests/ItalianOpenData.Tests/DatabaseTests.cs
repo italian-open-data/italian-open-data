@@ -6,6 +6,7 @@ using ItalianOpenData.Model;
 using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 using Microsoft.Data.Sqlite;
@@ -286,6 +287,26 @@ public sealed class DatabaseTests : IDisposable
         Assert.Empty(DatabaseReader.National(older).Sources);
     }
 
+    [Fact]
+    public void Pages_of_services_are_read_back_and_a_database_without_them_still_opens()
+    {
+        var places = new ServicePage { IstatCode = "071020", Dataset = "A01", Url = "https://example.it/luoghi", Outcome = "found", Items = 16, IsTotal = true, ReadAt = Now.AddDays(-7), AttemptedAt = Now, Reason = "unreachable", Problem = "no answer", Failures = 1, ReaderVersion = 1 };
+        var events = new ServicePage { IstatCode = "071020", Dataset = "C01", Outcome = "no_link", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1 };
+
+        var result = Build(Sources([], services: new ServiceFile { Pages = [places, events, places with { IstatCode = "071999" }] })); // it compares what it reads back
+
+        Assert.Contains("1 pages of services of municipalities that are not in the index", result.LeftOut);
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        {
+            Assert.Equal([places, events], DatabaseReader.Services(connection).Pages);
+            using var drop = new SqliteCommand("DROP TABLE service_page", connection);
+            drop.ExecuteNonQuery();
+        }
+
+        using var older = DatabaseReader.Open(DatabasePath);
+        Assert.Empty(DatabaseReader.Services(older).Pages);
+    }
+
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);
 
     private static DatabaseSources Sources(
@@ -294,7 +315,8 @@ public sealed class DatabaseTests : IDisposable
         StateFile? links = null,
         ScoreHistory? history = null,
         TransitFile? transit = null,
-        NationalFile? national = null)
+        NationalFile? national = null,
+        ServiceFile? services = null)
     {
         var repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), records));
         return new DatabaseSources
@@ -305,6 +327,7 @@ public sealed class DatabaseTests : IDisposable
             Links = links ?? new StateFile(),
             Transit = transit ?? new TransitFile(),
             National = national ?? new NationalFile(),
+            Services = services ?? new ServiceFile(),
             Scores = new ScoresFile { MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 22), Municipalities = [] },
             History = history ?? new ScoreHistory(),
             SourceCommit = "abc123",

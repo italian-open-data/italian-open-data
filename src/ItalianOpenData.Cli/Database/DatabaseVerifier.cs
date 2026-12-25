@@ -88,6 +88,15 @@ public static class DatabaseVerifier
             }),
             Part(async differences =>
             {
+                var database = await Read(DatabaseReader.Services);
+                Compare(
+                    differences, "service page",
+                    sources.Services.Pages.Where(p => known.Contains(p.IstatCode)).Select(p => ($"{p.IstatCode} {p.Dataset}", p)),
+                    database.Pages.Select(p => ($"{p.IstatCode} {p.Dataset}", p)),
+                    AppJsonContext.Default.ServicePage);
+            }),
+            Part(async differences =>
+            {
                 // The scores as they are written.
                 var database = await Read(c => DatabaseReader.Scores(c).ToList());
                 Compare(

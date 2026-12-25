@@ -263,6 +263,7 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 | `iod apply` | trasforma le proposte in schede (`verified_by: iod-discover`); non tocca mai ciò che le persone hanno scritto in `corrections/` |
 | `iod transit` | apre gli orari ufficiali degli autobus di `catalog/transit-feeds.yaml` e conta fermate e linee in ogni comune; non conserva nessun orario |
 | `iod national` | apre gli elenchi nazionali di `catalog/national-sources.yaml` e conta che cosa ha ogni comune, oggi abitanti, farmacie, scuole, dipendenti, dati sui rifiuti e voti; non conserva nessun elenco. Con `--pages yes`, mentre gli altri passi di un aggiornamento lavorano, si legge anche ciò che un ministero ha con una pagina per ogni comune: le relazioni sulle multe |
+| `iod services` | trova le pagine di luoghi ed eventi sui siti dei comuni e conta che cosa elencano |
 | `iod extract` · `iod compare` | copia pochi comuni in un database piccolo, per provare qualcosa; confronta due database |
 
 Solo librerie compatibili con AOT: il modello a nodi di YamlDotNet (niente reflection),

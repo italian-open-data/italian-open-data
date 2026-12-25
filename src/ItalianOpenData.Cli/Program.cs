@@ -9,6 +9,7 @@ using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Discovery.Adapters;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
@@ -33,6 +34,8 @@ const string Usage = """
       national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many residents,
                              pharmacies, schools and employees each municipality has, where its waste figures are,
                              when it last voted; no list is kept
+      services               Read the pages of places and events of the municipalities' sites: where they are and how
+                             much they list, never what
       check                  Check every link
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
@@ -43,11 +46,11 @@ const string Usage = """
       expired                Of the release tags given on the standard input, one per line, print the versions
                              of the database that are no longer to be kept
 
-    survey, discover, apply, transit, national, check, score, site and run read the database of the index; all but site save it too,
+    survey, discover, apply, transit, national, services, check, score, site and run read the database of the index; all but site save it too,
     whole and checked, when something changed.
 
     Several commands can share one reading of the database and one save: iod survey --budget 45 then discover then apply then run.
-    Each has its own options. The work that fails stops the others, after saving what they did; bus timetables and national lists do not.
+    Each has its own options. The work that fails stops the others, after saving what they did; bus timetables, national lists and pages of services do not.
 
     Options:
       --root <dir>       Repository root (default: found from the current folder)
@@ -56,15 +59,15 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
-      --max-age <days>   survey, discover, transit, national, check: rotation. Only what is due is read: never read, read over
+      --max-age <days>   survey, discover, transit, national, services, check: rotation. Only what is due is read: never read, read over
                          <days> ago (±15%, fixed per item), or failed and due for a retry (after 1 h, 2 h,
                          4 h… for temporary failures, 6 h… for refusals, 1 day… for broken links)
       --max-age-stable <days>  check: the longest wait of what stays the same. A file that never changed waits this
                          long; a web page, or a file that did change, as long as it has stayed the same
-      --budget <minutes> survey, discover, transit, national, check: start nothing new after this many minutes; what is left
+      --budget <minutes> survey, discover, transit, national, services, check: start nothing new after this many minutes; what is left
                          comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
-      --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
+      --istat <code>     survey, discover, apply, services: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
       --database <file>  The database to work on (default: database/italian-open-data.sqlite in the repository)
       --language <code>  site: the language of the pages, it (default) or en
@@ -211,6 +214,7 @@ Func<IndexData, Task<int>>? Work(string name) => name switch
     "apply" => index => Task.FromResult(RunApply(index)),
     "transit" => RunTransit,
     "national" => RunNational,
+    "services" => RunServices,
     "check" or "run" => Check,
     "score" => index =>
     {
@@ -301,7 +305,7 @@ async Task<int> Update()
         if (result != 0)
         {
             index.Changed = changed;
-            if (steps.Count > 1 && command is "transit" or "national")
+            if (steps.Count > 1 && command is "transit" or "national" or "services")
             {
                 // It stays due, and never stops the rest.
                 Console.WriteLine($"{(Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true" ? "::warning::" : "")}{command}: failed, the update goes on");
@@ -805,6 +809,44 @@ async Task<int> RunNational(IndexData index)
     static (string, string, string, string?, string, string?, string, string?) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage, s.MunicipalityPage);
 }
 
+// The places and the events on the municipalities' own sites: where the page is, and how much it lists.
+async Task<int> RunServices(IndexData index)
+{
+    var istat = options.GetValueOrDefault("istat");
+    using var handler = new SocketsHttpHandler
+    {
+        AllowAutoRedirect = true,
+        MaxAutomaticRedirections = 8,
+        AutomaticDecompression = DecompressionMethods.All,
+        ConnectTimeout = TimeSpan.FromSeconds(15),
+        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
+    };
+    using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+    var web = new PoliteFetcher(client, new FetcherOptions
+    {
+        UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
+        DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+        Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
+    }, WebProviders());
+    var known = index.Repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
+    var surveys = index.Survey.Municipalities.Where(e => known.Contains(e.IstatCode) && (istat is null || e.IstatCode == istat)).ToList();
+    var due = ServicePageReader.Due(surveys, index.Services, istat is null ? MaxAge() : null, now);
+    Console.WriteLine($"services: {due.Count} municipalities with a page of places or events due, out of {surveys.Count}");
+    if (due.Count == 0)
+    {
+        return 0;
+    }
+
+    var reader = new ServicePageReader(web, Clock, Console.Out, SlowPatience(3));
+    var read = await reader.RunAsync(due, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
+    var done = read.Select(p => p.IstatCode).ToHashSet(StringComparer.Ordinal);
+    ReportStep("services", "municipalities", new StepCount(due.Count, done.Count, read.Where(p => Reasons.IsTemporary(p.Attempt().Reason)).DistinctBy(p => p.IstatCode).Count(), due.Count(v => !done.Contains(v.IstatCode) && reader.IsLeftAlone(v))));
+    Console.WriteLine($"services: {string.Join(", ", read.GroupBy(p => $"{p.Dataset} {p.Reason ?? p.Outcome}").OrderBy(g => g.Key, StringComparer.Ordinal).Select(g => $"{g.Key.Replace('_', ' ')} {g.Count()}"))}");
+    index.Services = ServicePageReader.Merge(index.Services, read);
+    index.Changed |= read.Count > 0;
+    return 0;
+}
+
 // What national bodies publish with a page for each municipality.
 async Task<List<NationalSourceState>> ReadPages(IndexData index, IReadOnlyList<NationalPages> pages, FormerCodes former, Func<bool> stop)
 {
@@ -992,7 +1034,8 @@ int Site(IndexData? index = null)
         RepositoryUrl(),
         Overview.ReadChecked(root),
         index.Transit,
-        index.National);
+        index.National,
+        index.Services);
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 

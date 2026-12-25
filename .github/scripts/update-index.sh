@@ -24,6 +24,7 @@ steps=(
   then apply
   then transit --max-age 7 --budget 10
   then national --max-age 7 --budget 10
+  then services --max-age 30 --budget 10
   then check --max-age 7 --max-age-stable 30 --budget 40
   then check --max-age 7 --max-age-stable 30 --budget 40
   then run --max-age 7 --max-age-stable 30 --budget 40

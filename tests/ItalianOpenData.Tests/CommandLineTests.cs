@@ -14,7 +14,7 @@ public class CommandLineTests
         var words = script[(script.IndexOf("steps=(", StringComparison.Ordinal) + 7)..].Split(')', 2)[0].Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
         var (steps, problem) = CommandLine.Parse([.. words, "--run", "1", "--commit", "abc", "--pause-after", "20", "--skip", "0"]);
         Assert.Null(problem);
-        Assert.Equal(["survey", "discover", "apply", "transit", "national", "check", "check", "run"], steps.Select(s => s.Command));
+        Assert.Equal(["survey", "discover", "apply", "transit", "national", "services", "check", "check", "run"], steps.Select(s => s.Command));
         Assert.True(steps[0].Options.ContainsKey("pages"));
     }
 

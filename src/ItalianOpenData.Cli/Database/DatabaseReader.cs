@@ -6,6 +6,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 using ItalianOpenData.Yaml;
@@ -364,6 +365,29 @@ public static class DatabaseReader
         !HasTable(connection, "run_step") ? [] :
         Rows(connection, "SELECT run_id, step, started_at, finished_at, due, done, failed, left_alone FROM run_step ORDER BY run_id, started_at, step")
             .Select(r => new StepRow(r.Long(0), r.Text(1), r.TimeOrNull(2)!.Value, r.TimeOrNull(3)!.Value, r.IntOrNull(4), r.IntOrNull(5), r.IntOrNull(6), r.IntOrNull(7))).ToList();
+
+    /// <summary>Empty for a database made before the pages of services.</summary>
+    public static ServiceFile Services(SqliteConnection connection) => new()
+    {
+        Pages = !HasTable(connection, "service_page") ? [] :
+            Rows(connection, "SELECT istat_code, dataset_id, url, outcome, item_count, is_total, read_at, attempted_at, reason, problem, failures, reader_version FROM service_page ORDER BY istat_code, dataset_id")
+                .Select(r => new ServicePage
+                {
+                    IstatCode = r.Text(0),
+                    Dataset = r.Text(1),
+                    Url = r.TextOrNull(2),
+                    Outcome = r.TextOrNull(3),
+                    Items = r.IntOrNull(4),
+                    IsTotal = r.Int(5) != 0,
+                    ReadAt = r.TimeOrNull(6),
+                    AttemptedAt = r.TimeOrNull(7)!.Value,
+                    Reason = r.TextOrNull(8),
+                    Problem = r.TextOrNull(9),
+                    Failures = r.Int(10),
+                    ReaderVersion = r.Int(11),
+                })
+                .ToList(),
+    };
 
     /// <summary>Empty for a database made before the national lists.</summary>
     public static NationalFile National(SqliteConnection connection)

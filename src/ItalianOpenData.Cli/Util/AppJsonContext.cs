@@ -5,6 +5,7 @@ using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Model;
 using ItalianOpenData.National;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 
@@ -25,4 +26,5 @@ namespace ItalianOpenData.Util;
 [JsonSerializable(typeof(DatasetRecord))]
 [JsonSerializable(typeof(TransitFeedState))]
 [JsonSerializable(typeof(NationalSourceState))]
+[JsonSerializable(typeof(ServicePage))]
 internal sealed partial class AppJsonContext : JsonSerializerContext;

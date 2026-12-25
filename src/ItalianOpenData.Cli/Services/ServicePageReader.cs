@@ -1,0 +1,193 @@
+using ItalianOpenData.Survey;
+using ItalianOpenData.Util;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.Services;
+
+/// <summary>A municipality to visit, and which of its pages are due.</summary>
+public sealed record ServiceVisit(string IstatCode, string Name, Uri Website, IReadOnlyList<string> Datasets, IReadOnlyList<ServicePage> Known);
+
+/// <summary>
+/// Reads the pages of the services of the municipalities: one request each, and the home page only when it must say where they are.
+/// robots.txt is respected, and nothing of what the pages list is kept.
+/// </summary>
+public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> clock, TextWriter log, TimeSpan? slowPatience = null)
+{
+    /// <summary>A better reader reads again, at once, the pages it could not make out before.</summary>
+    public const int Version = 1;
+
+    /// <summary>Municipalities visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.</summary>
+    private const int MaxParallel = 48;
+
+    private readonly Lock _logLock = new();
+
+    /// <summary>
+    /// The municipalities with a page due. Only those whose home page opened at the last survey, and is the municipality's: the others
+    /// are tried again by the survey.
+    /// </summary>
+    public static List<ServiceVisit> Due(IEnumerable<SurveyEntry> surveys, ServiceFile known, TimeSpan? maxAge, DateTimeOffset now)
+    {
+        var pages = known.Pages.ToLookup(p => p.IstatCode, StringComparer.Ordinal);
+        var visits = surveys.Where(IsOpen).Select(e => new ServiceVisit(e.IstatCode, e.Name, new Uri(e.Website!), ServicePageFinder.Datasets, pages[e.IstatCode].ToList())).ToList();
+        if (maxAge is not { } age)
+        {
+            return visits;
+        }
+
+        return visits
+            .Select(v => (Visit: v with { Datasets = v.Datasets.Where(d => DueAt(v, d) <= now).ToList() }, Since: v.Datasets.Min(d => DueAt(v, d))))
+            .Where(v => v.Visit.Datasets.Count > 0)
+            .OrderBy(v => v.Since)
+            .Select(v => v.Visit)
+            .ToList();
+
+        DateTimeOffset DueAt(ServiceVisit visit, string dataset) => Rotation.DueAt(Page(visit, dataset) is { } page && !IsOutdated(page) ? page.Attempt() : null, visit.IstatCode, age);
+    }
+
+    /// <summary>What a better reader may now understand: not a page it already counted, nor one that did not open.</summary>
+    private static bool IsOutdated(ServicePage page) =>
+        page.ReaderVersion < Version && page.Reason is null && page.Outcome is not null && page.Outcome != EnumText.ToSnake(ServiceOutcome.Found);
+
+    internal static bool IsOpen(SurveyEntry entry) =>
+        entry.WebsiteHttpStatus == 200 && Uri.TryCreate(entry.Website, UriKind.Absolute, out _) && entry.Problem?.StartsWith("website:", StringComparison.Ordinal) != true;
+
+    private static ServicePage? Page(ServiceVisit visit, string dataset) => visit.Known.FirstOrDefault(p => p.Dataset == dataset);
+
+    public bool IsLeftAlone(ServiceVisit visit) => web.Providers.IsLeftAlone(visit.Website);
+
+    /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
+    public async Task<IReadOnlyList<ServicePage>> RunAsync(IReadOnlyList<ServiceVisit> visits, Func<bool>? stop, CancellationToken cancellationToken)
+    {
+        var read = await LaneQueue.RunAsync(
+            visits,
+            v => web.Providers.LanesAsync(v.Website),
+            MaxParallel,
+            v => ReadAndLogAsync(v, cancellationToken),
+            skip: IsLeftAlone,
+            stop,
+            slowPatience is { } patience ? new SlowTail<ServiceVisit>(v => web.Providers.IsSlow(v.Website), patience, () => DateTimeOffset.UtcNow) : null);
+        return read.SelectMany(p => p).OrderBy(p => p.IstatCode, StringComparer.Ordinal).ThenBy(p => p.Dataset, StringComparer.Ordinal).ToList();
+    }
+
+    /// <summary>The pages read take the place of what was known of them.</summary>
+    public static ServiceFile Merge(ServiceFile known, IReadOnlyList<ServicePage> read)
+    {
+        var again = read.Select(p => (p.IstatCode, p.Dataset)).ToHashSet();
+        return new ServiceFile
+        {
+            Pages = known.Pages.Where(p => !again.Contains((p.IstatCode, p.Dataset))).Concat(read).OrderBy(p => p.IstatCode, StringComparer.Ordinal).ThenBy(p => p.Dataset, StringComparer.Ordinal).ToList(),
+        };
+    }
+
+    private async Task<IReadOnlyList<ServicePage>> ReadAndLogAsync(ServiceVisit visit, CancellationToken cancellationToken)
+    {
+        IReadOnlyList<ServicePage> pages;
+        try
+        {
+            pages = await ReadAsync(visit, cancellationToken);
+        }
+        catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+        {
+            // A fault of ours on one site must not lose all the others: recorded, tried again later.
+            pages = visit.Datasets.Select(d => Failed(visit, d, Page(visit, d)?.Url, null, $"error of the reader itself ({ex.GetType().Name}: {ex.Message})")).ToList();
+        }
+
+        lock (_logLock)
+        {
+            log.WriteLine($"  {visit.IstatCode} {visit.Name,-30} {string.Join(" | ", pages.Select(p => $"{p.Dataset} {(p.Problem ?? p.Outcome)}{(p is { Problem: null, Items: > 0 } ? $" {(p.IsTotal ? "" : "at least ")}{p.Items}" : "")}"))}");
+        }
+
+        return pages;
+    }
+
+    internal async Task<IReadOnlyList<ServicePage>> ReadAsync(ServiceVisit visit, CancellationToken cancellationToken)
+    {
+        // A page that opened last time is asked directly; the home page is opened when one of them must be found, or found again.
+        var links = visit.Datasets.ToDictionary(d => d, d => Page(visit, d) is { Url: { } known, Reason: null } ? new Uri(known) : null, StringComparer.Ordinal);
+        if (links.Values.Any(u => u is null))
+        {
+            var home = await web.GetBestAsync(visit.Website, tryRoot: true, cancellationToken);
+            if (home.Ok && HtmlLinks.MetaRefresh(home.Html!, home.FinalUrl!) is { } refresh && await web.GetBestAsync(refresh, tryRoot: false, cancellationToken) is { Ok: true } target)
+            {
+                home = target;
+            }
+
+            if (!home.Ok)
+            {
+                var closed = visit.Datasets.Where(d => links[d] is null).Select(d => Failed(visit, d, Page(visit, d)?.Url, home, null)).ToList();
+                var open = visit with { Datasets = visit.Datasets.Where(d => links[d] is not null).ToList() };
+                return open.Datasets.Count == 0 ? closed : [.. closed, .. await ReadPagesAsync(open, links, cancellationToken)];
+            }
+
+            var anchors = HtmlLinks.Anchors(home.Html!, home.FinalUrl!);
+            foreach (var dataset in visit.Datasets.Where(d => links[d] is null))
+            {
+                links[dataset] = ServicePageFinder.Link(anchors, home.FinalUrl!, dataset);
+            }
+        }
+
+        return await ReadPagesAsync(visit, links, cancellationToken);
+    }
+
+    private async Task<IReadOnlyList<ServicePage>> ReadPagesAsync(ServiceVisit visit, Dictionary<string, Uri?> links, CancellationToken cancellationToken)
+    {
+        var pages = new List<ServicePage>();
+        var opened = new Dictionary<Uri, WebPage>();
+        foreach (var dataset in visit.Datasets)
+        {
+            if (links[dataset] is not { } url)
+            {
+                pages.Add(new ServicePage { IstatCode = visit.IstatCode, Dataset = dataset, Outcome = EnumText.ToSnake(ServiceOutcome.NoLink), ReadAt = clock(), AttemptedAt = clock(), ReaderVersion = Version });
+                continue;
+            }
+
+            var page = await OpenAsync(url);
+            if (page.Ok && ServicePageFinder.ListLink(HtmlLinks.Anchors(page.Html!, page.FinalUrl!), page.FinalUrl!, dataset) is { } list && await OpenAsync(list) is { Ok: true } whole
+                && HtmlLinks.SameSite(whole.FinalUrl!.Host, list.Host))
+            {
+                (url, page) = (list, whole);
+            }
+
+            if (!page.Ok || !HtmlLinks.SameSite(page.FinalUrl!.Host, url.Host))
+            {
+                pages.Add(Failed(visit, dataset, url.AbsoluteUri, page, page.Ok ? $"it leads to another site ({page.FinalUrl!.Host})" : null));
+                continue;
+            }
+
+            var (outcome, items, isTotal) = ServicePageFinder.Read(page.Html!, page.FinalUrl!, dataset);
+            pages.Add(new ServicePage
+            {
+                IstatCode = visit.IstatCode,
+                Dataset = dataset,
+                Url = url.AbsoluteUri,
+                Outcome = EnumText.ToSnake(outcome),
+                Items = items,
+                IsTotal = isTotal,
+                ReadAt = clock(),
+                AttemptedAt = clock(),
+                ReaderVersion = Version,
+            });
+        }
+
+        return pages;
+
+        async Task<WebPage> OpenAsync(Uri url) => opened.TryGetValue(url, out var known) ? known : opened[url] = await web.GetAsync(url, cancellationToken);
+    }
+
+    /// <summary>The attempt that failed, over what was known.</summary>
+    private ServicePage Failed(ServiceVisit visit, string dataset, string? url, WebPage? page, string? problem)
+    {
+        var reason = page is { RobotsBlocked: true } ? Reason.RobotsTxt : page is { Ok: true } ? Reason.NotFound : Reasons.OfRequest(page?.Status is >= 400 ? page.Status : null, problem ?? page?.Problem);
+        var known = Page(visit, dataset);
+        return (known ?? new ServicePage { IstatCode = visit.IstatCode, Dataset = dataset, AttemptedAt = clock() }) with
+        {
+            Url = url,
+            AttemptedAt = clock(),
+            Reason = Reasons.ToText(reason),
+            Problem = problem ?? page?.Problem ?? "robots.txt forbids automated access",
+            Failures = (known?.Failures ?? 0) + 1,
+            ReaderVersion = Version,
+        };
+    }
+}

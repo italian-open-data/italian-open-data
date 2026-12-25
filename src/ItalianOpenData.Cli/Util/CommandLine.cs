@@ -16,7 +16,7 @@ public static class CommandLine
     private const string Then = "then";
 
     /// <summary>The commands that can be joined: each learns something and leaves it to the next.</summary>
-    private static readonly string[] Joinable = ["survey", "discover", "apply", "transit", "national", "check", "run"];
+    private static readonly string[] Joinable = ["survey", "discover", "apply", "transit", "national", "services", "check", "run"];
 
     /// <summary>What is about the whole command line, wherever it is written.</summary>
     private static readonly string[] Shared = ["root", "today", "database", "commit", "run", "skip", "pause-after", "pages"];

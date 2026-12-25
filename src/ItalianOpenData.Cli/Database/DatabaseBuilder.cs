@@ -5,6 +5,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
@@ -27,6 +28,8 @@ public sealed class DatabaseSources
     public TransitFile Transit { get; init; } = new();
 
     public NationalFile National { get; init; } = new();
+
+    public ServiceFile Services { get; init; } = new();
 
     public required ScoresFile Scores { get; init; }
 
@@ -178,6 +181,7 @@ public static class DatabaseBuilder
             WriteLinks(Table, sources.Links, urls, leftOut);
             WriteTransit(Table, sources.Transit, known, leftOut);
             WriteNational(Table, sources.National, known, leftOut);
+            WriteServices(Table, sources.Services, known, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
             WriteSteps(Table("run_step", "run_id", "step", "started_at", "finished_at", "due", "done", "failed", "left_alone"), sources.Steps);
@@ -435,6 +439,17 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "counts of national lists in municipalities that are not in the index");
+    }
+
+    private static void WriteServices(TableFactory table, ServiceFile services, HashSet<string> known, List<string> leftOut)
+    {
+        var page = table("service_page", "istat_code", "dataset_id", "url", "outcome", "item_count", "is_total", "read_at", "attempted_at", "reason", "problem", "failures", "reader_version");
+        foreach (var p in services.Pages.Where(p => known.Contains(p.IstatCode)))
+        {
+            page.Add(p.IstatCode, p.Dataset, p.Url, p.Outcome, p.Items, p.IsTotal, p.ReadAt, p.AttemptedAt, p.Reason, p.Problem, p.Failures, p.ReaderVersion);
+        }
+
+        Note(leftOut, services.Pages.Count(p => !known.Contains(p.IstatCode)), "pages of services of municipalities that are not in the index");
     }
 
     private static void WriteTransit(TableFactory table, TransitFile transit, HashSet<string> known, List<string> leftOut)

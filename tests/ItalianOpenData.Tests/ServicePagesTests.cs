@@ -1,0 +1,168 @@
+using System.Net;
+using System.Text;
+using ItalianOpenData.Services;
+using ItalianOpenData.Site;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Web;
+
+namespace ItalianOpenData.Tests;
+
+/// <summary>The pages of places and events of the municipalities' sites: found from the home page, counted, never copied.</summary>
+public class ServicePagesTests
+{
+    private const string Site = "https://www.comune.esempio.bt.it/";
+    private static readonly DateTimeOffset Now = new(2026, 12, 25, 12, 0, 0, TimeSpan.Zero);
+
+    private static string? Link(string html, string dataset) => ServicePageFinder.Link(HtmlLinks.Anchors(html, new Uri(Site)), new Uri(Site), dataset)?.AbsoluteUri;
+
+    private static (string Outcome, int? Items, bool IsTotal) Read(string html, string path, string dataset)
+    {
+        var (outcome, items, total) = ServicePageFinder.Read(html, new Uri(Site + path), dataset);
+        return (outcome.ToString(), items, total);
+    }
+
+    [Theory]
+    [InlineData("""<a href="/it/point-of-interests">Luoghi</a>""", "B04", "it/point-of-interests")]
+    [InlineData("""<a href="/it/events">Eventi</a>""", "B07", "it/events")]
+    [InlineData("""<a href="/vivere-il-comune/">Eventi</a><a href="/vivere-il-comune/eventi#main">Tutti gli eventi</a>""", "B07", "vivere-il-comune/eventi")] // the address says it better than the text
+    [InlineData("""<a href="/vivere-il-comune/">Luoghi</a>""", "B04", "vivere-il-comune/")]
+    [InlineData("""<a href="pagina133699_luoghi.html">I luoghi della città</a>""", "B04", "pagina133699_luoghi.html")]
+    [InlineData("""<a href="/Luoghi">Vai a tutti i luoghi</a>""", "B04", "Luoghi")]
+    public void The_home_page_says_where_they_are(string html, string dataset, string expected) => Assert.Equal(Site + expected, Link(html, dataset));
+
+    [Theory]
+    [InlineData("""<a href="/argomenti/eventi">Eventi</a>""", "B07")] // the news about events
+    [InlineData("""<a href="https://www.visitesempio.it/eventi">Eventi</a>""", "B07")] // somebody else's site
+    [InlineData("""<a href="/novita/evento/7/sagra">Sagra: eventi e luoghi</a>""", "B07")]
+    [InlineData("""<a href="/">Luoghi</a>""", "B04")]
+    public void Not_every_link_with_the_word_is_the_page(string html, string dataset) => Assert.Null(Link(html, dataset));
+
+    [Theory]
+    [InlineData("<p><strong>27</strong> luoghi trovati in ordine alfabetico</p>", "Luoghi", "B04", "Found", 27, true)]
+    [InlineData("<p><strong>0</strong> eventi trovati</p>", "Eventi", "B07", "Empty", 0, true)]
+    [InlineData("<p>In questo momento non sono previsti eventi.</p>", "it/events", "B07", "Empty", 0, true)]
+    [InlineData("""<p>Nessun evento in programma</p><a href="/eventi/storico">Storico</a><a href="/eventi/la-sagra">x</a>""", "eventi", "B07", "Empty", 0, true)]
+    [InlineData("""<a href="/it/luoghi/331284">a</a><a href="/it/luoghi/331309">b</a><a href="/it/luoghi/331309#mappa">b</a><a href="/it/news/3">c</a>""", "it/point-of-interests", "B04", "Found", 2, false)]
+    [InlineData("""<a href="/luogo/1438/municipio">a</a><a href="/tipi_luogo/palazzo">Palazzo</a><a href="/tipi-di-luogo/villa">Villa</a>""", "vivere-il-comune", "B04", "Found", 1, false)]
+    [InlineData("""<a href="Luoghi?idCategoria=4">x</a><a href="Luoghi?ID=766">a</a><a href="Luoghi?ID=335">b</a>""", "Luoghi", "B04", "Found", 2, false)]
+    [InlineData("""<a href="area_letturaLuogo/1438/pagsistema.html">a</a>""", "pagina133699_luoghi.html", "B04", "Found", 1, false)]
+    [InlineData("""<a href="/Vivere-il-Comune/Luoghi/(view)/Centri per la cultura">x</a>""", "Vivere-il-Comune/Luoghi", "B04", "Found", null, false)] // OpenCity: the kinds, and the list by JavaScript
+    [InlineData("""<a href="/it-it/vivere-il-comune/sport">Sport</a>""", "it-it/vivere-il-comune/vivere-luoghi", "B04", "Found", null, false)] // ComWeb: a page for each kind
+    [InlineData("""<a href="/it-it/novita/sport">Sport</a>""", "it-it/vivere-il-comune/vivere-luoghi", "B04", "Unclear", null, false)]
+    [InlineData("""<a href="/eventi/page/2">2</a><a href="/categorie-eventi/9">x</a><a href="/eventi/{{ link }}">y</a>""", "eventi", "B07", "Unclear", null, false)]
+    [InlineData("<p>Nessun risultato per i parametri immessi!</p>", "Luoghi", "B04", "Empty", 0, true)]
+    public void What_a_page_lists_is_counted(string html, string path, string dataset, string outcome, int? items, bool isTotal) => Assert.Equal((outcome, items, isTotal), Read(html, path, dataset));
+
+    private sealed class FakeWeb(Dictionary<string, string> pages) : HttpMessageHandler
+    {
+        public List<string> Asked { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var url = request.RequestUri!;
+            if (url.AbsolutePath != "/robots.txt")
+            {
+                Asked.Add(url.AbsolutePath);
+            }
+
+            var response = pages.TryGetValue(url.AbsolutePath, out var html)
+                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(html, Encoding.UTF8, url.AbsolutePath == "/robots.txt" ? "text/plain" : "text/html") }
+                : new HttpResponseMessage(HttpStatusCode.NotFound) { Content = new StringContent("not found") };
+            response.RequestMessage = request;
+            return Task.FromResult(response);
+        }
+    }
+
+    private static readonly SurveyEntry Surveyed = new() { IstatCode = "110099", Name = "Esempio", Result = "known_platform", Website = Site, WebsiteHttpStatus = 200, SurveyedAt = Now };
+
+    private static async Task<(IReadOnlyList<ServicePage> Pages, List<string> Asked)> Visit(Dictionary<string, string> pages, ServiceFile? known = null, DateTimeOffset? now = null)
+    {
+        var fake = new FakeWeb(pages);
+        using var client = new HttpClient(fake);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var due = ServicePageReader.Due([Surveyed], known ?? new ServiceFile(), TimeSpan.FromDays(30), now ?? Now);
+        return (await new ServicePageReader(web, () => now ?? Now, TextWriter.Null).RunAsync(due, null, CancellationToken.None), fake.Asked);
+    }
+
+    private static readonly Dictionary<string, string> Pages = new()
+    {
+        ["/"] = """<a href="/luoghi">Luoghi</a><a href="/eventi">Eventi</a>""",
+        ["/luoghi"] = """<a href="/luoghi/municipio">Municipio</a>""",
+        ["/eventi"] = "<p>Non ci sono eventi</p>",
+    };
+
+    [Fact]
+    public async Task The_home_page_is_opened_only_to_find_them()
+    {
+        var (first, asked) = await Visit(Pages);
+        Assert.Equal(["/", "/luoghi", "/eventi"], asked);
+        Assert.Equal(["B04 found 1", "B07 empty 0"], first.Select(p => $"{p.Dataset} {p.Outcome} {p.Items}"));
+
+        var file = ServicePageReader.Merge(new ServiceFile(), first);
+        Assert.Empty((await Visit(Pages, file, Now.AddDays(20))).Pages);
+        Assert.Equal(["/luoghi", "/eventi"], (await Visit(Pages, file, Now.AddDays(40))).Asked);
+    }
+
+    [Fact]
+    public async Task From_a_page_with_a_few_of_each_it_goes_on_to_the_whole_list()
+    {
+        var pages = new Dictionary<string, string>
+        {
+            ["/"] = """<a href="/vivere">Luoghi</a><a href="/vivere">Eventi</a>""",
+            ["/vivere"] = """<a href="/vivere/luoghi/torre">Torre</a><a href="/vivere/luoghi">Vedi altri</a><a href="/vivere/eventi/sagra">Sagra</a>""",
+            ["/vivere/luoghi"] = """<a href="/vivere/luoghi/torre">Torre</a><a href="/vivere/luoghi/museo">Museo</a>""",
+        };
+        var (read, asked) = await Visit(pages);
+        Assert.Equal(["/", "/vivere", "/vivere/luoghi"], asked);
+        Assert.Equal([$"B04 {Site}vivere/luoghi 2", $"B07 {Site}vivere 1"], read.Select(p => $"{p.Dataset} {p.Url} {p.Items}"));
+    }
+
+    [Fact]
+    public async Task A_failure_keeps_what_was_known_and_the_page_is_looked_for_again()
+    {
+        var file = ServicePageReader.Merge(new ServiceFile(), (await Visit(Pages)).Pages);
+        var moved = new Dictionary<string, string> { ["/"] = """<a href="/vivere/luoghi">Luoghi</a><a href="/eventi">Eventi</a>""", ["/vivere/luoghi"] = "<p>12 luoghi trovati</p>", ["/eventi"] = Pages["/eventi"] };
+        file = ServicePageReader.Merge(file, (await Visit(moved, file, Now.AddDays(40))).Pages);
+        var places = file.Pages.Single(p => p.Dataset == "B04");
+        Assert.Equal(("not_found", 1, "found", 1, Now), (places.Reason, places.Failures, places.Outcome, places.Items, places.ReadAt!.Value));
+
+        var (again, asked) = await Visit(moved, file, Now.AddDays(42)); // only the one that failed
+        Assert.Equal(["/", "/vivere/luoghi"], asked);
+        Assert.Equal((null, 0, 12, true), (Assert.Single(again).Reason, again[0].Failures, again[0].Items, again[0].IsTotal));
+    }
+
+    [Fact]
+    public async Task Robots_txt_is_respected_and_a_site_without_the_links_is_an_answer()
+    {
+        var closed = new Dictionary<string, string>(Pages) { ["/robots.txt"] = "User-agent: *\nDisallow: /luoghi" };
+        var (pages, asked) = await Visit(closed);
+        Assert.DoesNotContain("/luoghi", asked);
+        Assert.Equal((null, "robots_txt"), (pages[0].Outcome, pages[0].Reason));
+
+        Assert.All((await Visit(new() { ["/"] = "<p>Benvenuti</p>" })).Pages, p => Assert.Equal(("no_link", null), (p.Outcome, p.Reason)));
+    }
+
+    [Fact]
+    public void A_site_that_does_not_open_waits_for_the_survey()
+    {
+        var closed = new SurveyEntry { IstatCode = "110098", Name = "Chiuso", Result = "website_unreachable", Website = Site, SurveyedAt = Now };
+        var sold = new SurveyEntry { IstatCode = "110097", Name = "Venduto", Result = "no_transparency_link", Website = Site, WebsiteHttpStatus = 200, Problem = "website: it never names the municipality", SurveyedAt = Now };
+        Assert.Equal(["110099"], ServicePageReader.Due([closed, sold, Surveyed], new ServiceFile(), null, Now).Select(v => v.IstatCode));
+    }
+
+    [Fact]
+    public void An_empty_calendar_is_no_fault_and_an_empty_page_of_places_is()
+    {
+        static ServicePage Page(string dataset, string? outcome, int? items = null, bool total = false) => new() { IstatCode = "110099", Dataset = dataset, Outcome = outcome, Items = items, IsTotal = total, Url = Site + "x", AttemptedAt = Now };
+        Assert.Equal(DatasetState.MayBeNone, ServiceLists.StateOf(Page("B07", "empty", 0)));
+        Assert.Equal(DatasetState.Missing, ServiceLists.StateOf(Page("B04", "empty", 0)));
+        Assert.Equal(DatasetState.Available, ServiceLists.StateOf(Page("B04", "found", 3)));
+        Assert.Equal(DatasetState.SectionNotFound, ServiceLists.StateOf(Page("B04", "no_link")));
+        Assert.Equal(DatasetState.NotRecognised, ServiceLists.StateOf(Page("B04", "unclear")));
+        Assert.Equal(DatasetState.SectionUnreadable, ServiceLists.StateOf(Page("B04", null)));
+        Assert.Null(ServiceLists.StateOf(null));
+        Assert.Null(ServiceLists.Says(Page("B04", "found")));
+        Assert.EndsWith("12", ServiceLists.Says(Page("B04", "found", 12)));
+        Assert.Equal("12", ServiceLists.Says(Page("B04", "found", 12, total: true)));
+    }
+}

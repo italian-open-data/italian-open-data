@@ -18,6 +18,8 @@
 #   transit   the official bus timetables of catalog/transit-feeds.yaml, every 7 days: what each covers, never a copy
 #   national  the national lists of catalog/national-sources.yaml, every 7 days: how many pharmacies and schools each
 #             municipality has, how many residents and employees, where its waste figures are, when it last voted; never a copy, and an edition is downloaded once
+#   services  the pages of places and events on the municipalities' sites, every 30 days: where they are and how much they
+#             list, never what
 #   check     the links due, in three parts, to publish the database in between
 #   run       the last part of the links; then the scores and the site
 #
@@ -73,7 +75,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # Budgets below: 45 + 60 + 10 + 10 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
+    # Budgets below: 45 + 60 + 10 + 10 + 10 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
     # runs out can still take a few minutes, a bus timetable up to 15. GitHub allows 360.
     timeout-minutes: 350
     defaults:

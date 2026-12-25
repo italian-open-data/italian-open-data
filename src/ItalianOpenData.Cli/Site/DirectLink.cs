@@ -59,8 +59,9 @@ public sealed record DirectLink(string Url, string? Period, string? Format)
     {
         var data = Themes.IsFound(reading.States[place])
             ? NationalLists.Link(reading, reading.Score.Datasets[place].Id) ?? Of(record, input.State, reading.Score.Datasets[place].Id == BusTimetables.Dataset ? reading.Buses : [], input.Scores.ReferenceDate)
+                ?? ServiceLists.Link(reading.Service(reading.Score.Datasets[place].Id))
             : null;
-        section ??= record?.LandingPage;
+        section ??= record?.LandingPage ?? reading.Service(reading.Score.Datasets[place].Id)?.Url;
         return data ?? (section is not null && IsWeb(section) ? new DirectLink(section, null, null) : null);
     }
 

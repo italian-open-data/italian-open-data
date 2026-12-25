@@ -9,6 +9,7 @@ using ItalianOpenData.Database;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Site;
@@ -62,8 +63,9 @@ public static class MunicipalityDetail
                 var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
                 w.WriteStartObject();
                 w.WriteString("id", d.Id);
+                var service = reading.Service(d.Id);
                 var lists = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
-                w.WriteString("status", lists.Count > 0 ? "published" : reading.States[place] == DatasetState.NoneListed && d.Id != NationalLists.StaffAccounts ? "not_applicable" : d.Status);
+                w.WriteString("status", lists.Count > 0 || service is not null && reading.States[place] == DatasetState.Available ? "published" : reading.States[place] == DatasetState.NoneListed && d.Id != NationalLists.StaffAccounts ? "not_applicable" : d.Status);
                 w.WriteString("frequency", d.Frequency);
                 w.WriteString("priority", d.Priority);
                 w.WriteString("holder", d.Holder);
@@ -100,6 +102,11 @@ public static class MunicipalityDetail
                     National(w, lists, m);
                 }
 
+                if (service is not null)
+                {
+                    Service(w, service);
+                }
+
                 w.WriteEndObject();
             }
 
@@ -108,6 +115,23 @@ public static class MunicipalityDetail
         }
 
         return stream.ToArray();
+    }
+
+    /// <summary>The page of the municipality's site with these, and how many it lists.</summary>
+    private static void Service(Utf8JsonWriter w, ServicePage page)
+    {
+        w.WriteStartObject("service_page");
+        Text(w, "outcome", page.Outcome);
+        Text(w, "url", page.Url);
+        if (page.Items is { } items)
+        {
+            w.WriteNumber("items", items);
+            w.WriteBoolean("is_total", page.IsTotal);
+        }
+
+        Text(w, "read", page.ReadAt?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+        Text(w, "problem", page.Problem);
+        w.WriteEndObject();
     }
 
     /// <summary>How many the national lists have here, by kind, and where the lists are.</summary>
@@ -364,6 +388,12 @@ public static class MunicipalityDetail
                 ("no_record", L.T("No record yet.", "Ancora nessuna scheda.")),
                 ("page", L.T("Page", "Pagina")),
                 ("license", L.T("License", "Licenza")),
+                ("at_least", L.T("at least", "almeno")),
+                ("s_found", L.T("The municipality's site has a page for this", "Il sito del comune ha una pagina apposita")),
+                ("s_empty", L.T("The municipality's site has a page for this, now empty", "Il sito del comune ha una pagina apposita, ora vuota")),
+                ("s_unclear", L.T("The municipality's site has a page for this: a program cannot read what it lists", "Il sito del comune ha una pagina apposita: un programma non riesce a leggere che cosa contiene")),
+                ("s_no_link", L.T("The home page of the municipality's site has no link to a page for this", "La pagina iniziale del sito del comune non ha un collegamento a una pagina apposita")),
+                ("s_failed", L.T("At the last attempt the page of the municipality's site could not be read", "All'ultimo tentativo la pagina del sito del comune non era leggibile")),
                 ("also", L.T("Also published by", "Pubblicato anche da")),
                 ("proposed", L.T("proposed automatically by iod discover", "proposta in automatico da iod discover")),
                 ("verified", L.T("verified by", "verificata da")),
@@ -424,7 +454,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}if(!d.search&&!d.editions&&!d.national&&!s)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

@@ -1,4 +1,5 @@
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Util;
 
@@ -131,6 +132,12 @@ public sealed class Reading
     /// <summary>The national lists that have something here.</summary>
     public IReadOnlyList<NationalLists.Source> National { get; init; } = [];
 
+    /// <summary>The pages of services of its own site.</summary>
+    public IReadOnlyList<ServicePage> Services { get; init; } = [];
+
+    /// <summary>The page of its site for a dataset; null when nobody looked for one.</summary>
+    public ServicePage? Service(string dataset) => Services.FirstOrDefault(p => p.Dataset == dataset);
+
     /// <summary>The best format of a dataset: GTFS when an official timetable is valid, whatever the municipality publishes.</summary>
     public string? BestFormat(DatasetScore d) => d.Id == BusTimetables.Dataset && _hasValidBuses ? "GTFS" : d.BestFormat;
 
@@ -145,13 +152,14 @@ public sealed class Reading
         var buses = BusTimetables.AreIndexed(input) ? BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate) : null;
         var national = new NationalLists.Answers(input.National);
         var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
+        var services = (input.Services?.Pages ?? []).ToLookup(p => p.IstatCode, StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList()),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
@@ -160,6 +168,7 @@ public sealed class Reading
             : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
+            : !d.AvailableAnywhere && ServiceLists.StateOf(services?.FirstOrDefault(p => p.Dataset == d.Id)) is { } page ? page
             : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && d.Id == BusTimetables.Dataset && buses is not null ? DatasetState.NotInTimetables
             : state).ToList();
         var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
@@ -228,6 +237,7 @@ public sealed class Reading
             At = attempt?.At,
             Buses = buses ?? [],
             National = lists,
+            Services = services ?? [],
             _hasValidBuses = hasValidBuses,
             Found = found + listed.Count,
             Open = Math.Min(m.Datasets.Index().Count(x => x.Item.Category == Category && states[x.Index] == DatasetState.Available), found + listed.Count),

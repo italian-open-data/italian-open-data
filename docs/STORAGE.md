@@ -40,7 +40,7 @@ no limit on total size or traffic, and old versions can be deleted.
 ## The update
 
 1. Download the latest database; check its SHA-256 and the version of its schema.
-2. Survey, discover, apply, read the bus timetables and the national lists, check the links: only what is due. Each command reads the whole database, with the catalog
+2. Survey, discover, apply, read the bus timetables, the national lists and the pages of places and events, check the links: only what is due. Each command reads the whole database, with the catalog
    and the corrections from git; adds what it learned; computes the scores again; writes the changes in `change`; and
    replaces the file with a new one, read back and checked. It takes about 30 seconds, and any version saved is complete.
 3. Check the new version against the published one (below), then publish it.
@@ -150,6 +150,7 @@ comment on every table that needs one. The program builds the database from that
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
 | `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |
+| `service_page` | The pages of places and events on the municipalities' own sites: where they are and how much they list |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -225,6 +226,19 @@ whose site is closed included. An edition already read is not downloaded again.
   the same.
 - After a failure, or a file with less than half of what the edition before had, the last good reading stays.
 - They have no score, and `change` does not follow them.
+
+### Places and events
+
+`iod services` finds on the home page of a municipality the links to its places (*Luoghi*, dataset B04) and to its events (*Eventi*, B07), opens the two
+pages every 30 days and counts what they list. Table `service_page`, a row for each municipality and dataset:
+
+- **Never what they list**, only where the page is and how much is there: no name of a place, no title of an event.
+- `is_total` is 1 when the page says how many there are ("27 luoghi trovati"); with 0, `item_count` is what its first screen shows, and there can be more.
+- `outcome` is `found`; `empty`, when the page says it has nothing: for the events the site says that there may be nothing to publish, for the places that they
+  are missing; `unclear`, when nothing on it was recognised, often because it is filled by JavaScript; `no_link`, when the home page does not link it.
+- **Only the municipality's own site**, and only if its home page opened at the last survey; robots.txt is respected. The home page is opened to find
+  the links, and after that only when one is missing or no longer works.
+- After a failure the last good reading stays, with its `read_at`. They have no score, and `change` does not follow them.
 
 ### Versions of the schema
 

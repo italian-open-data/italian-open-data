@@ -8,6 +8,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
@@ -32,7 +33,8 @@ public static class SitePages
         string? RepositoryUrl,
         IReadOnlySet<string>? LowestChecked = null,
         TransitFile? Transit = null,
-        NationalFile? National = null)
+        NationalFile? National = null,
+        ServiceFile? Services = null)
     {
         private readonly Dictionary<string, IReadOnlyDictionary<string, Reading>> _readings = new(StringComparer.Ordinal);
 
@@ -217,7 +219,7 @@ public static class SitePages
                 var link = DirectLink.Of(input, reading, place, records?.GetValueOrDefault(d.Id), sections.GetValueOrDefault(d.Id));
                 var name = E(DatasetNames.Short(d) + (theme.Counted.Contains(place) ? "" : L.T(" (national list)", " (elenco nazionale)")));
                 b.Append(link is null ? $"<li>{name}" : $"<li><a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>");
-                var says = Themes.IsFound(state) ? NationalLists.Count(reading, d.Id) ?? link?.Says() ?? "" : "";
+                var says = Themes.IsFound(state) ? NationalLists.Count(reading, d.Id) ?? ServiceLists.Says(reading.Service(d.Id)) ?? link?.Says() ?? "" : "";
                 b.Append(state == DatasetState.Available
                     ? $"<span class=\"o\">✓ {E(says.Length == 0 ? Reading.Label(state) : says)}</span></li>"
                     : $"<span{(state == DatasetState.Closed ? " class=\"x\"" : "")}>{E(Reading.Label(state) + (says.Length == 0 ? "" : $" · {says}"))}</span></li>");

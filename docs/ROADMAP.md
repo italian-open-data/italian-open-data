@@ -224,6 +224,8 @@ Each step is measured before the next one starts.
         municipality's site and from the operator it points to; one link for each municipality, with its year. *Ready on 25 December 2026* ([sample and
         program](../studies/waste-calendar/README.md)): it starts when the municipalities have been read again. No national list helps: ARERA's register of who runs the
         service in each municipality is open only to the operators.
+      - **Places and events.** Optional. *Built on 25 December 2026* (`iod services`): the pages the municipality's own site has for them, every 30 days; only where they are
+        and how much they list ([study](DATA-STUDY.md#facilities-and-events-the-home-page-already-says-where-they-are)).
       - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
         emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026*; the scores (milestone 6) will have to follow the same rule.
       - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files.

@@ -155,7 +155,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |
 | Funded projects, recovery plan (C06) | OpenCoesione, Italia Domani | No, 403 from here |
 | Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
-| Facilities (B04), events (B07) | Each municipality | **Tried on 25 December**: the home page we open already links them, see below |
+| Facilities (B04), events (B07) | Each municipality | **Built on 25 December** (`iod services`): the home page links them, see below |
 | Parking, traffic zones, Wi-Fi, markets (B05, B08, B09) | Each municipality, in its own way | No common place found yet |
 | Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
 | Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
@@ -201,6 +201,11 @@ About 5,800 home pages open, so *Places* should reach over 4,000 municipalities.
 whether the page is empty costs one or two a month. To keep: the address and how many places are listed, never the list. A link to an empty page does not
 count as found. For offices there is also one [daily file of IndicePA](https://indicepa.gov.it/ipa-dati/dataset/unita-organizzative) (CC BY 4.0) for all of Italy; it also names people, so
 only counts could be kept.
+
+**Built on 25 December 2026** as a step of the update of its own (`iod services`, [STORAGE.md](STORAGE.md#places-and-events)) and not inside the survey: that would
+have taken a month to pass everywhere. The home page is opened once more the first time, then only if a link is missing or broken. Trial in the
+provinces of Forlì-Cesena, Bari and Vercelli: of 94 municipalities read, places in 81 and events in 34 (in 44 the page is empty, in 7 a program cannot
+tell what is on it, 7 sites want a password).
 
 ### Buses in real time: Rome, Bari and perhaps Turin
 

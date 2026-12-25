@@ -154,7 +154,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Luoghi della cultura | Ministero della cultura | No: il robots.txt vieta quasi tutto |
 | Progetti finanziati, PNRR (C06) | OpenCoesione, Italia Domani | No, rispondono 403 da qui |
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
-| Strutture (B04), eventi (B07) | Ogni comune | **Provato il 25 dicembre**: li indica già la pagina iniziale che apriamo, vedi sotto |
+| Strutture (B04), eventi (B07) | Ogni comune | **Costruito il 25 dicembre** (`iod services`): li indica la pagina iniziale, vedi sotto |
 | Parcheggi, ZTL, Wi-Fi, mercati (B05, B08, B09) | Ogni comune, a modo suo | Nessun posto comune trovato finora |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
@@ -200,6 +200,11 @@ Le pagine iniziali che si aprono sono circa 5.800, quindi *Luoghi* dovrebbe arri
 richieste, e vedere se la pagina è vuota ne costa una o due al mese. Da tenere: l'indirizzo e quanti luoghi sono elencati, mai l'elenco. Un link a una pagina vuota
 non conta come trovato. Per gli uffici c'è anche un [file giornaliero di IndicePA](https://indicepa.gov.it/ipa-dati/dataset/unita-organizzative) (CC BY 4.0) per tutta Italia; contiene anche nomi di
 persone, quindi se ne potrebbero tenere solo i conteggi.
+
+**Costruito il 25 dicembre 2026** come passo a sé dell'aggiornamento (`iod services`, [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#luoghi-ed-eventi)) e non dentro il censimento, che ci
+avrebbe messo un mese a passare ovunque. La prima volta la pagina iniziale si apre una volta in più, poi solo se un link manca o non funziona. Prova nelle province di
+Forlì-Cesena, Bari e Vercelli: su 94 comuni letti, luoghi in 81 ed eventi in 34 (in 44 la pagina è vuota, in 7 un programma non capisce che cosa contiene, 7 siti vogliono
+una password).
 
 ### Autobus in tempo reale: Roma, Bari e forse Torino
 

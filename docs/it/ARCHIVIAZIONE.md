@@ -40,7 +40,7 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 ## L'aggiornamento
 
 1. Scarica l'ultimo database; controlla il suo SHA-256 e la versione dello schema.
-2. Censimento, scoperta, schede, orari degli autobus, elenchi nazionali, controllo dei link: solo ciò che è dovuto. Ogni comando legge tutto il database, con il
+2. Censimento, scoperta, schede, orari degli autobus, elenchi nazionali, pagine di luoghi ed eventi, controllo dei link: solo ciò che è dovuto. Ogni comando legge tutto il database, con il
    catalogo e le correzioni da git; aggiunge ciò che ha imparato; ricalcola i punteggi; scrive i cambiamenti in
    `change`; e sostituisce il file con uno nuovo, riletto e controllato. Ci mette circa 30 secondi, e ogni versione
    salvata è completa.
@@ -149,6 +149,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
 | `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |
+| `service_page` | Le pagine di luoghi ed eventi sui siti dei comuni: dove sono e quanto elencano |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -225,6 +226,19 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
   hanno nomi e date di nascita dei candidati: vale lo stesso.
 - Dopo un errore, o un file con meno di metà di ciò che aveva l'edizione prima, resta l'ultima lettura buona.
 - Non hanno punteggio, e `change` non li segue.
+
+### Luoghi ed eventi
+
+`iod services` trova nella pagina iniziale di un comune i link ai suoi *Luoghi* (dato B04) e ai suoi *Eventi* (B07), apre le due pagine ogni 30
+giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comune e dato:
+
+- **Mai che cosa elencano**, solo dov'è la pagina e quanto c'è: nessun nome di luogo, nessun titolo di evento.
+- `is_total` vale 1 quando è la pagina a dire quanti sono («27 luoghi trovati»); con 0, `item_count` è ciò che mostra la prima schermata, e possono essere di più.
+- `outcome` è `found` (trovato); `empty`, quando la pagina dice di non avere niente: per gli eventi il sito scrive che forse non c'è nulla da pubblicare, per i
+  luoghi che mancano; `unclear`, quando non si è riconosciuto niente, spesso perché la pagina è riempita da JavaScript; `no_link`, quando la pagina iniziale non ha il link.
+- **Solo il sito del comune**, e solo se all'ultimo censimento la pagina iniziale si apriva; robots.txt è rispettato. La pagina iniziale si apre per trovare i
+  link, e poi solo quando uno manca o non funziona più.
+- Dopo un errore resta l'ultima lettura buona, con il suo `read_at`. Non hanno punteggio, e `change` non le segue.
 
 ### Versioni dello schema
 
