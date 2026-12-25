@@ -268,6 +268,18 @@ sources:
     license: IODL-2.0
     landing_page: https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj
 
+  # The public defibrillators of the province of Bolzano, from its map service: the rows by municipality, with the place and not who keeps them.
+  - id: defibrillators-bolzano
+    dataset: B06
+    reader: defibrillators
+    region: Bolzano
+    title: Public defibrillators
+    title_it: Defibrillatori pubblici
+    address: https://geoservices2.civis.bz.it/geoserver/pczs-PointsOfInterest/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pczs-PointsOfInterest:Defibrillator-Stations&outputFormat=csv&propertyName=MUNICIPALITY_IT,FRACTION_IT,STREET_IT,HOUSE_NUMBER,DESCRIPTION_IT,ACCESSIBILITY,LATITUDE,LONGITUDE&sortBy=MUNICIPALITY_IT
+    publisher: Provincia autonoma di Bolzano - Agenzia per la Protezione civile
+    license: CC0-1.0
+    landing_page: https://data.civis.bz.it/dataset/collocazione-defibrillatori
+
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
 #

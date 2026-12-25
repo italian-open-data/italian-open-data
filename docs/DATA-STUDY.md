@@ -162,7 +162,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Traffic zones (B05) and markets (B09) | Ministry of Transport; Lombardy Region | **Done on 25 December**: 571 municipalities with cameras in all Italy; 1,425 markets in 1,000 municipalities of Lombardy. See below |
 | Wi-Fi (B08) | Friuli-Venezia Giulia Region | **Done on 25 December** for that region: 749 hotspots in 179 municipalities of 215, 332 of them working. No national source that answers, see below |
 | Parking (B05) | Each municipality, in its own way | No national source that answers, see below |
-| Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
+| Defibrillators (B06) | The emergency service of each region | **Done on 25 December** for the province of Bolzano, in 102 municipalities of 116; open in few other places, see below |
 | Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
 
 "403 from here" means the site refuses this environment: GitHub's servers may get another answer. We never work around a
@@ -176,7 +176,7 @@ The law does not say it must be published. What a program finds (25 December 202
 
 | Where | What there is | Can a program read it? |
 |---|---|---|
-| Province of Bolzano | [Open data](https://data.civis.bz.it/dataset/collocazione-defibrillatori) of the civil protection: 381 | **Yes** |
+| Province of Bolzano | [Open data](https://data.civis.bz.it/dataset/collocazione-defibrillatori) of the civil protection: 381, 284 of them within reach at any hour | **Done**: 102 municipalities of 116 |
 | Emilia-Romagna | [Regional register](https://opendata.comune.bologna.it/explore/dataset/progetto-dae/), CC BY 4.0, on the portal of Bologna | No: its robots.txt forbids the API and the downloads. Only the part of [Ferrara](https://dati.comune.fe.it/dataset/dae) is open elsewhere: 280 |
 | Trento, and 5 municipalities of Apulia (Lecce, Martina Franca, Crispiano, Palagianello, Specchia) | One list each | **Yes** |
 | Lombardy | [A map for people](https://www.areu.lombardia.it/web/home/mappa-dae-lombardia); as data only Desio (2017) and Lissone (2018) | Not as data |
@@ -186,7 +186,7 @@ The law does not say it must be published. What a program finds (25 December 202
 | Calabria, Liguria, Basilicata, Piedmont, Umbria, Marche, Abruzzo, Sicily | Portal under maintenance, in error or not answering from here | To be tried again |
 | Aosta Valley, Veneto, Tuscany, Campania, Molise | Not found yet | To be looked for |
 
-A reader today would cover the 116 municipalities of Bolzano and a handful of others. The way forward is a letter, not code: ask Emilia-Romagna
+The reader of Bolzano is done; the other open lists cover a handful of municipalities. The way forward is a letter, not code: ask Emilia-Romagna
 and Bologna to let programs in (the data are already open), and the other regions to publish the list the law makes them keep.
 We would keep only how many there are in each municipality and the link: the lists also hold phone numbers.
 

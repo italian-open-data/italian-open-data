@@ -282,13 +282,13 @@ CREATE TABLE national_source (
   failures        INTEGER NOT NULL DEFAULT 0,
   reader_version  INTEGER NOT NULL,
   read_at         TEXT,                         -- null: never read
-  data_date       TEXT,                         -- the day the publisher gives to the data; 31 December for a whole year
+  data_date       TEXT,                         -- the day the publisher gives to the data; 31 December for a whole year; null: it gives none
   bytes           INTEGER,
   item_count      INTEGER NOT NULL,             -- everything counted, in Italy
   items_elsewhere INTEGER NOT NULL,             -- of these, the ones in no municipality of the index
   municipality_page TEXT,                       -- the page of one municipality: {region} (2 digits), {istat} (6), {istat_number}
                                                 -- (without the zeros in front) and {code} stand for its codes
-  region          TEXT                          -- the only region the list is about; null: all of Italy
+  region          TEXT                          -- the only region, or autonomous province, the list is about; null: all of Italy
 ) WITHOUT ROWID;
 
 -- No row, for a list that was read: the list has nothing in that municipality. It is not an answer for the list of one region, nor for
@@ -300,6 +300,7 @@ CREATE TABLE national_count (
                                                 -- residents; employees; project_paid, project_running; fuel_station, motorway_fuel_station;
                                                 -- tender_call, tender_award (of the last year); market, market_undated;
                                                 -- hotspot_working, hotspot_faulty, hotspot_unknown;
+                                                -- defibrillator_always (reached at any hour), defibrillator (not said);
                                                 -- traffic_cameras: allowed to watch its limited traffic zone with them;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);
                                                 -- vote: the municipality voted; report: years with a report, on its own page

@@ -70,7 +70,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             results.Add(state);
             log.WriteLine($"national: {source.Id}: " + (state.Problem is not null ? $"{state.Reason}: {state.Problem}"
                 : state.ReadAt == before?.ReadAt && before is not null ? $"the edition of {state.DataDate:yyyy-MM-dd} is still the latest"
-                : $"{state.ItemCount} items in {state.Municipalities.DistinctBy(m => m.IstatCode).Count()} municipalities, data of {state.DataDate:yyyy-MM-dd}{(state.ItemsElsewhere > 0 ? $"; {state.ItemsElsewhere} in no municipality of the index" : "")}"));
+                : $"{state.ItemCount} items in {state.Municipalities.DistinctBy(m => m.IstatCode).Count()} municipalities, {(state.DataDate is null ? "with no date" : $"data of {state.DataDate:yyyy-MM-dd}")}{(state.ItemsElsewhere > 0 ? $"; {state.ItemsElsewhere} in no municipality of the index" : "")}"));
         }
 
         return results;
@@ -192,7 +192,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         // An edition can also be in a folder of its own, as "2026-01/list_27_01_2026".
         string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, string.Join('/', edition.Split('/').Select(Uri.EscapeDataString)), StringComparison.Ordinal);
 
-        NationalSourceState Read(string address, DateOnly day, long bytes, int items, int elsewhere, List<NationalCount> counts) => Described(
+        NationalSourceState Read(string address, DateOnly? day, long bytes, int items, int elsewhere, List<NationalCount> counts) => Described(
             new NationalSourceState
             {
                 Id = source.Id,

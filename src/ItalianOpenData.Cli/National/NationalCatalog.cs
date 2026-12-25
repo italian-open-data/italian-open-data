@@ -21,6 +21,7 @@ public enum NationalReader
     TrafficZones,
     Markets,
     WifiHotspots,
+    Defibrillators,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -29,7 +30,7 @@ public enum NationalReader
 /// For a list whose editions do not replace each other, as the days of a vote: every one since this day is read, once, and each
 /// municipality keeps the last it is in. Null: only the latest is read.
 /// </param>
-/// <param name="Region">For the list of one region only: the others have no answer from it. Null: all of Italy.</param>
+/// <param name="Region">For the list of one region only, or of one autonomous province: the others have no answer from it. Null: all of Italy.</param>
 /// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
 public sealed record NationalSource(
     string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null)
@@ -74,9 +75,9 @@ public sealed class NationalCatalog
             var ownPage = item.String("municipality_page");
             var since = item.Date("since");
             var region = item.String("region");
-            if (region is not null && !NationalPlaces.Regions.Contains(region))
+            if (region is not null && !NationalPlaces.Regions.Contains(region) && !NationalPlaces.AutonomousProvinces.Contains(region))
             {
-                item.Error(item.MarkOf("region"), $"'{region}' is not a region");
+                item.Error(item.MarkOf("region"), $"'{region}' is not a region, nor an autonomous province");
             }
 
             var yearDay = item.String("year_day") ?? "12-31";

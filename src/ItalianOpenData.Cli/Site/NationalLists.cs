@@ -73,7 +73,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -125,11 +125,16 @@ public static class NationalLists
     /// <summary>There are only pages, or a search: the address is not a file for a person.</summary>
     private static bool HasNoFile(NationalSourceState list) => list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false;
 
-    /// <summary>The day of the data, or the year when they are of a whole one.</summary>
+    /// <summary>Whether a list of one region, or of one autonomous province, is about this municipality.</summary>
+    private static bool IsAbout(NationalSourceState list, MunicipalityScore m) => list.Region is { } area && (m.Region.StartsWith(area, StringComparison.OrdinalIgnoreCase) || (OfProvince(list) && m.Province.StartsWith(area, StringComparison.OrdinalIgnoreCase)));
+
+    private static bool OfProvince(NationalSourceState list) => NationalPlaces.AutonomousProvinces.Contains(list.Region);
+
+    /// <summary>The day of the data, or the year when they are of a whole one; the day we read them, when the publisher gives none.</summary>
     private static string Date(Source source) => source.Counts[0] is { Kind: Report, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
         : source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
         : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
-        ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
+        ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate ?? (source.List.ReadAt is { } read ? DateOnly.FromDateTime(read.UtcDateTime) : null):yyyy-MM-dd}");
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
@@ -161,13 +166,15 @@ public static class NationalLists
             b.Append($"<h3>{E(DatasetNames.Short(d))}</h3>");
             if (own.Count == 0)
             {
-                var regions = input.National!.Sources.Where(s => s.Dataset == d.Id).Select(s => s.Region).ToList();
+                var regional = input.National!.Sources.Where(s => s.Dataset == d.Id).ToList() is var lists && lists.TrueForAll(s => s.Region is not null);
                 b.Append($"<p class=\"empty\">{(d.Id == Traffic
                     ? L.T("It is not among the municipalities allowed to watch a limited traffic zone with cameras. It can have one watched by its police.", "Non è fra i comuni autorizzati a controllare una ZTL con le telecamere. Può averne una controllata dai vigili.")
-                    : !regions.Contains(null) && !regions.Contains(reading.Score.Region)
-                    ? L.T("We have no list for this region yet.", "Per questa regione non abbiamo ancora un elenco.")
-                    : !regions.Contains(null)
-                    ? L.T("The list of the region has none in this municipality.", "L'elenco della Regione non ne ha in questo comune.")
+                    : regional && !lists.Exists(s => IsAbout(s, reading.Score))
+                    ? L.T("We have no list for this area yet.", "Per questa zona non abbiamo ancora un elenco.")
+                    : regional
+                    ? OfProvince(lists[0])
+                    ? L.T("The list of the province has none in this municipality.", "L'elenco della Provincia autonoma non ne ha in questo comune.")
+                    : L.T("The list of the region has none in this municipality.", "L'elenco della Regione non ne ha in questo comune.")
                     : reading.States[place] == DatasetState.NoneListed ? d.Id == StaffAccounts
                     ? L.T("The accounts have no permanent employees of this municipality: they can be with a union of municipalities, or the figures were not sent.", "Il conto annuale non riporta dipendenti a tempo indeterminato di questo comune: possono essere nell'unione di comuni, o i dati non sono stati inviati.")
                     : d.Id == Contracts
@@ -223,11 +230,11 @@ public static class NationalLists
             b.Append(OwnPage(source, m) is { } own ? $" · <a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("see them", "vedi quali")}</a>" : "");
         }
 
-        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
+        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(list.DataDate is null ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
             var format = Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
-            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
+            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : OfProvince(list) ? L.T("The file for all the province", "Il file di tutta la provincia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
         }
 
         b.Append($" · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
@@ -288,6 +295,8 @@ public static class NationalLists
         (NationalReaders.HotspotWorking, _) => L.T("working", count == 1 ? "funzionante" : "funzionanti"),
         ("hotspot_faulty", _) => L.T("with problems", "con problemi"),
         ("hotspot_unknown", _) => L.T("not known if working", "di stato non noto"),
+        ("defibrillator_always", _) => L.T("within reach at any hour", count == 1 ? "raggiungibile a ogni ora" : "raggiungibili a ogni ora"),
+        ("defibrillator", _) => L.T("with no hours given", "senza orario indicato"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

@@ -342,8 +342,8 @@ public class NationalTests
 
         var absent = Inputs("001004", state);
         Assert.Equal('-', States(absent)[0]);
-        Assert.Contains(absent.Scores.Municipalities[0].Region == "Piemonte" ? "The list of the region has none" : "We have no list for this region yet", Page(absent), StringComparison.Ordinal);
-        Assert.Contains("We have no list for this region yet", Page(Inputs("001004", state with { Region = "Lombardia" })), StringComparison.Ordinal);
+        Assert.Contains(absent.Scores.Municipalities[0].Region == "Piemonte" ? "The list of the region has none" : "We have no list for this area yet", Page(absent), StringComparison.Ordinal);
+        Assert.Contains("We have no list for this area yet", Page(Inputs("001004", state with { Region = "Lombardia" })), StringComparison.Ordinal);
     }
 
     [Fact]
@@ -365,6 +365,23 @@ public class NationalTests
         var state = await ReadAsync(new Web(new() { ["/wifi.csv"] = Header + Hotspots }) { LastModified = new(2026, 12, 24, 7, 0, 0, TimeSpan.Zero) }, null, source);
         Assert.Equal((null, Today, "Friuli-Venezia Giulia"), (state.Problem, state.DataDate, state.Region));
         Assert.Contains("<b>2</b> working · <b>1</b> with problems</p>", Page(Inputs("001001", state with { Dataset = "C10", Municipalities = counts })), StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task The_defibrillators_of_a_province_have_no_day_and_say_nothing_of_the_other_one()
+    {
+        var source = Source with { Id = "aed", Reader = NationalReader.Defibrillators, Address = "https://health.example/ows?f=csv", VersionPage = null, VersionPattern = null, Region = "Bolzano" };
+        const string Rows = "FID,ID,MUNICIPALITY_IT,ACCESSIBILITY,LATITUDE,LONGITUDE\na.1,1,Unesco,IMMER,45.05,10.05\na.2,2,\"Uno \",IMMER,45.05,10.05\na.3,3,Zwei,,45.05,10.15\na.4,4,Zwei,,,\n";
+
+        var state = await ReadAsync(new Web(new() { ["/ows?f=csv"] = Rows }), null, source);
+        Assert.Equal((null, null, 4, 1), (state.Problem, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal([new("001001", "defibrillator_always", 2), new("001002", "defibrillator", 1)], state.Municipalities); // a name that is not ours: the position
+
+        var html = Page(Inputs("001001", state));
+        Assert.Contains("<b>2</b> within reach at any hour</p>", html, StringComparison.Ordinal);
+        Assert.Contains("Ministry, read on 2026-12-24 ·", html, StringComparison.Ordinal);
+        Assert.Contains("The file for all the province (CSV)", html, StringComparison.Ordinal);
+        Assert.Contains("We have no list for this area yet", Page(Inputs("001004", state)), StringComparison.Ordinal);
     }
 
     /// <summary>A search that knows these notices, each with its buyers and what it is, and answers one page at a time.</summary>
@@ -474,7 +491,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((21, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((22, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

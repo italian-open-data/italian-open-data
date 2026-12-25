@@ -212,6 +212,7 @@ names:
   - { name: "Iesi", into: "042021" }
   - { name: "Ionadi", into: "102017" }
   - { name: "Isola del Gran Sasso d'Italia", into: "067026" }
+  - { name: "Karneid", into: "021023" } # Cornedo all'Isarco
   - { name: "Livo", region: "Lombardia", into: "013130" }
   - { name: "Livo", region: "Trentino-Alto Adige", into: "022106" }
   - { name: "Martello", into: "021049" }
@@ -237,6 +238,8 @@ names:
   - { name: "Roccella Ionica", into: "080067" }
   - { name: "Roma Capitale", into: "058091" }
   - { name: "Ronago", into: "013256" } # Uggiate con Ronago
+  - { name: "S. Cristina", region: "Trentino-Alto Adige", into: "021085" } # Santa Cristina Valgardena
+  - { name: "S. Martino in Passiria", into: "021083" }
   - { name: "Salorno sulla strada del vino", into: "021076" }
   - { name: "San Dorligo della Valle", into: "032004" }
   - { name: "San Giovanni di Fassa", into: "022250" }

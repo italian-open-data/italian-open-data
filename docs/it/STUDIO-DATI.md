@@ -161,7 +161,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Fatti il 25 dicembre**: 571 comuni con le telecamere in tutta Italia; 1.425 mercati in 1.000 comuni della Lombardia. Vedi sotto |
 | Wi-Fi (B08) | Regione Friuli-Venezia Giulia | **Fatto il 25 dicembre** per quella regione: 749 punti in 179 comuni su 215, di cui 332 funzionanti. Nessuna fonte nazionale che risponda, vedi sotto |
 | Parcheggi (B05) | Ogni comune, a modo suo | Nessuna fonte nazionale che risponda, vedi sotto |
-| Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
+| Defibrillatori (B06) | Il 118 di ogni regione | **Fatto il 25 dicembre** per la provincia di Bolzano, in 102 comuni su 116; aperti in pochi altri posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
 
 "403 da qui" vuol dire che il sito rifiuta questo ambiente: i server di GitHub potrebbero avere un'altra risposta. Non
@@ -175,7 +175,7 @@ La legge non dice che va pubblicato. Che cosa trova un programma (25 dicembre 20
 
 | Dove | Che cosa c'è | Un programma può leggerlo? |
 |---|---|---|
-| Provincia di Bolzano | [Dati aperti](https://data.civis.bz.it/dataset/collocazione-defibrillatori) della protezione civile: 381 | **Sì** |
+| Provincia di Bolzano | [Dati aperti](https://data.civis.bz.it/dataset/collocazione-defibrillatori) della protezione civile: 381, di cui 284 raggiungibili a ogni ora | **Fatto**: 102 comuni su 116 |
 | Emilia-Romagna | [Registro regionale](https://opendata.comune.bologna.it/explore/dataset/progetto-dae/), CC BY 4.0, sul portale di Bologna | No: il robots.txt vieta l'API e i download. Solo la parte di [Ferrara](https://dati.comune.fe.it/dataset/dae) è aperta altrove: 280 |
 | Trento e 5 comuni pugliesi (Lecce, Martina Franca, Crispiano, Palagianello, Specchia) | Un elenco ciascuno | **Sì** |
 | Lombardia | [Una mappa per le persone](https://www.areu.lombardia.it/web/home/mappa-dae-lombardia); come dati solo Desio (2017) e Lissone (2018) | Non come dati |
@@ -185,7 +185,7 @@ La legge non dice che va pubblicato. Che cosa trova un programma (25 dicembre 20
 | Calabria, Liguria, Basilicata, Piemonte, Umbria, Marche, Abruzzo, Sicilia | Portale in manutenzione, in errore o che non risponde da qui | Da riprovare |
 | Valle d'Aosta, Veneto, Toscana, Campania, Molise | Non ancora trovato | Da cercare |
 
-Un lettore oggi coprirebbe i 116 comuni di Bolzano e pochi altri. La strada è una lettera, non il codice: chiedere a Emilia-Romagna e
+Il lettore di Bolzano è fatto; gli altri elenchi aperti coprono pochi comuni. La strada è una lettera, non il codice: chiedere a Emilia-Romagna e
 Bologna di far entrare i programmi (i dati sono già aperti) e alle altre regioni di pubblicare l'elenco che la legge fa loro tenere.
 Terremmo solo quanti ce ne sono in ogni comune e il link: negli elenchi ci sono anche numeri di telefono.
 

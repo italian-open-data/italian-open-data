@@ -57,6 +57,7 @@ public static partial class NationalReaders
         NationalReader.FuelStations => FuelStations(text),
         NationalReader.Markets => Markets(text),
         NationalReader.WifiHotspots => WifiHotspots(text),
+        NationalReader.Defibrillators => Defibrillators(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -238,14 +239,36 @@ public static partial class NationalReaders
     [GeneratedRegex(@"^POINT \((\d+(?:\.\d+)?) (\d+(?:\.\d+)?)\)$")]
     private static partial Regex Point();
 
+    /// <summary>
+    /// The public defibrillators of the province of Bolzano: the ones that can be reached at any hour, and the ones of which it is not said.
+    /// The names of the municipalities are written in many ways, now and then in German: when none is ours, the position says where.
+    /// </summary>
+    private static IEnumerable<NationalItem> Defibrillators(TextReader text)
+    {
+        var rows = new CsvRows(text);
+        var (id, place, access, latitude, longitude) = rows.Read()
+            ? (Need(rows, "FID"), Need(rows, "MUNICIPALITY_IT"), Need(rows, "ACCESSIBILITY"), Need(rows, "LATITUDE"), Need(rows, "LONGITUDE"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            var position = double.TryParse(rows[latitude], NumberStyles.Float, CultureInfo.InvariantCulture, out var north) && double.TryParse(rows[longitude], NumberStyles.Float, CultureInfo.InvariantCulture, out var east) ? (north, east) : ((double, double)?)null;
+            yield return new NationalItem(rows[access].Trim().Equals("IMMER", StringComparison.OrdinalIgnoreCase) ? "defibrillator_always" : "defibrillator", rows[id].ToString(), null, null, rows[place].Trim().ToString(), position, Region: "Trentino-Alto Adige");
+        }
+    }
+
     private const string ProjectState = "stato_candidatura";
 
-    /// <summary>Whether the reader finds the day of the data by itself, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots;
+    /// <summary>Whether the reader finds the day of the data by itself, or knows that there is none, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators;
 
-    /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it.</summary>
-    internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
+    /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it. Null: the publisher gives none.</summary>
+    internal static DateOnly? LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
     {
+        if (reader == NationalReader.Defibrillators)
+        {
+            return null;
+        }
+
         if (reader is NationalReader.Markets or NationalReader.WifiHotspots)
         {
             return lastModified is { } changed ? DateOnly.FromDateTime(changed.UtcDateTime) : throw new InvalidDataException("the site does not say of which day the file is");

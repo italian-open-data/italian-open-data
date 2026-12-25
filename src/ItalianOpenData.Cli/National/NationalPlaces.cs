@@ -17,6 +17,9 @@ public sealed class NationalPlaces
         "Marche", "Lazio", "Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna",
     ];
 
+    /// <summary>They do what a region does, and have lists of their own.</summary>
+    public static readonly string[] AutonomousProvinces = ["Bolzano", "Trento"];
+
     private readonly HashSet<string> _known;
     private readonly Dictionary<string, string> _regions;
     private readonly ILookup<string, (string IstatCode, string? Region)> _names;

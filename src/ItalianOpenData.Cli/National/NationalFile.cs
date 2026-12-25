@@ -35,7 +35,7 @@ public sealed record NationalSourceState
     /// <summary>The publisher's page of one municipality, with {region} and {istat} in place of its codes, or {code} for the publisher's own; null when there is none.</summary>
     public string? MunicipalityPage { get; init; }
 
-    /// <summary>The only region the list is about; null for all of Italy.</summary>
+    /// <summary>The only region, or autonomous province, the list is about; null for all of Italy.</summary>
     public string? Region { get; init; }
 
     public required DateTimeOffset AttemptedAt { get; init; }
@@ -51,7 +51,7 @@ public sealed record NationalSourceState
     /// <summary>When the file was last opened and read well: what follows is of that day. Null: never.</summary>
     public DateTimeOffset? ReadAt { get; init; }
 
-    /// <summary>The day the publisher gives to the data; the last of the year, for the data of a year.</summary>
+    /// <summary>The day the publisher gives to the data; the last of the year, for the data of a year; null when it gives none.</summary>
     public DateOnly? DataDate { get; init; }
 
     public long? Bytes { get; init; }
@@ -70,7 +70,7 @@ public sealed record NationalSourceState
 
 /// <summary>How many items of one kind a list has in one municipality.</summary>
 /// <param name="Kind">
-/// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary; residents; project_paid, project_running; fuel_station, motorway_fuel_station; tender_call, tender_award; market, market_undated; hotspot_working, hotspot_faulty, hotspot_unknown; traffic_cameras. For what a list has once for each municipality, whose
+/// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary; residents; project_paid, project_running; fuel_station, motorway_fuel_station; tender_call, tender_award; market, market_undated; hotspot_working, hotspot_faulty, hotspot_unknown; defibrillator_always, defibrillator; traffic_cameras. For what a list has once for each municipality, whose
 /// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one. vote: the
 /// municipality voted. report: how many years have a report, on the page of the municipality (<see cref="MunicipalityPages"/>).
 /// </param>
