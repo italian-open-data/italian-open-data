@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-25 19:13 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-25 21:44 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,8 +10,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5145 | 65 % |
-| Unknown platform: to study | 68 | 1 % |
+| Known transparency platform | 5146 | 65 % |
+| Unknown platform: to study | 67 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1583 | 20 % |
 | Website unreachable | 1075 | 14 % |
@@ -21,7 +21,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2161 | available |
-| *not recognised* | 1525 | – |
+| *not recognised* | 1524 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 789 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -57,7 +57,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Traspare (`traspare`) | 15 | available |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 13 | available |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 10 | available |
-| ConTrasparenza (`contrasparenza`) | 8 | available |
+| ConTrasparenza (`contrasparenza`) | 9 | available |
 | OnlinePA (`onlinepa`) | 6 | available |
 | Intradata (`intradata`) | 4 | none |
 | Portale Trasparenza (portaletrasparenza.net) (`portaletrasparenza`) | 4 | none |
