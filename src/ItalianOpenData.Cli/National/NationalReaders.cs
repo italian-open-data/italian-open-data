@@ -47,6 +47,7 @@ public static class NationalReaders
         NationalReader.Schools => Schools(text),
         NationalReader.Waste => PerMunicipality(text, "Dato riferito a"),
         NationalReader.Projects => Projects(text),
+        NationalReader.FuelStations => FuelStations(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -127,11 +128,58 @@ public static class NationalReaders
         }
     }
 
+    /// <summary>The first line of the file of the fuel stations: "Estrazione del 2026-12-24".</summary>
+    private const string Extracted = "Estrazione del ";
+
+    /// <summary>
+    /// The fuel stations open today, on the roads and on the motorways. A bar stands between two fields, and some names and addresses have one
+    /// of their own: so the place is counted from the end of the row. The file also says who runs each station: that column is not looked at.
+    /// </summary>
+    private static IEnumerable<NationalItem> FuelStations(TextReader text)
+    {
+        text.ReadLine();
+        var header = text.ReadLine()?.TrimEnd('\r').Split('|') ?? throw new InvalidDataException("the file is empty");
+        var (id, place, latitude, longitude) = (Of("idImpianto"), FromEnd("Comune"), FromEnd("Latitudine"), FromEnd("Longitudine"));
+        while (text.ReadLine() is { } line)
+        {
+            var row = line.TrimEnd('\r').Split('|');
+            if (row.Length < header.Length)
+            {
+                if (line.Trim().Length == 0)
+                {
+                    continue;
+                }
+
+                throw new InvalidDataException("a row of the file is shorter than its header");
+            }
+
+            var position = Degrees(row[^latitude]) is { } north && Degrees(row[^longitude]) is { } east ? (north, east) : ((double, double)?)null;
+            yield return new NationalItem(row.Contains("Autostradale", StringComparer.OrdinalIgnoreCase) ? "motorway_fuel_station" : "fuel_station", row[id].Trim(), null, null, row[^place].Trim(), position);
+        }
+
+        int Of(string column) => Array.FindIndex(header, h => h.Trim().Equals(column, StringComparison.OrdinalIgnoreCase)) is >= 0 and var i ? i : throw new InvalidDataException($"the file has no column '{column}'");
+
+        int FromEnd(string column) => header.Length - Of(column);
+
+        static double? Degrees(string number) => double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out var d) && d != 0 ? d : null;
+    }
+
     private const string ProjectState = "stato_candidatura";
 
-    /// <summary>The day of the last change in a file that is renewed at the same address: the state of a project has its day.</summary>
-    internal static DateOnly LastDay(byte[] file, DateOnly today)
+    /// <summary>Whether the reader finds the day of the data in the file, for a list with no edition in its address.</summary>
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations;
+
+    /// <summary>The day of a file that is renewed at the same address: the one it begins with, or the last one a project changed its state.</summary>
+    internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today)
     {
+        if (reader == NationalReader.FuelStations)
+        {
+            using var text = new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8);
+            return text.ReadLine() is { } title && title.StartsWith(Extracted, StringComparison.OrdinalIgnoreCase)
+                && DateOnly.TryParseExact(title.AsSpan(Extracted.Length).Trim(), "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var extracted)
+                ? extracted : throw new InvalidDataException("the file does not begin with its day");
+        }
+
         var rows = new CsvRows(new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8));
         var column = rows.Read() ? Need(rows, "data_" + ProjectState) : throw new InvalidDataException("the file is empty");
         var last = DateOnly.MinValue;

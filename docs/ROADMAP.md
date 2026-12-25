@@ -179,6 +179,7 @@ Each step is measured before the next one starts.
       count for it: the municipality must publish its own all the same. With this the group is finished.
       **Digital projects done on 25 December 2026,** the first optional one after it: 59,020 projects of the recovery plan in 7,891 municipalities, from the file PA digitale 2026
       renews every day; read once a week, 20 MB.
+      **Fuel stations done on 25 December 2026:** a new dataset (C13), 24,029 stations in 5,338 municipalities, from the Ministry of Enterprise; 4 MB a week.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
       catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
       agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*

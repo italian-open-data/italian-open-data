@@ -236,6 +236,24 @@ public class NationalTests
     }
 
     [Fact]
+    public async Task The_fuel_stations_are_found_by_name_and_by_position()
+    {
+        var source = Source with { Id = "fuel", Reader = NationalReader.FuelStations, Address = "https://health.example/fuel.csv", VersionPage = null, VersionPattern = null };
+        const string Header = "idImpianto|Gestore|Bandiera|Tipo Impianto|Nome Impianto|Indirizzo|Comune|Provincia|Latitudine|Longitudine\n";
+        const string Rows = "1|X|Y|Stradale|N|\"VIA PO\"|UNO|TO|45.05|10.05\r\n2|X|Y|Autostradale|N | S|A1|UNO|TO|45.05|10.05\n" // a bar in the name
+            + "3|X|Y|Stradale|N|V|UGUALE|TO|45.05|10.15\n4|X|Y|Stradale|N|V|ALTROVE|TO|0|0\n5|X|Y|Stradale|N|V|DUE|TO||\n";
+
+        var state = await ReadAsync(new Web(new() { ["/fuel.csv"] = "Estrazione del 2026-12-23\n" + Header + Rows }), null, source);
+
+        Assert.Equal((null, new DateOnly(2026, 12, 23), 5, 1), (state.Problem, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal([new("001001", "fuel_station", 1), new("001001", "motorway_fuel_station", 1), new("001002", "fuel_station", 2)], state.Municipalities); // two are called Uguale: the position says it is in Due
+
+        Assert.Equal("the file does not begin with its day", (await ReadAsync(new Web(new() { ["/fuel.csv"] = Header + Rows }), null, source)).Problem);
+        Assert.Equal("a row of the file is shorter than its header", (await ReadAsync(new Web(new() { ["/fuel.csv"] = "Estrazione del 2026-12-23\n" + Header + Rows + "6|X" }), null, source)).Problem);
+        Assert.Contains("<b>1</b> fuel station · <b>1</b> on the motorway", Page(Inputs("001001", state with { Dataset = "C10" })), StringComparison.Ordinal);
+    }
+
+    [Fact]
     public async Task Reads_the_latest_edition_once()
     {
         var site = new Web(new() { ["/list"] = "<a href='/f_20261223.csv'></a><a href='/f_20261224.csv'></a><a href='/f_20260901.csv'></a>", ["/f_20261224.csv"] = Pharmacies });
@@ -275,7 +293,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((16, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((17, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

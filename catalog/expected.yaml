@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.4"
+version: "0.5"
 
 categories:
   - id: A
@@ -78,8 +78,8 @@ themes:
   - id: services
     name: Local services
     name_it: Servizi locali
-    about: "What is needed every day: pharmacies, schools, buses, waste, parking"
-    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, rifiuti, parcheggi"
+    about: "What is needed every day: pharmacies, schools, buses, fuel, waste, parking"
+    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, distributori, rifiuti, parcheggi"
 
 datasets:
   # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
@@ -765,4 +765,15 @@ datasets:
     priority: medium
     holder: other
     typical_source: Ragioneria Generale dello Stato
+    preferred_formats: [CSV]
+
+  - id: C13
+    category: C
+    theme: services
+    title: Fuel stations and their prices
+    title_it: Distributori di carburante e prezzi
+    frequency: current
+    priority: low
+    holder: other
+    typical_source: Ministero delle Imprese e del Made in Italy
     preferred_formats: [CSV]

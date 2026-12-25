@@ -153,6 +153,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Budgets (C02), receipts and payments (C03) | State General Accounting Office (OpenBDAP) | Under maintenance: to be tried in January, with the time and cost of public works. siope.it answers 503 |
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
 | Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |
+| Fuel stations and their prices (C13) | Ministry of Enterprise, [open data](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) | **Done**: 24,029 stations in 5,338 municipalities, renewed every day |
 | Digital projects of the recovery plan (C06) | Department for Digital Transformation, [PA digitale 2026](https://padigitale2026.gov.it/open-data) | **Done**: 59,020 projects in 7,891 municipalities, renewed every day |
 | Other funded projects (C06) | OpenCoesione, Italia Domani; OpenCUP | No: 403 from here; OpenCUP cuts our connection |
 | Public contracts (C05) | ANAC; for the large ones, the [EU tender journal](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED yes**, with no key: 7,361 notices in a year whose buyer has "Comune" in its name, 1,518 buyers. Only contracts above the European thresholds |

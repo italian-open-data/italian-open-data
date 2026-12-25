@@ -7,7 +7,7 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents, population_changes, employees or projects
+#                    residents, population_changes, employees, projects or fuel_stations
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page. Without {version} and the two below, the
 #                    publisher renews the file at the same address: it is opened every time it is due
@@ -206,6 +206,17 @@ sources:
     publisher: Dipartimento per la trasformazione digitale - PA digitale 2026
     license: CC-BY-4.0
     landing_page: https://padigitale2026.gov.it/open-data
+
+  # The Ministry of Enterprise: the stations that must tell it their prices, renewed every day. The prices are in another file of the same page.
+  - id: fuel-stations
+    dataset: C13
+    reader: fuel_stations
+    title: Fuel stations
+    title_it: Distributori di carburante
+    address: https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv
+    publisher: Ministero delle Imprese e del Made in Italy
+    license: IODL-2.0
+    landing_page: https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.

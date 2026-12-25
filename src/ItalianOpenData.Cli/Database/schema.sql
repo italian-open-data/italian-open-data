@@ -294,7 +294,7 @@ CREATE TABLE national_count (
   istat_code      TEXT NOT NULL REFERENCES municipality,
   source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
   kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary;
-                                                -- residents; employees; project_paid, project_running;
+                                                -- residents; employees; project_paid, project_running; fuel_station, motorway_fuel_station;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);
                                                 -- vote: the municipality voted; report: years with a report, on its own page
   item_count      INTEGER NOT NULL,

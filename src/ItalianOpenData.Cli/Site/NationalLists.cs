@@ -62,7 +62,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -190,7 +190,7 @@ public static class NationalLists
         }
         else
         {
-            b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" ? "" : $"{title}: ");
+            b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" or "fuel_station" or "motorway_fuel_station" ? "" : $"{title}: ");
             b.Append(string.Join(" · ", source.Counts.Select(c => $"<b>{Num(c.Count)}</b> {E(Kind(c.Kind, c.Count))}")));
         }
 
@@ -246,6 +246,9 @@ public static class NationalLists
         (Employees, _) => L.T("permanent employees", "dipendenti a tempo indeterminato"),
         ("project_paid", _) => L.T("finished and paid", count == 1 ? "concluso e pagato" : "conclusi e pagati"),
         ("project_running", _) => L.T("funded, not paid yet", count == 1 ? "finanziato, non ancora pagato" : "finanziati, non ancora pagati"),
+        ("fuel_station", true) => L.T("fuel station", "distributore"),
+        ("fuel_station", _) => L.T("fuel stations", "distributori"),
+        ("motorway_fuel_station", _) => L.T("on the motorway", "in autostrada"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

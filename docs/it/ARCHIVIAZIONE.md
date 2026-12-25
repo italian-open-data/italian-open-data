@@ -221,12 +221,15 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
   finanziato. Di ogni comune si tiene solo quanti sono conclusi e pagati (`project_paid`) e quanti non ancora pagati (`project_running`); quelli a cui ha rinunciato restano
   fuori. L'indirizzo non nomina un'edizione, quindi il file si apre ogni volta che è dovuto, e `data_date` è l'ultimo giorno che contiene. I codici vengono da IndicePA,
   che dà a Caines quello di Rifiano: perciò dentro una provincia decide il nome dell'ente.
+- **Distributori di carburante**: il Ministero delle imprese aggiorna ogni giorno, allo stesso indirizzo, l'elenco dei distributori che devono comunicargli i prezzi. Si tiene quanti
+  sono sulle strade (`fuel_station`) e in autostrada (`motorway_fuel_station`); i prezzi sono in un altro file della stessa pagina. Non ci sono codici ISTAT: dice qual è il
+  comune il nome, e la posizione quando due comuni si chiamano allo stesso modo o il nome è vecchio. `data_date` è il giorno scritto nella prima riga del file.
 - **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.
 - **Codici vecchi**: i ministeri continuano a usare codici cambiati o di comuni che si sono fusi.
   [`catalog/former-codes.yaml`](../../catalog/former-codes.yaml) dice quale comune sono oggi. `items_elsewhere` conta ciò che
   non ha trovato posto.
-- **Persone**: i file hanno anche nomi e codici fiscali o partite IVA. Il programma non guarda mai quelle colonne. Quelli dei voti
+- **Persone**: i file hanno anche nomi (pure di chi gestisce una farmacia o un distributore) e codici fiscali o partite IVA. Il programma non guarda mai quelle colonne. Quelli dei voti
   hanno nomi e date di nascita dei candidati: vale lo stesso.
 - Dopo un errore, o un file con meno di metà di ciò che aveva l'edizione prima, resta l'ultima lettura buona.
 - Non hanno punteggio, e `change` non li segue.

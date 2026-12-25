@@ -16,6 +16,7 @@ public enum NationalReader
     PopulationChanges,
     Employees,
     Projects,
+    FuelStations,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -95,7 +96,7 @@ public sealed class NationalCatalog
                 item.Error(item.MarkOf("address"), $"{NationalSource.VersionMark} in the address, version_page and version_pattern go together");
             }
 
-            if (!marked && reader != NationalReader.Projects)
+            if (!marked && reader is { } used && !NationalReaders.FindsDay(used))
             {
                 item.Error(item.MarkOf("address"), $"the address needs {NationalSource.VersionMark}, the name of the edition: this reader finds no date in the file");
             }

@@ -135,7 +135,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 try
                 {
                     var today = DateOnly.FromDateTime(clock().UtcDateTime);
-                    var day = named ?? NationalReaders.LastDay(file.Content!, today);
+                    var day = named ?? NationalReaders.LastDay(source.Reader, file.Content!, today);
                     var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
                     if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                     {
