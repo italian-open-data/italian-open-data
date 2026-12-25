@@ -221,6 +221,7 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
   finanziato. Di ogni comune si tiene solo quanti sono conclusi e pagati (`project_paid`) e quanti non ancora pagati (`project_running`); quelli a cui ha rinunciato restano
   fuori. L'indirizzo non nomina un'edizione, quindi il file si apre ogni volta che è dovuto, e `data_date` è l'ultimo giorno che contiene. I codici vengono da IndicePA,
   che dà a Caines quello di Rifiano: perciò dentro una provincia decide il nome dell'ente.
+  Dà anche il codice di Roma a un'associazione di comuni montani: vale l'ente con il codice di un comune (`c_h501`).
 - **Distributori di carburante**: il Ministero delle imprese aggiorna ogni giorno, allo stesso indirizzo, l'elenco dei distributori che devono comunicargli i prezzi. Si tiene quanti
   sono sulle strade (`fuel_station`) e in autostrada (`motorway_fuel_station`); i prezzi sono in un altro file della stessa pagina. Non ci sono codici ISTAT: dice qual è il
   comune il nome, e la posizione quando due comuni si chiamano allo stesso modo o il nome è vecchio. `data_date` è il giorno scritto nella prima riga del file.

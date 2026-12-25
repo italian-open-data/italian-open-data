@@ -66,6 +66,10 @@ public sealed class IndexDataTests : IDisposable
         Assert.Empty(ReplacedMunicipalities.Forget(index, [Listed("Cerignola", "new")])); // the same one, with another IndicePA code
         Assert.Empty(ReplacedMunicipalities.Forget(index, [Listed("Cerignola Nuova", "C_C514")])); // or with another name
 
+        index.Survey.Municipalities[0].Name = "Unione dei Monti";
+        Assert.Empty(ReplacedMunicipalities.Forget(index, [Listed("Cerignola", "new")])); // or whose survey had taken another body for it
+        index.Survey.Municipalities[0].Name = "Cerignola";
+
         Assert.Equal(["071020 Cerignola is now Altro"], ReplacedMunicipalities.Forget(index, [Listed("Altro", "c_x999")]));
         var m = Assert.Single(index.Repository.Municipalities);
         Assert.Equal(("Altro", "Foggia", "https://www.comune.altro.it/", 0), (m.Info.Name, m.Info.Province.Name, m.Info.Website, m.Datasets.Count));

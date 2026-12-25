@@ -359,12 +359,13 @@ public class IndicePaTests
     {
         using var json = JsonDocument.Parse("""
             {"success": true, "result": {"records": [
-              {"Codice_IPA": "c_h501", "Denominazione_ente": "Roma Capitale", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": "www.comune.roma.it"},
+              {"Codice_IPA": "BRM2B3KM", "Denominazione_ente": "UNCEM DELEGAZIONE REGIONALE DEL LAZIO", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": "www.uncem.example", "Codice_fiscale_ente": "00000000001"},
+              {"Codice_IPA": "c_h501", "Denominazione_ente": "ROMA CAPITALE", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": "www.comune.roma.it", "Codice_fiscale_ente": "02438750586"},
               {"Codice_IPA": "cmrc", "Denominazione_ente": "Citta' Metropolitana di Roma Capitale", "Codice_comune_ISTAT": "058091", "Sito_istituzionale": null}
             ]}}
             """);
         var rome = Assert.Single(IndicePa.Parse(json));
-        Assert.Equal(("058091", "Roma", "c_h501"), (rome.IstatCode, rome.Name, rome.IpaCode));
+        Assert.Equal(new IpaMunicipality("058091", "Roma", "c_h501", "www.comune.roma.it", "02438750586"), rome);
     }
 
     [Fact]

@@ -221,6 +221,7 @@ whose site is closed included. An edition already read is not downloaded again.
   gave a grant to. Of each municipality only how many are finished and paid (`project_paid`) and how many are not paid yet (`project_running`) are kept; the ones it gave
   up are left out. With no edition in the address the file is opened every time it is due, and `data_date` is the last day in it. Its codes come from IndicePA,
   which gives Caines the one of Rifiano: so the name of the body has the last word inside a province.
+  It also gives the code of Rome to an association of mountain towns: the body with the code of a municipality (`c_h501`) is taken.
 - **Fuel stations**: the Ministry of Enterprise renews every day, at the same address, the list of the stations that must tell it their prices. How many there are on the
   roads (`fuel_station`) and on the motorways (`motorway_fuel_station`) is kept; the prices are in another file of the same page. There are no ISTAT codes: the name says which
   municipality it is, and the position when two have the same name or the name is an old one. `data_date` is the day in the first line of the file.

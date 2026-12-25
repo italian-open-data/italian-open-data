@@ -180,7 +180,7 @@ Each step is measured before the next one starts.
       **Digital projects done on 25 December 2026,** the first optional one after it: 59,020 projects of the recovery plan in 7,891 municipalities, from the file PA digitale 2026
       renews every day; read once a week, 20 MB.
       **Fuel stations done on 25 December 2026:** a new dataset (C13), 24,029 stations in 5,338 municipalities, from the Ministry of Enterprise; 4 MB a week.
-      **Contracts above the European thresholds done on 25 December 2026** (C05): 6,066 calls and results in a year, in 1,188 municipalities, from the EU tender journal (TED); 27 MB a week. The smaller contracts stay with ANAC, which does not let programs in.
+      **Contracts above the European thresholds done on 25 December 2026** (C05): 6,228 calls and results in a year, in 1,189 municipalities, from the EU tender journal (TED); 27 MB a week. The smaller contracts stay with ANAC, which does not let programs in.
       **Traffic zones and markets done on 25 December 2026** (B05, B09): 571 municipalities allowed to watch their zone with cameras, from the Ministry of Transport, and 1,425 markets in 1,000 municipalities of Lombardy, the first list of a region. Half a megabyte a week.
       **Wi-Fi done on 25 December 2026** for Friuli-Venezia Giulia (B08): 749 hotspots in 179 municipalities of 215, 332 of them working. For the rest of Italy we wait for Piazza Wifi Italia to answer.
       **Defibrillators done on 25 December 2026** for the province of Bolzano (B06): 381 defibrillators, 284 of them within reach at any hour, in 102 municipalities of 116. For the other regions, the letters of January.

@@ -183,7 +183,7 @@ Ogni passo si misura prima di iniziare il successivo.
       **Progetti digitali fatti il 25 dicembre 2026,** il primo facoltativo dopo il gruppo: 59.020 progetti del PNRR in 7.891 comuni, dal file che PA digitale 2026
       aggiorna ogni giorno; si legge una volta a settimana, 20 MB.
       **Distributori di carburante fatti il 25 dicembre 2026:** un dato nuovo (C13), 24.029 distributori in 5.338 comuni, dal Ministero delle imprese; 4 MB a settimana.
-      **Contratti sopra le soglie europee fatti il 25 dicembre 2026** (C05): 6.066 bandi ed esiti in un anno, in 1.188 comuni, dalla gazzetta europea degli appalti (TED); 27 MB a settimana. I contratti più piccoli restano all'ANAC, che non lascia entrare i programmi.
+      **Contratti sopra le soglie europee fatti il 25 dicembre 2026** (C05): 6.228 bandi ed esiti in un anno, in 1.189 comuni, dalla gazzetta europea degli appalti (TED); 27 MB a settimana. I contratti più piccoli restano all'ANAC, che non lascia entrare i programmi.
       **ZTL e mercati fatti il 25 dicembre 2026** (B05, B09): 571 comuni autorizzati a controllare la ZTL con le telecamere, dal Ministero dei trasporti, e 1.425 mercati in 1.000 comuni della Lombardia, il primo elenco di una Regione. Mezzo megabyte a settimana.
       **Wi-Fi fatto il 25 dicembre 2026** per il Friuli-Venezia Giulia (B08): 749 punti in 179 comuni su 215, di cui 332 funzionanti. Per il resto d'Italia si aspetta che Piazza Wifi Italia risponda.
       **Defibrillatori fatti il 25 dicembre 2026** per la provincia di Bolzano (B06): 381 defibrillatori, di cui 284 raggiungibili a ogni ora, in 102 comuni su 116. Per le altre regioni, le lettere di gennaio.

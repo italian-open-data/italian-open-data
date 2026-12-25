@@ -490,7 +490,7 @@ async Task<int> RunSurvey(IndexData index)
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
-            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty)) || NotOnItsPortal(previous)) : null,
+            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) && !OfAnotherBody(previous, m) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty)) || NotOnItsPortal(previous)) : null,
             m => m.IstatCode,
             maxAge,
             now)
@@ -511,6 +511,9 @@ async Task<int> RunSurvey(IndexData index)
     bool NotOnItsPortal(SurveyEntry entry) =>
         platforms.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == entry.TransparencyPlatform) is { Adapter: AdapterStatus.None, MatchHost.Count: > 0 } platform
         && Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && !platform.MatchesHost(url);
+
+    // Surveyed as another body with the same ISTAT code, on that body's website: to be done again at once.
+    static bool OfAnotherBody(SurveyEntry entry, IpaMunicipality listed) => entry.IpaCode is { } code && !code.Equals(listed.IpaCode, StringComparison.OrdinalIgnoreCase);
 
     // Taken for a municipality's section before the catalogue knew the vendor's site: to be done again at once.
     bool OnVendorSite(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && platforms.IsVendorSite(url);

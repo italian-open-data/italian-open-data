@@ -155,7 +155,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Distributori di carburante e prezzi (C13) | Ministero delle imprese, [dati aperti](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) | **Fatto**: 24.029 distributori in 5.338 comuni, aggiornati ogni giorno |
 | Progetti digitali del PNRR (C06) | Dipartimento per la trasformazione digitale, [PA digitale 2026](https://padigitale2026.gov.it/open-data) | **Fatto**: 59.020 progetti in 7.891 comuni, aggiornati ogni giorno |
 | Altri progetti finanziati (C06) | OpenCoesione, Italia Domani; OpenCUP | No: rispondono 403 da qui; OpenCUP chiude la connessione |
-| Contratti pubblici (C05) | ANAC; per i più grandi, la [gazzetta europea degli appalti](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED fatto**, senza chiavi: 6.066 bandi ed esiti in un anno, in 1.188 comuni. Solo i contratti sopra le soglie europee |
+| Contratti pubblici (C05) | ANAC; per i più grandi, la [gazzetta europea degli appalti](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED fatto**, senza chiavi: 6.228 bandi ed esiti in un anno, in 1.189 comuni. Solo i contratti sopra le soglie europee |
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
 | Strutture (B04), eventi (B07) | Ogni comune | **Costruito il 25 dicembre** (`iod services`): li indica la pagina iniziale, vedi sotto |
 | ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Fatti il 25 dicembre**: 571 comuni con le telecamere in tutta Italia; 1.425 mercati in 1.000 comuni della Lombardia. Vedi sotto |

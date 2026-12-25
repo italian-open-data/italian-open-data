@@ -21,7 +21,7 @@ public sealed record NationalItem(string Kind, string Key, string? IstatCode, st
 public static partial class NationalReaders
 {
     /// <summary>To be raised when a reader learns something: every list is then read again at once.</summary>
-    public const int Version = 2;
+    public const int Version = 3;
 
     public static IEnumerable<NationalItem> Read(NationalReader reader, byte[] file, DateOnly today)
     {

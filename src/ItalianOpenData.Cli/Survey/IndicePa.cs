@@ -46,9 +46,10 @@ public static class IndicePa
             throw new InvalidDataException("IndicePA answered with an error");
         }
 
-        // Category L6 also holds a few consortia, which share the code of their municipality: keep the record
+        // Category L6 also holds a few consortia and associations, which share the code of their municipality: keep the record
         // named "Comune di …" where there is one. Otherwise the code's own record is the municipality, named in
-        // some other way: "Roma Capitale", "Comune Alluvioni Piovera", "Montagna sulla strada del vino".
+        // some other way: "Roma Capitale", "Comune Alluvioni Piovera", "Montagna sulla strada del vino". Between two of these the one with the code of a municipality ("c_h501") is it: an
+        // association of mountain towns has the ISTAT code of Rome, and is listed before it.
         var byCode = new Dictionary<string, IpaMunicipality>(StringComparer.Ordinal);
         var named = new HashSet<string>(StringComparer.Ordinal);
         foreach (var record in root.GetProperty("result").GetProperty("records").EnumerateArray())
@@ -79,13 +80,20 @@ public static class IndicePa
                 var municipality = name.Equals("Roma Capitale", StringComparison.OrdinalIgnoreCase) ? "Roma"
                     : name.StartsWith("Comune ", StringComparison.OrdinalIgnoreCase) ? name["Comune ".Length..].Trim()
                     : name.Trim();
-                byCode.TryAdd(istat, new IpaMunicipality(istat, municipality, ipa, website, taxCode));
+                if (!byCode.TryGetValue(istat, out var other) || (OfMunicipality(ipa) && !OfMunicipality(other.IpaCode)))
+                {
+                    byCode[istat] = new IpaMunicipality(istat, municipality, ipa, website, taxCode);
+                }
             }
         }
 
         var result = byCode.Values;
         return result.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList();
     }
+
+    /// <summary>Whether an IndicePA code is made as the ones of the municipalities: "c_" and the cadastral code.</summary>
+    private static bool OfMunicipality(string ipaCode) =>
+        ipaCode.Length == 6 && ipaCode.StartsWith("c_", StringComparison.OrdinalIgnoreCase) && char.IsAsciiLetter(ipaCode[2]) && ipaCode.AsSpan(3).IndexOfAnyExceptInRange('0', '9') < 0;
 
     private static string? Text(JsonElement record, string field) =>
         record.TryGetProperty(field, out var value) && value.ValueKind == JsonValueKind.String && !string.IsNullOrWhiteSpace(value.GetString())

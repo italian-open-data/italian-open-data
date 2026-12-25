@@ -11,13 +11,16 @@ namespace ItalianOpenData.Survey;
 /// </summary>
 public static class ReplacedMunicipalities
 {
-    /// <summary>Forgets them, and says which they were. Another name alone, or another IndicePA code alone, is the same municipality.</summary>
+    /// <summary>Forgets them, and says which they were. Another name alone, or another IndicePA code alone, is the same municipality;
+    /// so is one whose record already has this name, when only the survey took another body for it (Rome).</summary>
     public static IReadOnlyList<string> Forget(IndexData index, IEnumerable<IpaMunicipality> listed)
     {
         var before = index.Survey.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
+        var names = index.Repository.Municipalities.ToDictionary(m => m.Info.IstatCode, m => m.Info.Name, StringComparer.Ordinal);
         var replaced = listed
             .Where(m => before.GetValueOrDefault(m.IstatCode) is { IpaCode: { } code } was
-                && !code.Equals(m.IpaCode, StringComparison.OrdinalIgnoreCase) && Slug(was.Name) != Slug(m.Name))
+                && !code.Equals(m.IpaCode, StringComparison.OrdinalIgnoreCase) && Slug(was.Name) != Slug(m.Name)
+                && !(names.TryGetValue(m.IstatCode, out var name) && Slug(name) == Slug(m.Name)))
             .ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
         if (replaced.Count == 0)
         {
