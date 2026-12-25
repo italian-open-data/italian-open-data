@@ -18,6 +18,7 @@ public sealed class NationalPlaces
     ];
 
     private readonly HashSet<string> _known;
+    private readonly Dictionary<string, string> _regions;
     private readonly ILookup<string, (string IstatCode, string? Region)> _names;
     private readonly ILookup<string, (string IstatCode, string? Region)> _otherNames;
     private readonly IReadOnlyDictionary<string, string> _former;
@@ -34,20 +35,23 @@ public sealed class NationalPlaces
         (_former, _map) = (former.Codes, map);
         _known = all.Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
         _names = all.ToLookup(m => Slug(m.Name), m => (m.IstatCode, RegionKey(m.Region)), StringComparer.Ordinal);
-        var regions = all.ToDictionary(m => m.IstatCode, m => m.Region, StringComparer.Ordinal);
-        _otherNames = former.Names.Where(n => _known.Contains(n.Into)).ToLookup(n => Slug(n.Name), n => (n.Into, RegionKey(n.Region ?? regions[n.Into])), StringComparer.Ordinal);
+        _regions = all.ToDictionary(m => m.IstatCode, m => m.Region, StringComparer.Ordinal);
+        _otherNames = former.Names.Where(n => _known.Contains(n.Into)).ToLookup(n => Slug(n.Name), n => (n.Into, RegionKey(n.Region ?? _regions[n.Into])), StringComparer.Ordinal);
     }
 
     public string? Find(NationalItem item) =>
         (item is { CodeOfIpa: true, IstatCode: { } code, Place: { } own } && _names[Slug(own)].ToList() is [var named] && named.IstatCode.AsSpan(0, 3).SequenceEqual(code.AsSpan(0, Math.Min(3, code.Length))) ? named.IstatCode : null)
         ?? Known(item.IstatCode)
-        ?? Known(item.CadastralCode is { } cadastral ? _map.OfCadastralCode(cadastral) : null)
+        ?? InRegion(Known(item.CadastralCode is { } cadastral ? _map.OfCadastralCode(cadastral) : null), item.Region)
         ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region ?? (item.Province is { } province ? _regionOfProvince.GetValueOrDefault(province) : null))) : null)
         ?? (item is { Place: { } only, Province: not null } ? OfName(only, null) : null) // typed by hand, "BIELLA (BL)": a name that no other has says enough
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);
 
     /// <summary>Whether this is the name of the municipality: with another code, it only changed its province.</summary>
     public bool IsNamed(string istatCode, string? name) => name is not null && _names[Slug(name)].Any(m => m.IstatCode == istatCode);
+
+    /// <summary>A code typed wrong is the one of another municipality, mostly far away: the region of the item tells.</summary>
+    private string? InRegion(string? code, string? region) => code is null || region is null || RegionKey(_regions[code]) == RegionKey(region) ? code : null;
 
     private string? Known(string? code) =>
         code is null ? null

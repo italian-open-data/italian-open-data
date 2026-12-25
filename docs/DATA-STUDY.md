@@ -160,7 +160,8 @@ The national source is nearly always the better one: it is opened once and cover
 | Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
 | Facilities (B04), events (B07) | Each municipality | **Built on 25 December** (`iod services`): the home page links them, see below |
 | Traffic zones (B05) and markets (B09) | Ministry of Transport; Lombardy Region | **Done on 25 December**: 571 municipalities with cameras in all Italy; 1,425 markets in 1,000 municipalities of Lombardy. See below |
-| Parking (B05) and Wi-Fi (B08) | Each municipality, in its own way; for Wi-Fi also some regions | No national source that answers, see below |
+| Wi-Fi (B08) | Friuli-Venezia Giulia Region | **Done on 25 December** for that region: 749 hotspots in 179 municipalities of 215, 332 of them working. No national source that answers, see below |
+| Parking (B05) | Each municipality, in its own way | No national source that answers, see below |
 | Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
 | Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
 
@@ -221,7 +222,7 @@ Tried on 25 December 2026, official sources only and only where robots.txt allow
 | Markets | [Lombardy Region](https://www.dati.lombardia.it/d/68zx-njaw), open data (CC0), updated on 22 December 2026 | 1,425 markets in 1,000 municipalities of 1,501: 971 with day and hours, 454 only with the place | **Done**, saying that it is Lombardy only |
 | Markets | Emilia-Romagna | Only a report with the totals; the search for people is closed to programs | No |
 | Markets | [Veneto](https://www.regione.veneto.it/web/attivita-produttive/al-dettaglio-su-aree-pubbliche) | A calendar in PDF every year: robots.txt forbids the documents | No |
-| Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), open data (IODL 2.0) | 749 hotspots in at least 156 municipalities; about 220 are marked as faulty | To be weighed: a small region |
+| Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), open data (IODL 2.0) | 749 hotspots in 179 municipalities of 215, renewed every night: 332 work, 232 have problems, 185 are in a state the region does not know | **Done**, saying that it is that region only |
 | Wi-Fi | Provinces of Trento and Bolzano | 254 hotspots, still at 2016; 22 hotspots | No |
 | Wi-Fi | [Piazza Wifi Italia](https://wifi.italia.it), Umbria | They should have open data, but close our connection | To be tried again |
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), European Commission | Maps in PDF of 2022, with dots | No |

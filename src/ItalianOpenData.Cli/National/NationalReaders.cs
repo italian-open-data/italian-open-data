@@ -56,6 +56,7 @@ public static partial class NationalReaders
         NationalReader.Projects => Projects(text),
         NationalReader.FuelStations => FuelStations(text),
         NationalReader.Markets => Markets(text),
+        NationalReader.WifiHotspots => WifiHotspots(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -205,15 +206,47 @@ public static partial class NationalReaders
         }
     }
 
+    /// <summary>A hotspot with at least one device that works.</summary>
+    internal const string HotspotWorking = "hotspot_working";
+
+    /// <summary>
+    /// The free Wi-Fi hotspots of Friuli-Venezia Giulia, by how the region finds them each night. The name mostly has the cadastral code of
+    /// the municipality ("ap_d408_comu_01") and the address ends with its name; the position, wrong now and then, comes last.
+    /// </summary>
+    private static IEnumerable<NationalItem> WifiHotspots(TextReader text)
+    {
+        var rows = new CsvRows(text);
+        var (name, address, working, problems, critical, point) = rows.Read()
+            ? (Need(rows, "name"), Need(rows, "address"), Need(rows, "ok_count"), Need(rows, "problem_count"), Need(rows, "critical_count"), Need(rows, "point"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            var (own, where) = (rows[name].ToString(), rows[address].ToString());
+            var position = Point().Match(rows[point].ToString()) is { Success: true } p
+                ? (double.Parse(p.Groups[2].ValueSpan, CultureInfo.InvariantCulture), double.Parse(p.Groups[1].ValueSpan, CultureInfo.InvariantCulture)) : ((double, double)?)null;
+            yield return new NationalItem(
+                Any(rows[working]) ? HotspotWorking : Any(rows[problems]) || Any(rows[critical]) ? "hotspot_faulty" : "hotspot_unknown",
+                $"{own} {rows[point]}", null, CodeInName().Match(own) is { Success: true } code ? code.Groups[1].Value.ToUpperInvariant() : null, where[(where.LastIndexOf(',') + 1)..].Trim(), position, Region: "Friuli-Venezia Giulia");
+        }
+
+        static bool Any(ReadOnlySpan<char> count) => int.TryParse(count, NumberStyles.None, CultureInfo.InvariantCulture, out var n) ? n > 0 : throw new InvalidDataException($"'{count}' is not a number of devices");
+    }
+
+    [GeneratedRegex(@"^(?:ap|gw)[_-]([a-z]\d{3})[_-]", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex CodeInName();
+
+    [GeneratedRegex(@"^POINT \((\d+(?:\.\d+)?) (\d+(?:\.\d+)?)\)$")]
+    private static partial Regex Point();
+
     private const string ProjectState = "stato_candidatura";
 
     /// <summary>Whether the reader finds the day of the data by itself, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets;
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots;
 
     /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it.</summary>
     internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
     {
-        if (reader == NationalReader.Markets)
+        if (reader is NationalReader.Markets or NationalReader.WifiHotspots)
         {
             return lastModified is { } changed ? DateOnly.FromDateTime(changed.UtcDateTime) : throw new InvalidDataException("the site does not say of which day the file is");
         }

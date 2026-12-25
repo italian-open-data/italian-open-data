@@ -62,6 +62,8 @@ public static class NationalLists
     /// <summary>Parking and traffic zones: a list has only the zones with cameras, so not being there leaves the question open.</summary>
     private const string Traffic = "B05";
 
+    private const string Wifi = "B08";
+
     /// <summary>Whether a municipality that is not in the national list has the thing all the same: every one has employees and contracts.</summary>
     internal static bool NoneIsNotAll(string dataset) => dataset is StaffAccounts or Contracts;
 
@@ -71,7 +73,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -132,7 +134,11 @@ public static class NationalLists
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
         dataset == Traffic && reading.National.Any(s => s.List.Dataset == dataset) ? L.T("zone with cameras", "ZTL con telecamere") :
+        dataset == Wifi && reading.National.Where(s => s.List.Dataset == dataset).ToList() is { Count: > 0 } hotspots ? Working(hotspots.Sum(s => s.Counts.Where(c => c.Kind == NationalReaders.HotspotWorking).Sum(c => c.Count))) :
         reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s) && !IsVote(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
+
+    /// <summary>Of the hotspots, a row says only how many work.</summary>
+    private static string Working(int count) => $"{Num(count)} {Kind(NationalReaders.HotspotWorking, count)}";
 
     /// <summary>The card of a municipality's page.</summary>
     public static void Card(StringBuilder b, SitePages.Inputs input, Reading reading)
@@ -279,6 +285,9 @@ public static class NationalLists
         (TenderNotices.Award, _) => L.T("results", "esiti di gara"),
         ("market", _) => L.T("with day and hours", "con giorno e orari"),
         ("market_undated", _) => L.T("with no day given", "senza giorno indicato"),
+        (NationalReaders.HotspotWorking, _) => L.T("working", count == 1 ? "funzionante" : "funzionanti"),
+        ("hotspot_faulty", _) => L.T("with problems", "con problemi"),
+        ("hotspot_unknown", _) => L.T("not known if working", "di stato non noto"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

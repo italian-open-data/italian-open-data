@@ -256,6 +256,18 @@ sources:
     license: CC0-1.0
     landing_page: https://www.dati.lombardia.it/d/68zx-njaw
 
+  # The free Wi-Fi hotspots of Friuli-Venezia Giulia, with how each one is: the region renews the file every night.
+  - id: wifi-friuli-venezia-giulia
+    dataset: B08
+    reader: wifi_hotspots
+    region: Friuli-Venezia Giulia
+    title: Free Wi-Fi hotspots
+    title_it: Punti Wi-Fi gratuiti
+    address: https://www.dati.friuliveneziagiulia.it/resource/53ur-f9mj.csv?$limit=20000
+    publisher: Regione autonoma Friuli Venezia Giulia
+    license: IODL-2.0
+    landing_page: https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj
+
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
 #

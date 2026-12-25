@@ -346,6 +346,27 @@ public class NationalTests
         Assert.Contains("We have no list for this region yet", Page(Inputs("001004", state with { Region = "Lombardia" })), StringComparison.Ordinal);
     }
 
+    [Fact]
+    public async Task A_hotspot_is_found_by_its_code_then_by_its_address_then_by_its_position()
+    {
+        var source = Source with { Id = "wifi", Dataset = "B08", Reader = NationalReader.WifiHotspots, Address = "https://health.example/wifi.csv", VersionPage = null, VersionPattern = null, Region = "Friuli-Venezia Giulia" };
+        var places = new NationalPlaces([("001001", "Uno", "Friuli-Venezia Giulia"), ("001002", "Due", "Friuli-Venezia Giulia"), ("001003", "Tre", "Piemonte")], new FormerCodes(), MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)));
+        const string Header = "\"name\",\"address\",\"device_count\",\"ok_count\",\"problem_count\",\"critical_count\",\"unknown_count\",\"point\"\n";
+        const string Hotspots = "\"ap_a001_comu_01\",\"Via Po, 2, 33020, Uno\",\"1\",\"1\",\"0\",\"0\",\"0\",\"POINT (10.15 45.05)\"\n" // the code comes before the position, which is in Due
+            + "\"gw-a003-comu-01\",\"Via Po, 2, 33020, Uno\",\"2\",\"1\",\"0\",\"1\",\"0\",\"POINT (10.05 45.05)\"\n" // the code of another region: the address says where
+            + "\"Library\",\"Via Po, 2, 33020, Uno\",\"1\",\"0\",\"0\",\"1\",\"0\",\"POINT (10.15 45.05)\"\n"
+            + "\"Library\",\"Via Po, 33020, Hamlet\",\"1\",\"0\",\"0\",\"0\",\"1\",\"POINT (10.15 45.05)\"\n\"Library\",\"Via Po, 33020, Hamlet\",\"1\",\"0\",\"1\",\"0\",\"0\",\"\"\n";
+
+        var (counts, items, elsewhere) = NationalIndexer.Count(NationalReaders.Read(NationalReader.WifiHotspots, Encoding.UTF8.GetBytes(Header + Hotspots), Today), places);
+        Assert.Equal([new("001001", "hotspot_faulty", 1), new("001001", "hotspot_working", 2), new("001002", "hotspot_unknown", 1)], counts);
+        Assert.Equal((5, 1), (items, elsewhere));
+        Assert.Throws<InvalidDataException>(() => NationalReaders.Read(NationalReader.WifiHotspots, Encoding.UTF8.GetBytes(Header + "\"a\",\"b\",\"1\",\"x\",\"0\",\"0\",\"0\",\"\"\n"), Today).ToList());
+
+        var state = await ReadAsync(new Web(new() { ["/wifi.csv"] = Header + Hotspots }) { LastModified = new(2026, 12, 24, 7, 0, 0, TimeSpan.Zero) }, null, source);
+        Assert.Equal((null, Today, "Friuli-Venezia Giulia"), (state.Problem, state.DataDate, state.Region));
+        Assert.Contains("<b>2</b> working · <b>1</b> with problems</p>", Page(Inputs("001001", state with { Dataset = "C10", Municipalities = counts })), StringComparison.Ordinal);
+    }
+
     /// <summary>A search that knows these notices, each with its buyers and what it is, and answers one page at a time.</summary>
     private sealed class Search(params (string[] Buyers, string Form)[] notices) : HttpMessageHandler
     {
@@ -453,7 +474,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((20, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((21, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

@@ -159,7 +159,8 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
 | Strutture (B04), eventi (B07) | Ogni comune | **Costruito il 25 dicembre** (`iod services`): li indica la pagina iniziale, vedi sotto |
 | ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Fatti il 25 dicembre**: 571 comuni con le telecamere in tutta Italia; 1.425 mercati in 1.000 comuni della Lombardia. Vedi sotto |
-| Parcheggi (B05) e Wi-Fi (B08) | Ogni comune, a modo suo; il Wi-Fi anche alcune regioni | Nessuna fonte nazionale che risponda, vedi sotto |
+| Wi-Fi (B08) | Regione Friuli-Venezia Giulia | **Fatto il 25 dicembre** per quella regione: 749 punti in 179 comuni su 215, di cui 332 funzionanti. Nessuna fonte nazionale che risponda, vedi sotto |
+| Parcheggi (B05) | Ogni comune, a modo suo | Nessuna fonte nazionale che risponda, vedi sotto |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
 
@@ -220,7 +221,7 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 | Mercati | [Regione Lombardia](https://www.dati.lombardia.it/d/68zx-njaw), dati aperti (CC0), aggiornati il 22 dicembre 2026 | 1.425 mercati in 1.000 comuni su 1.501: 971 con giorno e orari, 454 solo con il luogo | **Fatto**, dicendo che è solo la Lombardia |
 | Mercati | Emilia-Romagna | Solo un rapporto con i totali; la ricerca per le persone è vietata ai programmi | No |
 | Mercati | [Veneto](https://www.regione.veneto.it/web/attivita-produttive/al-dettaglio-su-aree-pubbliche) | Un calendario in PDF ogni anno: il robots.txt vieta i documenti | No |
-| Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), dati aperti (IODL 2.0) | 749 punti in almeno 156 comuni; circa 220 risultano guasti | Da valutare: una regione piccola |
+| Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), dati aperti (IODL 2.0) | 749 punti in 179 comuni su 215, aggiornati ogni notte: 332 funzionano, 232 hanno problemi, di 185 la Regione non conosce lo stato | **Fatto**, dicendo che è solo quella regione |
 | Wi-Fi | Provincia di Trento, Provincia di Bolzano | 254 punti fermi al 2016; 22 punti | No |
 | Wi-Fi | [Piazza Wifi Italia](https://wifi.italia.it), Umbria | Avrebbero dati aperti, ma chiudono la nostra connessione | Da riprovare |
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), Commissione europea | Mappe in PDF del 2022, con dei puntini | No |
