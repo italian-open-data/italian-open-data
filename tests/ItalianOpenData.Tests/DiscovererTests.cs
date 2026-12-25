@@ -280,6 +280,29 @@ public class DiscovererTests
     }
 
     [Fact]
+    public void A_municipality_is_read_again_when_a_dataset_was_added_since()
+    {
+        using var client = new HttpClient(new FakePortal(Portal()));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var sections = Sections();
+        var catalog = Fixtures.Catalog();
+        var discoverer = new Discoverer(web, [new HypersicAdapter()], sections, catalog, new DiscoveryOptions(), () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+        var known = sections.Targets.Select(t => t.Dataset).Where(d => catalog.Dataset(d) is not null).ToList();
+        MunicipalityDiscovery Previous(IEnumerable<string> datasets, string? problem = null) => new()
+        {
+            IstatCode = "043003",
+            Name = "Esempio",
+            Platform = "apkappa-hypersic",
+            Problem = problem,
+            Datasets = datasets.Select(d => new DatasetDiscovery { Dataset = d, Outcome = "section_not_found" }).ToList(),
+        };
+
+        Assert.False(discoverer.MissesDatasets(Previous(known)));
+        Assert.True(discoverer.MissesDatasets(Previous(known.Skip(1))));
+        Assert.False(discoverer.MissesDatasets(Previous([], "transparency root: HTTP 403"))); // a failure waits as failures do
+    }
+
+    [Fact]
     public void Unreadable_sections_are_read_again_once_the_adapter_reads_more()
     {
         using var client = new HttpClient(new FakePortal(Portal()));

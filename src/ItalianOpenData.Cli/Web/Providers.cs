@@ -25,6 +25,7 @@ public sealed class Providers(ProviderOptions? options = null)
     private readonly SemaphoreSlim _resolving = new(32); // thousands of hosts at the start of a run: not all questions at once
     private readonly ConcurrentDictionary<string, bool> _refusing = new(StringComparer.OrdinalIgnoreCase);
     private readonly ConcurrentDictionary<string, int> _unanswered = new(StringComparer.OrdinalIgnoreCase);
+    private readonly ConcurrentDictionary<string, (int Count, double Seconds)> _pace = new(StringComparer.OrdinalIgnoreCase);
 
     /// <summary>The queues of an address: always host, domain and server in this order, so that two requests never wait for each other.</summary>
     public Task<IReadOnlyList<Lane>> LanesAsync(Uri url) => _lanes.GetOrAdd(url.Host, FindLanesAsync);
@@ -81,6 +82,24 @@ public sealed class Providers(ProviderOptions? options = null)
             _unanswered.AddOrUpdate(lane, 1, (_, before) => before + 1);
         }
     }
+
+    /// <summary>How long an answer took, from the request to the last byte (<see cref="IsSlow"/>).</summary>
+    public void Took(Uri url, TimeSpan time)
+    {
+        foreach (var lane in SharedLanes(url))
+        {
+            // The mean of the first answers, then one that follows the last ones: a provider can recover during an update.
+            _pace.AddOrUpdate(lane, (1, time.TotalSeconds), (_, before) =>
+                (before.Count + 1, before.Seconds + ((time.TotalSeconds - before.Seconds) / Math.Min(before.Count + 1, _options.SlowAfter))));
+        }
+    }
+
+    /// <summary>
+    /// True when the domain, or the server, takes long for each answer (<see cref="ProviderOptions.SlowAnswer"/>). It is read all
+    /// the same, but an update does not go on for it alone (<see cref="SlowTail{T}"/>).
+    /// </summary>
+    public bool IsSlow(Uri url) =>
+        SharedLanes(url).Any(lane => _pace.TryGetValue(lane, out var pace) && pace.Count >= _options.SlowAfter && pace.Seconds >= _options.SlowAnswer.TotalSeconds);
 
     /// <summary>The domain, and the server once the DNS said it.</summary>
     private IEnumerable<string> SharedLanes(Uri url) =>
@@ -227,6 +246,15 @@ public sealed class ProviderOptions
     /// servers held 879 unreachable sites and not one that answered.
     /// </summary>
     public int SilentAfter { get; init; } = 10;
+
+    /// <summary>
+    /// The mean time of an answer from which a provider is slow. On 24 and 25 December 2026 Halley's took 22 seconds, those of
+    /// all the others under 3.
+    /// </summary>
+    public TimeSpan SlowAnswer { get; init; } = TimeSpan.FromSeconds(8);
+
+    /// <summary>Answers to time before saying that a provider is slow.</summary>
+    public int SlowAfter { get; init; } = 10;
 
     /// <summary>Finds the server behind a host; null: only hosts and domains are told apart.</summary>
     public Func<string, Task<string?>>? Resolve { get; init; }

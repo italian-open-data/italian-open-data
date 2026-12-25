@@ -73,7 +73,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # Budgets below: 45 + 120 + 10 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
+    # Budgets below: 45 + 60 + 10 + 10 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
     # runs out can still take a few minutes, a bus timetable up to 15. GitHub allows 360.
     timeout-minutes: 350
     defaults:

@@ -13,6 +13,9 @@ public sealed class SurveyOptions
     /// <summary>Municipalities visited at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.</summary>
     public int MaxParallel { get; init; } = 16;
 
+    /// <summary>How long to go on once only slow providers are left (<see cref="SlowTail{T}"/>); null: until the end.</summary>
+    public TimeSpan? SlowPatience { get; init; }
+
     /// <summary>Pages larger than this are cut: a home page never needs more.</summary>
     public int MaxPageBytes { get; init; } = 3 * 1024 * 1024;
 
@@ -82,7 +85,8 @@ public sealed partial class Surveyor
             _options.MaxParallel,
             m => SurveyAndLogAsync(m, cancellationToken),
             skip: IsLeftAlone,
-            stop);
+            stop,
+            _options.SlowPatience is { } patience ? new SlowTail<IpaMunicipality>(IsSlow, patience, () => DateTimeOffset.UtcNow) : null);
         return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
     }
 
@@ -90,6 +94,10 @@ public sealed partial class Surveyor
     public bool IsLeftAlone(IpaMunicipality municipality) =>
         (HtmlLinks.NormalizeWebsite(municipality.Website) is { } website && _web.Providers.IsLeftAlone(website))
         || (_options.LastTransparency.GetValueOrDefault(municipality.IstatCode) is { } portal && _web.Providers.IsLeftAlone(portal));
+
+    private bool IsSlow(IpaMunicipality municipality) =>
+        (HtmlLinks.NormalizeWebsite(municipality.Website) is { } website && _web.Providers.IsSlow(website))
+        || (_options.LastTransparency.GetValueOrDefault(municipality.IstatCode) is { } portal && _web.Providers.IsSlow(portal));
 
     /// <summary>
     /// The queues of the site and those of the portal it led to last time, which is asked right after: 60 municipalities of

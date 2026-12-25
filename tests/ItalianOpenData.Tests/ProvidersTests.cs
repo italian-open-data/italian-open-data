@@ -84,6 +84,75 @@ public class ProvidersTests
         Assert.Equal(4, done.Count);
     }
 
+    [Fact]
+    public void A_provider_is_slow_after_enough_long_answers_and_no_longer_when_it_recovers()
+    {
+        var providers = new Providers();
+        var slow = new Uri("https://a.vendor.it/x");
+        var quick = new Uri("https://www.comune.b.pv.it/y");
+        for (var i = 0; i < 9; i++)
+        {
+            providers.Took(slow, TimeSpan.FromSeconds(20));
+            providers.Took(quick, TimeSpan.FromSeconds(1));
+        }
+
+        Assert.False(providers.IsSlow(slow)); // too few to say
+        providers.Took(slow, TimeSpan.FromSeconds(20));
+        providers.Took(quick, TimeSpan.FromSeconds(30)); // one long answer is not a slow provider
+        Assert.True(providers.IsSlow(new Uri("https://b.vendor.it/z"))); // the same vendor, another site
+        Assert.False(providers.IsSlow(quick));
+
+        for (var i = 0; i < 20; i++)
+        {
+            providers.Took(slow, TimeSpan.FromSeconds(1));
+        }
+
+        Assert.False(providers.IsSlow(slow));
+    }
+
+    [Fact]
+    public async Task Slow_items_alone_are_not_waited_for()
+    {
+        var started = new ConcurrentQueue<string>();
+        var tail = new SlowTail<string>(i => i.StartsWith("slow", StringComparison.Ordinal), TimeSpan.FromMilliseconds(100), () => DateTimeOffset.UtcNow) { LookEvery = TimeSpan.FromMilliseconds(20) };
+
+        var done = await LaneQueue.RunAsync(
+            Enumerable.Range(0, 50).Select(i => $"slow {i}").Concat(Enumerable.Range(0, 10).Select(i => $"quick {i}")),
+            item => Task.FromResult<IReadOnlyList<Lane>>([new Lane(item.Split(' ')[0], 2)]),
+            maxParallel: 8,
+            async item =>
+            {
+                started.Enqueue(item);
+                if (item == "slow 0")
+                {
+                    // An item of many requests looks at the tail by itself, and stops halfway.
+                    while (!tail.IsOver)
+                    {
+                        await Task.Delay(5);
+                    }
+                }
+
+                await Task.Delay(item.StartsWith("slow", StringComparison.Ordinal) ? 40 : 20);
+                return item;
+            },
+            tail: tail);
+
+        Assert.Equal(started.Order(), done.Order());                                               // what started was finished
+        Assert.Equal(10, done.Count(i => i.StartsWith("quick", StringComparison.Ordinal)));        // the others all done
+        Assert.InRange(done.Count(i => i.StartsWith("slow", StringComparison.Ordinal)), 1, 25);    // the slow ones left for later
+        Assert.True(tail.IsOver);
+    }
+
+    [Fact]
+    public async Task Near_the_end_only_the_quick_items_start()
+    {
+        var tail = new SlowTail<string>(i => i.StartsWith("slow", StringComparison.Ordinal), TimeSpan.FromMinutes(5), () => DateTimeOffset.UtcNow, tooLate: () => true);
+
+        var done = await LaneQueue.RunAsync(["slow 1", "quick 1", "slow 2", "quick 2"], _ => Task.FromResult<IReadOnlyList<Lane>>([]), 4, Task.FromResult, tail: tail);
+
+        Assert.Equal(["quick 1", "quick 2"], done.Order());
+    }
+
     /// <summary>Answers "too many requests" to the first requests of a domain (all of them when negative), and counts them.</summary>
     private sealed class Busy(int refusals, TimeSpan? retryAfter = null) : HttpMessageHandler
     {

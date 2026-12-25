@@ -299,7 +299,9 @@ bastano si allunga il ciclo, mai il giro. **Ciò che resta uguale aspetta di pi�
 (`--max-age-stable`): un file che si apre e non è mai cambiato aspetta 30 giorni; una pagina web, o un file che è
 cambiato, tanto quanto è rimasto uguale. Ciò che non si apre resta a 7 giorni, per accorgersi presto se viene riparato.
 Conta il tipo di link, non l'anno: su 2.815 file riletti dopo almeno cinque giorni ne era cambiato 1, su 55 pagine web
-48. Il prezzo: di un file che sparisce ci si accorge fino a un mese dopo. Il
+48. Il prezzo: di un file che sparisce ci si accorge fino a un mese dopo. Un comune
+letto prima che un dato fosse aggiunto al catalogo si rilegge subito, dopo ciò che è dovuto. Quando restano solo fornitori lenti
+(più di 8 secondi in media a risposta) un passo va avanti 5 o 10 minuti e si chiude: vengono per primi nel giro dopo. Il
 limite sono i fornitori condivisi, non il numero
 dei comuni, quindi c'è una coda per ognuno: si leggono 16 comuni insieme (12 siti per i link), e quando il primo della
 fila è di un fornitore che ha già i suoi 3, passa avanti il primo che può partire. Dividere il lavoro in giri paralleli

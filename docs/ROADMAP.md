@@ -294,8 +294,16 @@ figures to watch and a list of things to try, one at a time.
 
    The first of the two took 4 hours and 18 minutes, nearly all of it for Halley, whose servers had started answering again: two hours in the search
    for documents, and 864 of the 1,233 links checked, about 7 a minute. In each of the three steps of the links the other suppliers were
-   almost finished before the end, and the update went on for Halley alone. To try: when only one slow supplier is left, close the step
-   and leave its links to the next update, so that the site comes out earlier.
+   almost finished before the end, and the update went on for Halley alone.
+
+   *Third part done on 25 December 2026.* The night before, the same again: 3 hours and 44 minutes, 14 municipalities read in 77 minutes, 11 of
+   them Halley's. Halley takes 22 seconds for an answer on average, all the others under 3. Now the program times the answers, and a supplier over
+   8 seconds is slow. Slow suppliers are read as before, together with the others. But when only they are left, the search for documents goes on for
+   10 minutes, the survey and each step of the links for 5, then the step closes: what is left comes in the next update, which starts at once. And
+   in the last third of its time the search starts no slow municipality, because each can take 25 minutes.
+
+   The same day: a municipality read before a dataset was added is read again without waiting for its 30 days. The 23 datasets added on
+   24 December had been looked for in fewer than 100 municipalities, and the others were due from 16 January.
 
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 

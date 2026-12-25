@@ -390,6 +390,7 @@ async Task<int> Check(IndexData index)
         MaxAge = options.ContainsKey("only") ? null : MaxAge(),
         MaxAgeStable = options.ContainsKey("max-age-stable") ? TimeSpan.FromDays(Number("max-age-stable", 0)) : null,
         Deadline = Deadline(),
+        SlowPatience = SlowPatience(5),
         UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
     };
 
@@ -514,6 +515,7 @@ async Task<int> RunSurvey(IndexData index)
         DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
+        SlowPatience = SlowPatience(5),
         KnownTransparency = KnownTransparency(index.Repository),
         Provinces = index.Repository.Municipalities.Where(m => m.Info.Province.Code is not null).ToDictionary(m => m.Info.IstatCode, m => m.Info.Province.Code!, StringComparer.Ordinal),
         OwnIndex = ownIndex,
@@ -644,7 +646,7 @@ async Task<int> RunDiscover(IndexData index)
             new SectionIndexAdapter()],
         sections,
         index.Repository.Catalog,
-        new DiscoveryOptions(),
+        new DiscoveryOptions { SlowPatience = SlowPatience(10) },
         Clock,
         Console.Out);
 
@@ -661,6 +663,22 @@ async Task<int> RunDiscover(IndexData index)
             maxAge,
             now)
         : candidates;
+
+    // Then those read before a dataset was added, the oldest reading first.
+    if (MaxAge() is not null && istat is null)
+    {
+        var due = selected.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
+        var incomplete = candidates
+            .Where(e => !due.Contains(e.IstatCode) && previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous && discoverer.MissesDatasets(previous))
+            .OrderBy(e => previousDiscoveries[e.IstatCode].DiscoveredAt)
+            .ToList();
+        if (incomplete.Count > 0)
+        {
+            Console.WriteLine($"discover: {incomplete.Count} municipalities read before the last datasets were added: read again now");
+            selected = [.. selected, .. incomplete];
+        }
+    }
+
     Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
     {
@@ -673,7 +691,11 @@ async Task<int> RunDiscover(IndexData index)
         return 2;
     }
 
-    var results = await discoverer.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
+    var results = await discoverer.RunAsync(
+        selected,
+        CancellationToken.None,
+        Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow),
+        Rotation.Stop(Deadline() - TimeSpan.FromMinutes(Number("budget", 0) / 3), () => DateTimeOffset.UtcNow));
     var done = results.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal);
     ReportStep("discover", "municipalities", new StepCount(selected.Count, results.Count, results.Count(r => Reasons.IsTemporary(r.Attempt().Reason)), selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsLeftAlone(new Uri(e.TransparencyUrl!)))));
     index.Discoveries = DiscoveryWriter.Merge(index.Discoveries, results, sections.Version, now);
@@ -873,7 +895,7 @@ void ReportStep(string step, string what, StepCount count)
 
     if (count.Due - count.Done - count.LeftAlone is > 0 and var left)
     {
-        Console.WriteLine($"{step}: time budget spent: the other {left} {what} due come first next time");
+        Console.WriteLine($"{step}: {(Deadline() > DateTimeOffset.UtcNow ? "only slow providers were left" : "time budget spent")}: the other {left} {what} due come first next time");
         if (last)
         {
             Console.WriteLine(WorkLeft());
@@ -991,6 +1013,9 @@ TimeSpan? MaxAge() => options.ContainsKey("max-age") ? TimeSpan.FromDays(Number(
 
 // Time budget: --budget <minutes>, counted from the start of the step; nothing new is started after it.
 DateTimeOffset? Deadline() => options.ContainsKey("budget") ? now.AddMinutes(Number("budget", 0)) : null;
+
+// With a time budget, slow providers are not waited for alone: how many minutes to go on for them once the others are done.
+TimeSpan? SlowPatience(int minutes) => options.ContainsKey("budget") ? TimeSpan.FromMinutes(minutes) : null;
 
 string Rotated(int selected, int candidates) =>
     selected == candidates ? "" : $" ({selected} of {candidates} by rotation: the ones refreshed longest ago)";

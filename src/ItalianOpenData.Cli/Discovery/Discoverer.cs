@@ -26,6 +26,9 @@ public sealed class DiscoveryOptions
 
     /// <summary>Municipalities read at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.</summary>
     public int MaxParallel { get; init; } = 16;
+
+    /// <summary>How long to go on once only slow providers are left (<see cref="SlowTail{T}"/>); null: until the end.</summary>
+    public TimeSpan? SlowPatience { get; init; }
 }
 
 /// <summary>
@@ -77,13 +80,22 @@ public sealed partial class Discoverer
             || previous.Problem?.Contains(NotFound, StringComparison.Ordinal) == true
             || previous.Datasets.Any(adapter.ReadsMoreOf));
 
+    /// <summary>
+    /// True when a reading that went well did not look for a dataset we look for now: it was added after. The municipality is read
+    /// again without waiting for its turn, or a new dataset would take a month to arrive.
+    /// </summary>
+    public bool MissesDatasets(MunicipalityDiscovery previous) =>
+        previous.Problem is null
+        && _sections.Targets.Any(t => _catalog.Dataset(t.Dataset) is not null && previous.Datasets.All(d => d.Dataset != t.Dataset));
+
     private const string NoneRecognised = "none of the sections was recognised";
 
     private const string NotFound = "HTTP 404";
 
     /// <summary>Reads many municipalities at once, few of each provider. Those of a provider that keeps asking to slow down are left for the next run.</summary>
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
-    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
+    /// <param name="stopSlow">The same for those of slow providers, which take up to 25 minutes each: earlier, to end near the time budget.</param>
+    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null, Func<bool>? stopSlow = null)
     {
         var results = await LaneQueue.RunAsync(
             entries,
@@ -91,7 +103,10 @@ public sealed partial class Discoverer
             _options.MaxParallel,
             entry => DiscoverAndLogAsync(entry, cancellationToken),
             skip: entry => Address(entry) is { } url && _web.Providers.IsLeftAlone(url),
-            stop);
+            stop,
+            _options.SlowPatience is { } patience
+                ? new SlowTail<SurveyEntry>(entry => Address(entry) is { } url && _web.Providers.IsSlow(url), patience, () => DateTimeOffset.UtcNow, stopSlow)
+                : null);
         return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
     }
 

@@ -297,8 +297,16 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 
    Il primo dei due è durato 4 ore e 18 minuti, quasi tutti per Halley, i cui server avevano ripreso a rispondere: due ore nella ricerca
    dei documenti, e 864 dei 1.233 link controllati, circa 7 al minuto. In ognuno dei tre passi dei link gli altri fornitori avevano quasi
-   finito prima della fine, e l'aggiornamento è andato avanti solo per Halley. Da provare: quando resta un solo fornitore lento, chiudere il
-   passo e lasciare i suoi link all'aggiornamento dopo, così il sito esce prima.
+   finito prima della fine, e l'aggiornamento è andato avanti solo per Halley.
+
+   *Terza parte fatta il 25 dicembre 2026.* La notte prima, di nuovo lo stesso: 3 ore e 44 minuti, 14 comuni letti in 77 minuti, 11 dei quali
+   di Halley. Halley impiega in media 22 secondi a risposta, tutti gli altri meno di 3. Ora il programma misura le risposte, e un fornitore sopra
+   gli 8 secondi è lento. I fornitori lenti si leggono come prima, insieme agli altri. Ma quando restano solo loro, la ricerca dei documenti va
+   avanti 10 minuti, il censimento e ogni passo dei link 5, poi il passo si chiude: ciò che resta passa all'aggiornamento dopo, che parte subito.
+   E nell'ultimo terzo del suo tempo la ricerca non comincia comuni lenti, perché ognuno può prendere 25 minuti.
+
+   Lo stesso giorno: un comune letto prima che un dato fosse aggiunto si rilegge senza aspettare i 30 giorni. I 23 dati aggiunti il 24
+   dicembre erano stati cercati in meno di 100 comuni, e per gli altri il turno arrivava dal 16 gennaio.
 
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 

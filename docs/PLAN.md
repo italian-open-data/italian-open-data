@@ -285,7 +285,9 @@ stays the same waits longer**, up to 30 days (`--max-age-stable`): a file that o
 days; a web page, or a file that did change, as long as it has stayed the same. What does not open keeps the 7 days,
 so that a repair is noticed soon. It is the kind of link that matters, not its year: of 2,815 files read again after
 five days or more, 1 had changed; of 55 web pages, 48. The price: a file that disappears is noticed up to a month
-later. The limit is the shared providers, not the number of municipalities, so there is a queue for
+later. A municipality read before a dataset was added to the catalog is read again at once, after what is due. When only slow
+providers are left (over 8 seconds for an answer on average) a step goes on for 5 or 10 minutes and closes: they come first in
+the next run. The limit is the shared providers, not the number of municipalities, so there is a queue for
 each: 16 municipalities are read at once (12 hosts for the links), and when the first in line belongs to a provider
 that already has its 3, the next one that can start goes first. Splitting the work into parallel jobs by region would
 not help: they would hit the same providers at the same time, without knowing of each other.

@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.Net;
 using System.Net.Http.Headers;
 using System.Security.Cryptography;
@@ -36,6 +37,9 @@ public sealed class CheckOptions
 
     /// <summary>Time budget: no link is started after this moment; the rest wait for the next run.</summary>
     public DateTimeOffset? Deadline { get; init; }
+
+    /// <summary>How long to go on once only slow providers are left (<see cref="Web.SlowTail{T}"/>); null: until the end.</summary>
+    public TimeSpan? SlowPatience { get; init; }
 
     public string UserAgent { get; init; } = $"{ProductToken}/0.1";
 }
@@ -191,13 +195,17 @@ public sealed class Checker
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)
             .ToList();
 
+        var tail = _options.SlowPatience is { } patience
+            ? new SlowTail<IGrouping<string, string>>(host => _providers.IsSlow(new Uri(host.Key)), patience, _clock)
+            : null;
         var checkedHosts = await LaneQueue.RunAsync(
             byHost,
             host => _providers.LanesAsync(new Uri(host.Key)),
             Math.Max(1, _options.MaxParallelHosts),
-            host => CheckHostAsync(host.Key, host.ToList(), declared, previous, cancellationToken),
+            host => CheckHostAsync(host.Key, host.ToList(), declared, previous, () => tail?.IsOver == true, cancellationToken),
             skip: host => _providers.IsLeftAlone(new Uri(host.Key)),
-            stop: Rotation.Stop(_options.Deadline, _clock)).ConfigureAwait(false);
+            stop: Rotation.Stop(_options.Deadline, _clock),
+            tail).ConfigureAwait(false);
         var results = checkedHosts.SelectMany(r => r).ToDictionary(r => r.Url, r => r.Result, StringComparer.Ordinal);
 
         var state = BuildState(previous, results, declared.Keys.ToHashSet(StringComparer.Ordinal), startedAt, out var changed);
@@ -223,6 +231,7 @@ public sealed class Checker
         List<string> urls,
         IReadOnlyDictionary<string, string?> declared,
         StateFile previous,
+        Func<bool> onlySlowLeft,
         CancellationToken cancellationToken)
     {
         var results = new List<(string, (FetchResult, Inspection?))>();
@@ -252,7 +261,7 @@ public sealed class Checker
         foreach (var url in urls)
         {
             var uri = new Uri(url);
-            if (stop() || _providers.IsLeftAlone(uri))
+            if (stop() || onlySlowLeft() || _providers.IsLeftAlone(uri))
             {
                 break; // the time budget is spent, or the provider wants to be left in peace: the rest waits for the next run
             }
@@ -368,10 +377,13 @@ public sealed class Checker
 
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
         timeout.CancelAfter(_options.Timeout);
+        var sent = Stopwatch.GetTimestamp();
+        var answered = false;
         try
         {
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
             _providers.Answered(uri);
+            answered = true;
             var status = (int)response.StatusCode;
             var finalUrl = response.RequestMessage?.RequestUri?.ToString();
             var etagHeader = response.Headers.ETag?.ToString();
@@ -434,6 +446,13 @@ public sealed class Checker
         catch (Exception ex) when (Web.HttpText.IsUnreadable(ex))
         {
             return new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, Web.HttpText.Unreadable(ex));
+        }
+        finally
+        {
+            if (answered)
+            {
+                _providers.Took(uri, Stopwatch.GetElapsedTime(sent));
+            }
         }
     }
 

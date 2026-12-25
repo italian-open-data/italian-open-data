@@ -1,4 +1,5 @@
 using System.Collections.Concurrent;
+using System.Diagnostics;
 using System.Text;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Survey;
@@ -213,6 +214,8 @@ public sealed class PoliteFetcher
     {
         var wait = file ? _options.DownloadTimeout : _options.Timeout;
         var turn = await _providers.EnterAsync(url, cancellationToken);
+        var sent = Stopwatch.GetTimestamp();
+        var answered = false;
         try
         {
             if (_providers.IsRefusing(url)) // it gave up while this request was waiting
@@ -232,6 +235,7 @@ public sealed class PoliteFetcher
             request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
             _providers.Answered(url);
+            answered = true;
             var final = response.RequestMessage?.RequestUri ?? url;
             var status = (int)response.StatusCode;
             var server = ServerHeader(response);
@@ -287,6 +291,11 @@ public sealed class PoliteFetcher
         }
         finally
         {
+            if (answered)
+            {
+                _providers.Took(url, Stopwatch.GetElapsedTime(sent));
+            }
+
             turn.LeaveAfter(robots.Rules.DelayAtLeast(_options.DelayPerHost));
         }
 
