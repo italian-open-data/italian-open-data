@@ -78,6 +78,7 @@ public static partial class NationalReaders
         NationalReader.Defibrillators => Defibrillators(text),
         NationalReader.SeismicZones => SeismicZones(text),
         NationalReader.Hospitals => Hospitals(text),
+        NationalReader.Broadband => Broadband(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -327,6 +328,25 @@ public static partial class NationalReaders
             if (rows[id].Length > 0)
             {
                 yield return new NationalItem(rows[type].StartsWith("Casa di cura", StringComparison.OrdinalIgnoreCase) ? Clinic : Hospital, $"{rows[id]} {rows[part]}", rows[code].ToString().PadLeft(6, '0'), null, rows[place].Trim().ToString(), null, Region: rows[region].ToString());
+            }
+        }
+    }
+
+    /// <summary>A municipality whose coverage AGCOM measures.</summary>
+    internal const string Coverage = "broadband";
+
+    /// <summary>The municipalities AGCOM says the broadband coverage of. How far it goes is in the file, and is not kept.</summary>
+    private static IEnumerable<NationalItem> Broadband(TextReader text)
+    {
+        var rows = new CsvRows(text, ';');
+        var (code, place, _) = rows.Read()
+            ? (Need(rows, "pro_com"), Need(rows, "Comune"), Need(rows, "Copertura FTTH DESI"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            if (rows[code].Length > 0)
+            {
+                yield return new NationalItem(Coverage, string.Empty, rows[code].ToString().PadLeft(6, '0'), null, rows[place].ToString(), null);
             }
         }
     }

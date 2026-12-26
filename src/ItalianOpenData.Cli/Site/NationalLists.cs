@@ -83,7 +83,7 @@ public static class NationalLists
 
     private static readonly string[] Zones = [.. "1234".Select(z => NationalReaders.SeismicZone + z)];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", NationalReaders.Charging, TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, NationalReaders.Hospital, NationalReaders.Clinic, NationalReaders.Taxpayer, .. Zones, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", NationalReaders.Charging, TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, NationalReaders.Hospital, NationalReaders.Clinic, NationalReaders.Taxpayer, NationalReaders.Coverage, .. Zones, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -127,7 +127,7 @@ public static class NationalLists
     /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
     public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
 
-    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras || Zone(source) is not null;
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras or NationalReaders.Coverage || Zone(source) is not null;
 
     /// <summary>"zone 2", or "zone 2-3" for a municipality in two; null when the list is not of the earthquake zones.</summary>
     private static string? Zone(Source source) => source.Counts[0].Kind.StartsWith(NationalReaders.SeismicZone, StringComparison.Ordinal) ? $"{L.T("zone", "zona")} {string.Join('-', source.Counts.Select(c => c.Kind[^1]))}" : null;
@@ -155,7 +155,7 @@ public static class NationalLists
         ("pharmacies", "Health", "Salute"), ("schools", "Education", "Istruzione"), ("waste", "ISPRA", "ISPRA"), ("votes", "Interior", "Interno"), ("population", "ISTAT", "ISTAT"),
         ("staff-accounts", "Treasury", "Ragioneria"), ("digital-projects", "PA digitale", "PA digitale"), ("fuel-stations", "MIMIT", "MIMIT"), ("eu-tenders", "TED", "TED"), ("traffic-zones", "MIT", "MIT"),
         ("markets", "Region", "Regione"), ("wifi", "Region", "Regione"), ("defibrillators", "Province", "Provincia"), ("parking", "Open Data Hub", "Open Data Hub"), ("charging", "Open Data Hub", "Open Data Hub"), ("traffic-fines", "Interior", "Interno"),
-        ("incomes", "MEF", "MEF"), ("seismic-zones", "Civil Protection", "Protezione Civile"), ("hospitals", "Health", "Salute"),
+        ("incomes", "MEF", "MEF"), ("seismic-zones", "Civil Protection", "Protezione Civile"), ("hospitals", "Health", "Salute"), ("broadband", "AGCOM", "AGCOM"),
     ];
 
     /// <summary>The publisher of a list, for a label; as the catalog calls it, when it has no short name.</summary>
@@ -189,7 +189,7 @@ public static class NationalLists
         {
             Count = counted ? source.Counts.Where(c => c.Kind is not ("hotspot_faulty" or "hotspot_unknown")).Sum(c => c.Count) : null,
             Period = Date(source),
-            Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote || source.Counts[0].Kind == NationalReaders.Taxpayer ? Date(source)[..4] : Zone(source),
+            Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote || source.Counts[0].Kind is NationalReaders.Taxpayer or NationalReaders.Coverage ? Date(source)[..4] : Zone(source),
             License = list.License,
         };
     }

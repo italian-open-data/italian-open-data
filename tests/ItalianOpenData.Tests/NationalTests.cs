@@ -542,7 +542,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((27, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((28, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -681,6 +681,30 @@ public class NationalTests
     }
 
     [Fact]
+    public async Task The_page_of_an_edition_says_of_which_quarter_the_data_are()
+    {
+        var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
+        var source = NationalCatalog.Load(root, RepositoryLoader.LoadCatalog(root, new Diagnostics())!, new Diagnostics())!.Sources.Single(s => s.Id == "broadband");
+        const string Page = "/reportistica/ai/ai_2026_14_10_comuni.html", File = "/arcgis/sharing/rest/content/items/e78bb4e1d6c64123a241d522d845daab/data";
+        var files = new Dictionary<string, string>
+        {
+            ["/reportistica/ai/index.html"] = "<a href=\"ai_2026_14_10_province.html\"> <a href=\"ai_2026_14_10_comuni.html\"> <a href=\"ai_2026_16_07_comuni.html\">",
+            [Page] = $"<title>Reportistica Comuni 2026 - 3 Quarter</title>\n\"url\": \"https://geo.agcom.it{File}\"",
+            [File] = "\uFEFFRegione;Comune;pro_com;\"Celle\nraggiunte\";Copertura FTTH DESI\nPiemonte;Agliè;1001;9;97,1%\nPiemonte;Airasca;1002;9;0,0%\n",
+        };
+        var state = await ReadAsync(new Web(files), null, source);
+        Assert.Equal(("https://geo.agcom.it" + File, new DateOnly(2026, 9, 30), "https://geo.agcom.it" + Page), (state.Address, state.DataDate, state.LandingPage));
+        Assert.Equal([new NationalCount("001001", "broadband", 1), new NationalCount("001002", "broadband", 1)], state.Municipalities);
+
+        var again = await ReadAsync(new Web(files), state with { ReadAt = Now.AddDays(-9) }, source); // not opened again
+        Assert.Equal((Now.AddDays(-9), state.LandingPage), (again.ReadAt!.Value, again.LandingPage));
+
+        var html = SitePages.Municipality(Inputs("001001", state with { Dataset = "C10" }) is var input ? input : null!, input.Scores.Municipalities[0]);
+        Assert.Contains("<b>AGCOM</b> 2026</a>", html, StringComparison.Ordinal);
+        Assert.Contains("AGCOM, data of 2026-09-30", html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void The_earthquake_zones_keep_only_their_number()
     {
         static string[] Kinds(string zones) => [.. NationalReaders.Read(NationalReader.SeismicZones, Encoding.UTF8.GetBytes("COMUNE;COD_ISTAT_COMUNE;ZONA_SISMICA\n" + zones), Today).Select(i => $"{i.IstatCode} {i.Kind}")];
@@ -714,6 +738,8 @@ public class NationalTests
     [Theory]
     [InlineData("4717c6/classificazione-sismica-aggiornata-maggio-2025", "2025-05-31")]
     [InlineData("list-febbraio-2024", "2024-02-29")]
+    [InlineData("2026_14_10", "2026-10-14")]
+    [InlineData("2027_07_04", "2027-04-07")]
     [InlineData("list-may-2025", null)]
     [InlineData("maggio-20a5", null)]
     public void An_edition_can_end_with_a_month(string name, string? day) => Assert.Equal(day, NationalIndexer.DayOf(name)?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));

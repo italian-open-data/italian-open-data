@@ -144,7 +144,7 @@ più alto, e per molti comuni chiedono di usare proprio questi file.
 | Progetti PNRR (C06) | Italia Domani | Tutti: i nostri sono solo quelli digitali |
 | Consumo di suolo (C09) | ISPRA | Quanto suolo è costruito |
 | Colonnine di ricarica (C14) | GSE | Tutte le reti: le nostre sono due |
-| Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo. Dal 26 dicembre redditi, zone sismiche e ospedali vengono anche dalla fonte originale (più sotto) |
+| Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo. Dal 26 dicembre redditi, zone sismiche, ospedali e banda larga vengono anche dalla fonte originale (più sotto) |
 
 **Le regole.** Un dato può avere più fonti: ognuna ha la sua etichetta, e prima vengono quelle che apriamo noi. Quelle di Cruscotto Italia
 sono viola, con il nome di chi produce i dati ("SIOPE 2026", "ANAC 130"). Contano fra i dati consultabili, non fra quelli che il comune
@@ -185,6 +185,8 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Redditi (C15) | MEF, [Dipartimento delle Finanze](https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes) (CC BY 3.0) | **Fatto**: tutti i 7.894 comuni, redditi del 2024. Un file di 1 MB l'anno |
 | Zone sismiche (C18) | [Protezione Civile](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/) (CC BY 4.0) | **Fatto**: tutti i 7.894 comuni, a maggio 2025. Frane e alluvioni restano dietro Cruscotto Italia: il sito di ISPRA che le ha non risponde ai nostri programmi |
 | Ospedali (C19) | Ministero della Salute, posti letto per stabilimento (IODL 2.0) | **Fatto**: 1.272 sedi in 736 comuni, al 1° gennaio 2023, l'ultimo anno pubblicato |
+| Banda larga (C17) | AGCOM, [reportistica della copertura](https://geo.agcom.it/reportistica/) (dati aperti, licenza non indicata) | **Fatto**: tutti i 7.894 comuni, al 30 settembre 2026. Un file di 1 MB a trimestre |
+| Incidenti stradali (C16) | ISTAT, il suo [servizio dati](https://esploradati.istat.it/databrowser/) | Solo attraverso Cruscotto Italia: il servizio di ISTAT ci chiude la connessione, la pagina di ACI rifiuta i programmi e il portale del Ministero dei Trasporti è fuori servizio (26 dicembre) |
 | Progetti digitali del PNRR (C06) | Dipartimento per la trasformazione digitale, [PA digitale 2026](https://padigitale2026.gov.it/open-data) | **Fatto**: 59.020 progetti in 7.891 comuni, aggiornati ogni giorno |
 | Altri progetti finanziati (C06) | OpenCoesione, Italia Domani; OpenCUP | No: rispondono 403 da qui; OpenCUP chiude la connessione |
 | Contratti pubblici (C05) | ANAC; per i più grandi, la [gazzetta europea degli appalti](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED fatto**, senza chiavi: 6.228 bandi ed esiti in un anno, in 1.189 comuni. Solo i contratti sopra le soglie europee |

@@ -27,6 +27,7 @@ public enum NationalReader
     Taxpayers,
     SeismicZones,
     Hospitals,
+    Broadband,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -37,7 +38,7 @@ public enum NationalReader
 /// </param>
 /// <param name="Region">For the list of one region only, or of one autonomous province: the others have no answer from it. Null: all of Italy.</param>
 /// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
-/// <param name="EditionPage">For a publisher with a page for each year: its address, with the year in place of <see cref="VersionMark"/>. The file is then the first <paramref name="FilePattern"/> finds in it.</param>
+/// <param name="EditionPage">For a publisher with a page for each edition: its address, with the name of the edition in place of <see cref="VersionMark"/>. The file is then the first <paramref name="FilePattern"/> finds in it; its groups "year" and "quarter", if any, say of when the data are.</param>
 public sealed record NationalSource(
     string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null, string? EditionPage = null, Regex? FilePattern = null)
 {

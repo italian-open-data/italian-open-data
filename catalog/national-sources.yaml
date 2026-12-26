@@ -7,15 +7,16 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents, population_changes, employees, projects, fuel_stations, tenders, taxpayers, seismic_zones, hospitals…
+#                    residents, population_changes, employees, projects, fuel_stations, tenders, taxpayers, seismic_zones, hospitals, broadband…
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page. Without {version} and the two below, the
 #                    publisher renews the file at the same address: it is opened every time it is due
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
 #                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224, or with its
 #                    month, as in maggio-2025
-#   edition_page, file_pattern:  for a publisher with a page for each year: its address, where {version} is what version_pattern
-#                    finds, and the regular expression whose first group is the file there. That one goes in place of {version} in address
+#   edition_page, file_pattern:  for a publisher with a page for each edition: its address, where {version} is what version_pattern
+#                    finds, and the regular expression whose first group is the file there. That one goes in place of {version} in address.
+#                    When the page says of which quarter the data are, two more groups, named year and quarter, find it
 #   since:           for a list whose editions do not replace each other, as the days of a vote: every one since this day is
 #                    read, once, and each municipality keeps the last it is in
 #   year_day:        for an edition that is a year, the month and the day of the data: 12-31 when left out
@@ -349,6 +350,21 @@ sources:
     publisher: Ministero della Salute
     license: IODL-2.0
     landing_page: https://www.dati.salute.gov.it/
+
+  # How far fibre goes, by the map of the telecommunications authority. Every quarter it makes a page for programs, named after the day it
+  # was made on (2026_14_10 is 14 October), with a file that has an address of its own. The page calls the data open but names no licence.
+  - id: broadband
+    dataset: C17
+    reader: broadband
+    title: Broadband coverage
+    title_it: Copertura della banda larga
+    address: https://geo.agcom.it/arcgis/sharing/rest/content/items/{version}/data
+    version_page: https://geo.agcom.it/reportistica/ai/index.html
+    version_pattern: 'href="ai_(\d{4}_\d{2}_\d{2})_comuni\.html"'
+    edition_page: https://geo.agcom.it/reportistica/ai/ai_{version}_comuni.html
+    file_pattern: '(?<year>\d{4}) - (?<quarter>[1-4]) Quarter\s*</title>[\s\S]*?"https://geo\.agcom\.it/arcgis/sharing/rest/content/items/([0-9a-f]{32})/data"'
+    publisher: AGCOM
+    landing_page: https://geo.agcom.it/reportistica/
 
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
