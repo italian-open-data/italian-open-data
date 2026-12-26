@@ -27,9 +27,9 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7894** |
-| Dataset censiti | **227495** su 465746 (48,8 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 67342 · 22999 · 2 · 137152 |
-| Link controllati | 260463, funzionanti **78,4 %** |
+| Dataset censiti | **229020** su 465746 (49,2 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 68412 · 23454 · 2 · 137152 |
+| Link controllati | 264426, funzionanti **78,1 %** |
 | File leggibili da una macchina | **1,5 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **3247** su 7894: il sito o l'Amministrazione trasparente non è leggibile da un programma |
 
