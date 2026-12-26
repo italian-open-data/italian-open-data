@@ -39,6 +39,9 @@ public static class SitePages
         /// <summary>The websites people have corrected, by ISTAT code: shown at once, before the next survey opens them.</summary>
         public IReadOnlyDictionary<string, string> CorrectedWebsites { get; init; } = new Dictionary<string, string>(StringComparer.Ordinal);
 
+        /// <summary>The national portals the pages lead to; null for none.</summary>
+        public PortalCatalog? Portals { get; init; }
+
         /// <summary>The website and the transparency section to show for a municipality.</summary>
         public (string? Website, string? Section) Addresses(string istatCode, Model.Municipality? record) =>
             OfficialAddress.ToShow(record, Survey?.Municipalities.FirstOrDefault(e => e.IstatCode == istatCode), CorrectedWebsites.GetValueOrDefault(istatCode));
@@ -216,21 +219,35 @@ public static class SitePages
             b.Append("</ul>");
         }
 
-        b.Append($"<p class=\"note\">{L.T("A name leads to the latest file, or to the page where we looked.", "Il nome porta all'ultimo file, o alla pagina in cui abbiamo cercato.")}</p><div class=\"boxes\">");
+        b.Append($"<p class=\"note\">{L.T("A name leads to the latest file, or to the page where we looked.", "Il nome porta all'ultimo file, o alla pagina in cui abbiamo cercato.")}{(input.Portals is { Links.Count: > 0 } portals ? " " + Site.Portals.Note(portals) : "")}</p><div class=\"boxes\">");
+        var onPortals = Site.Portals.Places(input.Portals, m.Datasets);
         foreach (var theme in Themes.Of(input.Repository?.Catalog, m.Datasets))
         {
-            var count = Themes.Count(theme, reading.States);
-            Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}");
+            var count = Themes.Count(theme, reading.States, onPortals);
+            Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}", count.Elsewhere > 0 ? Site.Portals.More(count.Elsewhere, input.Portals!) : null);
             foreach (var place in theme.Places)
             {
                 var (d, state) = (m.Datasets[place], reading.States[place]);
                 var link = DirectLink.Of(input, reading, place, records?.GetValueOrDefault(d.Id), sections.GetValueOrDefault(d.Id));
-                var name = E(DatasetNames.Short(d) + (theme.Counted.Contains(place) ? "" : L.T(" (national list)", " (elenco nazionale)")));
+                var portal = state == DatasetState.NotApplicable ? null : input.Portals?.Links.GetValueOrDefault(d.Id);
+                var onlyThere = portal is not null && Site.Portals.IsOnly(d, state);
+                var name = E(DatasetNames.Short(d) + (theme.Counted.Contains(place) || onlyThere ? "" : L.T(" (national list)", " (elenco nazionale)")));
                 b.Append(link is null ? $"<li>{name}" : $"<li><a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>");
                 var says = Themes.IsFound(state) ? NationalLists.Count(reading, d.Id) ?? ServiceLists.Says(reading.Service(d.Id)) ?? link?.Says() ?? "" : "";
-                b.Append(state == DatasetState.Available
-                    ? $"<span class=\"o\">✓ {E(says.Length == 0 ? Reading.Label(state) : says)}</span></li>"
-                    : $"<span{(state == DatasetState.Closed ? " class=\"x\"" : "")}>{E(Reading.Label(state) + (says.Length == 0 ? "" : $" · {says}"))}</span></li>");
+                b.Append(portal is null ? "" : "<span>");
+                if (!onlyThere)
+                {
+                    b.Append(state == DatasetState.Available
+                        ? $"<span class=\"o\">✓ {E(says.Length == 0 ? Reading.Label(state) : says)}</span>"
+                        : $"<span{(state == DatasetState.Closed ? " class=\"x\"" : "")}>{E(Reading.Label(state) + (says.Length == 0 ? "" : $" · {says}"))}</span>");
+                }
+
+                if (portal is not null)
+                {
+                    b.Append($"<a class=\"e\" href=\"{E(portal.Address(m.IstatCode))}\" target=\"_blank\" rel=\"noopener noreferrer\">{E(Site.Portals.Says(portal, state))}</a><small>{E(Site.Portals.Source(portal))}</small>");
+                }
+
+                b.Append(portal is null ? "</li>" : "</span></li>");
             }
 
             b.Append("</ul></div>");

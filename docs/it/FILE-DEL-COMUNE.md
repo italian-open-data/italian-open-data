@@ -33,7 +33,7 @@ pubblicazioni che nominano persone, solo il numero.
 
 | `result` | |
 |---|---|
-| `full` | Letto: una risposta certa per ogni dato obbligatorio cercato |
+| `full` | Letto: una risposta certa per ogni dato obbligatorio, e nessuno ancora da cercare |
 | `partial` | Letto, ma alcune risposte non sono certe |
 | `almost_nothing` | Letto, e al massimo 2 dati obbligatori trovati; al nostro lettore può essere sfuggito qualcosa |
 | `blocked` | Il sito o la sua sezione trasparenza non lascia entrare i programmi |
@@ -56,6 +56,7 @@ pubblicazioni che nominano persone, solo il numero.
 | `incomplete` | La pagina è arrivata, ma incompleta |
 | `queue` | Nella nostra coda |
 | `unclear` | Alcune sezioni non sono state capite |
+| `new` | Alcuni dati sono entrati nel catalogo dopo l'ultima lettura: li cerchiamo alla prossima |
 | `unchecked` | Alcuni file sono ancora da controllare |
 
 Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_txt` vuol dire che la maggior parte dei file controllati è vietata dal robots.txt.
@@ -81,6 +82,7 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `search` | Che cosa ha trovato il programma nella sezione del sito |
 | `editions`, `other_sources` | Ogni file, con il suo ultimo controllo |
 | `national` | Che cosa hanno qui gli elenchi nazionali e regionali |
+| `portal` | La pagina di un portale nazionale dove si può consultare: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. **Non è qualcosa che abbiamo trovato noi:** non l'abbiamo aperta, non vuol dire che il comune pubblichi i dati, e per questo comune può non esserci nulla. Non cambia mai `state`: va mostrato a parte |
 | `service_page` | La pagina del suo sito che ne parla |
 | `realtime` | I dati dal vivo: [TEMPO-REALE.md](TEMPO-REALE.md) |
 

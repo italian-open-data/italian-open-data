@@ -151,7 +151,8 @@ public class ReadingTests
     {
         var text = File.ReadAllText(Path.Combine(RepoPaths.FindRoot(AppContext.BaseDirectory)!, page));
         var words = Enum.GetValues<DatasetState>().Select(EnumText.ToSnake).Concat(Enum.GetValues<ReadingGroup>().Select(EnumText.ToSnake))
-            .Concat(Enum.GetValues<Reason>().Where(r => r != Reason.Ok).Select(Reasons.ToText)).Concat(Enum.GetValues<Remedy>().Where(r => r != Remedy.None).Select(EnumText.ToSnake));
+            .Concat(Enum.GetValues<Reason>().Where(r => r != Reason.Ok).Select(Reasons.ToText)).Concat(Enum.GetValues<Remedy>().Where(r => r != Remedy.None).Select(EnumText.ToSnake))
+            .Concat(["queue", "unclear", "new", "unchecked", "portal", "holds"]);
         Assert.All(words, w => Assert.Contains($"`{w}`", text, StringComparison.Ordinal));
     }
 
@@ -284,7 +285,7 @@ public class ReadingTests
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
         Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
-        Assert.Equal(["C01", "C04", "C05", "C06", "C08", "C10", "C11", "C12", "C13", "C14"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
+        Assert.Equal(["C01", "C03", "C04", "C05", "C06", "C08", "C09", "C10", "C11", "C12", "C13", "C14", "C15", "C16", "C17", "C18", "C19"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for or lead to
         Assert.Equal(["residents", "services"], themes.Where(t => t.Optional).Select(t => t.Id));
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones

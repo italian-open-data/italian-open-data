@@ -33,7 +33,7 @@ publications that name people, only how many they are.
 
 | `result` | |
 |---|---|
-| `full` | Read: a sure answer for every mandatory dataset looked for |
+| `full` | Read: a sure answer for every mandatory dataset, with none left to look for |
 | `partial` | Read, but some answers are not sure |
 | `almost_nothing` | Read, and at most 2 mandatory datasets found; our reader may have missed some |
 | `blocked` | The site or its transparency section does not let programs in |
@@ -56,6 +56,7 @@ publications that name people, only how many they are.
 | `incomplete` | The page came, but incomplete |
 | `queue` | In our queue |
 | `unclear` | Some sections were not understood |
+| `new` | Some datasets entered the catalog after the last reading: we look for them at the next one |
 | `unchecked` | Some files are still to be checked |
 
 A reason that starts with `files_` is about the files, not the site: `files_robots_txt` means that most of the files checked are forbidden by robots.txt.
@@ -81,6 +82,7 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `search` | What the program found in the section of the site |
 | `editions`, `other_sources` | Every file, with its last check |
 | `national` | What the national and regional lists have here |
+| `portal` | A page of a national portal where it can be looked up: `name`, `url`, what it `holds`, `source` (who produces the data), `license`. **It is not something we found:** we have not opened it, it does not mean that the municipality publishes the data, and there may be nothing for this municipality. It never changes `state`: show it apart |
 | `service_page` | The page of its site about it |
 | `realtime` | The live data: [REAL-TIME.md](REAL-TIME.md) |
 

@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.6"
+version: "0.7"
 
 categories:
   - id: A
@@ -63,8 +63,8 @@ themes:
   - id: territory
     name: Territory and works
     name_it: Territorio e opere
-    about: "Building sites, town plans, environment"
-    about_it: "Cantieri, piani urbanistici, ambiente"
+    about: "Building sites, town plans, environment, risks"
+    about_it: "Cantieri, piani urbanistici, ambiente, rischi"
   - id: controls
     name: Controls
     name_it: Controlli
@@ -73,13 +73,13 @@ themes:
   - id: residents
     name: Residents and vote
     name_it: Abitanti e voto
-    about: "How many people live there, how the population changes, and when they voted"
-    about_it: "Quante persone ci vivono, come cambia la popolazione e quando si è votato"
+    about: "How many people live there, how the population changes, what they earn, and when they voted"
+    about_it: "Quante persone ci vivono, come cambia la popolazione, quanto guadagna e quando si è votato"
   - id: services
     name: Local services
     name_it: Servizi locali
-    about: "What is needed every day: pharmacies, schools, buses, fuel, charging stations, waste, parking"
-    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, distributori, colonnine, rifiuti, parcheggi"
+    about: "What is needed every day: pharmacies, schools, hospitals, buses, fuel, charging stations, waste, parking, fibre"
+    about_it: "Quello che serve ogni giorno: farmacie, scuole, ospedali, autobus, distributori, colonnine, rifiuti, parcheggi, fibra"
 
 datasets:
   # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
@@ -658,6 +658,7 @@ datasets:
 
   - id: C03
     category: C
+    theme: budget
     title: Receipts and payments (SIOPE)
     title_it: Incassi e pagamenti (SIOPE)
     frequency: monthly
@@ -725,6 +726,7 @@ datasets:
 
   - id: C09
     category: C
+    theme: territory
     title: Land consumption
     title_it: Consumo di suolo
     frequency: annual
@@ -790,3 +792,62 @@ datasets:
     holder: other
     typical_source: Open Data Hub - NOI Techpark Alto Adige
     preferred_formats: [JSON, CSV]
+
+  # From here on, nobody looks for them yet: the site leads to the portals of catalog/portals.yaml.
+  - id: C15
+    category: C
+    theme: residents
+    title: Incomes declared
+    title_it: Redditi dichiarati
+    frequency: annual
+    due_after_months: 20
+    priority: low
+    holder: other
+    typical_source: MEF - Dipartimento delle Finanze
+    preferred_formats: [CSV]
+
+  - id: C16
+    category: C
+    theme: territory
+    title: Road accidents and vehicles
+    title_it: Incidenti stradali e veicoli
+    frequency: annual
+    due_after_months: 20
+    priority: low
+    holder: other
+    typical_source: ISTAT, ACI
+    preferred_formats: [CSV]
+
+  - id: C17
+    category: C
+    theme: services
+    title: Broadband coverage
+    title_it: Copertura della banda larga
+    frequency: current
+    priority: low
+    holder: other
+    typical_source: AGCOM
+    preferred_formats: [CSV]
+
+  - id: C18
+    category: C
+    theme: territory
+    title: Earthquake, landslide and flood risk
+    title_it: Rischio sismico e idrogeologico
+    frequency: current
+    priority: medium
+    holder: other
+    typical_source: Protezione Civile, ISPRA
+    preferred_formats: [CSV]
+
+  - id: C19
+    category: C
+    theme: services
+    title: Hospitals
+    title_it: Ospedali
+    frequency: annual
+    due_after_months: 24
+    priority: medium
+    holder: other
+    typical_source: Ministero della Salute
+    preferred_formats: [CSV]

@@ -1,0 +1,29 @@
+# The site leads to a national portal for every municipality (catalog/portals.yaml) and never reads it. Once a week this opens
+# one page of the portal: when it no longer answers, or no longer has the parts we lead to, it fails and GitHub tells us.
+name: Check the portals
+
+on:
+  schedule:
+    - cron: "43 11 * * 2"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/portals.yaml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - name: Open one page of each portal
+        run: dotnet run --project src/ItalianOpenData.Cli -c Release -- portals

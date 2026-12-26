@@ -53,20 +53,27 @@ public static class DatasetNames
         ["B08"] = ("Wi-Fi", "Wi-Fi"),
         ["B09"] = ("Markets", "Mercati"),
         ["C01"] = ("Population", "Popolazione"),
+        ["C03"] = ("Receipts and payments", "Incassi e pagamenti"),
         ["C04"] = ("Waste and recycling", "Rifiuti e differenziata"),
         ["C05"] = ("Contracts over the EU thresholds", "Appalti sopra soglia UE"),
         ["C06"] = ("Digital projects (PNRR)", "Progetti digitali PNRR"),
         ["C08"] = ("Elections", "Elezioni"),
+        ["C09"] = ("Land consumption", "Consumo di suolo"),
         ["C10"] = ("Pharmacies", "Farmacie"),
         ["C11"] = ("Schools", "Scuole"),
         ["C12"] = ("Employees", "Dipendenti"),
         ["C13"] = ("Fuel stations", "Distributori"),
         ["C14"] = ("Charging stations", "Colonnine di ricarica"),
+        ["C15"] = ("Incomes", "Redditi"),
+        ["C16"] = ("Road accidents", "Incidenti stradali"),
+        ["C17"] = ("Broadband", "Banda larga"),
+        ["C18"] = ("Earthquakes, landslides, floods", "Terremoti, frane, alluvioni"),
+        ["C19"] = ("Hospitals", "Ospedali"),
     };
 
     /// <summary>
     /// Whether the dataset has its place, there or not, in every municipality: what the municipality is expected to
-    /// publish. What other bodies hold (category C) gets one, and a name above, when we start to look for it.
+    /// publish. What other bodies hold (category C) gets one, and a name above, when we start to look for it, or to lead to a portal that has it.
     /// </summary>
     public static bool HasPlace(DatasetScore d) => d.Holder == "municipality" || Known.ContainsKey(d.Id);
 

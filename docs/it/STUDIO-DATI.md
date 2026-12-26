@@ -124,6 +124,31 @@ comuni che ci bloccano.
 | BDNCP, ANAC | Appalti | No, "Request Rejected" da qui |
 | PerlaPA, Funzione pubblica | Consulenti, incarichi | Contiene nomi: fuori |
 
+### Cruscotto Italia: solo i link
+
+[Cruscotto Italia](https://cruscotto-italia.dati.gov.it/), di AgID, ha una pagina per ogni comune che mette insieme i dati di una
+ventina di enti nazionali (CC BY 4.0). Provato il 26 dicembre su due comuni il cui sito per noi è chiuso, Cerignola e Portici: ha
+sette cose a cui non arrivavamo, e altre che non raccogliamo. **Ha esattamente i nostri 7.894 comuni, con gli stessi codici.**
+
+Non lo leggiamo: il suo robots.txt ci fa entrare, ma la sua guida chiede di non scaricare tutto. Dal codice ISTAT ricaviamo
+l'indirizzo della pagina ([`catalog/portals.yaml`](../../catalog/portals.yaml)), e ad aprirla è una persona.
+
+| Dato | Chi lo produce | Che cosa c'è |
+|---|---|---|
+| Pagamenti (A03), incassi e pagamenti (C03) | MEF, SIOPE | I totali per voce, senza i beneficiari |
+| Immobili (A08) | MEF | Edifici e terreni degli enti pubblici |
+| Opere pubbliche (A09) | MEF, BDAP | Costi e avanzamento |
+| Contratti (C05) | ANAC | Anche i piccoli: i nostri sono solo sopra le soglie europee |
+| Progetti PNRR (C06) | Italia Domani | Tutti: i nostri sono solo quelli digitali |
+| Consumo di suolo (C09) | ISPRA | Quanto suolo è costruito |
+| Colonnine di ricarica (C14) | GSE | Tutte le reti: le nostre sono due |
+| Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo |
+
+**Le regole.** Quello che troviamo noi viene sempre prima. Questi link hanno un colore loro, le parole "consultabile su Cruscotto
+Italia", il nome di chi produce i dati e un conteggio a parte: "1 su 8, più 1 su Cruscotto Italia". Non diciamo mai che il comune li pubblica,
+né che per lui ci sia qualcosa. Ospedali e colonnine non sono dappertutto, quindi non si contano. Il registro del terzo settore resta fuori:
+nomina persone. Una volta a settimana `iod portals` apre una pagina e controlla che le parti a cui portiamo ci siano ancora.
+
 ## Obbligatori, ma fuori da "Amministrazione trasparente"
 
 | Dato | Chi è obbligato | Nel catalogo |

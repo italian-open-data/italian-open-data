@@ -17,14 +17,15 @@ public sealed record Theme(string Id, string Name, string? About, bool Optional,
 /// <param name="Open">Datasets with a file that opens.</param>
 /// <param name="Total">Datasets it could have (without the ones that do not apply to it).</param>
 /// <param name="Unknown">Datasets we looked for, of which we cannot say whether they are there.</param>
+/// <param name="Elsewhere">Of the datasets it could have, those we have no open file of, but a national portal has a page for: never in <paramref name="Open"/>.</param>
 /// <param name="Waiting">Mandatory datasets new in the catalog, to look for at the next reading: they are in the total, so that a theme is not all there before we have looked.</param>
-public sealed record ThemeCount(int Open, int Total, int Unknown, int Waiting, bool AnyFound, bool AnyMissing)
+public sealed record ThemeCount(int Open, int Total, int Unknown, int Waiting, bool AnyFound, bool AnyMissing, int Elsewhere = 0)
 {
     /// <summary>We cannot say anything: a site that blocks us, or datasets nobody has looked for.</summary>
     public bool NothingKnown => !AnyFound && !AnyMissing;
 
-    /// <summary>The look of the tile: all open, some open, there but closed, none.</summary>
-    public string Css => Total > 0 && Open == Total ? "full" : Open > 0 ? "part" : AnyFound ? "closed" : "none";
+    /// <summary>The look of the tile: all open, some open, there but closed, only on a national portal, none.</summary>
+    public string Css => Total > 0 && Open == Total ? "full" : Open > 0 ? "part" : AnyFound ? "closed" : Elsewhere > 0 ? "else" : "none";
 }
 
 /// <summary>
@@ -63,22 +64,24 @@ public static class Themes
     }
 
     /// <summary>What does not apply, is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
-    public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
+    /// <param name="portals">The places a national portal has for every municipality (<see cref="Portals.Places"/>).</param>
+    public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states, IReadOnlySet<int>? portals = null)
     {
         var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent or DatasetState.NotInTimetables)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
         var waiting = theme.Optional ? 0 : theme.Counted.Count(p => states[p] == DatasetState.NotSearched);
-        return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count + waiting, own.Count - found - missing, waiting, found > 0, missing > 0);
+        return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count + waiting, own.Count - found - missing, waiting, found > 0, missing > 0,
+            theme.Counted.Count(p => portals?.Contains(p) == true && Portals.Helps(states[p])));
     }
 
     /// <summary>The dataset is there, whether or not its files open.</summary>
     public static bool IsFound(DatasetState s) => s is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed or DatasetState.NoPeriod or DatasetState.Expired;
 
     /// <summary>The top of a theme's box: its drawing, its name, how much there is.</summary>
-    public static void Heading(StringBuilder b, Theme theme, string css, string? count)
+    public static void Heading(StringBuilder b, Theme theme, string css, string? count, string? elsewhere = null)
     {
-        b.Append($"<div class=\"box\"><header><span class=\"th {css}{(theme.Optional ? " opt" : "")}\">{Drawing(theme.Id)}</span><h3>{E(theme.Name)}{(theme.Optional ? $" <small class=\"sub\">{L.T("optional", "facoltativi")}</small>" : "")}</h3>{(count is null ? "" : $"<b>{E(count)}</b>")}</header>");
+        b.Append($"<div class=\"box\"><header><span class=\"th {css}{(theme.Optional ? " opt" : "")}\">{Drawing(theme.Id)}</span><h3>{E(theme.Name)}{(theme.Optional ? $" <small class=\"sub\">{L.T("optional", "facoltativi")}</small>" : "")}</h3>{(count is null ? "" : $"<b>{E(count)}{(elsewhere is null ? "" : $"<small class=\"e\">{E(elsewhere)}</small>")}</b>")}</header>");
         b.Append(theme.About is null ? "" : $"<p class=\"note\">{E(theme.About)}</p>").Append("<ul class=\"rows\">");
     }
 

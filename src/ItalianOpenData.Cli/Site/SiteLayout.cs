@@ -150,7 +150,12 @@ public static class SiteLayout
         @media (prefers-color-scheme:dark){.th{--kind:#519ced;--on:#0b0b0b;--tint:#10294a}.th.opt{--kind:#e0609f;--tint:#421a31}}
         .th.full{background:var(--kind);color:var(--on)}.th.part{background:var(--tint)}.th.closed{border:1px dashed #b45309;color:#b45309}.th.none{border-color:var(--grid);color:var(--ink-2)}.th.none i{opacity:.55}
         @media (prefers-color-scheme:dark){.th.closed{border-color:#e0a050;color:#e0a050}}
-        .tiles{display:flex;gap:4px}.tile{flex-direction:column;gap:2px;width:44px;height:48px;padding:0;font:inherit}.tile i{width:20px;height:20px}.tile b{font-size:12px;line-height:1;font-variant-numeric:tabular-nums}
+        /* only a link to a national portal: another colour, always with words or a "+" beside it */
+        .viz-root{--else:#7c3aed;--else-text:#6d28d9;--else-tint:#f1ebfe;--on-else:#ffffff}
+        @media (prefers-color-scheme:dark){.viz-root{--else:#8b5cf6;--else-text:#b9a2fb;--else-tint:#2a1d52;--on-else:#0b0b0b}}
+        .th.else{border:1px solid var(--else);color:var(--else-text);background:var(--else-tint)}.e{color:var(--else-text)}ul.rows .e{display:block;font-size:14px;color:var(--else-text)}ul.rows span small{display:block;font-size:12px}.box header b{text-align:right}.box header b small{display:block;font-weight:400;font-size:13px}@media (min-width:561px){ul.rows .e{white-space:nowrap}}
+        .tile{position:relative}.tile em{position:absolute;top:-7px;right:-5px;padding:1px 4px;border-radius:8px;background:var(--else);color:var(--on-else);font-size:11px;line-height:1.2;font-style:normal;font-weight:600}
+        .tiles{display:flex;gap:6px}.tile{flex-direction:column;gap:2px;width:44px;height:48px;padding:0;font:inherit}.tile i{width:20px;height:20px}.tile b{font-size:12px;line-height:1;font-variant-numeric:tabular-nums}
         button.tile{cursor:pointer}button.tile:hover,button.tile:focus-visible,button.tile[aria-expanded=true]{outline:2px solid var(--accent);outline-offset:1px}
         .legend .tile{margin-right:8px;vertical-align:middle}.legend .tile i{margin:0}
         .boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:16px}

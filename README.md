@@ -118,6 +118,7 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod transit [<feed>]` | read the official bus timetables of [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml): stops and lines in each municipality; whether their live data answer; no timetable and no position is kept |
 | `iod national [<source>]` | read the national lists of [`catalog/national-sources.yaml`](catalog/national-sources.yaml): how many residents, pharmacies, schools, employees, digital projects, fuel and charging stations, large contracts, markets, Wi-Fi hotspots and defibrillators each municipality has, whether it watches a traffic zone with cameras, where its waste figures are and when it last voted; no list is kept |
 | `iod services` | find the pages of places and events on the municipalities' own sites and count what they list; the lists are not kept |
+| `iod portals` | check that the national portals of [`catalog/portals.yaml`](catalog/portals.yaml), which the site leads to without reading them, still have those pages |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |
 
 ## Licenses

@@ -265,6 +265,7 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 | `iod transit` | apre gli orari ufficiali degli autobus di `catalog/transit-feeds.yaml` e conta fermate e linee in ogni comune; chiede agli indirizzi in tempo reale se rispondono; non conserva nessun orario e nessuna posizione |
 | `iod national` | apre gli elenchi nazionali di `catalog/national-sources.yaml` e conta che cosa ha ogni comune, oggi abitanti, farmacie, scuole, dipendenti, progetti digitali, distributori, colonnine, grandi appalti, mercati, punti Wi-Fi, defibrillatori, parcheggi, ZTL con le telecamere, dati sui rifiuti e voti; non conserva nessun elenco. Con `--pages yes`, mentre gli altri passi di un aggiornamento lavorano, si legge anche ciò che un ministero ha con una pagina per ogni comune: le relazioni sulle multe |
 | `iod services` | trova le pagine di luoghi ed eventi sui siti dei comuni e conta che cosa elencano |
+| `iod portals` | apre una pagina di ogni portale nazionale di `catalog/portals.yaml` e controlla che le parti a cui il sito porta ci siano ancora; non legge dati |
 | `iod extract` · `iod compare` | copia pochi comuni in un database piccolo, per provare qualcosa; confronta due database |
 
 Solo librerie compatibili con AOT: il modello a nodi di YamlDotNet (niente reflection),
@@ -283,6 +284,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 | `update.yml` | ogni ora al minuto 17 (GitHub ne fa partire solo alcuni) + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45 --pages yes`, `iod discover --max-age 30 --budget 60`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod national --max-age 7 --budget 10`, `iod services --max-age 30 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` due volte, `iod run --max-age 7 --max-age-stable 30 --budget 40` in un solo comando che legge il database una volta e lo salva una volta (`.github/scripts/update-index.sh`) → pubblica il database ogni 20 minuti e alla fine, poi il sito, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate`, e una prova sul database pubblicato |
 | `site.yml` | a ogni push su `main` che cambia codice, catalogo o correzioni + avvio manuale | `iod site` → pubblica il sito, dall'ultimo database (nessuna richiesta ai siti dei comuni) |
+| `portals.yml` | una volta a settimana + quando cambia `catalog/portals.yaml` | `iod portals`: una pagina di ogni portale nazionale a cui il sito porta |
 
 Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link al repository;
 rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo **3 insieme

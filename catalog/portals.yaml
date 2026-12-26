@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../schema/portals.schema.json
+# National portals that already gather, municipality by municipality, data we cannot reach by ourselves: we only lead to them.
+#
+# Nothing is read from a portal and nothing is copied: from the ISTAT code we make the address of its page. So we know where a
+# citizen can look, and not whether there is something for that municipality, nor whether the municipality publishes it: the site
+# says "can be looked up", in a colour and a count of their own (docs/DATA-STUDY.md, "Cruscotto Italia").
+#
+# What we find ourselves, on the site of the municipality or in an official list, always comes first.
+#
+#   municipality_page:  the page of one municipality: {istat} is its six-digit code, {topic} the part of the page
+#   datasets:           what we lead to, one entry for each dataset of catalog/expected.yaml:
+#     topic:            the part of the page, as its address calls it
+#     source:           who produces the data the portal shows
+#     holds, holds_it:  what is there, for the site
+#     everywhere:       false when many municipalities have none (a hospital): the site does not count it
+#
+# `iod portals` checks that the pages still answer and still have these parts (.github/workflows/portals.yml, once a week).
+version: "0.1"
+portals:
+  # By AgID, the agency for digital Italy. Every municipality of the index has its page, with the same codes (checked on 26 December 2026).
+  # Its limits are for who downloads the data: a link is opened by a person. The register of the third sector (runts) is left
+  # out on purpose: it names people.
+  - id: cruscotto-italia
+    name: Cruscotto Italia
+    publisher: AgID
+    license: CC-BY-4.0
+    landing_page: https://cruscotto-italia.dati.gov.it/
+    municipality_page: https://cruscotto-italia.dati.gov.it/comune.html?istat={istat}#{topic}
+    datasets:
+      - dataset: A03
+        topic: spese
+        source: MEF - SIOPE
+        holds: What the municipality has paid, item by item; only the totals, without who was paid
+        holds_it: Quanto ha pagato il comune, voce per voce; solo i totali, senza i beneficiari
+      - dataset: A08
+        topic: patrimonio-pa
+        source: MEF
+        holds: The buildings and the land of the public bodies
+        holds_it: Gli edifici e i terreni degli enti pubblici
+      - dataset: A09
+        topic: opere
+        source: MEF - BDAP
+        holds: The public works, with costs and progress
+        holds_it: Le opere pubbliche, con i costi e lo stato di avanzamento
+      - dataset: C03
+        topic: spese
+        source: MEF - SIOPE
+        holds: What came in and what was paid, item by item
+        holds_it: Quanto è entrato e quanto è stato pagato, voce per voce
+      - dataset: C05
+        topic: contratti
+        source: ANAC
+        holds: The contracts awarded, the small ones too
+        holds_it: I contratti affidati, anche quelli piccoli
+      - dataset: C06
+        topic: pnrr
+        source: Italia Domani
+        holds: All the PNRR projects, not only the digital ones
+        holds_it: Tutti i progetti PNRR, non solo quelli digitali
+      - dataset: C09
+        topic: territorio
+        source: ISPRA
+        holds: How much land is built on
+        holds_it: Quanto suolo è stato costruito
+      - dataset: C14
+        topic: pun
+        source: Piattaforma Unica Nazionale (GSE)
+        everywhere: false
+        holds: The charging points of all the networks
+        holds_it: I punti di ricarica di tutte le reti
+      - dataset: C15
+        topic: redditi
+        source: MEF - Dipartimento delle Finanze
+        holds: The incomes declared, all together
+        holds_it: I redditi dichiarati, nel complesso
+      - dataset: C16
+        topic: veicoli
+        source: ACI, ISTAT
+        holds: The road accidents, and the vehicles registered
+        holds_it: Gli incidenti stradali e i veicoli registrati
+      - dataset: C17
+        topic: banda-larga
+        source: AGCOM
+        holds: How many families fibre reaches
+        holds_it: Quante famiglie sono raggiunte dalla fibra
+      - dataset: C18
+        topic: territorio
+        source: Protezione Civile, ISPRA
+        holds: The earthquake zone, and the areas at risk of landslides and floods
+        holds_it: La zona sismica e le aree a rischio di frane e alluvioni
+      - dataset: C19
+        topic: sanita
+        source: Ministero della Salute
+        everywhere: false
+        holds: The hospitals and their beds
+        holds_it: Gli ospedali e i loro posti letto

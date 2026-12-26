@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - national portals",
+  "description": "catalog/portals.yaml: the portals with a page for every municipality that the site leads to, without reading them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "portals"],
+  "properties": {
+    "version": { "type": "string" },
+    "portals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "publisher", "landing_page", "municipality_page", "datasets"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "name": { "type": "string" },
+          "publisher": { "type": "string" },
+          "license": { "type": "string", "description": "As the portal states it." },
+          "landing_page": { "type": "string", "pattern": "^https://" },
+          "municipality_page": { "type": "string", "pattern": "^https://.*\\{istat\\}.*\\{topic\\}", "description": "The page of one municipality: {istat} is its six-digit code, {topic} the part of the page." },
+          "datasets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["dataset", "topic", "source", "holds"],
+              "properties": {
+                "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$", "description": "The dataset of catalog/expected.yaml; only one portal for each." },
+                "topic": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+                "source": { "type": "string", "description": "Who produces the data the portal shows." },
+                "holds": { "type": "string" },
+                "holds_it": { "type": "string" },
+                "everywhere": { "type": "boolean", "description": "False when many municipalities have none: the site does not count it. Default: true." }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

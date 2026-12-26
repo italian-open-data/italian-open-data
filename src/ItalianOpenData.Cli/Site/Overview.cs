@@ -83,7 +83,7 @@ public static class Overview
     {
         var datasets = readings[0].Score.Datasets;
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
-        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p>");
+        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}{(input.Portals is { Links.Count: > 0 } portals ? " " + Portals.Note(portals) : "")}</p>");
         b.Append("<div class=\"boxes\">");
         foreach (var theme in Themes.Of(input.Repository?.Catalog, datasets))
         {
@@ -92,7 +92,15 @@ public static class Overview
             {
                 var d = datasets[place];
                 var count = readings.Count(r => r.States[place] == DatasetState.Available);
+                var portal = input.Portals?.Links.GetValueOrDefault(d.Id);
+                var also = portal is null ? "" : $"<span class=\"e\">{E(L.T($"also on {portal.Portal.Name}", $"anche su {portal.Portal.Name}"))}</span>";
                 var missing = region is null ? 0 : readings.Count(r => r.States[place] == DatasetState.Missing);
+                if (portal is not null && readings.All(r => Portals.IsOnly(d, r.States[place])))
+                {
+                    b.Append($"<li><span class=\"name\">{E(DatasetNames.Short(d))}</span><span class=\"e\">{E(L.T($"on {portal.Portal.Name}", $"su {portal.Portal.Name}"))}</span></li>"); // we do not look for it: a list of who has it would be empty
+                    continue;
+                }
+
                 b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\">{E(DatasetNames.Short(d))}</a>");
                 if (readings.All(r => r.States[place] is DatasetState.NotSearched or DatasetState.Unreadable))
                 {
@@ -100,7 +108,7 @@ public static class Overview
                     continue;
                 }
 
-                b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</span></li>");
+                b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}{also}</span></li>");
             }
 
             b.Append("</ul></div>");

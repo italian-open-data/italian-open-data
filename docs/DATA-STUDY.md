@@ -125,6 +125,32 @@ municipalities that block us.
 | BDNCP, ANAC | Public contracts | No, "Request Rejected" from here |
 | PerlaPA, Department for Public Administration | Consultants, assignments | Holds names: out |
 
+### Cruscotto Italia: links only
+
+[Cruscotto Italia](https://cruscotto-italia.dati.gov.it/), by AgID, has a page for each municipality that puts together the data of
+some twenty national bodies (CC BY 4.0). Tried on 26 December on two municipalities whose site is closed to us, Cerignola and
+Portici: it has seven things we could not reach, and more that we do not collect. **It has exactly our 7,894 municipalities, with
+the same codes.**
+
+We do not read it: its robots.txt lets us in, but its guide asks not to download everything. From the ISTAT code we make the
+address of the page ([`catalog/portals.yaml`](../catalog/portals.yaml)), and a person opens it.
+
+| Dataset | Who produces it | What is there |
+|---|---|---|
+| Payments (A03), receipts and payments (C03) | MEF, SIOPE | Totals by item, without who was paid |
+| Real estate (A08) | MEF | Buildings and land of the public bodies |
+| Public works (A09) | MEF, BDAP | Costs and progress |
+| Contracts (C05) | ANAC | The small ones too: ours are only above the European thresholds |
+| PNRR projects (C06) | Italia Domani | All of them: ours are only the digital ones |
+| Land consumption (C09) | ISPRA | How much land is built on |
+| Charging stations (C14) | GSE | All the networks: ours are two |
+| Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog |
+
+**The rules.** What we find ourselves always comes first. These links have a colour of their own, the words "look it up on Cruscotto
+Italia", the name of who produces the data, and a separate count: "1 of 8, 1 more on Cruscotto Italia". We never say that the municipality
+publishes them, nor that there is something for it. Hospitals and charging stations are not everywhere, so they are not counted. The
+register of the third sector is left out: it names people. Once a week `iod portals` opens one page and checks that the parts we lead to are still there.
+
 ## Mandatory, but outside "Amministrazione trasparente"
 
 | Dataset | Who must publish it | In the catalog |

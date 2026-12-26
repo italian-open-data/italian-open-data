@@ -132,6 +132,17 @@ public static class MunicipalityDetail
                     Service(w, service);
                 }
 
+                if (input.Portals?.Links.GetValueOrDefault(d.Id) is { } portal && reading.States[place] != DatasetState.NotApplicable)
+                {
+                    w.WriteStartObject("portal");
+                    w.WriteString("name", portal.Portal.Name);
+                    w.WriteString("url", portal.Address(m.IstatCode));
+                    w.WriteString("holds", Portals.Holds(portal));
+                    w.WriteString("source", portal.Source);
+                    Text(w, "license", portal.Portal.License);
+                    w.WriteEndObject();
+                }
+
                 w.WriteEndObject();
             }
 
@@ -431,6 +442,7 @@ public static class MunicipalityDetail
                 ("no_period", L.T("without a period in the title", "senza periodo nel titolo")),
                 ("note", L.T("note", "nota")),
                 ("no_record", L.T("No record yet.", "Ancora nessuna scheda.")),
+                ("data", L.T("data", "dati")),
                 ("page", L.T("Page", "Pagina")),
                 ("license", L.T("License", "Licenza")),
                 ("at_least", L.T("at least", "almeno")),
@@ -500,7 +512,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}const q=d.portal;if(q)b.append(el('p','',el('span','e',q.name),': ',link(q.url,q.holds),small(' '+W.data+': '+q.source)));if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s&&!q)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

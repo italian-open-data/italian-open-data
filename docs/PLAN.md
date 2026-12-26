@@ -253,6 +253,7 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod transit` | opens the official bus timetables of `catalog/transit-feeds.yaml` and counts stops and lines in each municipality; asks the addresses of live data whether they answer; keeps no timetable and no position |
 | `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today residents, pharmacies, schools, employees, digital projects, fuel and charging stations, large contracts, markets, Wi-Fi hotspots, defibrillators, car parks, traffic zones with cameras, waste figures and votes; keeps no list. With `--pages yes`, while the other steps of an update work, it also reads what a ministry has with a page for each municipality: the reports on traffic fines |
 | `iod services` | finds the pages of places and events on the municipalities' own sites and counts what they list |
+| `iod portals` | opens one page of each national portal of `catalog/portals.yaml` and checks that the parts the site leads to are still there; reads no data |
 | `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 
 AOT-safe libraries only: YamlDotNet's node model (no reflection), `System.Text.Json` source
@@ -270,6 +271,7 @@ changes: the workflow caches the binary.
 | `update.yml` | every hour at minute 17 (GitHub starts only some of them) + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45 --pages yes`, `iod discover --max-age 30 --budget 60`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod national --max-age 7 --budget 10`, `iod services --max-age 30 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` twice, `iod run --max-age 7 --max-age-stable 30 --budget 40` in one command that reads the database once and saves it once (`.github/scripts/update-index.sh`) → publish the database every 20 minutes and at the end, then the site, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
+| `portals.yml` | once a week + when `catalog/portals.yaml` changes | `iod portals`: one page of each national portal the site leads to |
 
 Politeness towards public servers: a `User-Agent` naming the project and linking the repository;
 `robots.txt` respected; at most **one request every 2 seconds per host**, at most **3 at once to the

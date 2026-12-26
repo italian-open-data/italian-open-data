@@ -38,6 +38,7 @@ const string Usage = """
       services               Read the pages of places and events of the municipalities' sites: where they are and how
                              much they list, never what
       check                  Check every link
+      portals                Check that the national portals of catalog/portals.yaml still have the pages the site leads to
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
       run                    check, score and site, in this order
@@ -131,6 +132,9 @@ try
                 ? UsageError($"--language must be one of: {string.Join(", ", L.Languages)}")
                 : Site();
 
+        case "portals":
+            return await CheckPortals();
+
         case "extract":
             return Extract();
 
@@ -182,6 +186,7 @@ bool Validate()
 
     var transit = File.Exists(Path.Combine(root, TransitCatalog.FileName)) ? TransitCatalog.Load(root, diagnostics) : null;
     var national = catalog is not null && File.Exists(Path.Combine(root, NationalCatalog.FileName)) ? NationalCatalog.Load(root, catalog, diagnostics) : null;
+    var portals = catalog is not null && File.Exists(Path.Combine(root, PortalCatalog.FileName)) ? PortalCatalog.Load(root, catalog, diagnostics) : null;
     if (File.Exists(Path.Combine(root, FormerCodes.FileName)))
     {
         FormerCodes.Load(root, diagnostics);
@@ -190,10 +195,33 @@ bool Validate()
     Print(diagnostics);
     if (catalog is not null)
     {
-        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables, {transit.Feeds.Count(f => f.Realtime is not null)} with live data")}{(national is null ? "" : $", {national.Sources.Count} national lists")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables, {transit.Feeds.Count(f => f.Realtime is not null)} with live data")}{(national is null ? "" : $", {national.Sources.Count} national lists")}{(portals is null ? "" : $", {portals.Links.Count} datasets with a link to a national portal")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
     }
 
     return catalog is not null && !diagnostics.HasErrors;
+}
+
+// One page of each portal: a link to every municipality is worth a look now and then.
+async Task<int> CheckPortals()
+{
+    var diagnostics = new Diagnostics();
+    var catalog = RepositoryLoader.LoadCatalog(root, diagnostics);
+    var portals = catalog is null ? null : PortalCatalog.Load(root, catalog, diagnostics);
+    Print(diagnostics);
+    if (portals is null)
+    {
+        return 1;
+    }
+
+    using var client = FileClient();
+    var problems = await portals.CheckAsync(FileFetcher(client), CancellationToken.None);
+    foreach (var problem in problems)
+    {
+        Console.Error.WriteLine((Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true" ? "::error::" : "") + problem);
+    }
+
+    Console.WriteLine($"portals: {portals.Links.Count} datasets, {problems.Count} problems");
+    return problems.Count == 0 ? 0 : 1;
 }
 
 string DatabasePath() => options.TryGetValue("database", out var file) ? Path.GetFullPath(file) : Path.Combine(root, RepoPaths.DatabaseDir, DatabaseBuilder.FileName);
@@ -1088,6 +1116,7 @@ int Site(IndexData? index = null)
         index.Services)
     {
         CorrectedWebsites = Corrections.Websites(root),
+        Portals = File.Exists(Path.Combine(root, PortalCatalog.FileName)) ? PortalCatalog.Load(root, index.Repository.Catalog, quiet) : null,
     };
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
