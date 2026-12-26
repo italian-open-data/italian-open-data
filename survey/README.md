@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-25 21:44 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-25 23:54 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5146 | 65 % |
+| Known transparency platform | 5148 | 65 % |
 | Unknown platform: to study | 67 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1583 | 20 % |
-| Website unreachable | 1075 | 14 % |
+| Website unreachable | 1073 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 2161 | available |
-| *not recognised* | 1524 | – |
+| Halley Informatica (`halley`) | 2163 | available |
+| *not recognised* | 1522 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 789 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -72,8 +72,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | *not recognised* | 3933 | – |
 | Halley Informatica (hosted website) (`halley`) | 1055 | planned |
 | Municipium (Maggioli) (`municipium`) | 1043 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 778 | planned |
-| WordPress (other theme) (`wordpress`) | 425 | none |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 779 | planned |
+| WordPress (other theme) (`wordpress`) | 424 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
 | Siscom (`siscom`) | 87 | planned |
