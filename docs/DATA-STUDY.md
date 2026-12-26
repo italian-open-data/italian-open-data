@@ -146,7 +146,7 @@ municipalities they ask to use these very files.
 | PNRR projects (C06) | Italia Domani | All of them: ours are only the digital ones |
 | Land consumption (C09) | ISPRA | How much land is built on |
 | Charging stations (C14) | GSE | All the networks: ours are two |
-| Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog |
+| Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog. Since 26 December incomes, earthquake zones and hospitals also come from the original source (below) |
 
 **The rules.** A dataset can have several sources: each has its label, and the ones we open ourselves come first. Those of Cruscotto Italia
 are violet, with the name of who produces the data ("SIOPE 2026", "ANAC 130"). They count among the data that can be looked up, not among
@@ -184,6 +184,9 @@ The national source is nearly always the better one: it is opened once and cover
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
 | Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |
 | Fuel stations and their prices (C13) | Ministry of Enterprise, [open data](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) | **Done**: 24,029 stations in 5,338 municipalities, renewed every day |
+| Incomes (C15) | MEF, [Department of Finance](https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes) (CC BY 3.0) | **Done**: all 7,894 municipalities, incomes of 2024. One 1 MB file a year |
+| Earthquake zones (C18) | [Civil Protection](https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/) (CC BY 4.0) | **Done**: all 7,894 municipalities, as of May 2025. Landslides and floods stay behind Cruscotto Italia: ISPRA's site about them does not answer our programs |
+| Hospitals (C19) | Ministry of Health, beds of each hospital (IODL 2.0) | **Done**: 1,272 places in 736 municipalities, on 1 January 2023, the last year published |
 | Digital projects of the recovery plan (C06) | Department for Digital Transformation, [PA digitale 2026](https://padigitale2026.gov.it/open-data) | **Done**: 59,020 projects in 7,891 municipalities, renewed every day |
 | Other funded projects (C06) | OpenCoesione, Italia Domani; OpenCUP | No: 403 from here; OpenCUP cuts our connection |
 | Public contracts (C05) | ANAC; for the large ones, the [EU tender journal](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED done**, with no key: 6,228 calls and results in a year, in 1,189 municipalities. Only contracts above the European thresholds |

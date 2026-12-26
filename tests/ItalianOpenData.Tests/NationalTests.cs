@@ -1,7 +1,9 @@
+using System.Globalization;
 using System.IO.Compression;
 using System.Net;
 using System.Text;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
@@ -540,7 +542,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((24, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((27, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -659,11 +661,69 @@ public class NationalTests
     private static string States(SitePages.Inputs input) => string.Concat(input.Scores.Municipalities.Select(m => string.Concat(input.Readings[m.IstatCode].States.Select(s => (char)s))));
 
     [Fact]
+    public async Task The_file_is_where_the_page_of_the_year_says()
+    {
+        const string Header = "Anno;Descrizione Regione;Codice struttura;Subcodice;Codice Comune;Comune;Descrizione tipo struttura;Totale posti letto\n";
+        const string Beds = "2023;PIEMONTE;010030;01;001001;AGLIE               ;Ospedale a gestione diretta;5\n2023;PIEMONTE;010030;01;001001;AGLIE   ;Ospedale a gestione diretta;9\n2023;PIEMONTE;010030;02;001001;AGLIE;Ospedale a gestione diretta;9\n2023;PIEMONTE;010031;;001001;AGLIE;Casa di cura privata accreditata;9\n";
+        var source = Source with
+        {
+            Id = "hospitals", Dataset = "C19", Reader = NationalReader.Hospitals, Address = "https://health.example/files/{version}.csv", VersionPage = new Uri("https://health.example/sitemap.xml"),
+            VersionPattern = new Regex(@"/beds-(\d{4})/"), EditionPage = "https://health.example/beds-{version}/", FilePattern = new Regex("\"/files/([^\"]+)\\.csv\""), YearDay = "0101",
+        };
+        var files = new Dictionary<string, string> { ["/sitemap.xml"] = "<loc>/beds-2023/</loc><loc>/beds-2022/</loc>", ["/beds-2023/"] = "<a href=\"/files/2025-07/Posti%20letto_2023_0.csv\">", ["/files/2025-07/Posti%20letto_2023_0.csv"] = Header + Beds };
+        var state = await ReadAsync(new Web(files), null, source);
+        Assert.Equal(("https://health.example/files/2025-07/Posti%20letto_2023_0.csv", new DateOnly(2023, 1, 1), "https://health.example/beds-2023/"), (state.Address, state.DataDate, state.LandingPage));
+        Assert.Equal([new NationalCount("001001", "accredited_clinic", 1), new NationalCount("001001", "hospital", 2)], state.Municipalities);
+
+        Assert.Equal(state.ReadAt, (await ReadAsync(new Web(files), state with { ReadAt = Now.AddDays(-9) }, source)).ReadAt?.AddDays(9)); // the same edition is not opened again
+        files["/beds-2023/"] = "<html>";
+        Assert.Contains("'2023' names no file", (await ReadAsync(new Web(files), state, source)).Problem, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void The_earthquake_zones_keep_only_their_number()
+    {
+        static string[] Kinds(string zones) => [.. NationalReaders.Read(NationalReader.SeismicZones, Encoding.UTF8.GetBytes("COMUNE;COD_ISTAT_COMUNE;ZONA_SISMICA\n" + zones), Today).Select(i => $"{i.IstatCode} {i.Kind}")];
+        Assert.Equal(["001001 seismic_zone_3", "001002 seismic_zone_2", "001003 seismic_zone_2", "001003 seismic_zone_3"], Kinds("Agliè;1001;3S\nAirasca;1002;2A-2b\nAla;1003;2A-3A-3B\n"));
+        Assert.Throws<InvalidDataException>(() => Kinds("Agliè;1001;5\n"));
+        Assert.Throws<InvalidDataException>(() => Kinds("Agliè;1001;\n"));
+
+        var input = Inputs("001001", List("seismic-zones", "C10", read: true, new NationalCount("001001", "seismic_zone_2", 1), new NationalCount("001001", "seismic_zone_3", 1)));
+        Assert.Contains("<b>Civil Protection</b> zone 2-3</a>", Page(input), StringComparison.Ordinal);
+        Assert.Contains("</b>: zone 2-3", Page(input), StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void Of_the_incomes_only_how_many_declared_them_is_kept()
+    {
+        using var zip = new MemoryStream();
+        using (var archive = new ZipArchive(zip, ZipArchiveMode.Create, leaveOpen: true))
+        {
+            using var table = new StreamWriter(archive.CreateEntry("incomes.csv").Open());
+            table.Write("Codice Istat Comune;Denominazione Comune;Numero contribuenti;Reddito complessivo\n001001;AGLIE;1500;99\n0;0;5305;9\n");
+        }
+
+        var item = Assert.Single(NationalReaders.Read(NationalReader.Taxpayers, zip.ToArray(), Today));
+        Assert.Equal(("taxpayers", "001001", 1500), (item.Kind, item.IstatCode, item.Amount));
+
+        var html = Page(Inputs("001001", List("incomes", "C10", read: true, new NationalCount("001001", "taxpayers", 1500)) with { DataDate = new DateOnly(2024, 12, 31) }));
+        Assert.Contains("<b>MEF</b> 2024</a>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>1,500</b> taxpayers", html, StringComparison.Ordinal);
+    }
+
+    [Theory]
+    [InlineData("4717c6/classificazione-sismica-aggiornata-maggio-2025", "2025-05-31")]
+    [InlineData("list-febbraio-2024", "2024-02-29")]
+    [InlineData("list-may-2025", null)]
+    [InlineData("maggio-20a5", null)]
+    public void An_edition_can_end_with_a_month(string name, string? day) => Assert.Equal(day, NationalIndexer.DayOf(name)?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+
+    [Fact]
     public void Every_list_has_a_short_name_for_its_label()
     {
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var lists = NationalCatalog.Load(root, RepositoryLoader.LoadCatalog(root, new Diagnostics())!, new Diagnostics())!;
-        Assert.All(lists.Sources, s => Assert.InRange(NationalLists.ShortName(s.Id, "").Length, 1, 15));
+        Assert.All(lists.Sources, s => Assert.InRange(NationalLists.ShortName(s.Id, "").Length, 1, 17));
     }
 
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);

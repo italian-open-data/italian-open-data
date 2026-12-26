@@ -81,7 +81,9 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", NationalReaders.Charging, TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
+    private static readonly string[] Zones = [.. "1234".Select(z => NationalReaders.SeismicZone + z)];
+
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", NationalReaders.Charging, TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, NationalReaders.Hospital, NationalReaders.Clinic, NationalReaders.Taxpayer, .. Zones, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -125,7 +127,10 @@ public static class NationalLists
     /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
     public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
 
-    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras;
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras || Zone(source) is not null;
+
+    /// <summary>"zone 2", or "zone 2-3" for a municipality in two; null when the list is not of the earthquake zones.</summary>
+    private static string? Zone(Source source) => source.Counts[0].Kind.StartsWith(NationalReaders.SeismicZone, StringComparison.Ordinal) ? $"{L.T("zone", "zona")} {string.Join('-', source.Counts.Select(c => c.Kind[^1]))}" : null;
 
     /// <summary>Read page by page: a municipality can be still to read.</summary>
     private static bool IsByPage(NationalSourceState list) => HasNoFile(list) && list.Municipalities.Exists(c => c.Kind == Report);
@@ -141,7 +146,7 @@ public static class NationalLists
     /// <summary>The day of the data, or the year when they are of a whole one; the day we read them, when the publisher gives none.</summary>
     private static string Date(Source source) => source.Counts[0] is { Kind: Report, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
         : source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
-        : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
+        : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind is Employees or NationalReaders.Taxpayer)
         ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate ?? (source.List.ReadAt is { } read ? DateOnly.FromDateTime(read.UtcDateTime) : null):yyyy-MM-dd}");
 
     /// <summary>The names of the publishers in a word or two, by the start of the id of their lists.</summary>
@@ -150,6 +155,7 @@ public static class NationalLists
         ("pharmacies", "Health", "Salute"), ("schools", "Education", "Istruzione"), ("waste", "ISPRA", "ISPRA"), ("votes", "Interior", "Interno"), ("population", "ISTAT", "ISTAT"),
         ("staff-accounts", "Treasury", "Ragioneria"), ("digital-projects", "PA digitale", "PA digitale"), ("fuel-stations", "MIMIT", "MIMIT"), ("eu-tenders", "TED", "TED"), ("traffic-zones", "MIT", "MIT"),
         ("markets", "Region", "Regione"), ("wifi", "Region", "Regione"), ("defibrillators", "Province", "Provincia"), ("parking", "Open Data Hub", "Open Data Hub"), ("charging", "Open Data Hub", "Open Data Hub"), ("traffic-fines", "Interior", "Interno"),
+        ("incomes", "MEF", "MEF"), ("seismic-zones", "Civil Protection", "Protezione Civile"), ("hospitals", "Health", "Salute"),
     ];
 
     /// <summary>The publisher of a list, for a label; as the catalog calls it, when it has no short name.</summary>
@@ -179,11 +185,11 @@ public static class NationalLists
         var counted = !vote && !IsPerMunicipality(source);
         var title = L.It ? list.TitleIt ?? list.Title : list.Title;
         return new DataSource(ShortName(list.Id, list.Publisher), "list", list.Publisher, "ok",
-            counted ? $"{title}: {string.Join(" · ", source.Counts.Select(c => $"{Num(c.Count)} {Kind(c.Kind, c.Count)}"))}" : source.Counts.Any(c => c.Kind == Group) ? $"{title}, {L.T("figures of several municipalities together", "dati di più comuni insieme")}" : title, links)
+            counted ? $"{title}: {string.Join(" · ", source.Counts.Select(c => $"{Num(c.Count)} {Kind(c.Kind, c.Count)}"))}" : source.Counts.Any(c => c.Kind == Group) ? $"{title}, {L.T("figures of several municipalities together", "dati di più comuni insieme")}" : Zone(source) is { } zone ? $"{title}: {zone}" : title, links)
         {
             Count = counted ? source.Counts.Where(c => c.Kind is not ("hotspot_faulty" or "hotspot_unknown")).Sum(c => c.Count) : null,
             Period = Date(source),
-            Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote ? Date(source)[..4] : null,
+            Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote || source.Counts[0].Kind == NationalReaders.Taxpayer ? Date(source)[..4] : Zone(source),
             License = list.License,
         };
     }
@@ -284,6 +290,7 @@ public static class NationalLists
             var own = OwnPage(source, m);
             b.Append(own is null ? $"<b>{title}</b>" : $"<a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>{title}</b></a>");
             b.Append(source.Counts.Any(c => c.Kind is Own or NationalReaders.TrafficCameras) ? ""
+                : Zone(source) is { } zone ? $": {zone}"
                 : source.Counts[0] is { Kind: Report } reports ? $" <small class=\"sub\">{(reports.Count == 1 ? L.T("one year", "un anno") : L.T($"{Num(reports.Count)} years", $"{Num(reports.Count)} anni"))}</small>"
                 : source.Counts.Any(c => c.Kind == Group) ? $" <small class=\"sub\">{L.T("figures of several municipalities together", "dati di più comuni insieme")}</small>"
                 : $" <small class=\"sub\">{L.T("figures still under the municipality or municipalities it was before", "dati ancora sotto il comune o i comuni di prima")}</small>");
@@ -366,6 +373,12 @@ public static class NationalLists
         (NationalReaders.Parking, _) => L.T("areas that tell their free places", "aree che dicono quanti posti liberi hanno"),
         ("defibrillator_always", _) => L.T("within reach at any hour", count == 1 ? "raggiungibile a ogni ora" : "raggiungibili a ogni ora"),
         ("defibrillator", _) => L.T("with no hours given", "senza orario indicato"),
+        (NationalReaders.Hospital, true) => L.T("hospital", "ospedale"),
+        (NationalReaders.Hospital, _) => L.T("hospitals", "ospedali"),
+        (NationalReaders.Clinic, true) => L.T("accredited private clinic", "casa di cura accreditata"),
+        (NationalReaders.Clinic, _) => L.T("accredited private clinics", "case di cura accreditate"),
+        (NationalReaders.Taxpayer, true) => L.T("taxpayer", "contribuente"),
+        (NationalReaders.Taxpayer, _) => L.T("taxpayers", "contribuenti"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

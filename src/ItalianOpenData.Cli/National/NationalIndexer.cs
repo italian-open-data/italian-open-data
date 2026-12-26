@@ -107,13 +107,31 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             editions.Add((name, day));
         }
 
-        // The pages list the past editions too, in an order of their own. A name begins with the year, and ends with the day.
+        // The pages list the past editions too, in an order of their own.
         editions = source.Since is { } since
             ? editions.Where(e => e.Day >= since).OrderBy(e => e.Day).ToList()
-            : editions.OrderBy(e => e.Name, StringComparer.OrdinalIgnoreCase).TakeLast(1).ToList();
+            : editions.OrderBy(e => e.Day).ThenBy(e => e.Name, StringComparer.OrdinalIgnoreCase).TakeLast(1).ToList();
         if (editions.Count == 0)
         {
             return Failed(Reason.Unreadable, "the publisher's page names no edition");
+        }
+
+        // Some publishers have a page for each edition, and only that says where the file is.
+        if (source is { EditionPage: { } editionPage, FilePattern: { } filePattern })
+        {
+            var (edition, day) = editions[0];
+            var own = await _pages.GetOrAdd(new Uri(editionPage.Replace(NationalSource.VersionMark, Uri.EscapeDataString(edition), StringComparison.Ordinal)), url => web.GetAsync(url, cancellationToken));
+            if (!own.Ok)
+            {
+                return Failed(Reasons.OfRequest(own.Status, own.Problem), own.Problem);
+            }
+
+            if (filePattern.Match(own.Html ?? string.Empty) is not { Success: true } file)
+            {
+                return Failed(Reason.Unreadable, $"the page of the edition '{edition}' names no file");
+            }
+
+            editions = [(Uri.UnescapeDataString(file.Groups[1].Value), day)];
         }
 
         var usable = before is { ReadAt: not null, DataDate: not null } && before.ReaderVersion == NationalReaders.Version && Edition(source, before.Address) is not null ? before : null;
@@ -224,10 +242,14 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             source);
     }
 
-    /// <summary>The day the name of an edition ends with: 20260127, or 27_01_2026.</summary>
+    private static readonly string[] Months = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
+
+    /// <summary>The day the name of an edition ends with: 20260127, or 27_01_2026; for a month, "maggio-2025", its last day.</summary>
     internal static DateOnly? DayOf(string name) =>
         name.Length >= 10 && DateOnly.TryParseExact(name[^10..], "dd_MM_yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day) ? day
         : name.Length >= 8 && DateOnly.TryParseExact(name[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out day) ? day
+        : name.Split('-') is [.., var word, { Length: 4 } digits] && Array.FindIndex(Months, m => m.Equals(word, StringComparison.OrdinalIgnoreCase)) is >= 0 and var month && int.TryParse(digits, NumberStyles.None, CultureInfo.InvariantCulture, out var year) && year > 0
+            ? new DateOnly(year, month + 1, DateTime.DaysInMonth(year, month + 1))
         : null;
 
     /// <summary>How many items of each kind a municipality has; how many there are in all, and how many are in none.</summary>
@@ -266,7 +288,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         TitleIt = source.TitleIt,
         Publisher = source.Publisher,
         License = source.License,
-        LandingPage = source.LandingPage,
+        LandingPage = source.EditionPage is { } page && state.DataDate is { } day ? page.Replace(NationalSource.VersionMark, day.Year.ToString(CultureInfo.InvariantCulture), StringComparison.Ordinal) : source.LandingPage, // the page of the edition we read
         MunicipalityPage = source.MunicipalityPage,
         Region = source.Region,
     };

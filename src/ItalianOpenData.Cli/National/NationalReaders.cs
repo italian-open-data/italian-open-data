@@ -41,6 +41,11 @@ public static partial class NationalReaders
             return Population(file, reader);
         }
 
+        if (reader == NationalReader.Taxpayers)
+        {
+            return Taxpayers(file);
+        }
+
         if (reader == NationalReader.TrafficZones)
         {
             return TrafficZones(PdfText.Lines(file));
@@ -71,6 +76,8 @@ public static partial class NationalReaders
         NationalReader.Markets => Markets(text),
         NationalReader.WifiHotspots => WifiHotspots(text),
         NationalReader.Defibrillators => Defibrillators(text),
+        NationalReader.SeismicZones => SeismicZones(text),
+        NationalReader.Hospitals => Hospitals(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -266,6 +273,91 @@ public static partial class NationalReaders
         {
             var position = double.TryParse(rows[latitude], NumberStyles.Float, CultureInfo.InvariantCulture, out var north) && double.TryParse(rows[longitude], NumberStyles.Float, CultureInfo.InvariantCulture, out var east) ? (north, east) : ((double, double)?)null;
             yield return new NationalItem(rows[access].Trim().Equals("IMMER", StringComparison.OrdinalIgnoreCase) ? "defibrillator_always" : "defibrillator", rows[id].ToString(), null, null, rows[place].Trim().ToString(), position, Region: "Trentino-Alto Adige");
+        }
+    }
+
+    /// <summary>What the kinds of the four earthquake zones begin with: "seismic_zone_1" is the most dangerous.</summary>
+    internal const string SeismicZone = "seismic_zone_";
+
+    /// <summary>
+    /// The earthquake zone of each municipality. The regions divide the four zones in their own way ("3S", "2b"): only the number is kept, and
+    /// both when a municipality is in two ("2B-3A").
+    /// </summary>
+    private static IEnumerable<NationalItem> SeismicZones(TextReader text)
+    {
+        var rows = new CsvRows(text, ';');
+        var (code, place, zone) = rows.Read()
+            ? (Need(rows, "COD_ISTAT_COMUNE"), Need(rows, "COMUNE"), Need(rows, "ZONA_SISMICA"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            var istat = rows[code].ToString();
+            if (istat.Length == 0)
+            {
+                continue; // an empty line at the end
+            }
+
+            var written = rows[zone].ToString();
+            var zones = written.Split('-').Select(z => z.Trim()).Select(z => z.Length is 1 or 2 && z[0] is >= '1' and <= '4' ? z[0] : throw new InvalidDataException($"'{written}' is not an earthquake zone")).Distinct();
+            foreach (var number in zones)
+            {
+                yield return new NationalItem(SeismicZone + number, string.Empty, istat.PadLeft(6, '0'), null, rows[place].ToString(), null); // the same key: two that merged are in one zone, once
+            }
+        }
+    }
+
+    /// <summary>A hospital of the public service: public, or with the same standing.</summary>
+    internal const string Hospital = "hospital";
+
+    /// <summary>A private one that treats the patients of the public service.</summary>
+    internal const string Clinic = "accredited_clinic";
+
+    /// <summary>
+    /// The places of the hospitals, from the beds of each ward: a hospital in several places counts once in each. The file is not
+    /// in UTF-8: it only spoils the accents of a few names, and the code of the municipality comes first.
+    /// </summary>
+    private static IEnumerable<NationalItem> Hospitals(TextReader text)
+    {
+        var rows = new CsvRows(text, ';');
+        var (id, part, code, place, region, type) = rows.Read()
+            ? (Need(rows, "Codice struttura"), Need(rows, "Subcodice"), Need(rows, "Codice Comune"), Need(rows, "Comune"), Need(rows, "Descrizione Regione"), Need(rows, "Descrizione tipo struttura"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            if (rows[id].Length > 0)
+            {
+                yield return new NationalItem(rows[type].StartsWith("Casa di cura", StringComparison.OrdinalIgnoreCase) ? Clinic : Hospital, $"{rows[id]} {rows[part]}", rows[code].ToString().PadLeft(6, '0'), null, rows[place].Trim().ToString(), null, Region: rows[region].ToString());
+            }
+        }
+    }
+
+    /// <summary>Who filed an income tax return, or had one filed.</summary>
+    internal const string Taxpayer = "taxpayers";
+
+    /// <summary>The incomes declared, a table in a ZIP file: of each municipality only how many taxpayers it has. The last row is for those with no municipality.</summary>
+    private static IEnumerable<NationalItem> Taxpayers(byte[] file)
+    {
+        using var zip = new ZipArchive(new MemoryStream(file, writable: false));
+        var table = zip.Entries.FirstOrDefault(e => e.Name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidDataException("the ZIP file has no table");
+        if (table.Length > MaxTable)
+        {
+            throw new InvalidDataException($"'{table.Name}' is too large");
+        }
+
+        using var text = new StreamReader(table.Open(), Encoding.UTF8);
+        var rows = new CsvRows(text, ';');
+        var (code, name, total) = rows.Read()
+            ? (Need(rows, "Codice Istat Comune"), Need(rows, "Denominazione Comune"), Need(rows, "Numero contribuenti"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            var istat = rows[code].ToString();
+            if (istat.Trim('0').Length == 0)
+            {
+                continue;
+            }
+
+            yield return new NationalItem(Taxpayer, istat, istat.PadLeft(6, '0'), null, rows[name].ToString(), null, Amount: int.TryParse(rows[total], NumberStyles.None, CultureInfo.InvariantCulture, out var people) ? people : throw new InvalidDataException($"the taxpayers of '{istat}' are not a number"));
         }
     }
 

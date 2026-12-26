@@ -24,6 +24,9 @@ public enum NationalReader
     Defibrillators,
     Parking,
     Charging,
+    Taxpayers,
+    SeismicZones,
+    Hospitals,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -34,8 +37,9 @@ public enum NationalReader
 /// </param>
 /// <param name="Region">For the list of one region only, or of one autonomous province: the others have no answer from it. Null: all of Italy.</param>
 /// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
+/// <param name="EditionPage">For a publisher with a page for each year: its address, with the year in place of <see cref="VersionMark"/>. The file is then the first <paramref name="FilePattern"/> finds in it.</param>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null)
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null, string? EditionPage = null, Regex? FilePattern = null)
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -82,6 +86,13 @@ public sealed class NationalCatalog
                 item.Error(item.MarkOf("region"), $"'{region}' is not a region, nor an autonomous province");
             }
 
+            var editionPage = item.String("edition_page");
+            var filePattern = Pattern(item, item.String("file_pattern"), "file_pattern");
+            if (editionPage is not null != filePattern is not null || (editionPage is not null && (since is not null || page is null || !editionPage.Contains(NationalSource.VersionMark, StringComparison.Ordinal))))
+            {
+                item.Error(item.MarkOf("edition_page"), $"edition_page, with {NationalSource.VersionMark} in it, goes with file_pattern and version_page, and not with since");
+            }
+
             var yearDay = item.String("year_day") ?? "12-31";
             if (!DateOnly.TryParseExact("2025-" + yearDay, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _))
             {
@@ -116,7 +127,7 @@ public sealed class NationalCatalog
             }
 
             var web = true;
-            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page ?? landing), ("landing_page", landing), ("municipality_page", ownPage ?? landing) })
+            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("edition_page", (editionPage ?? landing).Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page ?? landing), ("landing_page", landing), ("municipality_page", ownPage ?? landing) })
             {
                 if (!Uri.TryCreate(value, UriKind.Absolute, out var url) || url.Scheme is not ("http" or "https"))
                 {
@@ -127,7 +138,7 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, page is null ? null : new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal), region));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, page is null ? null : new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal), region, editionPage, filePattern));
             }
         }
 

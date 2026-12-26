@@ -21,6 +21,9 @@ public static class Portals
     public static IReadOnlySet<int> Places(PortalCatalog? catalog, Reading reading) =>
         reading.Score.Datasets.Index().Where(x => reading.States[x.Index] != DatasetState.NotApplicable && catalog?.Links.GetValueOrDefault(x.Item.Id) is { } link && Has(link, reading)).Select(x => x.Index).ToHashSet();
 
+    /// <summary>For what is not in every municipality, until the file of this one is read.</summary>
+    internal const string Unknown = "?";
+
     /// <summary>Nobody looks for the dataset, here or in a national list: the portal is all there is.</summary>
     public static bool IsOnly(DatasetScore d, DatasetState state) => d.Holder != "municipality" && state == DatasetState.NotSearched;
 
@@ -50,7 +53,7 @@ public static class Portals
         {
             Count = figure?.Count,
             Period = figure?.Period,
-            Word = figure is null ? link.Everywhere ? null : "?" : figure.Count is null && figure.Period is { Length: > 4 } day ? day[..4] : null, // the year is enough beside a name
+            Word = figure is null ? link.Everywhere ? null : Unknown : figure.Count is null && figure.Period is { Length: > 4 } day ? day[..4] : null, // the year is enough beside a name
             Via = link.Portal.Name,
             License = link.Portal.License,
         };

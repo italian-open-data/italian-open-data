@@ -98,7 +98,7 @@ public static class Sources
 
         // What opens comes first, in the order above.
         var ordered = sources.OrderBy(s => s.State != "ok").ToList();
-        if (Portals.Of(input, reading, d.Id) is { } portal)
+        if (Portals.Of(input, reading, d.Id) is { } portal && !(state == DatasetState.NoneListed && portal.Word == Portals.Unknown)) // the list has answered already
         {
             ordered.Add(portal);
         }
@@ -115,6 +115,11 @@ public static class Sources
         b.Append("<span class=\"chips\">");
         foreach (var group in sources.GroupBy(s => (s.Name, s.State, Portal: s.Via is not null)))
         {
+            if (group.Key.Portal && sources.Any(s => s.Via is null && s.Name == group.Key.Name && s.State == "ok"))
+            {
+                continue; // the same source, reached directly: both are in the table a click opens
+            }
+
             var all = group.ToList();
             var value = all is [var one] ? one.Value : all.TrueForAll(s => s.Count is not null) ? L.N(all.Sum(s => s.Count!.Value), "#,0") : all[0].Kind is "timetable" or "live" ? all.Count.ToString(System.Globalization.CultureInfo.InvariantCulture) : all[0].Value;
             var css = group.Key.State switch { "ok" => group.Key.Portal ? " p" : "", "unchecked" => " u", _ => " x" };

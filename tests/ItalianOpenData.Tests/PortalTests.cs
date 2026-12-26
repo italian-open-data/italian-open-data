@@ -128,6 +128,26 @@ public class PortalTests
     }
 
     [Fact]
+    public void Where_the_original_list_has_none_a_portal_leaves_no_question()
+    {
+        var empty = new NationalSourceState { Id = "hospitals", Dataset = "C19", Title = "Hospital care", Address = "https://health.example/f.csv", Publisher = "Health", LandingPage = "https://health.example/", AttemptedAt = DateTimeOffset.UnixEpoch, ReadAt = DateTimeOffset.UnixEpoch, Municipalities = [new NationalCount("001001", "hospital", 1)] };
+        var html = Page(Inputs(Dataset("C19", "to_verify", "other")) with { National = new NationalFile { Sources = [empty] } });
+        Assert.DoesNotContain("</b> ?</a>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>None in the national list</b>: Hospitals</p>", html, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void A_source_reached_directly_has_one_label_and_both_links()
+    {
+        var list = new DataSource("SIOPE", "list", "MEF", "ok", null, [new SourceLink("list", "https://siope.example/")]);
+        var portal = new DataSource("SIOPE", "portal", "MEF", "ok", null, [new SourceLink("page", "https://board.example/")]) { Via = "Cruscotto" };
+        var b = new StringBuilder();
+        Sources.Labels(b, [list, portal, portal with { Name = "ANAC" }]);
+        Assert.Equal(2, b.ToString().Split("<b>").Length - 1);
+        Assert.DoesNotContain("chip p\" href=\"https://board.example/\" target=\"_blank\" rel=\"noopener noreferrer\"><b>SIOPE", b.ToString(), StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void The_list_of_the_municipalities_says_what_a_portal_has_only_where_it_is_not_the_usual()
     {
         SitePages.Inputs New() => Inputs(Dataset("A03", "missing"), Dataset("C19", "to_verify", "other"));

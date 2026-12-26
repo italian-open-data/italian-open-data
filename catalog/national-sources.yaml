@@ -7,12 +7,15 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents, population_changes, employees, projects, fuel_stations or tenders
+#                    residents, population_changes, employees, projects, fuel_stations, tenders, taxpayers, seismic_zones, hospitals…
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page. Without {version} and the two below, the
 #                    publisher renews the file at the same address: it is opened every time it is due
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
-#                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224
+#                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224, or with its
+#                    month, as in maggio-2025
+#   edition_page, file_pattern:  for a publisher with a page for each year: its address, where {version} is what version_pattern
+#                    finds, and the regular expression whose first group is the file there. That one goes in place of {version} in address
 #   since:           for a list whose editions do not replace each other, as the days of a vote: every one since this day is
 #                    read, once, and each municipality keeps the last it is in
 #   year_day:        for an edition that is a year, the month and the day of the data: 12-31 when left out
@@ -304,6 +307,48 @@ sources:
     publisher: Open Data Hub - NOI Techpark Alto Adige
     license: CC0-1.0
     landing_page: https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/EChargingStation
+
+  # Incomes, by the Department of Finance: a ZIP file each spring, with a row for each municipality.
+  - id: incomes
+    dataset: C15
+    reader: taxpayers
+    title: Incomes declared
+    title_it: Redditi dichiarati
+    address: https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_{version}.zip
+    version_page: https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes
+    version_pattern: 'IRPEF_su_base_comunale_CSV_(\d{4})\.zip'
+    publisher: MEF - Dipartimento delle Finanze
+    license: CC-BY-3.0-IT
+    landing_page: https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes
+
+  # The earthquake zones as the regions set them, gathered by Civil Protection. The folder of the file changes at every edition.
+  - id: seismic-zones
+    dataset: C18
+    reader: seismic_zones
+    title: Earthquake zone
+    title_it: Classificazione sismica
+    address: https://rischi.protezionecivile.gov.it/static/{version}.csv
+    version_page: https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/
+    version_pattern: '/static/([0-9a-f]+/classificazione-sismica-aggiornata-[a-z]+-\d{4})\.csv'
+    publisher: Dipartimento della Protezione Civile
+    license: CC-BY-4.0
+    landing_page: https://rischi.protezionecivile.gov.it/it/sismico/attivita/classificazione-sismica/
+
+  # The beds of every hospital and accredited clinic on 1 January. The ministry has a page for each year, and its site map lists them.
+  - id: hospitals
+    dataset: C19
+    reader: hospitals
+    title: Hospital care
+    title_it: Strutture di ricovero
+    address: https://www.dati.salute.gov.it/sites/default/files/{version}.csv
+    version_page: https://www.dati.salute.gov.it/sitemap-0.xml
+    version_pattern: '/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-(\d{4})/'
+    edition_page: https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-{version}/
+    file_pattern: '"/sites/default/files/([^"]+)\.csv"'
+    year_day: 01-01
+    publisher: Ministero della Salute
+    license: IODL-2.0
+    landing_page: https://www.dati.salute.gov.it/
 
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.

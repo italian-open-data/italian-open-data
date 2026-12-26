@@ -56,7 +56,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
   iod transit    each official bus timetable at least every 7 days: which municipalities it covers; the addresses of live data at every run: whether they answer
-  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel and charging stations, large contracts, traffic zones, markets, Wi-Fi hotspots, defibrillators and car parks of each municipality
+  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel and charging stations, large contracts, traffic zones, markets, Wi-Fi hotspots, defibrillators, car parks, taxpayers, earthquake zone and hospitals of each municipality
   iod services   the pages of places and events of each municipality at least every 30 days: where they are, how much they list
         │
         ▼
