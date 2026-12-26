@@ -33,7 +33,7 @@ const string Usage = """
       transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
                              lines in each municipality; no timetable is kept
       national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many residents,
-                             pharmacies, schools, employees, digital projects and fuel stations each has, where its
+                             pharmacies, schools, employees, digital projects, fuel stations… each has, where its
                              waste figures are, when it last voted; no list is kept
       services               Read the pages of places and events of the municipalities' sites: where they are and how
                              much they list, never what

@@ -170,7 +170,7 @@ public sealed class Reading
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
             : !d.AvailableAnywhere && ServiceLists.StateOf(services?.FirstOrDefault(p => p.Dataset == d.Id)) is { } page ? page
             : d.Id == LiveBuses.Dataset && live && !d.AvailableAnywhere ? LiveBuses.StateOf(buses ?? [])
-            : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && d.Id == BusTimetables.Dataset && buses is not null ? DatasetState.NotInTimetables
+            : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && ((d.Id == BusTimetables.Dataset && buses is not null) || national?.LeavesOpen(d.Id) == true) ? DatasetState.NotInTimetables
             : state).ToList();
         var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();

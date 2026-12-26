@@ -393,6 +393,30 @@ public class NationalTests
     }
 
     [Fact]
+    public async Task Of_the_charging_stations_it_counts_the_places_and_not_being_there_is_no_answer()
+    {
+        static string Station(string code, string time, double east) =>
+            $$"""{"mvalue":1,"mvalidtime":"{{time}} 08:50:00.000+0000","scode":"{{code}}","sname":"{{code}}","scoordinate":{"x":{{east.ToString(System.Globalization.CultureInfo.InvariantCulture)}},"y":45.05} }""";
+        var rows = string.Join(',',
+            Station("IT*220*1", "2026-12-24", 10.05), Station("IT*220*2", "2026-12-24", 10.05), Station("IT*220*3", "2026-12-24", 10.05001), // one socket each, in the same place
+            Station("N:1", "2026-12-20", 10.06), Station("OLD", "2021-07-23", 10.07));
+        var source = Source with { Id = "charging", Dataset = "C14", Reader = NationalReader.Charging, Address = "https://health.example/latest?limit=-1", VersionPage = null, VersionPattern = null };
+
+        var state = await ReadAsync(new Web(new() { ["/latest?limit=-1"] = $"{{\"data\":[{rows}]}}" }), null, source);
+        Assert.Equal((null, Today, 2), (state.Problem, state.DataDate, state.ItemCount));
+        Assert.Equal([new("001001", "charging_station", 2)], state.Municipalities);
+
+        var html = Page(Inputs("001001", state));
+        Assert.Contains("<b>2</b> charging stations that tell their free sockets", html, StringComparison.Ordinal);
+        Assert.Contains("The file of these networks (JSON)", html, StringComparison.Ordinal);
+
+        var other = Inputs("001002", state);
+        Assert.Contains("None of the networks we can read has one here.", Page(other), StringComparison.Ordinal);
+        var answers = new NationalLists.Answers(new NationalFile { Sources = [state] });
+        Assert.Equal((false, true, false), (answers.SaysNone("001002", "C14"), answers.LeavesOpen("C14"), answers.LeavesOpen("C13")));
+    }
+
+    [Fact]
     public async Task The_defibrillators_of_a_province_have_no_day_and_say_nothing_of_the_other_one()
     {
         var source = Source with { Id = "aed", Reader = NationalReader.Defibrillators, Address = "https://health.example/ows?f=csv", VersionPage = null, VersionPattern = null, Region = "Bolzano" };
@@ -516,7 +540,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((23, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((24, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -626,7 +650,7 @@ public class NationalTests
     private static SitePages.Inputs Inputs(string istat, string region, params NationalSourceState[] lists)
     {
         DatasetScore Held(string id, string title) => new() { Id = id, Category = "C", Title = title, Priority = "medium", Frequency = "current", Holder = "other", Status = "to_verify" };
-        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools"), .. new[] { ("C05", "Contracts"), ("C12", "Employees") }.Where(d => lists.Any(l => l.Dataset == d.Item1)).Select(d => Held(d.Item1, d.Item2))] };
+        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools"), .. new[] { ("C05", "Contracts"), ("C12", "Employees"), ("C14", "Charging stations") }.Where(d => lists.Any(l => l.Dataset == d.Item1)).Select(d => Held(d.Item1, d.Item2))] };
         return new SitePages.Inputs(
             new ScoresFile { MethodVersion = "0.2", CatalogVersion = "0.3", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [m] },
             Repository: null, new StateFile(), Survey: null, Discoveries: null, Platforms: null, RepositoryUrl: null, National: new NationalFile { Sources = [.. lists] });

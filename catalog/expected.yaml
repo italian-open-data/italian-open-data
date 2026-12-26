@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.5"
+version: "0.6"
 
 categories:
   - id: A
@@ -78,8 +78,8 @@ themes:
   - id: services
     name: Local services
     name_it: Servizi locali
-    about: "What is needed every day: pharmacies, schools, buses, fuel, waste, parking"
-    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, distributori, rifiuti, parcheggi"
+    about: "What is needed every day: pharmacies, schools, buses, fuel, charging stations, waste, parking"
+    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, distributori, colonnine, rifiuti, parcheggi"
 
 datasets:
   # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
@@ -778,3 +778,15 @@ datasets:
     holder: other
     typical_source: Ministero delle Imprese e del Made in Italy
     preferred_formats: [CSV]
+
+  # The national platform (PUN) has them all, but only as a map: what we list is the networks that publish theirs.
+  - id: C14
+    category: C
+    theme: services
+    title: Charging stations for electric cars
+    title_it: Colonnine di ricarica per auto elettriche
+    frequency: current
+    priority: low
+    holder: other
+    typical_source: Open Data Hub - NOI Techpark Alto Adige
+    preferred_formats: [JSON, CSV]

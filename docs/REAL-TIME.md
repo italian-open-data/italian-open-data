@@ -2,7 +2,7 @@
 
 *[Italiano](it/TEMPO-REALE.md)*
 
-Some public data change by the minute: where the buses are, how many places a car park has left. **The index does not hold them**: it says who
+Some public data change by the minute: where the buses are, how many places a car park has left, whether a charging station is free. **The index does not hold them**: it says who
 publishes them, where to ask, under what licence, in which municipalities, and whether the source answers. **Whoever uses them asks the source**, when
 they need them: a game, a map, an app. A copy of ours would be old before anybody read it.
 
@@ -26,6 +26,14 @@ Checked on 26 December 2026. The list of today is in the index: see [how to find
 |---|---|---|---|---|---|
 | Province of Bolzano | 17, with 74 parking areas | [free and taken places](https://mobility.api.opendatahub.com/v2/flat,node/ParkingStation/free,occupied/latest?limit=-1&where=sactive.eq.true) | JSON | CC0 | **yes** |
 
+**Charging stations for electric cars** (dataset C14), the free sockets:
+
+| Where | Municipalities | What, and where to ask | Format | Licence | A web page can read it |
+|---|---|---|---|---|---|
+| Neogy and Route220, mostly Trentino and South Tyrol | 291, with 866 stations | [free sockets of each station](https://mobility.api.opendatahub.com/v2/flat,node/EChargingStation/number-available/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE), [state of each socket](https://mobility.api.opendatahub.com/v2/flat,node/EChargingPlug/echarging-plug-status,echarging-plug-status-ocpi/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE) | JSON | CC0 | **yes** |
+
+These are two networks, not all the stations of a place.
+
 **Not by the minute, but every day**: worth asking once a day.
 
 | What | Where | Address |
@@ -45,6 +53,7 @@ const file = await fetch('https://italian-open-data.github.io/italian-open-data/
 const town = await new Response(file.body.pipeThrough(new DecompressionStream('gzip'))).json();
 const buses = town.datasets.find(d => d.id === 'B02').realtime ?? [];
 const parking = (town.datasets.find(d => d.id === 'B05').national ?? []).filter(n => n.counts.parking);
+const charging = town.datasets.find(d => d.id === 'C14').national ?? [];
 ```
 
 Each entry of `realtime` has:
@@ -90,6 +99,10 @@ const parking = data.filter(p => Date.now() - time(p) < 3600e3) // some stopped 
   .map(p => ({ name: p.sname, free: p.mvalue, places: p.smetadata.capacity, lat: p.scoordinate.y, lon: p.scoordinate.x }));
 ```
 
+The charging stations come from the same place in the same form: the address of the table above in place of this one. `mvalue` is how many sockets are free, `smetadata.capacity` how many there
+are; 0 can also mean that the network does not know. `EChargingPlug` has the state of each socket (`AVAILABLE`, `CHARGING`, `OUTOFORDER`…; for Route220 a number, 1 for free). Look at `mvalidtime` here too: some
+stations of Lake Garda have said the same thing since 2021.
+
 **From a program or a server**, for the binary form. The buses of Rome, in Python; Google has [libraries for other languages](https://gtfs.org/documentation/realtime/language-bindings/overview/):
 
 ```bash
@@ -116,7 +129,7 @@ the number to show, `stop_times.txt` and `stops.txt` the stops. **The buses of o
 
 ## Rules of good use
 
-- **Not more often than the data change**: every 30 seconds for the buses, every few minutes for parking. With many users, one server asks and serves them all.
+- **Not more often than the data change**: every 30 seconds for the buses, every few minutes for parking and charging. With many users, one server asks and serves them all.
 - **Look at the time of each bus** (`timestamp`) and hide the old ones: a source can answer with data that stopped moving.
 - **No bus at night is normal**. It is not a fault, and it is not "no buses here".
 - **Never an invented position**: where there is only the timetable, say that it is the scheduled time.
@@ -132,6 +145,7 @@ The municipality as a city to manage (milestone 4 of the [roadmap](ROADMAP.md)) 
 | A late bus, a stop with people waiting | `trip_updates` | As above |
 | Notices on the city's board: strikes, detours | `service_alerts` | As above |
 | Car parks that fill up and empty | Free places | Yes, in the province of Bolzano |
+| Electric cars that come to charge, and the column that lights up | Free sockets | Yes, where these two networks are |
 | The price at the petrol station | Fuel prices | No: one download a day, by a program |
 | The Wi-Fi mast, lit or out | Wi-Fi hotspots | Yes, in Friuli-Venezia Giulia: once a day is enough |
 

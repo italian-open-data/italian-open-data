@@ -56,7 +56,7 @@ OGNI ORA, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio, 
   iod discover   ogni comune con un adattatore almeno ogni 30 giorni: la sua "Amministrazione trasparente"
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
   iod transit    ogni orario ufficiale degli autobus almeno ogni 7 giorni: quali comuni copre; gli indirizzi in tempo reale a ogni giro: se rispondono
-  iod national   ogni elenco nazionale almeno ogni 7 giorni: abitanti, farmacie, scuole, dipendenti, rifiuti, voti, multe, progetti digitali, distributori, grandi appalti, ZTL, mercati, Wi-Fi, defibrillatori e parcheggi di ogni comune
+  iod national   ogni elenco nazionale almeno ogni 7 giorni: abitanti, farmacie, scuole, dipendenti, rifiuti, voti, multe, progetti digitali, distributori, colonnine, grandi appalti, ZTL, mercati, Wi-Fi, defibrillatori e parcheggi di ogni comune
   iod services   le pagine di luoghi ed eventi di ogni comune almeno ogni 30 giorni: dove sono, quanto elencano
         │
         ▼

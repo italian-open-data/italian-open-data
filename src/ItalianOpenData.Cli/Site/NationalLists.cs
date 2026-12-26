@@ -21,6 +21,7 @@ public static class NationalLists
         private readonly ILookup<string, Source> _sources;
         private readonly HashSet<string> _complete;
         private readonly HashSet<(string Istat, string Dataset)> _none;
+        private readonly bool _electric;
 
         public Answers(NationalFile? national)
         {
@@ -29,12 +30,16 @@ public static class NationalLists
                 .SelectMany(s => s.Municipalities.Where(c => c.Code is null || c.Count > 0).GroupBy(c => c.IstatCode, StringComparer.Ordinal).Select(g => (Istat: g.Key, Source: new Source(s, g.OrderBy(c => Array.IndexOf(Kinds, c.Kind)).ToList()))))
                 .OrderBy(s => s.Source.List.Dataset, StringComparer.Ordinal).ThenByDescending(s => s.Source.Counts.Sum(c => c.Count)).ThenBy(s => s.Source.List.Id, StringComparer.Ordinal)
                 .ToLookup(s => s.Istat, s => s.Source, StringComparer.Ordinal);
+            _electric = lists.Exists(s => s is { Dataset: Electric, ReadAt: not null });
             _none = lists.SelectMany(s => s.Municipalities.Where(c => c is { Code: not null, ReadAt: not null, Count: 0 }).Select(c => (c.IstatCode, s.Dataset))).ToHashSet();
-            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.Key != Traffic && g.All(s => s is { ReadAt: not null, Region: null })).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
+            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.Key is not (Traffic or Electric) && g.All(s => s is { ReadAt: not null, Region: null })).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
         }
 
         /// <summary>Whether a municipality that is in no list about this dataset has none of it: when they were all read, or its own page says so.</summary>
         public bool SaysNone(string istatCode, string dataset) => _none.Contains((istatCode, dataset)) || (_complete.Contains(dataset) && !BornFromAnother.Contains(istatCode));
+
+        /// <summary>Whether we have read a list of this that covers all of Italy, but only some of the networks.</summary>
+        public bool LeavesOpen(string dataset) => dataset == Electric && _electric;
 
         public IReadOnlyList<Source> Of(string istatCode) => _sources[istatCode].ToList();
     }
@@ -64,6 +69,9 @@ public static class NationalLists
 
     private const string Wifi = "B08";
 
+    /// <summary>Charging stations: a list has only the networks that publish theirs, so not being there leaves the question open.</summary>
+    private const string Electric = "C14";
+
     /// <summary>Whether a municipality that is not in the national list has the thing all the same: every one has employees and contracts.</summary>
     internal static bool NoneIsNotAll(string dataset) => dataset is StaffAccounts or Contracts;
 
@@ -73,7 +81,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", NationalReaders.Charging, TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -170,6 +178,8 @@ public static class NationalLists
                 var regional = input.National!.Sources.Where(s => s.Dataset == d.Id).ToList() is var lists && lists.TrueForAll(s => s.Region is not null);
                 b.Append($"<p class=\"empty\">{(d.Id == Traffic
                     ? L.T("It is not among the municipalities allowed to watch a limited traffic zone with cameras. It can have one watched by its police.", "Non è fra i comuni autorizzati a controllare una ZTL con le telecamere. Può averne una controllata dai vigili.")
+                    : d.Id == Electric
+                    ? L.T("None of the networks we can read has one here. The other networks can: the national map has them all, but gives programs no file.", "Nessuna delle reti che possiamo leggere ne ha una qui. Possono averne le altre: le ha tutte la mappa nazionale, che però non offre un file ai programmi.")
                     : regional && !lists.Exists(s => IsAbout(s, reading.Score))
                     ? L.T("We have no list for this area yet.", "Per questa zona non abbiamo ancora un elenco.")
                     : regional
@@ -204,6 +214,11 @@ public static class NationalLists
                 b.Append($"<p class=\"note\">{L.T("The free places change every few minutes: the official file has them, any web page can read it, and we do not copy them.", "I posti liberi cambiano ogni pochi minuti: sono nel file ufficiale, che qualunque pagina web può leggere, e noi non li copiamo.")}</p>");
             }
 
+            if (own.Exists(s => s.Counts.Any(c => c.Kind == NationalReaders.Charging)))
+            {
+                b.Append($"<p class=\"note\">{L.T("Only the networks that publish theirs (Neogy, Route220): there can be others. Which sockets are free is in the official file, as it is now; any web page can read it, and we do not copy it. Some are at hotels and other businesses: better ask before going.", "Solo le reti che le pubblicano (Neogy, Route220): possono essercene altre. Quali prese sono libere, in questo momento, è nel file ufficiale: qualunque pagina web può leggerlo, e noi non lo copiamo. Alcune sono presso alberghi e altre attività: meglio chiedere prima di andarci.")}</p>");
+            }
+
             if (own.Exists(s => s.Counts.Any(c => c.Kind is "nursery" or "primary" or "lower_secondary" or "upper_secondary")))
             {
                 b.Append($"<p class=\"note\">{L.T("Places counted level by level: a building with two levels counts twice. Schools inside hospitals and prisons are left out.", "Sedi contate grado per grado: un edificio con due gradi vale due. Sono escluse le scuole negli ospedali e nelle carceri.")}");
@@ -231,7 +246,7 @@ public static class NationalLists
         }
         else
         {
-            b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" or "fuel_station" or "motorway_fuel_station" ? "" : $"{title}: ");
+            b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" or "fuel_station" or "motorway_fuel_station" or NationalReaders.Charging ? "" : $"{title}: ");
             b.Append(string.Join(" · ", source.Counts.Select(c => $"<b>{Num(c.Count)}</b> {E(Kind(c.Kind, c.Count))}")));
             b.Append(OwnPage(source, m) is { } own ? $" · <a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("see them", "vedi quali")}</a>" : "");
         }
@@ -239,8 +254,8 @@ public static class NationalLists
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(list.DataDate is null ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
-            var format = source.Counts[0].Kind == NationalReaders.Parking ? "JSON" : Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
-            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : OfProvince(list) ? L.T("The file for all the province", "Il file di tutta la provincia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
+            var format = source.Counts[0].Kind is NationalReaders.Parking or NationalReaders.Charging ? "JSON" : Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
+            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(source.Counts[0].Kind == NationalReaders.Charging ? L.T("The file of these networks", "Il file di queste reti") : list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : OfProvince(list) ? L.T("The file for all the province", "Il file di tutta la provincia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
         }
 
         b.Append($" · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
@@ -301,6 +316,8 @@ public static class NationalLists
         (NationalReaders.HotspotWorking, _) => L.T("working", count == 1 ? "funzionante" : "funzionanti"),
         ("hotspot_faulty", _) => L.T("with problems", "con problemi"),
         ("hotspot_unknown", _) => L.T("not known if working", "di stato non noto"),
+        (NationalReaders.Charging, true) => L.T("charging station that tells its free sockets", "stazione di ricarica che dice quante prese libere ha"),
+        (NationalReaders.Charging, _) => L.T("charging stations that tell their free sockets", "stazioni di ricarica che dicono quante prese libere hanno"),
         (NationalReaders.Parking, true) => L.T("area that tells its free places", "area che dice quanti posti liberi ha"),
         (NationalReaders.Parking, _) => L.T("areas that tell their free places", "aree che dicono quanti posti liberi hanno"),
         ("defibrillator_always", _) => L.T("within reach at any hour", count == 1 ? "raggiungibile a ogni ora" : "raggiungibili a ogni ora"),

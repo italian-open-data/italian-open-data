@@ -78,7 +78,7 @@ e se contiene dati personali (in quel caso resta fuori).
   (B03–B09); popolazione, bilanci, pagamenti SIOPE, rifiuti urbani, contratti pubblici, progetti finanziati,
   risultati elettorali, consumo di suolo (C01–C09).
 - *Candidati nuovi, da verificare:* concorsi pubblici, servizi sanitari, qualità dell'aria,
-  rischio di frane e alluvioni, luoghi della cultura, punti di ricarica per veicoli elettrici.
+  rischio di frane e alluvioni, luoghi della cultura.
 
 **Studio fatto il 2026-12-24:** [Quanti dati pubblici può dare un comune?](STUDIO-DATI.md) In breve: 95 obblighi per i
 piccoli comuni, di cui i nostri 12 dati ne coprono 20; altri 36 stanno nelle sezioni che i lettori aprono già, e una prova
@@ -189,6 +189,7 @@ Ogni passo si misura prima di iniziare il successivo.
       **ZTL e mercati fatti il 25 dicembre 2026** (B05, B09): 571 comuni autorizzati a controllare la ZTL con le telecamere, dal Ministero dei trasporti, e 1.425 mercati in 1.000 comuni della Lombardia, il primo elenco di una Regione. Mezzo megabyte a settimana.
       **Wi-Fi fatto il 25 dicembre 2026** per il Friuli-Venezia Giulia (B08): 749 punti in 179 comuni su 215, di cui 332 funzionanti. Per il resto d'Italia si aspetta che Piazza Wifi Italia risponda.
       **Defibrillatori fatti il 25 dicembre 2026** per la provincia di Bolzano (B06): 381 defibrillatori, di cui 284 raggiungibili a ogni ora, in 102 comuni su 116. Per le altre regioni, le lettere, dopo il 10 gennaio.
+      **Parcheggi e colonnine di ricarica fatti il 26 dicembre 2026,** i primi elenchi di cose che cambiano di minuto in minuto ([TEMPO-REALE.md](TEMPO-REALE.md)): 74 aree di parcheggio in 17 comuni della provincia di Bolzano (B05) e un dato nuovo (C14), 866 stazioni di ricarica di due reti in 291 comuni. Solo dove chiedere; poco più di un megabyte a settimana.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, registro degli accessi,
       accessibilità e catalogo dei dati; carta dei servizi, procedimenti, criteri dei contributi; statuto e regolamenti, organigramma;
       contratti integrativi, relazione sulla performance. *Costruito il 24 dicembre 2026 (A20–A31), si riempie durante il normale
@@ -381,7 +382,7 @@ periodicamente e, per gli autobus, in tempo reale.
 - **Da decidere:** dati in memoria o da database. Un comune pesa poche centinaia di KB: un file per comune
   basta al gioco, e SQLite nel browser (sql.js, DuckDB-Wasm) per le ricerche tra più comuni.
 - **I dati in tempo reale che il gioco può già usare**, con gli indirizzi e gli esempi, sono in [TEMPO-REALE.md](TEMPO-REALE.md): gli autobus in 441 comuni (Alto Adige,
-  Toscana, Roma, Bari), i posti liberi dei parcheggi in 17 comuni della provincia di Bolzano, e ogni giorno i prezzi dei carburanti di tutta Italia. **L'indice dà
+  Toscana, Roma, Bari), i posti liberi dei parcheggi in 17 comuni della provincia di Bolzano, le prese libere di 866 stazioni di ricarica, e ogni giorno i prezzi dei carburanti di tutta Italia. **L'indice dà
   l'indirizzo, il gioco chiede alla fonte.**
 - Non possono venire dalle GitHub Actions (al massimo ogni ora). Quelli dell'Alto Adige il gioco può leggerli da sé, nel browser; per gli altri serve un piccolo server che chiede e passa i dati (vedi sotto).
 - **Extra, da valutare per ultimo:** il meteo, mostrato nello stesso stile di gioco (pioggia, sole, neve sulla

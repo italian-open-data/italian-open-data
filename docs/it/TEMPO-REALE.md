@@ -2,7 +2,7 @@
 
 *[English](../REAL-TIME.md)*
 
-Alcuni dati pubblici cambiano di minuto in minuto: dove sono gli autobus, quanti posti ha ancora un parcheggio. **L'indice non li contiene**: dice chi li
+Alcuni dati pubblici cambiano di minuto in minuto: dove sono gli autobus, quanti posti ha ancora un parcheggio, se una colonnina è libera. **L'indice non li contiene**: dice chi li
 pubblica, dove chiederli, con quale licenza, in quali comuni e se la fonte risponde. **Chi li usa li chiede alla fonte**, quando gli servono: un gioco, una mappa,
 un'app. Una nostra copia sarebbe vecchia prima che qualcuno la leggesse.
 
@@ -26,6 +26,14 @@ Controllati il 26 dicembre 2026. L'elenco di oggi è nell'indice: vedi [come tro
 |---|---|---|---|---|---|
 | Provincia di Bolzano | 17, con 74 aree di parcheggio | [posti liberi e occupati](https://mobility.api.opendatahub.com/v2/flat,node/ParkingStation/free,occupied/latest?limit=-1&where=sactive.eq.true) | JSON | CC0 | **sì** |
 
+**Colonnine di ricarica per auto elettriche** (dato C14), le prese libere:
+
+| Dove | Comuni | Che cosa, e dove chiederlo | Formato | Licenza | Una pagina web può leggerlo |
+|---|---|---|---|---|---|
+| Neogy e Route220, soprattutto in Trentino-Alto Adige | 291, con 866 stazioni | [prese libere di ogni stazione](https://mobility.api.opendatahub.com/v2/flat,node/EChargingStation/number-available/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE), [stato di ogni presa](https://mobility.api.opendatahub.com/v2/flat,node/EChargingPlug/echarging-plug-status,echarging-plug-status-ocpi/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE) | JSON | CC0 | **sì** |
+
+Sono due reti, non tutte le colonnine di un posto.
+
 **Non di minuto in minuto, ma ogni giorno**: basta chiederli una volta al giorno.
 
 | Che cosa | Dove | Indirizzo |
@@ -45,6 +53,7 @@ const file = await fetch('https://italian-open-data.github.io/italian-open-data/
 const comune = await new Response(file.body.pipeThrough(new DecompressionStream('gzip'))).json();
 const autobus = comune.datasets.find(d => d.id === 'B02').realtime ?? [];
 const parcheggi = (comune.datasets.find(d => d.id === 'B05').national ?? []).filter(n => n.counts.parking);
+const colonnine = comune.datasets.find(d => d.id === 'C14').national ?? [];
 ```
 
 Ogni voce di `realtime` ha:
@@ -90,6 +99,10 @@ const parking = data.filter(p => Date.now() - time(p) < 3600e3) // alcuni sono f
   .map(p => ({ name: p.sname, free: p.mvalue, places: p.smetadata.capacity, lat: p.scoordinate.y, lon: p.scoordinate.x }));
 ```
 
+Le colonnine vengono dallo stesso posto e nella stessa forma: basta l'indirizzo della tabella sopra al posto di questo. `mvalue` è quante prese sono libere, `smetadata.capacity` quante ce ne
+sono; 0 può anche voler dire che la rete non lo sa. `EChargingPlug` ha lo stato di ogni presa (`AVAILABLE`, `CHARGING`, `OUTOFORDER`…; per Route220 un numero, 1 se è libera). Anche qui va guardato `mvalidtime`: alcune
+stazioni del Garda dicono la stessa cosa dal 2021.
+
 **Da un programma o da un server**, per la forma binaria. Gli autobus di Roma, in Python; Google ha [librerie per altri linguaggi](https://gtfs.org/documentation/realtime/language-bindings/overview/):
 
 ```bash
@@ -116,7 +129,7 @@ numero da mostrare, `stop_times.txt` e `stops.txt` le fermate. **Gli autobus di 
 
 ## Regole di buon uso
 
-- **Non più spesso di quanto i dati cambino**: ogni 30 secondi per gli autobus, ogni qualche minuto per i parcheggi. Con molti utenti, chiede un solo server e serve tutti.
+- **Non più spesso di quanto i dati cambino**: ogni 30 secondi per gli autobus, ogni qualche minuto per parcheggi e colonnine. Con molti utenti, chiede un solo server e serve tutti.
 - **Guardare l'ora di ogni autobus** (`timestamp`) e nascondere quelli vecchi: una fonte può rispondere con dati fermi.
 - **Di notte è normale non trovarne**. Non è un guasto, e non vuol dire «qui non ci sono autobus».
 - **Mai una posizione inventata**: dove c'è solo l'orario, si dice che è l'orario previsto.
@@ -132,6 +145,7 @@ Il comune come città da gestire (traguardo 4 della [roadmap](ROADMAP.md)) può 
 | Un autobus in ritardo, la gente che aspetta alla fermata | `trip_updates` | Come sopra |
 | Avvisi sulla bacheca: scioperi, deviazioni | `service_alerts` | Come sopra |
 | Parcheggi che si riempiono e si svuotano | Posti liberi | Sì, in provincia di Bolzano |
+| Auto elettriche che arrivano a ricaricare, e la colonnina che si accende | Prese libere | Sì, dove ci sono queste due reti |
 | Il prezzo al distributore | Prezzi dei carburanti | No: un file al giorno, scaricato da un programma |
 | L'antenna del Wi-Fi, accesa o spenta | Punti Wi-Fi | Sì, in Friuli-Venezia Giulia: basta una volta al giorno |
 

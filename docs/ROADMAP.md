@@ -78,7 +78,7 @@ changes, whom it helps, and whether it holds personal data (if so, it stays out)
   defibrillators, events, Wi-Fi, markets (B03–B09); population, accounts, SIOPE payments, urban waste, public
   contracts, funded projects, election results, land use (C01–C09).
 - *New candidates, to verify:* public competitions, health services, air quality, landslide
-  and flood risk, places of culture, charging points for electric vehicles.
+  and flood risk, places of culture.
 
 **The study was done on 2026-12-24:** [How much public data can a municipality give?](DATA-STUDY.md) In short: 95 mandatory
 obligations for small municipalities, of which our 12 datasets cover 20; another 36 are in the sections our readers already
@@ -186,6 +186,7 @@ Each step is measured before the next one starts.
       **Traffic zones and markets done on 25 December 2026** (B05, B09): 571 municipalities allowed to watch their zone with cameras, from the Ministry of Transport, and 1,425 markets in 1,000 municipalities of Lombardy, the first list of a region. Half a megabyte a week.
       **Wi-Fi done on 25 December 2026** for Friuli-Venezia Giulia (B08): 749 hotspots in 179 municipalities of 215, 332 of them working. For the rest of Italy we wait for Piazza Wifi Italia to answer.
       **Defibrillators done on 25 December 2026** for the province of Bolzano (B06): 381 defibrillators, 284 of them within reach at any hour, in 102 municipalities of 116. For the other regions, the letters, after 10 January.
+      **Parking and charging stations done on 26 December 2026,** the first lists of things that change by the minute ([REAL-TIME.md](REAL-TIME.md)): 74 parking areas in 17 municipalities of the province of Bolzano (B05) and a new dataset (C14), 866 charging stations of two networks in 291 municipalities. Only where to ask; just over a megabyte a week.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
       catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
       agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*
@@ -381,7 +382,7 @@ for buses, in real time.
   per municipality is enough for the game, and SQLite in the browser (sql.js, DuckDB-Wasm) for queries across
   municipalities.
 - **Real-time data the game can already use**, with addresses and examples, are in [REAL-TIME.md](REAL-TIME.md): the buses in 441 municipalities (South Tyrol, Tuscany,
-  Rome, Bari), the free places of the car parks in 17 municipalities of the province of Bolzano, and every day the fuel prices of all Italy. **The index gives the
+  Rome, Bari), the free places of the car parks in 17 municipalities of the province of Bolzano, the free sockets of 866 charging stations, and every day the fuel prices of all Italy. **The index gives the
   address, the game asks the source.**
 - They cannot come from GitHub Actions (every hour at best). South Tyrol's can be read by the game itself, in the browser; the others need a small server that asks and passes them on (see below).
 - **Extra, to weigh last:** the weather, shown in the same game style (rain, sun, snow over the city). It would come

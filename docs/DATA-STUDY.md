@@ -148,7 +148,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Election results (C08) | Ministry of the Interior | **Done**: the national votes of every municipality, the last municipal election of 6,932 |
 | Population (C01) | ISTAT | **Done**: residents, births, deaths and moves of all 7,894 municipalities |
 | Employees of the municipality (C12) | State General Accounting Office | **Done**: 7,698 municipalities |
-| Charging points | National single platform (PUN) | No: a map and a list for people, nothing to download |
+| Charging stations (C14) | National single platform (PUN) | No: a map and a list for people, nothing to download. **Done on 26 December** for the networks that publish theirs, see below |
 | Land consumption (C09) | ISPRA | One [official table](https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo) of every municipality, but the site that holds it (snpambiente.it) cuts our connection |
 | Budgets (C02), receipts and payments (C03) | State General Accounting Office (OpenBDAP) | Under maintenance: to be tried in January, with the time and cost of public works. siope.it answers 503 |
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
@@ -228,7 +228,7 @@ Tried on 25 December 2026, official sources only and only where robots.txt allow
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), European Commission | Maps in PDF of 2022, with dots | No |
 | Parking | Open data portals: Lombardy, Trento, Lecce | A list per municipality, about 50 in Lombardy, nearly all still at 2021 | No |
 | Parking | [Open Data Hub](https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation) of South Tyrol (CC0) | 74 areas in 17 municipalities tell their free places, now. Left out: the ones silent for over a week (Trento and Rovereto stopped in 2023), the places for subscribers, a public toilet | **Done**: where to ask, never how many places |
-| Charging stations | The same Open Data Hub | About 1,180 in 303 municipalities, mostly between Trento and Bolzano; some may be there twice | To be decided: the catalog has no such dataset |
+| Charging stations | The same Open Data Hub: Neogy and Route220 (CC0) | 866 stations in 291 municipalities tell their free sockets, now, most of them in Trentino and South Tyrol. Left out: the ones silent for over a week and a list with no state, where every socket is a row | **Done**: a new dataset (C14); where to ask, never how many sockets are free. The national platform (PUN) has every station, but only as a map |
 
 To be in the list of the traffic zones means being allowed to use cameras: a municipality that is not there can have a zone watched by its police. A
 municipality outside Lombardy does not have "no market": we do not know. The site says both. We keep how many there are and the link, not the lists.

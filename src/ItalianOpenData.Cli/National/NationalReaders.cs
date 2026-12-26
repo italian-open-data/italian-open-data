@@ -51,6 +51,13 @@ public static partial class NationalReaders
             return CarParks(file).Where(p => p.Last.AddDays(DaysStill) >= today).Select(p => new NationalItem(Parking, p.Code, null, null, null, p.Position));
         }
 
+        if (reader == NationalReader.Charging)
+        {
+            // Some networks list every column, others every socket: what stands in the same ten metres is one station.
+            return LiveStations(file).Where(p => p.Last.AddDays(DaysStill) >= today)
+                .Select(p => new NationalItem(Charging, p.Position is var (north, east) ? string.Create(CultureInfo.InvariantCulture, $"{north:F4} {east:F4}") : p.Code, null, null, null, p.Position));
+        }
+
         return Read(reader, new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8), today);
     }
 
@@ -265,27 +272,33 @@ public static partial class NationalReaders
     /// <summary>A parking area that says how many places are free, now.</summary>
     internal const string Parking = "parking";
 
-    /// <summary>An area that has said nothing for longer than this is left out: closed for the season, or forgotten (some stopped in 2017).</summary>
+    /// <summary>A charging station that says how many sockets are free, now.</summary>
+    internal const string Charging = "charging_station";
+
+    /// <summary>A place that has said nothing for longer than this is left out: closed for the season, or forgotten (some stopped in 2017).</summary>
     private const int DaysStill = 7;
 
+    /// <summary>The parking areas. The places kept for subscribers ("Privato") are the same car park once more, and a public toilet is among them too ("Bagno").</summary>
+    private static List<(string Code, (double, double)? Position, DateOnly Last)> CarParks(byte[] file) =>
+        LiveStations(file, name => !name.EndsWith(" Privato", StringComparison.OrdinalIgnoreCase) && !name.StartsWith("Bagno ", StringComparison.OrdinalIgnoreCase));
+
     /// <summary>
-    /// The parking areas of the Open Data Hub of South Tyrol, each with the last time it told its free places: the number itself is
-    /// not looked at. An area comes in several rows (free, occupied). The places kept for subscribers ("Privato") are the same car
-    /// park once more, and a public toilet is among them too ("Bagno").
+    /// What the Open Data Hub of South Tyrol calls stations (parking areas, charging stations), each with the last time it told what
+    /// is free: the number itself is not looked at. A station can come in several rows (free, occupied).
     /// </summary>
-    private static List<(string Code, (double, double)? Position, DateOnly Last)> CarParks(byte[] file)
+    private static List<(string Code, (double, double)? Position, DateOnly Last)> LiveStations(byte[] file, Func<string, bool>? isOne = null)
     {
         try
         {
             using var document = JsonDocument.Parse(file);
             if (document.RootElement.ValueKind != JsonValueKind.Object || !document.RootElement.TryGetProperty("data", out var rows) || rows.ValueKind != JsonValueKind.Array)
             {
-                throw new InvalidDataException("the answer has no list of parking areas");
+                throw new InvalidDataException("the answer has no list of stations");
             }
 
             return rows.EnumerateArray()
                 .Select(r => (Code: Text(r, "scode"), Name: Text(r, "sname"), Last: Text(r, "mvalidtime"), Row: r))
-                .Where(r => r.Code.Length > 0 && !r.Name.EndsWith(" Privato", StringComparison.OrdinalIgnoreCase) && !r.Name.StartsWith("Bagno ", StringComparison.OrdinalIgnoreCase))
+                .Where(r => r.Code.Length > 0 && (isOne?.Invoke(r.Name) ?? true))
                 .GroupBy(r => r.Code, StringComparer.Ordinal)
                 .Select(g => (g.Key, Position(g.First().Row), g.Max(r => Day(r.Last))))
                 .ToList();
@@ -309,7 +322,7 @@ public static partial class NationalReaders
     private const string ProjectState = "stato_candidatura";
 
     /// <summary>Whether the reader finds the day of the data by itself, or knows that there is none, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators or NationalReader.Parking;
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators or NationalReader.Parking or NationalReader.Charging;
 
     /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it. Null: the publisher gives none.</summary>
     internal static DateOnly? LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
@@ -319,9 +332,9 @@ public static partial class NationalReaders
             return null;
         }
 
-        if (reader == NationalReader.Parking)
+        if (reader is NationalReader.Parking or NationalReader.Charging)
         {
-            return CarParks(file).Select(p => p.Last).Where(day => day <= today).DefaultIfEmpty().Max() is { Year: > 1 } latest ? latest : throw new InvalidDataException("no parking area has a time");
+            return LiveStations(file).Select(p => p.Last).Where(day => day <= today).DefaultIfEmpty().Max() is { Year: > 1 } latest ? latest : throw new InvalidDataException("no station has a time");
         }
 
         if (reader is NationalReader.Markets or NationalReader.WifiHotspots)

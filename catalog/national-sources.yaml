@@ -293,6 +293,18 @@ sources:
     license: CC0-1.0
     landing_page: https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation
 
+  # The charging stations that tell their free sockets in real time, from the same Open Data Hub: Neogy and Route220, mostly in Trentino and
+  # South Tyrol but also elsewhere, so there is no region. BFE is Switzerland. Not a list of all the stations of any place: nobody opens one.
+  - id: charging-stations
+    dataset: C14
+    reader: charging
+    title: Charging stations
+    title_it: Colonnine di ricarica
+    address: https://mobility.api.opendatahub.com/v2/flat,node/EChargingStation/number-available/latest?limit=-1&where=sactive.eq.true,sorigin.neq.BFE
+    publisher: Open Data Hub - NOI Techpark Alto Adige
+    license: CC0-1.0
+    landing_page: https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/EChargingStation
+
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
 #

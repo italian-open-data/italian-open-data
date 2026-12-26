@@ -147,7 +147,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Risultati elettorali (C08) | Ministero dell'interno | **Fatto**: i voti nazionali di tutti i comuni, le ultime comunali di 6.932 |
 | Popolazione (C01) | ISTAT | **Fatto**: abitanti, nati, morti e trasferimenti di tutti i 7.894 comuni |
 | Dipendenti del comune (C12) | Ragioneria dello Stato | **Fatto**: 7.698 comuni |
-| Colonnine di ricarica | Piattaforma unica nazionale (PUN) | No: una mappa e una lista per le persone, niente da scaricare |
+| Colonnine di ricarica (C14) | Piattaforma unica nazionale (PUN) | No: una mappa e una lista per le persone, niente da scaricare. **Fatto il 26 dicembre** per le reti che le pubblicano, vedi sotto |
 | Consumo di suolo (C09) | ISPRA | Una [tabella ufficiale](https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo) di tutti i comuni, ma il sito che la ospita (snpambiente.it) chiude la nostra connessione |
 | Bilanci (C02), incassi e pagamenti (C03) | Ragioneria generale dello Stato (OpenBDAP) | In manutenzione: da riprovare a gennaio, con tempi e costi delle opere. siope.it risponde 503 |
 | Frane e alluvioni | ISPRA (IdroGEO) | No: il robots.txt vieta i dati |
@@ -227,7 +227,7 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), Commissione europea | Mappe in PDF del 2022, con dei puntini | No |
 | Parcheggi | Portali aperti: Lombardia, Trento, Lecce | Un elenco per comune, 50 circa in Lombardia, quasi tutti fermi al 2021 | No |
 | Parcheggi | [Open Data Hub](https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation) dell'Alto Adige (CC0) | 74 aree in 17 comuni dicono i posti liberi, adesso. Lasciate fuori: quelle mute da più di una settimana (Trento e Rovereto sono fermi al 2023), i posti per abbonati, un bagno pubblico | **Fatto**: dove chiederli, mai quanti posti |
-| Colonnine di ricarica | Lo stesso Open Data Hub | Circa 1.180 in 303 comuni, soprattutto tra Trento e Bolzano; qualcuna può esserci due volte | Da decidere: nel catalogo questo dato non c'è |
+| Colonnine di ricarica | Lo stesso Open Data Hub: Neogy e Route220 (CC0) | 866 stazioni in 291 comuni dicono le prese libere, adesso, per la maggior parte in Trentino-Alto Adige. Lasciate fuori: quelle mute da più di una settimana e un elenco senza stato, in cui ogni presa è una riga | **Fatto**: un dato nuovo (C14); dove chiedere, mai quante prese sono libere. La piattaforma nazionale (PUN) ha tutte le colonnine, ma solo su una mappa |
 
 Essere nell'elenco delle ZTL vuol dire poter usare le telecamere: un comune che non c'è può avere una ZTL controllata dai vigili. Un comune fuori dalla
 Lombardia non ha «nessun mercato»: non lo sappiamo. Il sito dice tutte e due le cose. Si tiene quanti ce ne sono e il link, non gli elenchi.
