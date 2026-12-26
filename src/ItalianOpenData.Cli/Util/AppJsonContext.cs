@@ -28,4 +28,6 @@ namespace ItalianOpenData.Util;
 [JsonSerializable(typeof(RealtimeState))]
 [JsonSerializable(typeof(NationalSourceState))]
 [JsonSerializable(typeof(ServicePage))]
+[JsonSerializable(typeof(PortalState))]
+[JsonSerializable(typeof(PortalPage))]
 internal sealed partial class AppJsonContext : JsonSerializerContext;

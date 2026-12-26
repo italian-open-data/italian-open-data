@@ -125,15 +125,17 @@ municipalities that block us.
 | BDNCP, ANAC | Public contracts | No, "Request Rejected" from here |
 | PerlaPA, Department for Public Administration | Consultants, assignments | Holds names: out |
 
-### Cruscotto Italia: links only
+### Cruscotto Italia
 
 [Cruscotto Italia](https://cruscotto-italia.dati.gov.it/), by AgID, has a page for each municipality that puts together the data of
 some twenty national bodies (CC BY 4.0). Tried on 26 December on two municipalities whose site is closed to us, Cerignola and
 Portici: it has seven things we could not reach, and more that we do not collect. **It has exactly our 7,894 municipalities, with
 the same codes.**
 
-We do not read it: its robots.txt lets us in, but its guide asks not to download everything. From the ISTAT code we make the
-address of the page ([`catalog/portals.yaml`](../catalog/portals.yaml)), and a person opens it.
+From the ISTAT code we make the address of the page ([`catalog/portals.yaml`](../catalog/portals.yaml)). **Once a month we also open the
+file of each municipality**, one every two seconds, and keep only how many things there are and of when
+([STORAGE.md](STORAGE.md#national-portals)). Its robots.txt and its rules of use allow it: their limit is far higher, and for many
+municipalities they ask to use these very files.
 
 | Dataset | Who produces it | What is there |
 |---|---|---|
@@ -146,10 +148,12 @@ address of the page ([`catalog/portals.yaml`](../catalog/portals.yaml)), and a p
 | Charging stations (C14) | GSE | All the networks: ours are two |
 | Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog |
 
-**The rules.** What we find ourselves always comes first. These links have a colour of their own, the words "look it up on Cruscotto
-Italia", the name of who produces the data, and a separate count: "1 of 8, 1 more on Cruscotto Italia". We never say that the municipality
-publishes them, nor that there is something for it. Hospitals and charging stations are not everywhere, so they are not counted. The
-register of the third sector is left out: it names people. Once a week `iod portals` opens one page and checks that the parts we lead to are still there.
+**The rules.** A dataset can have several sources: each has its label, and the ones we open ourselves come first. Those of Cruscotto Italia
+are violet, with the name of who produces the data ("SIOPE 2026", "ANAC 130"). They count among the data that can be looked up, not among
+what the municipality publishes: we never say that it does, and the scores do not see them. Until its file is read, hospitals and charging
+stations show "?", since they are not everywhere. Some topics have a file of their own, which a page or a game can read directly (`json`);
+contracts and public works are only in the general file. The site does not lead to that one, because it names people (the register of the
+third sector), and we keep nothing of that part. Once a week `iod portals` checks that the page and the files are still there.
 
 ## Mandatory, but outside "Amministrazione trasparente"
 

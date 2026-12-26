@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Italian Open Data - national portals",
-  "description": "catalog/portals.yaml: the portals with a page for every municipality that the site leads to, without reading them.",
+  "description": "catalog/portals.yaml: the portals with a page for every municipality that the site leads to, and where their files say how much there is.",
   "type": "object",
   "additionalProperties": false,
   "required": ["version", "portals"],
@@ -20,6 +20,8 @@
           "license": { "type": "string", "description": "As the portal states it." },
           "landing_page": { "type": "string", "pattern": "^https://" },
           "municipality_page": { "type": "string", "pattern": "^https://.*\\{istat\\}.*\\{topic\\}", "description": "The page of one municipality: {istat} is its six-digit code, {topic} the part of the page." },
+          "file": { "type": "string", "pattern": "^https://.*\\{istat\\}", "description": "The JSON file of one municipality with all the topics: read once a month, only for how many things there are and of when." },
+          "code": { "type": "string", "description": "The path, inside the file, of the code of its municipality." },
           "datasets": {
             "type": "array",
             "items": {
@@ -32,7 +34,12 @@
                 "source": { "type": "string", "description": "Who produces the data the portal shows." },
                 "holds": { "type": "string" },
                 "holds_it": { "type": "string" },
-                "everywhere": { "type": "boolean", "description": "False when many municipalities have none: the site does not count it. Default: true." }
+                "name": { "type": "string", "maxLength": 16, "description": "The source in a word or two, for its label on the site." },
+                "json": { "type": "string", "pattern": "^https://.*\\{istat\\}", "description": "The JSON file of this dataset alone." },
+                "count": { "type": "string", "description": "The path, inside the file, of how many there are: none, or 0, means nothing there." },
+                "date": { "type": "string", "description": "The path of the year or the day of the data; of a list, its last item." },
+                "has": { "type": "string", "description": "The path of something that is there when there are data, for what has neither." },
+                "everywhere": { "type": "boolean", "description": "False when many municipalities have none: the site does not count it before reading the file. Default: true." }
               }
             }
           }

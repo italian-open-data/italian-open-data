@@ -51,6 +51,9 @@ public sealed class IndexData
 
     public required ServiceFile Services { get; set; }
 
+    /// <summary>How much the national portals have for each municipality.</summary>
+    public required PortalFile Portals { get; set; }
+
     public required ScoreHistory History { get; init; }
 
     public required List<ChangeRow> Changes { get; init; }
@@ -97,10 +100,11 @@ public sealed class IndexData
         var transit = Read(DatabaseReader.Transit);
         var national = Read(DatabaseReader.National);
         var services = Read(DatabaseReader.Services);
+        var portals = Read(DatabaseReader.Portals);
         var history = Read(DatabaseReader.ScoreHistory);
         var changes = Read(DatabaseReader.Changes);
         var rest = Read(c => (Runs: DatabaseReader.Runs(c), Steps: DatabaseReader.Steps(c), ScoredOn: DatabaseReader.ScoredOn(c), Excerpt: DatabaseReader.Meta(c, ExcerptKey), Inputs: DatabaseReader.Meta(c, InputsKey), Method: DatabaseReader.Meta(c, "method_version")));
-        Task.WhenAll(repository, survey, discoveries, links, transit, national, services, history, changes, rest).GetAwaiter().GetResult();
+        Task.WhenAll(repository, survey, discoveries, links, transit, national, services, portals, history, changes, rest).GetAwaiter().GetResult();
 
         var known = new Known(repository.Result, survey.Result, discoveries.Result, links.Result);
         var inputs = InputsHash(root);
@@ -109,6 +113,7 @@ public sealed class IndexData
             Transit = transit.Result,
             National = national.Result,
             Services = services.Result,
+            Portals = portals.Result,
             History = new ScoreHistory { Values = history.Result },
             Changes = changes.Result,
             Runs = rest.Result.Runs,
@@ -188,6 +193,7 @@ public sealed class IndexData
                 Transit = Transit,
                 National = National,
                 Services = Services,
+                Portals = Portals,
                 Scores = scores,
                 History = History,
                 Changes = Changes,
@@ -212,6 +218,7 @@ public sealed class IndexData
         Transit = new TransitFile { Realtime = Transit.Realtime, Feeds = Transit.Feeds.Select(f => f with { Municipalities = f.Municipalities.Where(s => istatCode(s.IstatCode)).ToList() }).ToList() };
         National = new NationalFile { Sources = National.Sources.Select(s => s with { Municipalities = s.Municipalities.Where(c => istatCode(c.IstatCode)).ToList() }).ToList() };
         Services = new ServiceFile { Pages = Services.Pages.Where(p => istatCode(p.IstatCode)).ToList() };
+        Portals = new PortalFile { Portals = Portals.Portals.Select(p => p with { Municipalities = p.Municipalities.Where(m => istatCode(m.IstatCode)).ToList() }).ToList() };
         foreach (var key in History.Values.Keys.Where(k => !istatCode(k.IstatCode)).ToList())
         {
             History.Values.Remove(key);

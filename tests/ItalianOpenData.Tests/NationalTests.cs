@@ -630,7 +630,7 @@ public class NationalTests
         var there = Page(Inputs("001001", Of(new("001001", "report", 5, new DateOnly(2025, 12, 31), "1010010010", Now))));
         Assert.Contains("<a href=\"https://interior.example/e/1010010010\" target=\"_blank\" rel=\"noopener noreferrer\"><b>List &lt;fines&gt;</b></a> <small class=\"sub\">5 years</small>", there, StringComparison.Ordinal);
         Assert.Contains("Ministry, data of 2025 ·", there, StringComparison.Ordinal);
-        Assert.Contains("<span class=\"o\">✓ 2025</span>", there, StringComparison.Ordinal);
+        Assert.Contains("<b>Ministry</b> 2025</a>", there, StringComparison.Ordinal);
         Assert.DoesNotContain("fines.csv", there, StringComparison.Ordinal); // the file has the codes, not the data
 
         Assert.StartsWith("0", States(Inputs("001001", Of(new("001001", "report", 0, null, "1010010010", Now)))), StringComparison.Ordinal);
@@ -657,6 +657,14 @@ public class NationalTests
     }
 
     private static string States(SitePages.Inputs input) => string.Concat(input.Scores.Municipalities.Select(m => string.Concat(input.Readings[m.IstatCode].States.Select(s => (char)s))));
+
+    [Fact]
+    public void Every_list_has_a_short_name_for_its_label()
+    {
+        var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
+        var lists = NationalCatalog.Load(root, RepositoryLoader.LoadCatalog(root, new Diagnostics())!, new Diagnostics())!;
+        Assert.All(lists.Sources, s => Assert.InRange(NationalLists.ShortName(s.Id, "").Length, 1, 15));
+    }
 
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);
 
@@ -709,7 +717,7 @@ public class NationalTests
         Assert.Contains("<b>2</b> pharmacies · <b>1</b> dispensary", html, StringComparison.Ordinal);
         Assert.Contains("List &lt;schools&gt;: <b>1</b> primary", html, StringComparison.Ordinal);
         Assert.Contains("Ministry, data of 2026-12-24", html, StringComparison.Ordinal);
-        Assert.Contains("<a href=\"https://ministry.example/pharmacies\" target=\"_blank\" rel=\"noopener noreferrer\">Pharmacies</a><span class=\"o\">✓ 3</span>", html, StringComparison.Ordinal);
+        Assert.Contains("<a class=\"chip\" href=\"https://ministry.example/pharmacies\" target=\"_blank\" rel=\"noopener noreferrer\"><b>Health</b> 3</a>", html, StringComparison.Ordinal);
         Assert.DoesNotContain("nursery schools run by this province", html, StringComparison.Ordinal);
 
         var json = Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0]));
@@ -727,7 +735,7 @@ public class NationalTests
         var page = ownPage ? "https://ministry.example/m?c=01001001" : "https://ministry.example/waste";
 
         var html = Page(input);
-        Assert.Contains($"<a href=\"{page}\" target=\"_blank\" rel=\"noopener noreferrer\">Pharmacies</a><span class=\"o\">✓ 2025</span>", html, StringComparison.Ordinal);
+        Assert.Contains($"<a class=\"chip\" href=\"{page}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>ISPRA</b> 2025</a>", html, StringComparison.Ordinal);
         Assert.Contains("Ministry, data of 2025 ·", html, StringComparison.Ordinal);
         Assert.Contains(says, html, StringComparison.Ordinal);
         Assert.Equal(ownPage, Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])).Contains("\"municipality_page\"", StringComparison.Ordinal));
@@ -742,7 +750,7 @@ public class NationalTests
         var input = Inputs("001001", municipal, referendum);
         var html = Page(input);
         Assert.Contains("<a href=\"https://ministry.example/m-20240609.zip\" rel=\"noopener noreferrer\"><b>List &lt;votes-municipal&gt;</b></a> · 2024-06-09", html, StringComparison.Ordinal);
-        Assert.Contains("<span class=\"o\">✓ 2026</span>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>Interior</b> 2026</a>", html, StringComparison.Ordinal);
         Assert.Contains("\"date\":\"2024-06-09\"", Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])), StringComparison.Ordinal);
 
         const string Region = "run by the region or the province";

@@ -155,6 +155,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `transit_realtime` | I dati in tempo reale che vanno con un orario: dove chiederli, e se rispondono |
 | `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |
 | `service_page` | Le pagine di luoghi ed eventi sui siti dei comuni: dove sono e quanto elencano |
+| `portal`, `portal_page`, `portal_figure` | Che cosa ha un portale nazionale su ogni comune: quante cose, e di quando |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -272,6 +273,20 @@ giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comu
 - **Solo il sito del comune**, e solo se all'ultimo censimento la pagina iniziale si apriva; robots.txt è rispettato. La pagina iniziale si apre per trovare i
   link, e poi solo quando uno manca o non funziona più.
 - Dopo un errore resta l'ultima lettura buona, con il suo `read_at`. Non hanno punteggio, e `change` non le segue.
+
+### Portali nazionali
+
+[`catalog/portals.yaml`](../../catalog/portals.yaml) elenca i portali che raccolgono i dati di più enti, comune per comune: oggi Cruscotto
+Italia, di AgID. Mentre un aggiornamento fa il resto, il programma apre il file che il portale ha per ogni comune, uno ogni due secondi, ognuno
+una volta ogni 30 giorni.
+
+- `portal`: una riga per portale, con l'ultimo tentativo e il suo errore. `portal_page`: quando è stato letto il file di un comune.
+- `portal_figure`: una riga per ogni dato che ha lì, con `item_count` (quanti contratti, immobili, ospedali; vuoto quando non è una cosa che si
+  conta) e `period` (l'ultimo anno, mese o giorno). **Un comune con un `portal_page` e senza riga per un dato lì non ne ha.**
+- **Mai i dati**: il resto del file, che nomina anche persone, non viene tenuto.
+- I conti sono quelli degli elenchi nel file, non quelli del suo riassunto, che possono essere diversi.
+- Quando il portale rifiuta, chiede di rallentare o sbaglia cinque volte di fila, la lettura si ferma; quello che si sapeva resta.
+- Non hanno punteggio, e `change` non li segue: non dicono che il comune pubblichi quei dati.
 
 ### Versioni dello schema
 

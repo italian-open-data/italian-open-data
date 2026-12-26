@@ -31,6 +31,8 @@ public sealed class DatabaseSources
 
     public ServiceFile Services { get; init; } = new();
 
+    public PortalFile Portals { get; init; } = new();
+
     public required ScoresFile Scores { get; init; }
 
     public required ScoreHistory History { get; init; }
@@ -182,6 +184,7 @@ public static class DatabaseBuilder
             WriteTransit(Table, sources.Transit, known, leftOut);
             WriteNational(Table, sources.National, known, leftOut);
             WriteServices(Table, sources.Services, known, leftOut);
+            WritePortals(Table, sources.Portals, known, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
             WriteSteps(Table("run_step", "run_id", "step", "started_at", "finished_at", "due", "done", "failed", "left_alone"), sources.Steps);
@@ -439,6 +442,27 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "counts of national lists in municipalities that are not in the index");
+    }
+
+    private static void WritePortals(TableFactory table, PortalFile portals, HashSet<string> known, List<string> leftOut)
+    {
+        var portal = table("portal", "id", "attempted_at", "reason", "problem", "failures");
+        var page = table("portal_page", "istat_code", "portal_id", "read_at", "reader_version");
+        var figure = table("portal_figure", "istat_code", "portal_id", "dataset_id", "item_count", "period");
+        foreach (var p in portals.Portals)
+        {
+            portal.Add(p.Id, p.AttemptedAt, p.Reason, p.Problem, p.Failures);
+            foreach (var m in p.Municipalities.Where(m => known.Contains(m.IstatCode)))
+            {
+                page.Add(m.IstatCode, p.Id, m.ReadAt, m.ReaderVersion);
+                foreach (var f in m.Figures)
+                {
+                    figure.Add(m.IstatCode, p.Id, f.Dataset, f.Count, f.Period);
+                }
+            }
+        }
+
+        Note(leftOut, portals.Portals.Sum(p => p.Municipalities.Count(m => !known.Contains(m.IstatCode))), "files of national portals about municipalities that are not in the index");
     }
 
     private static void WriteServices(TableFactory table, ServiceFile services, HashSet<string> known, List<string> leftOut)

@@ -47,6 +47,20 @@ public static class BusTimetables
         : L.T("Transport, waste and the other local services were searched by hand, in a few municipalities only.",
             "Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.");
 
+    /// <summary>One timetable, among the sources of a municipality.</summary>
+    public static DataSource AsSource(Source source, DateOnly today)
+    {
+        var links = new List<SourceLink> { new("file", source.Feed.Address) };
+        if (source.Feed.LandingPage is { } page && DirectLink.IsWeb(page))
+        {
+            links.Add(new SourceLink("page", page));
+        }
+
+        var until = source.Feed.ValidUntil?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+        return new DataSource("GTFS", "timetable", source.Feed.Publisher, source.IsExpired(today) ? "expired" : "ok",
+            $"{Num(source.Service.StopCount)} {L.T("stops", "fermate")} · {Num(source.Service.RouteCount)} {L.T("lines", "linee")}{(until is null ? "" : $" · {L.T("valid until", "valido fino al")} {until}")}", links) { License = source.Feed.License };
+    }
+
     /// <summary>The card of a municipality's page.</summary>
     public static void Card(StringBuilder b, SitePages.Inputs input, Reading reading)
     {

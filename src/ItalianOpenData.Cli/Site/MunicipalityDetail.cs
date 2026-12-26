@@ -107,6 +107,7 @@ public static class MunicipalityDetail
                     w.WriteEndObject();
                 }
 
+                Sources.Write(w, Sources.Of(input, reading, place, record, finding?.SectionUrls.FirstOrDefault()));
                 if (finding is not null)
                 {
                     Search(w, finding, withFiles: record is null);

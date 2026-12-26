@@ -76,24 +76,20 @@ public static class MunicipalitiesPage
         }
 
         b.Append("<div class=\"legend\">");
-        Sample("full", "4/4", L.T("all open", "si aprono tutti"));
-        Sample("part", "2/4", L.T("some open", "se ne apre qualcuno"));
+        Sample("full", "4/4", L.T("all can be opened", "si aprono tutti"));
+        Sample("part", "2/4", L.T("some can be opened", "se ne apre qualcuno"));
         Sample("closed", "0/4", L.T("there, but their files do not open", "ci sono, ma i file non si aprono"));
         Sample("none", "0/4", L.T("looked for, not found", "cercati, non trovati"));
         Sample("none", "–", L.T("we do not know", "non lo sappiamo"));
-        if (portals is not null)
-        {
-            Sample("else", "0/4", L.T($"{Portals.Name(portals)} has some more: +1 is how many", $"altri si consultano su {Portals.Name(portals)}: +1 dice quanti"), "+1");
-        }
-
         if (themes.FirstOrDefault(t => t.Optional) is { } optional)
         {
             b.Append($"<span><span class=\"th tile part opt\">{Themes.Drawing(optional.Id)}<b>3</b></span>{L.T("optional: only how many there are", "facoltativi: solo quanti ce ne sono")}</span>");
         }
 
         b.Append("</div>");
+        b.Append($"<p class=\"note\">{L.T("The tiles count the data with at least one source, whoever publishes them", "I riquadri contano i dati con almeno una fonte, chiunque li pubblichi")}{(portals is null ? "" : L.T($": the municipality, a national list, or a body that we reach through {E(Portals.Name(portals))}", $": il comune, un elenco nazionale, o un ente che raggiungiamo attraverso {E(Portals.Name(portals))}"))}. {L.T("What the municipality itself publishes is in the line under them.", "Quelli che pubblica il comune sono nella riga sotto.")}</p>");
 
-        void Sample(string css, string count, string label, string? more = null) => b.Append($"<span><span class=\"th tile {css}\">{Themes.Drawing(themes[0].Id)}<b>{count}</b>{(more is null ? "" : $"<em>{more}</em>")}</span>{E(label)}</span>");
+        void Sample(string css, string count, string label) => b.Append($"<span><span class=\"th tile {css}\">{Themes.Drawing(themes[0].Id)}<b>{count}</b></span>{E(label)}</span>");
     }
 
     private static void Select(StringBuilder b, string name, string label, IEnumerable<(string Value, string Label)> options)
@@ -127,29 +123,29 @@ public static class MunicipalitiesPage
             Rows(w, "sizes", sizes, s => [s, L.Size(s)]);
             Rows(w, "reasons", reasons, r => [r.Key, r.Label, Reading.Who(r.Remedy)]);
             Rows(w, "datasets", datasets, d => [d.Id, DatasetNames.Short(d)]);
-            Rows(w, "themes", themes, t => [t.Id.Length == 0 ? "none" : t.Id, t.Name, t.About ?? "", t.Optional ? "1" : "", string.Join(',', t.Places), string.Join(',', t.Counted)]);
-            Rows(w, "states", Enum.GetValues<DatasetState>(), s => [((char)s).ToString(), Reading.Label(s)]);
+            Rows(w, "themes", themes, t => [t.Id.Length == 0 ? "none" : t.Id, t.Name, t.About ?? "", t.Optional ? "1" : "", string.Join(',', t.Places)]);
             var linked = datasets.Index().Select(x => (Place: x.Index, Link: portals?.Links.GetValueOrDefault(x.Item.Id))).Where(x => x.Link is not null).ToList();
-            Rows(w, "portals", linked, x => [x.Place.ToString(CultureInfo.InvariantCulture), x.Link!.Portal.MunicipalityPage.Replace("{topic}", x.Link.Topic, StringComparison.Ordinal), Portals.Says(x.Link, DatasetState.Missing), Portals.Says(x.Link, DatasetState.Available), Portals.Source(x.Link), x.Link.Everywhere ? "1" : "", datasets[x.Place].Holder == "municipality" ? "" : "1"]);
+            var everywhere = string.Concat(linked.Select(x => x.Link!.Everywhere ? '1' : '0'));
+            Rows(w, "portals", linked, x => [x.Place.ToString(CultureInfo.InvariantCulture)]);
+            w.WriteString("everywhere", everywhere); // what a portal has in a municipality whose file was not read yet
             w.WriteBoolean("scores", ScoreDisplay.Shown);
             w.WriteStartObject("words");
             w.WriteString("of", L.T("of", "su"));
             w.WriteString("one", L.T("municipality", "comune"));
             w.WriteString("many", L.T("municipalities", "comuni"));
             w.WriteString("none", L.T("No municipality matches these filters.", "Nessun comune corrisponde a questi filtri."));
-            w.WriteString("national", L.T("national list", "elenco nazionale"));
             w.WriteString("mandatory", L.T("mandatory datasets found", "dati obbligatori trovati"));
             w.WriteString("opens", L.T("with a file that opens", "con un file che si apre"));
             w.WriteString("tried", L.T("last try", "ultimo tentativo"));
             w.WriteString("who", L.T("who must act", "chi deve agire"));
-            w.WriteString("page", Reading.Format("HTML"));
-            w.WriteString("image", Reading.Format("IMAGE"));
             w.WriteString("open", L.T("open", "si aprono"));
             w.WriteString("unknown", L.T("not known", "non lo sappiamo"));
             w.WriteString("found", L.T("found", "trovati"));
             w.WriteString("waiting", L.T("still to look for", "ancora da cercare"));
             w.WriteString("elsewhere", portals is { Links.Count: > 0 } ? Portals.Name(portals) : "");
-            w.WriteString("more", L.T("more on", "su"));
+            w.WriteString("through", L.T("of which through", "di cui attraverso"));
+            w.WriteString("loading", L.T("Loading the data…", "Carico i dati…"));
+            w.WriteString("failed", L.T("The data could not be loaded: reload the page.", "Non è stato possibile caricare i dati: ricarica la pagina."));
             w.WriteString("locale", L.Code);
             w.WriteEndObject();
 
@@ -185,6 +181,8 @@ public static class MunicipalitiesPage
                 }
 
                 w.WriteNumberValue(r.Waiting);
+                var has = string.Concat(linked.Select(x => Portals.Has(x.Link!, r) ? '1' : '0'));
+                w.WriteStringValue(has == everywhere ? "" : has);
                 w.WriteEndArray();
             }
 
@@ -216,30 +214,27 @@ public static class MunicipalitiesPage
         (()=>{const D=JSON.parse(document.getElementById('data').textContent),W=D.words,STEP=100;
         const form=document.getElementById('filters'),body=document.querySelector('#list tbody'),more=document.getElementById('more'),count=document.getElementById('count');
         const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-        const states=Object.fromEntries(D.states),number=new Intl.NumberFormat(W.locale,{useGrouping:'always'}),score=new Intl.NumberFormat(W.locale,{minimumFractionDigits:1,maximumFractionDigits:1});
-        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],waiting:r[13],read:D.groups[r[4]][2]==='1'}));
+        const number=new Intl.NumberFormat(W.locale,{useGrouping:'always'}),score=new Intl.NumberFormat(W.locale,{minimumFractionDigits:1,maximumFractionDigits:1});
+        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],waiting:r[13],portals:r[14]||D.everywhere,read:D.groups[r[4]][2]==='1'}));
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
-        const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number),counted:t[5].split(',').map(Number)}));
-        const portals=new Map((D.portals??[]).map(p=>[+p[0],{url:p[1],says:p[2],also:p[3],source:p[4],everywhere:p[5]==='1',only:p[6]==='1'}]));
-        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet (in the total of a mandatory theme), "v" and "z" may have nothing to publish, "b" is in no timetable collected.
-        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0vzb'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length,waiting=t.optional?0:t.counted.filter(p=>r.states[p]==='-').length,total=s.length+waiting,more=t.counted.filter(p=>portals.get(p)?.everywhere&&!'o/'.includes(r.states[p])).length;
-        return{open,total,waiting,more,unknown:s.length-found-missing,nothing:!found&&!missing,css:total&&open===total?'full':open?'part':found?'closed':more?'else':'none'}};
+        const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number)}));
+        const portals=new Map((D.portals??[]).map((p,i)=>[+p[0],i]));
+        // The same count as Themes.Count: what a portal has can be looked up. "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet (in the total of a mandatory theme), "v" and "z" may have nothing to publish, "b" is in no timetable collected.
+        const onPortal=(r,p)=>!'o/'.includes(r.states[p])&&portals.has(p)&&r.portals[portals.get(p)]==='1';
+        const tally=(r,t)=>{const more=t.places.filter(p=>onPortal(r,p)).length,rest=t.places.filter(p=>!onPortal(r,p)).map(p=>r.states[p]),s=rest.filter(c=>!'/-0vzb'.includes(c)),open=s.filter(c=>c==='o').length+more,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length,waiting=t.optional?0:rest.filter(c=>c==='-').length,total=s.length+waiting+more;
+        return{open,total,waiting,more,unknown:s.length-found-missing,nothing:!open&&!found&&!missing,css:total&&open===total?'full':open?'part':found?'closed':'none'}};
         // The same count as Reading.Open.
         const opens=r=>Math.min(r.found,D.datasets.filter((d,p)=>d[0][0]==='A'&&r.states[p]==='o').length);
         const tile=(r,t)=>{const c=tally(r,t),b=el('button','th tile '+c.css+(t.optional?' opt':'')),i=el('i','i i-'+t.id);b.type='button';i.setAttribute('aria-hidden','true');
-        b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));if(c.more)b.append(el('em','','+'+c.more));
-        b.dataset.tip=t.name+': '+(c.nothing?W.unknown:(t.optional?c.open+' '+W.found:c.open+' '+W.of+' '+c.total+' '+W.open)+(c.unknown?' · '+c.unknown+' '+W.unknown:'')+(c.waiting?' · '+c.waiting+' '+W.waiting:''))+(c.more?' · +'+c.more+' '+W.more+' '+W.elsewhere:'');
+        b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));
+        b.dataset.tip=t.name+': '+(c.nothing?W.unknown:(t.optional?c.open+' '+W.found:c.open+' '+W.of+' '+c.total+' '+W.open)+(c.unknown?' · '+c.unknown+' '+W.unknown:'')+(c.waiting?' · '+c.waiting+' '+W.waiting:''))+(c.more?' · '+W.through+' '+W.elsewhere+': '+c.more:'');
         b.setAttribute('aria-label',r.name+', '+b.dataset.tip);b.setAttribute('aria-expanded','false');return b};
-        // The names are there at once, their addresses when the file of the municipality arrives.
-        const files=new Map(),file=istat=>{if(!files.has(istat))files.set(istat,iod.load('../data/municipalities/'+istat+'.json.gz').then(m=>new Map(m.datasets.map(d=>[d.id,d.link]))));return files.get(istat)};
-        const says=(s,l)=>{const what=l&&'owxpe'.includes(s)?[l.period==='current'?'':l.period,l.format==='HTML'?W.page:l.format==='IMAGE'?W.image:l.format].filter(Boolean).join(' · '):'';return s==='o'?'✓ '+(what||states.o):states[s]+(what?' · '+what:'')};
-        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div'),list=el('ul','rows');for(const p of t.places){const s=r.states[p],li=el('li'),text=el('span','ox'.includes(s)?s:'',says(s)),q=s==='/'?null:portals.get(p),only=q&&q.only&&s==='-',side=el('span');if(!only)side.append(text);
-        if(q){const a=el('a','e',s==='o'?q.also:q.says);a.href=q.url.replace('{istat}',r.istat);a.target='_blank';a.rel='noopener noreferrer';side.append(a,el('small','',q.source))}
-        li.append(el('span','name',D.datasets[p][1]+(t.counted.includes(p)||only?'':' ('+W.national+')')),side);list.append(li);
-        file(r.istat).then(m=>{const l=m.get(D.datasets[p][0]);if(!l||!/^https?:/i.test(l.url))return;const a=el('a','',li.firstChild.textContent);a.href=l.url;a.target='_blank';a.rel='noopener noreferrer';li.firstChild.replaceWith(a);text.textContent=says(s,l)}).catch(()=>{})}
-        box.append(el('b','',t.name),el('small','',t.about),list);const td=el('td');td.colSpan=D.scores?5:4;td.append(box);tr.append(td);return tr};
+        // The box of the theme is the one of the page of the municipality.
+        const pages=new Map(),page=istat=>{if(!pages.has(istat))pages.set(istat,fetch(istat+'.html').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>new DOMParser().parseFromString(t,'text/html')));return pages.get(istat)};
+        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div','box',W.loading),td=el('td');td.colSpan=D.scores?5:4;td.append(box);tr.append(td);
+        page(r.istat).then(d=>{const b=[...d.querySelectorAll('.box[data-theme]')].find(b=>b.dataset.theme===t.id);box.replaceChildren(...document.importNode(b,true).children);box.dataset.file=b.dataset.file}).catch(()=>{pages.delete(r.istat);box.textContent=W.failed});return tr};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';const tiles=el('div','tiles');let open=null;
         for(const t of themes){const b=tile(r,t);b.addEventListener('click',()=>{const was=open;if(open){open.b.setAttribute('aria-expanded','false');open.p.remove();open=null}
         if(was?.b!==b){open={b,p:panel(r,t)};b.setAttribute('aria-expanded','true');tr.after(open.p)}tr.classList.toggle('open',!!open)});tiles.append(b)}

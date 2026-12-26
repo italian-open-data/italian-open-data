@@ -284,7 +284,7 @@ public class ReadingTests
         var datasets = catalog.Datasets.Select(d => Dataset(d.Id, "to_verify", holder: d.Holder == Holder.Municipality ? "municipality" : "other")).ToList();
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
-        Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
+        Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count) + 1); // each once, and receipts and payments (C03) in the line of the payments (A03)
         Assert.Equal(["C01", "C03", "C04", "C05", "C06", "C08", "C09", "C10", "C11", "C12", "C13", "C14", "C15", "C16", "C17", "C18", "C19"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for or lead to
         Assert.Equal(["residents", "services"], themes.Where(t => t.Optional).Select(t => t.Id));
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
@@ -303,7 +303,7 @@ public class ReadingTests
     }
 
     [Fact]
-    public void What_a_national_list_adds_to_what_the_law_asks_is_shown_and_not_counted()
+    public void A_theme_counts_what_can_be_looked_up_whoever_publishes_it()
     {
         ExpectedDataset In(string id, string category, Holder holder) => new() { Id = id, Category = category, Theme = "staff", Title = id, Frequency = Frequency.Annual, Priority = Priority.High, Holder = holder };
         var catalog = new Catalog { Version = "1", Categories = [], Themes = [new("staff", "Staff", null, null, null)], Datasets = [In("A06", "A", Holder.Municipality), In("C12", "C", Holder.Other)] };
@@ -311,7 +311,7 @@ public class ReadingTests
         Assert.Equal([0, 1], theme.Places);
         Assert.False(theme.Optional);
         var count = Themes.Count(theme, [DatasetState.Missing, DatasetState.Available]);
-        Assert.Equal((0, 1, "none"), (count.Open, count.Total, count.Css)); // the municipality is still behind
+        Assert.Equal((1, 2, "part"), (count.Open, count.Total, count.Css)); // what the municipality publishes is in the line above (Reading.Found)
     }
 
     [Theory]
@@ -336,9 +336,9 @@ public class ReadingTests
         var national = new DatasetScore { Id = "C02", Category = "C", Title = "Harmonised budgets", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
         var m = Municipality(Istat, "Accadia", 50, Dataset("A01", "missing"), Dataset("B01", "to_verify"), Dataset("B03", "to_verify"), national);
         var html = SitePages.Municipality(Inputs(null, m), m);
-        Assert.Contains("<li>Budget<span>", html, StringComparison.Ordinal);
-        Assert.Contains("<li>Buses<span>", html, StringComparison.Ordinal);
-        Assert.Contains("<li>Waste calendar<span>", html, StringComparison.Ordinal);
+        Assert.Contains("</b>: Budget</p>", html, StringComparison.Ordinal);
+        Assert.Contains("Buses", html, StringComparison.Ordinal);
+        Assert.Contains("Waste calendar", html, StringComparison.Ordinal);
         Assert.DoesNotContain("Harmonised", html, StringComparison.Ordinal); // nobody looks for it yet
         Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
     }

@@ -46,6 +46,16 @@ public static class LiveBuses
         buses.SelectMany(b => b.Live).Where(r => DirectLink.IsWeb(r.Address)).OrderBy(r => StateOf(r) != DatasetState.Available).ThenBy(r => Array.IndexOf(Kinds, r.Kind)).FirstOrDefault() is { } best
             ? new DirectLink(best.Address, "current", best.Format) : null;
 
+    /// <summary>The live data that go with a timetable, among the sources of a municipality: the network they are of is one source.</summary>
+    public static IEnumerable<DataSource> AsSources(BusTimetables.Source source)
+    {
+        foreach (var state in source.Live.Where(r => DirectLink.IsWeb(r.Address)).GroupBy(StateOf))
+        {
+            yield return new DataSource(L.T("Live", "Dal vivo"), "live", source.Feed.Publisher, state.Key switch { DatasetState.Available => "ok", DatasetState.Expired => "expired", _ => "closed" },
+                string.Join(", ", state.Select(r => Name(r.Kind))), state.Select(r => new SourceLink("live", r.Address)).ToList()) { License = state.First().License };
+        }
+    }
+
     /// <summary>What follows a timetable in the card of the buses; nothing when no live data go with it.</summary>
     public static void Append(StringBuilder b, IReadOnlyList<RealtimeState> live)
     {

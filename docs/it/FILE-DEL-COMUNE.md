@@ -82,9 +82,21 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `search` | Che cosa ha trovato il programma nella sezione del sito |
 | `editions`, `other_sources` | Ogni file, con il suo ultimo controllo |
 | `national` | Che cosa hanno qui gli elenchi nazionali e regionali |
-| `portal` | La pagina di un portale nazionale dove si può consultare: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. **Non è qualcosa che abbiamo trovato noi:** non l'abbiamo aperta, non vuol dire che il comune pubblichi i dati, e per questo comune può non esserci nulla. Non cambia mai `state`: va mostrato a parte |
+| `sources` | **Tutte le fonti dove oggi il dato si può aprire o consultare**, prima le nostre: la tabella qui sotto. Vuoto quando non ce n'è nessuna |
+| `portal` | La pagina di un portale nazionale: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. C'è anche quando non abbiamo ancora letto che cosa ha. Non cambia mai `state` |
 | `service_page` | La pagina del suo sito che ne parla |
 | `realtime` | I dati dal vivo: [TEMPO-REALE.md](TEMPO-REALE.md) |
+
+| In `sources` | |
+|---|---|
+| `name`, `publisher` | Un nome breve per un'etichetta ("SIOPE"), e chi pubblica i dati |
+| `kind` | `municipality` (il comune), `other` (un altro sito), `timetable` (orari), `live` (tempo reale), `list` (un elenco nazionale o regionale), `portal` (un portale) |
+| `via` | Il portale attraverso cui ci si arriva, quando non è una fonte diretta. **Non vuol dire che il comune pubblichi i dati** |
+| `state` | `ok`, `unchecked`, `closed`, `expired`, come nella tabella qui sotto |
+| `count`, `period`, `format`, `license`, `says` | Quante cose, di quando, in che formato, con che licenza, e che cos'è a parole; solo quello che si sa |
+| `links` | Gli indirizzi, ognuno con il suo `kind`: `file`, `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
+
+Un dato è consultabile quando `sources` non è vuoto; se lo pubblica il comune lo dice `state`.
 
 | `state` | Che cosa vuol dire | In breve |
 |---|---|---|

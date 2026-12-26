@@ -1,5 +1,6 @@
-# The site leads to a national portal for every municipality (catalog/portals.yaml) and never reads it. Once a week this opens
-# one page of the portal: when it no longer answers, or no longer has the parts we lead to, it fails and GitHub tells us.
+# The site leads to a national portal for every municipality (catalog/portals.yaml), and an update reads once a month how much it
+# has there. Once a week this opens one page and the files of one municipality: when they no longer answer, or no longer have what
+# we look for, it fails and GitHub tells us.
 name: Check the portals
 
 on:

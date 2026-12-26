@@ -82,9 +82,21 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `search` | What the program found in the section of the site |
 | `editions`, `other_sources` | Every file, with its last check |
 | `national` | What the national and regional lists have here |
-| `portal` | A page of a national portal where it can be looked up: `name`, `url`, what it `holds`, `source` (who produces the data), `license`. **It is not something we found:** we have not opened it, it does not mean that the municipality publishes the data, and there may be nothing for this municipality. It never changes `state`: show it apart |
+| `sources` | **Every source where the data can be opened or looked up today**, ours first: the table below. Empty when there is none |
+| `portal` | The page of a national portal: `name`, `url`, what it `holds`, `source` (who produces the data), `license`. It is there even when we have not read what it has yet. It never changes `state` |
 | `service_page` | The page of its site about it |
 | `realtime` | The live data: [REAL-TIME.md](REAL-TIME.md) |
+
+| In `sources` | |
+|---|---|
+| `name`, `publisher` | A short name for a label ("SIOPE"), and who publishes the data |
+| `kind` | `municipality`, `other` (another site), `timetable`, `live`, `list` (a national or regional list), `portal` |
+| `via` | The portal it is reached through, when it is not a direct source. **It does not mean that the municipality publishes the data** |
+| `state` | `ok`, `unchecked`, `closed`, `expired`, as in the table below |
+| `count`, `period`, `format`, `license`, `says` | How many things, of when, in what format, with what licence, and what it is in words; only what is known |
+| `links` | The addresses, each with its `kind`: `file`, `page` (to look it up), `json` (a program reads it directly, from a web page too), `list` (the whole country), `live` |
+
+A dataset can be looked up when `sources` is not empty; whether the municipality publishes it is in `state`.
 
 | `state` | What it means | In short |
 |---|---|---|

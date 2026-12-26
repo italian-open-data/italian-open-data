@@ -156,6 +156,7 @@ comment on every table that needs one. The program builds the database from that
 | `transit_realtime` | The live data that go with a timetable: where to ask for them, and whether they answer |
 | `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |
 | `service_page` | The pages of places and events on the municipalities' own sites: where they are and how much they list |
+| `portal`, `portal_page`, `portal_figure` | What a national portal has about each municipality: how many things, and of when |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -272,6 +273,20 @@ pages every 30 days and counts what they list. Table `service_page`, a row for e
 - **Only the municipality's own site**, and only if its home page opened at the last survey; robots.txt is respected. The home page is opened to find
   the links, and after that only when one is missing or no longer works.
 - After a failure the last good reading stays, with its `read_at`. They have no score, and `change` does not follow them.
+
+### National portals
+
+[`catalog/portals.yaml`](../catalog/portals.yaml) lists the portals that gather the data of several bodies, municipality by municipality:
+today Cruscotto Italia, by AgID. While an update does the rest, the program opens the file that the portal has for each municipality, one
+every two seconds, each once in 30 days.
+
+- `portal`: a row for each portal, with the last try and its failure. `portal_page`: when the file of a municipality was read.
+- `portal_figure`: a row for each dataset it has there, with `item_count` (how many contracts, buildings, hospitals; null when it is not
+  something to count) and `period` (the last year, month or day). **A municipality with a `portal_page` and no row for a dataset has none there.**
+- **Never the data**: the rest of the file, which also names people, is not kept.
+- The counts are those of the lists in the file, not those of its summary, which can differ.
+- When the portal refuses, asks to slow down or fails five times in a row, the reading stops; what was known stays.
+- They have no score, and `change` does not follow them: they do not say that the municipality publishes the data.
 
 ### Versions of the schema
 

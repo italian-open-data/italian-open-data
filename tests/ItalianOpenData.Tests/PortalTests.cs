@@ -13,18 +13,18 @@ using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Tests;
 
-/// <summary>The links to the national portals: shown apart, never counted as something we found.</summary>
+/// <summary>The national portals: what is read of their files, and the sources of a dataset, theirs among the others.</summary>
 public class PortalTests
 {
-    private static readonly Portal Board = new("board", "Cruscotto", "AgID", "CC-BY-4.0", "https://board.example/", "https://board.example/town.html?istat={istat}#{topic}");
+    private static readonly Portal Board = new("board", "Cruscotto", "AgID", "CC-BY-4.0", "https://board.example/", "https://board.example/town.html?istat={istat}#{topic}", "https://board.example/all/{istat}.json", "place.code");
 
     private static readonly PortalCatalog Portals = new()
     {
         Links = new Dictionary<string, PortalLink>
         {
-            ["A03"] = new(Board, "A03", "payments", "MEF", "Payments, <only> totals", null),
-            ["C15"] = new(Board, "C15", "incomes", "Finance", "Incomes", null),
-            ["C19"] = new(Board, "C19", "health", "Health", "Hospitals", null, Everywhere: false),
+            ["A03"] = new(Board, "A03", "payments", "MEF", "Payments, <only> totals", null, Name: "SIOPE", Json: "https://board.example/payments/{istat}.json", Date: "payments.year"),
+            ["C15"] = new(Board, "C15", "incomes", "Finance", "Incomes", null, Has: "incomes"),
+            ["C19"] = new(Board, "C19", "health", "Health", "Hospitals", null, Everywhere: false, Count: "health.beds.hospitals", Date: "health.days"),
         },
     };
 
@@ -55,46 +55,55 @@ public class PortalTests
         Portals = Portals,
     };
 
+    private static PortalFile Read(params PortalFigure[] figures) => new() { Portals = [new PortalState { Id = "board", AttemptedAt = DateTimeOffset.UnixEpoch, Municipalities = [new PortalPage("071020", DateTimeOffset.UnixEpoch, 1, [.. figures])] }] };
+
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);
 
     [Theory]
-    [InlineData("nn", "else", 0, 2)] // the icon lights up in another colour, and the count of the municipality stays 0
-    [InlineData("--", "else", 0, 2)]
-    [InlineData("on", "part", 1, 1)] // what opens already needs no portal
+    [InlineData("nn", "full", 2, 2)] // what the portal has can be looked up, and the count says how much of it is only there
+    [InlineData("on", "full", 2, 1)]
     [InlineData("oo", "full", 2, 0)]
-    [InlineData("xx", "closed", 0, 2)] // there, but closed: it stays in sight
-    [InlineData("/n", "else", 0, 1)] // what does not apply has nothing to look up
-    public void A_portal_is_counted_apart(string states, string css, int open, int elsewhere)
+    [InlineData("/n", "full", 1, 1)] // what does not apply has nothing to look up
+    [InlineData("nnn", "part", 2, 2)]
+    [InlineData("--x", "part", 2, 2)]
+    public void What_a_portal_has_can_be_looked_up(string states, string css, int open, int byPortal)
     {
-        var theme = new Theme("budget", "Budget", null, false, [0, 1]);
-        var count = Themes.Count(theme, states.Select(c => (DatasetState)c).ToList(), new HashSet<int> { 0, 1 });
-        Assert.Equal((css, open, elsewhere), (count.Css, count.Open, count.Elsewhere));
-        Assert.Equal(0, Themes.Count(theme, states.Select(c => (DatasetState)c).ToList()).Elsewhere);
+        var theme = new Theme("budget", "Budget", null, false, Enumerable.Range(0, states.Length).ToList());
+        var list = states.Select(c => (DatasetState)c).ToList();
+        var count = Themes.Count(theme, list, Enumerable.Range(0, 2).Where(p => states[p] != '/').ToHashSet());
+        Assert.Equal((css, open, byPortal), (count.Css, count.Open, count.ByPortal));
+        Assert.Equal(0, Themes.Count(theme, list).ByPortal);
     }
 
     [Fact]
-    public void The_page_leads_to_the_portal_and_says_whose_the_data_are()
+    public void The_page_has_a_label_for_each_source()
     {
-        var html = Page(Inputs(Dataset("A03", "missing"), Dataset("A04", "missing")));
-        Assert.Contains("href=\"https://board.example/town.html?istat=071020#payments\"", html, StringComparison.Ordinal);
-        Assert.Contains(">look it up on Cruscotto</a><small>data: MEF</small>", html, StringComparison.Ordinal);
-        Assert.Contains("0 of 2<small class=\"e\">1 more on Cruscotto</small>", html, StringComparison.Ordinal);
-        Assert.Contains("looked for, not there", html, StringComparison.Ordinal); // the gap of the municipality does not go away
+        var input = Inputs(Dataset("A03", "missing"), Dataset("A04", "missing")) with { PortalFigures = Read(new PortalFigure("A03", null, "2026-12")) };
+        var html = Page(input);
+        Assert.Contains("<a class=\"chip p\" href=\"https://board.example/town.html?istat=071020#payments\" target=\"_blank\" rel=\"noopener noreferrer\"><b>SIOPE</b> 2026</a>", html, StringComparison.Ordinal);
+        Assert.Contains("data-d=\"A03\" data-own=\"looked for, not there\"", html, StringComparison.Ordinal); // the gap of the municipality does not go away
+        Assert.Contains("<b>Looked for, not there</b>: Payment times</p>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>1 of 2</b>", html, StringComparison.Ordinal);
         Assert.Contains("it does not mean that the municipality publishes them", html, StringComparison.Ordinal);
 
-        Assert.Contains(">also on Cruscotto</a>", Page(Inputs(Dataset("A03", "published"))), StringComparison.Ordinal);
         Assert.DoesNotContain("board.example/town", Page(Inputs(Dataset("A03", "not_applicable"))), StringComparison.Ordinal);
-        Assert.DoesNotContain("board.example", Page(Inputs(Dataset("A03", "missing")) with { Portals = null }), StringComparison.Ordinal);
+        Assert.DoesNotContain("board.example", Page(input with { Portals = null }), StringComparison.Ordinal);
     }
 
     [Fact]
-    public void What_only_the_portal_has_does_not_look_like_something_left_to_do()
+    public void Before_its_file_is_read_a_portal_promises_only_what_every_municipality_has()
     {
-        var input = Inputs(Dataset("A03", "missing"), Dataset("C15", "to_verify", "other"), Dataset("C19", "to_verify", "other"));
+        SitePages.Inputs New() => Inputs(Dataset("A03", "missing"), Dataset("C15", "to_verify", "other"), Dataset("C19", "to_verify", "other"));
+        var input = New();
         var html = Page(input);
-        Assert.DoesNotContain("not searched yet", html, StringComparison.Ordinal);
-        Assert.DoesNotContain("(national list)", html, StringComparison.Ordinal);
-        Assert.Contains("if there are any, on Cruscotto", html, StringComparison.Ordinal); // a hospital is not everywhere
+        Assert.Contains("<b>SIOPE</b></a>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>Cruscotto</b> ?</a>", html, StringComparison.Ordinal); // a hospital is not everywhere
+        Assert.Contains("<b>2 of 3</b>", html, StringComparison.Ordinal);
+
+        // Once it is read, what is not there is said, and what is there has a number.
+        html = Page(New() with { PortalFigures = Read(new PortalFigure("A03", null, "2026"), new PortalFigure("C19", 1234, "2023")) });
+        Assert.Contains("<b>Cruscotto</b> 1,234</a>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>None in the national list</b>: Incomes</p>", html, StringComparison.Ordinal);
 
         // Nor does it lead to a list of municipalities that would be empty.
         var list = MunicipalitiesPage.Page(input);
@@ -104,27 +113,75 @@ public class PortalTests
         Overview.Write(overview, input);
         Assert.Contains("has=A03", overview.ToString(), StringComparison.Ordinal);
         Assert.DoesNotContain("has=C15", overview.ToString(), StringComparison.Ordinal);
-        Assert.Equal([0, 1], Site.Portals.Places(Portals, input.Scores.Municipalities[0].Datasets).Order());
     }
 
     [Fact]
-    public void The_file_of_a_municipality_keeps_the_portal_apart_from_what_we_found()
+    public void The_file_of_a_municipality_lists_the_sources_and_keeps_its_own_state()
     {
-        var input = Inputs(Dataset("A03", "missing"), Dataset("A04", "missing"));
+        var input = Inputs(Dataset("A03", "missing"), Dataset("A04", "missing")) with { PortalFigures = Read(new PortalFigure("A03", null, "2026")) };
         var datasets = JsonDocument.Parse(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])).RootElement.GetProperty("datasets");
         Assert.Equal("missing", datasets[0].GetProperty("state").GetString());
         Assert.False(datasets[0].TryGetProperty("link", out _));
         Assert.Equal("""{"name":"Cruscotto","url":"https://board.example/town.html?istat=071020#payments","holds":"Payments, <only> totals","source":"MEF","license":"CC-BY-4.0"}""", datasets[0].GetProperty("portal").GetRawText());
-        Assert.False(datasets[1].TryGetProperty("portal", out _));
+        Assert.Equal("""[{"name":"SIOPE","kind":"portal","publisher":"MEF","via":"Cruscotto","state":"ok","period":"2026","license":"CC-BY-4.0","says":"Payments, <only> totals","links":[{"kind":"page","url":"https://board.example/town.html?istat=071020#payments"},{"kind":"json","url":"https://board.example/payments/071020.json"}]}]""", datasets[0].GetProperty("sources").GetRawText());
+        Assert.Equal("[]", datasets[1].GetProperty("sources").GetRawText());
     }
 
     [Fact]
-    public void The_list_of_the_municipalities_carries_the_portal_once()
+    public void The_list_of_the_municipalities_says_what_a_portal_has_only_where_it_is_not_the_usual()
     {
-        var html = MunicipalitiesPage.Page(Inputs(Dataset("A03", "missing")));
-        Assert.Contains("\"portals\":[[\"0\",\"https://board.example/town.html?istat={istat}#payments\",\"look it up on Cruscotto\",\"also on Cruscotto\",\"data: MEF\",\"1\",\"\"]]", html, StringComparison.Ordinal);
-        Assert.Contains("th tile else", html, StringComparison.Ordinal); // the legend
-        Assert.DoesNotContain("tile else\"", MunicipalitiesPage.Page(Inputs(Dataset("A03", "missing")) with { Portals = null }), StringComparison.Ordinal);
+        SitePages.Inputs New() => Inputs(Dataset("A03", "missing"), Dataset("C19", "to_verify", "other"));
+        var html = MunicipalitiesPage.Page(New());
+        Assert.Contains("\"portals\":[[\"0\"],[\"1\"]],\"everywhere\":\"10\"", html, StringComparison.Ordinal);
+        Assert.Contains(",0,\"\"]]", html, StringComparison.Ordinal);
+        Assert.Contains(",0,\"11\"]]", MunicipalitiesPage.Page(New() with { PortalFigures = Read(new PortalFigure("A03", null, "2026"), new PortalFigure("C19", 1, null)) }), StringComparison.Ordinal);
+    }
+
+    private const string Town = """{"place":{"code":"071020"},"payments":{"year":2026},"incomes":{"y":1},"health":{"beds":{"hospitals":2},"days":["2022","30/09/2023"]},"names":["Mario Rossi"]}""";
+
+    [Fact]
+    public void Of_a_file_only_how_many_and_of_when_are_kept()
+    {
+        List<PortalFigure>? Of(string json, string istat = "071020") => PortalReader.Read(Board, Portals.Links.Values.ToList(), istat, Encoding.UTF8.GetBytes(json));
+        Assert.Equal([new("A03", null, "2026"), new("C15", null, null), new("C19", 2, "2023-09-30")], Of(Town)!);
+        Assert.Equal([new("A03", null, "2026")], Of("""{"place":{"code":"071020"},"payments":{"year":2026},"incomes":null,"health":{"beds":{"hospitals":0},"days":["2022"]}}""")!); // none is not a source
+        Assert.Null(Of(Town, "071006")); // another municipality
+        Assert.Null(Of("""{"place":{"code":"071020"}}""")); // it has changed shape
+        Assert.Null(Of("<html>"));
+    }
+
+    [Theory]
+    [InlineData("2026", "2026")]
+    [InlineData("2026/12", "2026-12")]
+    [InlineData("30/09/2026", "2026-09-30")]
+    [InlineData("2026-12-26T07:05:28.03+00:00", "2026-12-26")]
+    [InlineData("20261", null)]
+    [InlineData("ieri", null)]
+    [InlineData(null, null)]
+    public void A_period_is_written_one_way(string? text, string? period) => Assert.Equal(period, PortalReader.Period(text));
+
+    [Fact]
+    public async Task The_files_are_read_once_a_month_and_a_refusal_keeps_what_was_known()
+    {
+        var now = new DateTimeOffset(2026, 12, 26, 12, 0, 0, TimeSpan.Zero);
+        using var site = new Server(HttpStatusCode.OK, Town);
+        using var client = new HttpClient(site, disposeHandler: false);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        Task<PortalState?> Run(PortalState? before, bool stop = false, params string[] towns) => new PortalReader(web, towns, () => now, TextWriter.Null).RunAsync(Board, Portals.Links.Values.ToList(), before, () => stop, CancellationToken.None);
+
+        var state = await Run(null, false, "071020", "071006"); // the second gets the file of the first, and stays to read
+        Assert.Equal(["/all/071006.json", "/all/071020.json"], site.Requested.Where(p => p != "/robots.txt").Order());
+        Assert.Equal((null, "071020"), (state!.Reason, Assert.Single(state.Municipalities).IstatCode));
+        Assert.Null(await Run(state, false, "071020"));
+        Assert.Single((await Run(state, true, "071020", "071006"))!.Municipalities); // told to stop, it keeps what it had
+
+        now = now.AddDays(31);
+        site.Status = HttpStatusCode.Forbidden;
+        site.Requested.Clear();
+        var refused = await Run(state, false, "071020", "071006", "071001");
+        Assert.Equal(("refused", 1, 1), (refused!.Reason, refused.Failures, refused.Municipalities.Count));
+        Assert.Single(site.Requested, p => p.StartsWith("/all/", StringComparison.Ordinal)); // it does not insist
+        Assert.Null(await Run(refused, false, "071020")); // nor does it come back at once
     }
 
     [Fact]
@@ -136,7 +193,8 @@ public class PortalTests
         var portals = PortalCatalog.Load(root, catalog, diagnostics)!;
         Assert.False(diagnostics.HasErrors);
         Assert.Equal("https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#opere", portals.Links["A09"].Address("071020"));
-        Assert.DoesNotContain(portals.Links.Values, l => l.Topic == "runts"); // it names people
+        Assert.DoesNotContain(portals.Links.Values, l => l.Topic == "runts" || l.Json?.Contains("dashboard", StringComparison.Ordinal) == true); // it names people, and so does the whole file
+        Assert.All(portals.Links.Values, l => Assert.NotNull(l.Name));
         Assert.All(portals.Links.Keys, id => Assert.NotNull(catalog.Dataset(id)!.Theme)); // each has a place on the site
 
         const string Text = "version: '1'\nportals:\n  - id: a\n    name: A\n    publisher: A\n    landing_page: https://a.example/\n    municipality_page: https://a.example/?c={istat}#{topic}\n    datasets:\n      - { dataset: A03, topic: x, source: S, holds: H }\n";
@@ -145,24 +203,30 @@ public class PortalTests
         Assert.Null(Read(Text.Replace("A03", "Z99", StringComparison.Ordinal)));
         Assert.Null(Read(Text.Replace("{istat}", "1", StringComparison.Ordinal)));
         Assert.Null(Read(Text.Replace("https://a.example/?", "javascript:a?", StringComparison.Ordinal)));
+        Assert.Null(Read(Text.Replace("    datasets:", "    file: https://a.example/{istat}.json\n    datasets:", StringComparison.Ordinal))); // where in the file?
         Assert.Null(Read(Text + "      - { dataset: A03, topic: y, source: S, holds: H }\n")); // two portals for one dataset
     }
 
     [Theory]
-    [InlineData(HttpStatusCode.OK, "[{ id: 'payments' }, { id: 'incomes' }, { id: \"health\" }]", 0)]
-    [InlineData(HttpStatusCode.OK, "[{ id: 'payments' }, { id: 'incomes' }]", 1)] // a part has gone
-    [InlineData(HttpStatusCode.NotFound, "", 1)]
-    public async Task The_check_opens_one_page_and_looks_for_the_parts(HttpStatusCode status, string script, int problems)
+    [InlineData(HttpStatusCode.OK, "[{ id: 'payments' }, { id: 'incomes' }, { id: \"health\" }]", Town, 0)]
+    [InlineData(HttpStatusCode.OK, "[{ id: 'payments' }, { id: 'incomes' }]", Town, 1)] // a part has gone
+    [InlineData(HttpStatusCode.OK, "[{ id: 'payments' }, { id: 'incomes' }, { id: 'health' }]", "{}", 1)]
+    [InlineData(HttpStatusCode.NotFound, "", Town, 1)]
+    public async Task The_check_opens_one_page_and_the_files_of_one_municipality(HttpStatusCode status, string script, string file, int problems)
     {
-        using var site = new Server(status, $"<html><script>{script}</script></html>");
+        using var site = new Server(status, file) { Page = $"<html><script>{script}</script></html>" };
         using var client = new HttpClient(site, disposeHandler: false);
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
         Assert.Equal(problems, (await Portals.CheckAsync(web, CancellationToken.None)).Count);
-        Assert.Equal("/town.html?istat=071020", Assert.Single(site.Requested, p => p != "/robots.txt"));
+        Assert.Equal(status == HttpStatusCode.OK ? ["/town.html?istat=071020", "/all/071020.json", "/payments/071020.json"] : ["/town.html?istat=071020"], site.Requested.Where(p => p != "/robots.txt"));
     }
 
-    private sealed class Server(HttpStatusCode status, string html) : HttpMessageHandler
+    private sealed class Server(HttpStatusCode status, string file) : HttpMessageHandler
     {
+        public HttpStatusCode Status { get; set; } = status;
+
+        public string Page { get; init; } = "";
+
         public List<string> Requested { get; } = [];
 
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
@@ -170,7 +234,7 @@ public class PortalTests
             var path = request.RequestUri!.PathAndQuery;
             Requested.Add(path);
             return Task.FromResult(path == "/robots.txt" ? new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request }
-                : new HttpResponseMessage(status) { Content = new StringContent(html, Encoding.UTF8, "text/html"), RequestMessage = request });
+                : new HttpResponseMessage(Status) { Content = path.EndsWith(".json", StringComparison.Ordinal) ? new StringContent(file, Encoding.UTF8, "application/json") : new StringContent(Page, Encoding.UTF8, "text/html"), RequestMessage = request });
         }
     }
 }

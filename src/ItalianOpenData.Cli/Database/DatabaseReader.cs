@@ -389,6 +389,25 @@ public static class DatabaseReader
                 .ToList(),
     };
 
+    /// <summary>Empty for a database made before the figures of the national portals.</summary>
+    public static PortalFile Portals(SqliteConnection connection)
+    {
+        if (!HasTable(connection, "portal"))
+        {
+            return new PortalFile();
+        }
+
+        var figures = Rows(connection, "SELECT portal_id, istat_code, dataset_id, item_count, period FROM portal_figure ORDER BY portal_id, istat_code, dataset_id")
+            .Select(r => (Key: (r.Text(0), r.Text(1)), Figure: new PortalFigure(r.Text(2), r.IntOrNull(3), r.TextOrNull(4)))).ToLookup(f => f.Key, f => f.Figure);
+        var pages = Rows(connection, "SELECT portal_id, istat_code, read_at, reader_version FROM portal_page ORDER BY portal_id, istat_code")
+            .Select(r => (Portal: r.Text(0), Page: new PortalPage(r.Text(1), r.TimeOrNull(2)!.Value, r.Int(3), figures[(r.Text(0), r.Text(1))].ToList()))).ToLookup(p => p.Portal, p => p.Page, StringComparer.Ordinal);
+        return new PortalFile
+        {
+            Portals = Rows(connection, "SELECT id, attempted_at, reason, problem, failures FROM portal ORDER BY id")
+                .Select(r => new PortalState { Id = r.Text(0), AttemptedAt = r.TimeOrNull(1)!.Value, Reason = r.TextOrNull(2), Problem = r.TextOrNull(3), Failures = r.Int(4), Municipalities = pages[r.Text(0)].ToList() }).ToList(),
+        };
+    }
+
     /// <summary>Empty for a database made before the national lists.</summary>
     public static NationalFile National(SqliteConnection connection)
     {

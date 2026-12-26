@@ -1,3 +1,4 @@
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Services;
 using ItalianOpenData.Survey;
@@ -140,6 +141,9 @@ public sealed class Reading
     /// <summary>The national lists that have something here.</summary>
     public IReadOnlyList<NationalLists.Source> National { get; init; } = [];
 
+    /// <summary>What the national portals have here, by the id of the portal: only those whose file was read.</summary>
+    public IReadOnlyDictionary<string, PortalPage> Portals { get; init; } = new Dictionary<string, PortalPage>();
+
     /// <summary>The pages of services of its own site.</summary>
     public IReadOnlyList<ServicePage> Services { get; init; } = [];
 
@@ -161,13 +165,14 @@ public sealed class Reading
         var national = new NationalLists.Answers(input.National);
         var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
         var services = (input.Services?.Pages ?? []).ToLookup(p => p.IstatCode, StringComparer.Ordinal);
+        var portals = (input.PortalFigures?.Portals ?? []).SelectMany(p => p.Municipalities.Select(m => (p.Id, Page: m))).ToLookup(p => p.Page.IstatCode, StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList(), LiveBuses.AreIndexed(input)),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList(), LiveBuses.AreIndexed(input), portals[m.IstatCode].ToDictionary(p => p.Id, p => p.Page, StringComparer.Ordinal)),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null, bool live = false)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null, bool live = false, IReadOnlyDictionary<string, PortalPage>? portals = null)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
@@ -255,6 +260,7 @@ public sealed class Reading
             Buses = buses ?? [],
             National = lists,
             Services = services ?? [],
+            Portals = portals ?? new Dictionary<string, PortalPage>(),
             _hasValidBuses = hasValidBuses,
             Found = found + listed.Count,
             Open = Math.Min(m.Datasets.Index().Count(x => x.Item.Category == Category && states[x.Index] == DatasetState.Available), found + listed.Count),

@@ -4,15 +4,24 @@ using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.National;
 
-/// <summary>A national portal with a page for every municipality: we lead there, and read nothing.</summary>
+/// <summary>A national portal with a page for every municipality: we lead there, and of its data we keep only how many and of when.</summary>
 /// <param name="MunicipalityPage">The page of one municipality, with {istat} and {topic} in place of its code and of the part of the page.</param>
-public sealed record Portal(string Id, string Name, string Publisher, string? License, string LandingPage, string MunicipalityPage);
+/// <param name="File">Its JSON file of one municipality, with {istat}; null when there is none, and then nothing is read.</param>
+/// <param name="Code">Where the file says which municipality it is about, to be sure it is the one asked for.</param>
+public sealed record Portal(string Id, string Name, string Publisher, string? License, string LandingPage, string MunicipalityPage, string? File = null, string? Code = null);
 
 /// <summary>Where a portal shows one dataset, and who produces it.</summary>
-/// <param name="Everywhere">False when many municipalities have none: that the portal has a page for it is no promise.</param>
-public sealed record PortalLink(Portal Portal, string Dataset, string Topic, string Source, string Holds, string? HoldsIt, bool Everywhere = true)
+/// <param name="Everywhere">False when many municipalities have none: until its file is read, that the portal has a page for it is no promise.</param>
+/// <param name="Name">The source in a word or two, for a label.</param>
+/// <param name="Json">The JSON file of this dataset alone, with {istat}; null when the portal has none.</param>
+/// <param name="Count">Where <see cref="Portal.File"/> says how many there are.</param>
+/// <param name="Date">Where it says of when the data are.</param>
+/// <param name="Has">What is in the file when there is something, for what has neither.</param>
+public sealed record PortalLink(Portal Portal, string Dataset, string Topic, string Source, string Holds, string? HoldsIt, bool Everywhere = true, string? Name = null, string? Json = null, string? Count = null, string? Date = null, string? Has = null)
 {
     public string Address(string istatCode) => PortalCatalog.Address(Portal.MunicipalityPage, istatCode, Topic);
+
+    public string? JsonAddress(string istatCode) => Json is null ? null : PortalCatalog.Address(Json, istatCode, Topic);
 }
 
 /// <summary>The portals the site leads to, from <c>catalog/portals.yaml</c>.</summary>
@@ -45,6 +54,7 @@ public sealed class PortalCatalog
             var (id, name, publisher) = (item.String("id", required: true), item.String("name", required: true), item.String("publisher", required: true));
             var license = item.String("license");
             var (landing, page) = (item.String("landing_page", required: true), item.String("municipality_page", required: true));
+            var (file, code) = (item.String("file"), item.String("code"));
             var datasets = item.MapList("datasets", required: true);
             item.ReportUnknownKeys();
             if (id is null || name is null || publisher is null || landing is null || page is null)
@@ -52,12 +62,17 @@ public sealed class PortalCatalog
                 continue;
             }
 
-            foreach (var (key, value) in new[] { ("landing_page", landing), ("municipality_page", page) })
+            foreach (var (key, value) in new[] { ("landing_page", landing), ("municipality_page", page), ("file", file) })
             {
-                if (!Uri.TryCreate(value, UriKind.Absolute, out var url) || url.Scheme != Uri.UriSchemeHttps)
+                if (value is not null && !IsHttps(value))
                 {
                     item.Error(item.MarkOf(key), $"'{value}' is not an https address");
                 }
+            }
+
+            if (file?.Contains(Istat, StringComparison.Ordinal) == false)
+            {
+                item.Error(item.MarkOf("file"), $"the file needs {Istat}, the code of the municipality");
             }
 
             if (!page.Contains(Istat, StringComparison.Ordinal) || !page.Contains(TopicMark, StringComparison.Ordinal))
@@ -65,23 +80,35 @@ public sealed class PortalCatalog
                 item.Error(item.MarkOf("municipality_page"), $"the page needs {Istat}, the code of the municipality, and {TopicMark}, the part of the page");
             }
 
-            var portal = new Portal(id, name, publisher, license, landing, page);
+            var portal = new Portal(id, name, publisher, license, landing, page, file, code);
             foreach (var entry in datasets)
             {
                 var (dataset, topic, source) = (entry.String("dataset", required: true), entry.String("topic", required: true), entry.String("source", required: true));
                 var (holds, holdsIt) = (entry.String("holds", required: true), entry.String("holds_it"));
                 var everywhere = entry.Bool("everywhere") ?? true;
+                var (shortName, json) = (entry.String("name"), entry.String("json"));
+                var (count, date, has) = (entry.String("count"), entry.String("date"), entry.String("has"));
                 entry.ReportUnknownKeys();
                 if (dataset is null || topic is null || source is null || holds is null)
                 {
                     continue;
                 }
 
+                if (json is not null && (!IsHttps(json) || !json.Contains(Istat, StringComparison.Ordinal)))
+                {
+                    entry.Error(entry.MarkOf("json"), $"'{json}' is not an https address with {Istat}, the code of the municipality");
+                }
+
+                if (file is not null && count is null && date is null && has is null)
+                {
+                    entry.Error(entry.MarkOf("dataset"), $"'{dataset}' does not say where the file tells whether there is something: count, date or has");
+                }
+
                 if (catalog.Dataset(dataset) is null)
                 {
                     entry.Error(entry.MarkOf("dataset"), $"unknown dataset '{dataset}'");
                 }
-                else if (!links.TryAdd(dataset, new PortalLink(portal, dataset, topic, source, holds, holdsIt, everywhere)))
+                else if (!links.TryAdd(dataset, new PortalLink(portal, dataset, topic, source, holds, holdsIt, everywhere, shortName, json, count, date, has)))
                 {
                     entry.Error(entry.MarkOf("dataset"), $"'{dataset}' already leads to a portal");
                 }
@@ -92,7 +119,9 @@ public sealed class PortalCatalog
         return map.Diagnostics.HasErrors ? null : new PortalCatalog { Links = links };
     }
 
-    /// <summary>Opens one page of each portal, and says what our links would no longer find. Empty: all is well.</summary>
+    private static bool IsHttps(string value) => Uri.TryCreate(value, UriKind.Absolute, out var url) && url.Scheme == Uri.UriSchemeHttps;
+
+    /// <summary>Opens one page of each portal and the files of one municipality, and says what we would no longer find. Empty: all is well.</summary>
     public async Task<IReadOnlyList<string>> CheckAsync(PoliteFetcher web, CancellationToken cancellationToken)
     {
         var problems = new List<string>();
@@ -109,6 +138,22 @@ public sealed class PortalCatalog
             // The parts are named in the program of the page, each in quotes.
             problems.AddRange(group.Select(l => l.Topic).Distinct(StringComparer.Ordinal).Where(t => !page.Html.Contains($"'{t}'", StringComparison.Ordinal) && !page.Html.Contains($"\"{t}\"", StringComparison.Ordinal))
                 .Select(t => $"{group.Key.Name}: the page has no part '{t}' any more"));
+            if (group.Key.File is null)
+            {
+                continue;
+            }
+
+            var file = await web.DownloadAsync(new Uri(Address(group.Key.File, Sample, "")), 40 * 1024 * 1024, cancellationToken);
+            var figures = file.Ok ? PortalReader.Read(group.Key, group.ToList(), Sample, file.Content!) : null;
+            problems.AddRange(figures is null ? [$"{group.Key.Name}: the file of a municipality cannot be read: {file.Problem ?? "it is not as expected"}"]
+                : group.Where(l => figures.TrueForAll(f => f.Dataset != l.Dataset)).Select(l => $"{group.Key.Name}: the file has nothing about {l.Dataset} any more"));
+            foreach (var json in group.Select(l => l.JsonAddress(Sample)).OfType<string>().Distinct(StringComparer.Ordinal))
+            {
+                if (await web.DownloadAsync(new Uri(json), 40 * 1024 * 1024, cancellationToken) is { Ok: false } gone)
+                {
+                    problems.Add($"{group.Key.Name}: {json} does not open: {gone.Problem ?? $"status {gone.Status}"}");
+                }
+            }
         }
 
         return problems;

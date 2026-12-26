@@ -93,11 +93,11 @@ public static class Overview
                 var d = datasets[place];
                 var count = readings.Count(r => r.States[place] == DatasetState.Available);
                 var portal = input.Portals?.Links.GetValueOrDefault(d.Id);
-                var also = portal is null ? "" : $"<span class=\"e\">{E(L.T($"also on {portal.Portal.Name}", $"anche su {portal.Portal.Name}"))}</span>";
+                var also = portal is null ? "" : $" <span class=\"chip p\">{E(portal.Name ?? portal.Portal.Name)}</span>";
                 var missing = region is null ? 0 : readings.Count(r => r.States[place] == DatasetState.Missing);
                 if (portal is not null && readings.All(r => Portals.IsOnly(d, r.States[place])))
                 {
-                    b.Append($"<li><span class=\"name\">{E(DatasetNames.Short(d))}</span><span class=\"e\">{E(L.T($"on {portal.Portal.Name}", $"su {portal.Portal.Name}"))}</span></li>"); // we do not look for it: a list of who has it would be empty
+                    b.Append($"<li><span class=\"name\">{E(DatasetNames.Short(d))}</span><span class=\"chip p\">{E(portal.Name ?? portal.Portal.Name)}</span></li>"); // we do not look for it: a list of who has it would be empty
                     continue;
                 }
 

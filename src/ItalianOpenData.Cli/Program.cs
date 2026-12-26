@@ -34,11 +34,12 @@ const string Usage = """
                              lines in each municipality; no timetable is kept
       national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many residents,
                              pharmacies, schools, employees, digital projects, fuel stations… each has, where its
-                             waste figures are, when it last voted; no list is kept
+                             waste figures are, when it last voted; no list is kept.
+                             With the name of a portal of catalog/portals.yaml: how much that has for each
       services               Read the pages of places and events of the municipalities' sites: where they are and how
                              much they list, never what
       check                  Check every link
-      portals                Check that the national portals of catalog/portals.yaml still have the pages the site leads to
+      portals                Check that the national portals of catalog/portals.yaml still have the pages and files the site leads to
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
       run                    check, score and site, in this order
@@ -78,7 +79,7 @@ const string Usage = """
       --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
                          'iod run' closes (default: every command is an update of its own)
       --pages yes        On the first of several commands: meanwhile, read what national bodies publish with a page for each
-                         municipality (pages of catalog/national-sources.yaml), one at a time, until the others end
+                         municipality (pages of catalog/national-sources.yaml, files of catalog/portals.yaml), until the others end
       --pause-after <minutes>  With several commands: after so long, once a step ends, save and stop
       --skip <number>    With several commands: the first ones, already done before a pause
       --allow-drops yes  compare: only say what went missing
@@ -281,16 +282,22 @@ async Task<int> Update()
         return 1;
     }
 
-    // With --pages, the pages of catalog/national-sources.yaml are read while the steps do the rest, on a site of their own:
+    // With --pages, the pages of catalog/national-sources.yaml and the files of catalog/portals.yaml are read while the steps do the rest, on sites of their own:
     // one every two seconds, they take hours, and this way no update gets longer.
     var stopPages = false;
     Task<List<NationalSourceState>>? pagesRead = null;
+    Task<List<PortalState>>? portalsRead = null;
     if (steps[0].Options.ContainsKey("pages"))
     {
         var diagnostics = new Diagnostics();
         if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { Pages.Count: > 0 } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
         {
             pagesRead = ReadPages(index, pagesOf.Pages, former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
+        }
+
+        if (File.Exists(Path.Combine(root, PortalCatalog.FileName)) && PortalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { } portals)
+        {
+            portalsRead = ReadPortals(index, portals, null, () => Volatile.Read(ref stopPages));
         }
 
         Print(diagnostics);
@@ -384,6 +391,21 @@ async Task<int> Update()
             }
 
             pagesRead = null;
+        }
+
+        if (portalsRead is not null)
+        {
+            Volatile.Write(ref stopPages, true);
+            try
+            {
+                KeepPortals(index, await portalsRead);
+            }
+            catch (Exception ex) when (IsExpected(ex))
+            {
+                Console.Error.WriteLine($"portal: the files were not read: {ex.Message}");
+            }
+
+            portalsRead = null;
         }
 
         var path = DatabasePath();
@@ -823,7 +845,9 @@ async Task<int> RunNational(IndexData index)
         return 1;
     }
 
-    if (positional.FirstOrDefault(id => catalog.Sources.All(s => s.Id != id) && catalog.Pages.All(p => p.Id != id)) is { } unknown)
+    // A portal too, when it is named: `iod national cruscotto-italia --budget 5` reads its files for five minutes.
+    var portals = positional.Count > 0 && File.Exists(Path.Combine(root, PortalCatalog.FileName)) ? PortalCatalog.Load(root, index.Repository.Catalog, diagnostics) : null;
+    if (positional.FirstOrDefault(id => catalog.Sources.All(s => s.Id != id) && catalog.Pages.All(p => p.Id != id) && portals?.Links.Values.Any(l => l.Portal.Id == id) != true) is { } unknown)
     {
         return UsageError($"'{unknown}' is not a source of {NationalCatalog.FileName}");
     }
@@ -867,6 +891,11 @@ async Task<int> RunNational(IndexData index)
         {
             read = [.. read, .. states];
         }
+    }
+
+    if (portals is not null)
+    {
+        KeepPortals(index, await ReadPortals(index, portals, positional, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow)));
     }
 
     var merged = NationalIndexer.Merge(catalog, index.National, read);
@@ -930,6 +959,29 @@ async Task<List<NationalSourceState>> ReadPages(IndexData index, IReadOnlyList<N
     }
 
     return states;
+}
+
+// The file each portal has for a municipality, for how much there is and of when; only these portals, when some are named.
+async Task<List<PortalState>> ReadPortals(IndexData index, PortalCatalog catalog, IReadOnlyList<string>? only, Func<bool> stop)
+{
+    using var client = FileClient();
+    var reader = new PortalReader(FileFetcher(client), index.Repository.Municipalities.Select(m => m.Info.IstatCode).ToList(), Clock, Console.Out);
+    var states = new List<PortalState>();
+    foreach (var portal in catalog.Links.Values.GroupBy(l => l.Portal).Where(g => only?.Contains(g.Key.Id) != false))
+    {
+        if (!stop() && await reader.RunAsync(portal.Key, portal.ToList(), index.Portals.Portals.Find(p => p.Id == portal.Key.Id), stop, CancellationToken.None) is { } state)
+        {
+            states.Add(state);
+        }
+    }
+
+    return states;
+}
+
+static void KeepPortals(IndexData index, List<PortalState> read)
+{
+    index.Portals = new PortalFile { Portals = index.Portals.Portals.Where(p => read.TrueForAll(r => r.Id != p.Id)).Concat(read).OrderBy(p => p.Id, StringComparer.Ordinal).ToList() };
+    index.Changed |= read.Count > 0;
 }
 
 // For the large files of a few publishers: no limit on the whole download, only on the wait for an answer.
@@ -1117,6 +1169,7 @@ int Site(IndexData? index = null)
     {
         CorrectedWebsites = Corrections.Websites(root),
         Portals = File.Exists(Path.Combine(root, PortalCatalog.FileName)) ? PortalCatalog.Load(root, index.Repository.Catalog, quiet) : null,
+        PortalFigures = index.Portals,
     };
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");

@@ -144,6 +144,50 @@ public static class NationalLists
         : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
         ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate ?? (source.List.ReadAt is { } read ? DateOnly.FromDateTime(read.UtcDateTime) : null):yyyy-MM-dd}");
 
+    /// <summary>The names of the publishers in a word or two, by the start of the id of their lists.</summary>
+    private static readonly (string Start, string En, string It)[] ShortNames =
+    [
+        ("pharmacies", "Health", "Salute"), ("schools", "Education", "Istruzione"), ("waste", "ISPRA", "ISPRA"), ("votes", "Interior", "Interno"), ("population", "ISTAT", "ISTAT"),
+        ("staff-accounts", "Treasury", "Ragioneria"), ("digital-projects", "PA digitale", "PA digitale"), ("fuel-stations", "MIMIT", "MIMIT"), ("eu-tenders", "TED", "TED"), ("traffic-zones", "MIT", "MIT"),
+        ("markets", "Region", "Regione"), ("wifi", "Region", "Regione"), ("defibrillators", "Province", "Provincia"), ("parking", "Open Data Hub", "Open Data Hub"), ("charging", "Open Data Hub", "Open Data Hub"), ("traffic-fines", "Interior", "Interno"),
+    ];
+
+    /// <summary>The publisher of a list, for a label; as the catalog calls it, when it has no short name.</summary>
+    internal static string ShortName(string id, string publisher) =>
+        ShortNames.FirstOrDefault(n => id.StartsWith(n.Start, StringComparison.Ordinal)) is { Start: not null } known ? L.T(known.En, known.It) : publisher.Split(" - ")[0];
+
+    /// <summary>The lists that have something about a dataset: of the votes, the last first; otherwise what can be counted.</summary>
+    public static IEnumerable<Source> Of(Reading reading, string dataset) =>
+        reading.National.Where(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage)).OrderByDescending(s => IsVote(s) ? s.Counts[0].Edition : null).ThenBy(IsPerMunicipality);
+
+    /// <summary>One list, among the sources of a municipality.</summary>
+    public static DataSource AsSource(Source source, MunicipalityScore m)
+    {
+        var (list, vote) = (source.List, IsVote(source));
+        var links = new List<SourceLink>();
+        if (OwnPage(source, m) is { } own)
+        {
+            links.Add(new SourceLink("page", own));
+        }
+
+        links.Add(new SourceLink("list", list.LandingPage));
+        if (DirectLink.IsWeb(FileOf(source)) && !HasNoFile(list))
+        {
+            links.Add(new SourceLink(source.Counts[0].Kind is NationalReaders.Parking or NationalReaders.Charging ? "live" : "file", FileOf(source)));
+        }
+
+        var counted = !vote && !IsPerMunicipality(source);
+        var title = L.It ? list.TitleIt ?? list.Title : list.Title;
+        return new DataSource(ShortName(list.Id, list.Publisher), "list", list.Publisher, "ok",
+            counted ? $"{title}: {string.Join(" · ", source.Counts.Select(c => $"{Num(c.Count)} {Kind(c.Kind, c.Count)}"))}" : source.Counts.Any(c => c.Kind == Group) ? $"{title}, {L.T("figures of several municipalities together", "dati di più comuni insieme")}" : title, links)
+        {
+            Count = counted ? source.Counts.Where(c => c.Kind is not ("hotspot_faulty" or "hotspot_unknown")).Sum(c => c.Count) : null,
+            Period = Date(source),
+            Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote ? Date(source)[..4] : null,
+            License = list.License,
+        };
+    }
+
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
         dataset == Traffic && reading.National.Where(s => s.List.Dataset == dataset).SelectMany(s => s.Counts).OrderBy(c => Array.IndexOf(Kinds, c.Kind)).ToList() is { Count: > 0 } traffic

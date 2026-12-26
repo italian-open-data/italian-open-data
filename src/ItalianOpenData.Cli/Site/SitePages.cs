@@ -42,6 +42,9 @@ public static class SitePages
         /// <summary>The national portals the pages lead to; null for none.</summary>
         public PortalCatalog? Portals { get; init; }
 
+        /// <summary>How much those portals have for each municipality.</summary>
+        public PortalFile? PortalFigures { get; init; }
+
         /// <summary>The website and the transparency section to show for a municipality.</summary>
         public (string? Website, string? Section) Addresses(string istatCode, Model.Municipality? record) =>
             OfficialAddress.ToShow(record, Survey?.Municipalities.FirstOrDefault(e => e.IstatCode == istatCode), CorrectedWebsites.GetValueOrDefault(istatCode));
@@ -219,38 +222,42 @@ public static class SitePages
             b.Append("</ul>");
         }
 
-        b.Append($"<p class=\"note\">{L.T("A name leads to the latest file, or to the page where we looked.", "Il nome porta all'ultimo file, o alla pagina in cui abbiamo cercato.")}{(input.Portals is { Links.Count: > 0 } portals ? " " + Site.Portals.Note(portals) : "")}</p><div class=\"boxes\">");
-        var onPortals = Site.Portals.Places(input.Portals, m.Datasets);
+        b.Append($"<p class=\"note\">{L.T("Each label is a source and opens it; click a name to see them all.", "Ogni etichetta è una fonte, e la apre; un clic sul nome le mostra tutte.")} {L.T("The count is of the data with at least one source, whoever publishes them.", "Il conteggio è dei dati con almeno una fonte, chiunque li pubblichi.")}{(input.Portals is { Links.Count: > 0 } portals ? " " + Site.Portals.Note(portals) : "")}</p><div class=\"boxes\">");
+        var byPortal = Site.Portals.Places(input.Portals, reading);
         foreach (var theme in Themes.Of(input.Repository?.Catalog, m.Datasets))
         {
-            var count = Themes.Count(theme, reading.States, onPortals);
-            Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}", count.Elsewhere > 0 ? Site.Portals.More(count.Elsewhere, input.Portals!) : null);
+            var count = Themes.Count(theme, reading.States, byPortal);
+            Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}", $" data-theme=\"{(theme.Id.Length == 0 ? "none" : E(theme.Id))}\" data-file=\"../{MunicipalityDetail.File(m.IstatCode)}\"");
+            var rest = new List<(string Label, string Name)>();
             foreach (var place in theme.Places)
             {
-                var (d, state) = (m.Datasets[place], reading.States[place]);
-                var link = DirectLink.Of(input, reading, place, records?.GetValueOrDefault(d.Id), sections.GetValueOrDefault(d.Id));
-                var portal = state == DatasetState.NotApplicable ? null : input.Portals?.Links.GetValueOrDefault(d.Id);
-                var onlyThere = portal is not null && Site.Portals.IsOnly(d, state);
-                var name = E(DatasetNames.Short(d) + (theme.Counted.Contains(place) || onlyThere ? "" : L.T(" (national list)", " (elenco nazionale)")));
-                b.Append(link is null ? $"<li>{name}" : $"<li><a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>");
-                var says = Themes.IsFound(state) ? NationalLists.Count(reading, d.Id) ?? ServiceLists.Says(reading.Service(d.Id)) ?? link?.Says() ?? "" : "";
-                b.Append(portal is null ? "" : "<span>");
-                if (!onlyThere)
+                var (d, state, record) = (m.Datasets[place], reading.States[place], records?.GetValueOrDefault(m.Datasets[place].Id));
+                var sources = Sources.Of(input, reading, place, record, sections.GetValueOrDefault(d.Id));
+                var looked = DirectLink.Of(input, reading, place, record, sections.GetValueOrDefault(d.Id))?.Url;
+                var why = state == DatasetState.NotSearched && d.Holder == "municipality" && reading.Obstacle is { } obstacle ? obstacle.Label : Reading.Label(state);
+                if (sources.Count == 0)
                 {
-                    b.Append(state == DatasetState.Available
-                        ? $"<span class=\"o\">✓ {E(says.Length == 0 ? Reading.Label(state) : says)}</span>"
-                        : $"<span{(state == DatasetState.Closed ? " class=\"x\"" : "")}>{E(Reading.Label(state) + (says.Length == 0 ? "" : $" · {says}"))}</span>");
+                    // Nothing to open: said once for all those with the same reason, each with the page where we looked.
+                    var only = Site.Portals.IsOnly(d, state) && input.Portals?.Links.ContainsKey(d.Id) == true;
+                    var name = E(DatasetNames.Short(d));
+                    rest.Add((only ? Reading.Label(DatasetState.NoneListed) : why, looked is null ? name : $"<a href=\"{E(looked)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>"));
+                    continue;
                 }
 
-                if (portal is not null)
-                {
-                    b.Append($"<a class=\"e\" href=\"{E(portal.Address(m.IstatCode))}\" target=\"_blank\" rel=\"noopener noreferrer\">{E(Site.Portals.Says(portal, state))}</a><small>{E(Site.Portals.Source(portal))}</small>");
-                }
-
-                b.Append(portal is null ? "</li>" : "</span></li>");
+                // What the site of the municipality says of it, when it is not among the sources.
+                var own = d.Holder != "municipality" || sources.Any(s => s.Kind == "municipality") ? "" : $" data-own=\"{E(Themes.IsFound(state) ? L.T("not looked for on its site", "non cercato sul suo sito") : why)}\"";
+                b.Append($"<li><button type=\"button\" class=\"n\" data-d=\"{E(d.Id)}\"{own} data-tip=\"{E(Title(d))}\" aria-expanded=\"false\">{E(DatasetNames.Short(d))}</button>");
+                Sources.Labels(b, sources);
+                b.Append("</li>");
             }
 
-            b.Append("</ul></div>");
+            b.Append("</ul>");
+            foreach (var group in rest.GroupBy(r => r.Label, StringComparer.Ordinal))
+            {
+                b.Append($"<p class=\"rest\"><b>{E(char.ToUpper(group.Key[0], CultureInfo.InvariantCulture) + group.Key[1..])}</b>: {string.Join(", ", group.Select(r => r.Name))}</p>");
+            }
+
+            b.Append("</div>");
         }
 
         b.Append("</div></section>");

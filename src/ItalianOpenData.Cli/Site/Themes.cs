@@ -7,25 +7,21 @@ namespace ItalianOpenData.Site;
 
 /// <summary>A theme with the datasets it holds, as places in the list of the datasets of a municipality.</summary>
 /// <param name="Optional">None of its datasets is mandatory: published by choice, so nobody is behind for not having them.</param>
-/// <param name="Own">In a theme with something mandatory, the places of what the municipality itself publishes: only those count, and what a national list adds is shown beside them. Null: all.</param>
-public sealed record Theme(string Id, string Name, string? About, bool Optional, IReadOnlyList<int> Places, IReadOnlyList<int>? Own = null)
-{
-    public IReadOnlyList<int> Counted => Own ?? Places;
-}
+public sealed record Theme(string Id, string Name, string? About, bool Optional, IReadOnlyList<int> Places);
 
-/// <summary>How much of a theme a municipality has.</summary>
-/// <param name="Open">Datasets with a file that opens.</param>
+/// <summary>How much of a theme can be looked up for a municipality, whoever publishes it.</summary>
+/// <param name="Open">Datasets with at least a source: a file of the municipality that opens, a national list, a portal.</param>
 /// <param name="Total">Datasets it could have (without the ones that do not apply to it).</param>
 /// <param name="Unknown">Datasets we looked for, of which we cannot say whether they are there.</param>
-/// <param name="Elsewhere">Of the datasets it could have, those we have no open file of, but a national portal has a page for: never in <paramref name="Open"/>.</param>
+/// <param name="ByPortal">Of <paramref name="Open"/>, those only a portal has.</param>
 /// <param name="Waiting">Mandatory datasets new in the catalog, to look for at the next reading: they are in the total, so that a theme is not all there before we have looked.</param>
-public sealed record ThemeCount(int Open, int Total, int Unknown, int Waiting, bool AnyFound, bool AnyMissing, int Elsewhere = 0)
+public sealed record ThemeCount(int Open, int Total, int Unknown, int Waiting, bool AnyFound, bool AnyMissing, int ByPortal = 0)
 {
     /// <summary>We cannot say anything: a site that blocks us, or datasets nobody has looked for.</summary>
-    public bool NothingKnown => !AnyFound && !AnyMissing;
+    public bool NothingKnown => Open == 0 && !AnyFound && !AnyMissing;
 
-    /// <summary>The look of the tile: all open, some open, there but closed, only on a national portal, none.</summary>
-    public string Css => Total > 0 && Open == Total ? "full" : Open > 0 ? "part" : AnyFound ? "closed" : Elsewhere > 0 ? "else" : "none";
+    /// <summary>The look of the tile: all open, some open, there but closed, none.</summary>
+    public string Css => Total > 0 && Open == Total ? "full" : Open > 0 ? "part" : AnyFound ? "closed" : "none";
 }
 
 /// <summary>
@@ -58,30 +54,30 @@ public static class Themes
         return known.Select(t => (t.Id, Name: L.It ? t.NameIt ?? t.Name : t.Name, About: L.It ? t.AboutIt ?? t.About : t.About))
             .Append(("", L.T("Datasets", "Dati"), null))
             .Where(t => places.Contains(t.Id))
-            .Select(t => new Theme(t.Id, t.Name, t.About, !places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)), places[t.Id].Select(x => x.Place).ToList(),
-                places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)) ? places[t.Id].Where(x => x.Dataset.Holder == "municipality").Select(x => x.Place).ToList() : null))
+            .Select(t => new Theme(t.Id, t.Name, t.About, !places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)), places[t.Id].Select(x => x.Place).ToList()))
             .ToList();
     }
 
     /// <summary>What does not apply, is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
-    /// <param name="portals">The places a national portal has for every municipality (<see cref="Portals.Places"/>).</param>
+    /// <param name="portals">The places a national portal has something about here (<see cref="Portals.Places"/>).</param>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states, IReadOnlySet<int>? portals = null)
     {
-        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent or DatasetState.NotInTimetables)).ToList();
+        var byPortal = theme.Places.Count(p => states[p] != DatasetState.Available && portals?.Contains(p) == true);
+        var rest = theme.Places.Where(p => portals?.Contains(p) != true || states[p] == DatasetState.Available).Select(p => states[p]).ToList();
+        var own = rest.Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent or DatasetState.NotInTimetables)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
-        var waiting = theme.Optional ? 0 : theme.Counted.Count(p => states[p] == DatasetState.NotSearched);
-        return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count + waiting, own.Count - found - missing, waiting, found > 0, missing > 0,
-            theme.Counted.Count(p => portals?.Contains(p) == true && Portals.Helps(states[p])));
+        var waiting = theme.Optional ? 0 : rest.Count(s => s == DatasetState.NotSearched);
+        return new ThemeCount(own.Count(s => s == DatasetState.Available) + byPortal, own.Count + waiting + byPortal, own.Count - found - missing, waiting, found > 0, missing > 0, byPortal);
     }
 
     /// <summary>The dataset is there, whether or not its files open.</summary>
     public static bool IsFound(DatasetState s) => s is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed or DatasetState.NoPeriod or DatasetState.Expired;
 
     /// <summary>The top of a theme's box: its drawing, its name, how much there is.</summary>
-    public static void Heading(StringBuilder b, Theme theme, string css, string? count, string? elsewhere = null)
+    public static void Heading(StringBuilder b, Theme theme, string css, string? count, string attributes = "")
     {
-        b.Append($"<div class=\"box\"><header><span class=\"th {css}{(theme.Optional ? " opt" : "")}\">{Drawing(theme.Id)}</span><h3>{E(theme.Name)}{(theme.Optional ? $" <small class=\"sub\">{L.T("optional", "facoltativi")}</small>" : "")}</h3>{(count is null ? "" : $"<b>{E(count)}{(elsewhere is null ? "" : $"<small class=\"e\">{E(elsewhere)}</small>")}</b>")}</header>");
+        b.Append($"<div class=\"box\"{attributes}><header><span class=\"th {css}{(theme.Optional ? " opt" : "")}\">{Drawing(theme.Id)}</span><h3>{E(theme.Name)}{(theme.Optional ? $" <small class=\"sub\">{L.T("optional", "facoltativi")}</small>" : "")}</h3>{(count is null ? "" : $"<b>{E(count)}</b>")}</header>");
         b.Append(theme.About is null ? "" : $"<p class=\"note\">{E(theme.About)}</p>").Append("<ul class=\"rows\">");
     }
 

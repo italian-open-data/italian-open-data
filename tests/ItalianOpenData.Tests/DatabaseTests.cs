@@ -315,6 +315,26 @@ public sealed class DatabaseTests : IDisposable
         Assert.Empty(DatabaseReader.Services(older).Pages);
     }
 
+    [Fact]
+    public void What_the_portals_have_is_read_back_and_a_database_without_it_still_opens()
+    {
+        var page = new PortalPage("071020", Now.AddDays(-3), 1, [new PortalFigure("A01", 81, "2026-11-05"), new PortalFigure("C01", null, null)]);
+        var state = new PortalState { Id = "board", AttemptedAt = Now, Reason = "rate_limited", Problem = "slow down", Failures = 1, Municipalities = [page, page with { IstatCode = "071999" }] };
+
+        var result = Build(Sources([], portals: new PortalFile { Portals = [state] })); // it compares what it reads back
+
+        Assert.Contains("1 files of national portals about municipalities that are not in the index", result.LeftOut);
+        Assert.Equal(["071020|board|A01|81|2026-11-05", "071020|board|C01||"], Query("SELECT * FROM portal_figure"));
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        {
+            using var drop = new SqliteCommand("DROP TABLE portal_figure; DROP TABLE portal_page; DROP TABLE portal", connection);
+            drop.ExecuteNonQuery();
+        }
+
+        using var older = DatabaseReader.Open(DatabasePath);
+        Assert.Empty(DatabaseReader.Portals(older).Portals);
+    }
+
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);
 
     private static DatabaseSources Sources(
@@ -324,7 +344,8 @@ public sealed class DatabaseTests : IDisposable
         ScoreHistory? history = null,
         TransitFile? transit = null,
         NationalFile? national = null,
-        ServiceFile? services = null)
+        ServiceFile? services = null,
+        PortalFile? portals = null)
     {
         var repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), records));
         return new DatabaseSources
@@ -336,6 +357,7 @@ public sealed class DatabaseTests : IDisposable
             Transit = transit ?? new TransitFile(),
             National = national ?? new NationalFile(),
             Services = services ?? new ServiceFile(),
+            Portals = portals ?? new PortalFile(),
             Scores = new ScoresFile { MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 22), Municipalities = [] },
             History = history ?? new ScoreHistory(),
             SourceCommit = "abc123",

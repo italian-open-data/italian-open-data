@@ -124,14 +124,16 @@ comuni che ci bloccano.
 | BDNCP, ANAC | Appalti | No, "Request Rejected" da qui |
 | PerlaPA, Funzione pubblica | Consulenti, incarichi | Contiene nomi: fuori |
 
-### Cruscotto Italia: solo i link
+### Cruscotto Italia
 
 [Cruscotto Italia](https://cruscotto-italia.dati.gov.it/), di AgID, ha una pagina per ogni comune che mette insieme i dati di una
 ventina di enti nazionali (CC BY 4.0). Provato il 26 dicembre su due comuni il cui sito per noi è chiuso, Cerignola e Portici: ha
 sette cose a cui non arrivavamo, e altre che non raccogliamo. **Ha esattamente i nostri 7.894 comuni, con gli stessi codici.**
 
-Non lo leggiamo: il suo robots.txt ci fa entrare, ma la sua guida chiede di non scaricare tutto. Dal codice ISTAT ricaviamo
-l'indirizzo della pagina ([`catalog/portals.yaml`](../../catalog/portals.yaml)), e ad aprirla è una persona.
+Dal codice ISTAT ricaviamo l'indirizzo della pagina ([`catalog/portals.yaml`](../../catalog/portals.yaml)). **Una volta al mese apriamo
+anche il file di ogni comune**, uno ogni due secondi, e teniamo solo quante cose ci sono e di quando
+([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#portali-nazionali)). Il suo robots.txt e le sue regole d'uso lo permettono: il loro limite è molto
+più alto, e per molti comuni chiedono di usare proprio questi file.
 
 | Dato | Chi lo produce | Che cosa c'è |
 |---|---|---|
@@ -144,10 +146,12 @@ l'indirizzo della pagina ([`catalog/portals.yaml`](../../catalog/portals.yaml)),
 | Colonnine di ricarica (C14) | GSE | Tutte le reti: le nostre sono due |
 | Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo |
 
-**Le regole.** Quello che troviamo noi viene sempre prima. Questi link hanno un colore loro, le parole "consultabile su Cruscotto
-Italia", il nome di chi produce i dati e un conteggio a parte: "1 su 8, più 1 su Cruscotto Italia". Non diciamo mai che il comune li pubblica,
-né che per lui ci sia qualcosa. Ospedali e colonnine non sono dappertutto, quindi non si contano. Il registro del terzo settore resta fuori:
-nomina persone. Una volta a settimana `iod portals` apre una pagina e controlla che le parti a cui portiamo ci siano ancora.
+**Le regole.** Un dato può avere più fonti: ognuna ha la sua etichetta, e prima vengono quelle che apriamo noi. Quelle di Cruscotto Italia
+sono viola, con il nome di chi produce i dati ("SIOPE 2026", "ANAC 130"). Contano fra i dati consultabili, non fra quelli che il comune
+pubblica: non diciamo mai che lo faccia, e i punteggi non le vedono. Finché il suo file non è letto, ospedali e colonnine mostrano "?",
+perché non sono dappertutto. Alcuni argomenti hanno un file loro, che una pagina o un gioco possono leggere direttamente (`json`); contratti
+e opere sono solo nel file generale. A quello il sito non porta, perché nomina persone (il registro del terzo settore), e di quella parte
+non teniamo niente. Una volta a settimana `iod portals` controlla che la pagina e i file ci siano ancora.
 
 ## Obbligatori, ma fuori da "Amministrazione trasparente"
 

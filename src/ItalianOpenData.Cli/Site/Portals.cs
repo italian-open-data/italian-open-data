@@ -5,42 +5,67 @@ using ItalianOpenData.Scoring;
 namespace ItalianOpenData.Site;
 
 /// <summary>
-/// The links to the national portals (catalog/portals.yaml): what a citizen can look up there. We have not read it, so it
-/// never counts as found: it has a colour, a word and a count of its own.
+/// The sources we reach through a national portal (catalog/portals.yaml): it says how much there is and of when, and has the page to
+/// look it up. They count among what can be looked up, never among what the municipality publishes, and have a colour of their own.
 /// </summary>
 public static class Portals
 {
-    /// <summary>The datasets the count can include, as places in the list: without those that many municipalities do not have.</summary>
-    public static IReadOnlySet<int> Places(PortalCatalog? catalog, IReadOnlyList<DatasetScore> datasets) =>
-        datasets.Index().Where(x => catalog?.Links.GetValueOrDefault(x.Item.Id) is { Everywhere: true }).Select(x => x.Index).ToHashSet();
+    /// <summary>
+    /// Whether the portal has something about the dataset here. Before its file is read, what every municipality has is there; the
+    /// rest, a hospital, we do not know.
+    /// </summary>
+    public static bool Has(PortalLink link, Reading reading) =>
+        reading.Portals.GetValueOrDefault(link.Portal.Id) is { } page ? page.Figures.Exists(f => f.Dataset == link.Dataset) : link.Everywhere;
 
-    /// <summary>Whether the portal adds something: not to what opens already, nor to what does not apply.</summary>
-    public static bool Helps(DatasetState state) => state is not (DatasetState.Available or DatasetState.NotApplicable);
+    /// <summary>The places in the list of the datasets that can be looked up on a portal.</summary>
+    public static IReadOnlySet<int> Places(PortalCatalog? catalog, Reading reading) =>
+        reading.Score.Datasets.Index().Where(x => reading.States[x.Index] != DatasetState.NotApplicable && catalog?.Links.GetValueOrDefault(x.Item.Id) is { } link && Has(link, reading)).Select(x => x.Index).ToHashSet();
 
     /// <summary>Nobody looks for the dataset, here or in a national list: the portal is all there is.</summary>
     public static bool IsOnly(DatasetScore d, DatasetState state) => d.Holder != "municipality" && state == DatasetState.NotSearched;
 
-    /// <summary>What the link says: that there is a page, not that there is something on it.</summary>
-    public static string Says(PortalLink link, DatasetState state) => state == DatasetState.Available
-        ? L.T($"also on {link.Portal.Name}", $"anche su {link.Portal.Name}")
-        : link.Everywhere ? L.T($"look it up on {link.Portal.Name}", $"consultabile su {link.Portal.Name}")
-        : L.T($"if there are any, on {link.Portal.Name}", $"se ce ne sono, su {link.Portal.Name}");
+    /// <summary>The source behind the portal; null when it has nothing about the dataset here.</summary>
+    public static DataSource? Of(SitePages.Inputs input, Reading reading, string dataset)
+    {
+        if (input.Portals?.Links.GetValueOrDefault(dataset) is not { } link)
+        {
+            return null;
+        }
 
-    public static string Source(PortalLink link) => L.T($"data: {link.Source}", $"dati: {link.Source}");
+        var figure = reading.Portals.GetValueOrDefault(link.Portal.Id)?.Figures.Find(f => f.Dataset == dataset);
+        var read = reading.Portals.ContainsKey(link.Portal.Id);
+        if (read && figure is null)
+        {
+            return null;
+        }
+
+        var istat = reading.Score.IstatCode;
+        var links = new List<SourceLink> { new("page", link.Address(istat)) };
+        if (figure is not null && link.JsonAddress(istat) is { } json)
+        {
+            links.Add(new SourceLink("json", json));
+        }
+
+        return new DataSource(link.Name ?? link.Portal.Name, "portal", link.Source, "ok", Holds(link), links)
+        {
+            Count = figure?.Count,
+            Period = figure?.Period,
+            Word = figure is null ? link.Everywhere ? null : "?" : figure.Count is null && figure.Period is { Length: > 4 } day ? day[..4] : null, // the year is enough beside a name
+            Via = link.Portal.Name,
+            License = link.Portal.License,
+        };
+    }
 
     public static string Holds(PortalLink link) => L.It ? link.HoldsIt ?? link.Holds : link.Holds;
-
-    /// <summary>"1 more on Cruscotto Italia", for a count.</summary>
-    public static string More(int count, PortalCatalog catalog) => L.T($"{count} more on {Name(catalog)}", $"più {count} su {Name(catalog)}");
 
     /// <summary>The name of the portal; when there are several, what they are.</summary>
     public static string Name(PortalCatalog catalog) =>
         catalog.Links.Values.Select(l => l.Portal.Name).Distinct(StringComparer.Ordinal).ToList() is [var one] ? one : L.T("the national portals", "i portali nazionali");
 
-    /// <summary>What these links are, once on a page.</summary>
+    /// <summary>What these sources are, once on a page.</summary>
     public static string Note(PortalCatalog catalog) => string.Join(' ', catalog.Links.Values.Select(l => l.Portal).Distinct().Select(p => L.T(
-        $"In violet, what can be looked up on <a href=\"{E(p.LandingPage)}\">{E(p.Name)}</a>, the portal of {E(p.Publisher)} that gathers the data of other bodies: we only lead there, and it does not mean that the municipality publishes them.",
-        $"In viola, quello che si può consultare su <a href=\"{E(p.LandingPage)}\">{E(p.Name)}</a>, il portale di {E(p.Publisher)} che raccoglie i dati di altri enti: noi portiamo solo lì, e non vuol dire che il comune li pubblichi.")));
+        $"In violet, the official sources we reach through <a href=\"{E(p.LandingPage)}\">{E(p.Name)}</a>, the portal of {E(p.Publisher)} that gathers them: it does not mean that the municipality publishes them.",
+        $"In viola, le fonti ufficiali che raggiungiamo attraverso <a href=\"{E(p.LandingPage)}\">{E(p.Name)}</a>, il portale di {E(p.Publisher)} che le raccoglie: non vuol dire che il comune pubblichi quei dati.")));
 
     private static string E(string text) => WebUtility.HtmlEncode(text);
 }

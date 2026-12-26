@@ -16,7 +16,8 @@ skip=${1:-0}
 part=$(mktemp)
 trap 'rm -f "$part"' EXIT
 
-# --pages: meanwhile it reads the pages that a ministry has for each municipality, one every two seconds, as long as the steps last.
+# --pages: meanwhile it reads the pages that a ministry has for each municipality, and the files of the national portals,
+# one every two seconds on each site, as long as the steps last.
 # The links take as long as the publications, so they are three steps: each goes on from the links the one before did not reach.
 steps=(
   survey --max-age 30 --budget 45 --pages yes

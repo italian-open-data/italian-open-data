@@ -335,6 +335,36 @@ CREATE TABLE national_count (
 ) WITHOUT ROWID;
 CREATE INDEX national_count_source ON national_count (source_id);
 
+-- ---- National portals: how much each has for a municipality, never the data ----
+
+-- The portals of catalog/portals.yaml. After a failure, what is known of the municipalities is still of the last good reading.
+CREATE TABLE portal (
+  id              TEXT PRIMARY KEY,
+  attempted_at    TEXT NOT NULL,
+  reason          TEXT,
+  problem         TEXT,
+  failures        INTEGER NOT NULL DEFAULT 0
+) WITHOUT ROWID;
+
+-- The municipalities whose file was read, and when.
+CREATE TABLE portal_page (
+  istat_code      TEXT NOT NULL REFERENCES municipality,
+  portal_id       TEXT NOT NULL REFERENCES portal ON DELETE CASCADE,
+  read_at         TEXT NOT NULL,
+  reader_version  INTEGER NOT NULL,
+  PRIMARY KEY (istat_code, portal_id)
+) WITHOUT ROWID;
+
+-- No row, for a municipality whose file was read: the portal has nothing about that dataset there.
+CREATE TABLE portal_figure (
+  istat_code      TEXT NOT NULL REFERENCES municipality,
+  portal_id       TEXT NOT NULL REFERENCES portal ON DELETE CASCADE,
+  dataset_id      TEXT NOT NULL REFERENCES dataset,
+  item_count      INTEGER,                      -- null: nothing to count
+  period          TEXT,                         -- 2026, 2026-12 or 2026-12-26; null: it does not say
+  PRIMARY KEY (istat_code, portal_id, dataset_id)
+) WITHOUT ROWID;
+
 -- ---- Pages of services on the municipality's site: where they are and how much they list, never what ----
 
 -- Places (B04) and events (B07), read by `iod services`. After a failure, what is read_at and before is still of the last good reading.

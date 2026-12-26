@@ -89,6 +89,16 @@ public static class DatabaseVerifier
             }),
             Part(async differences =>
             {
+                var database = await Read(DatabaseReader.Portals);
+                Compare(differences, "portal", sources.Portals.Portals.Select(p => (p.Id, p with { Municipalities = [] })), database.Portals.Select(p => (p.Id, p with { Municipalities = [] })), AppJsonContext.Default.PortalState);
+                Compare(
+                    differences, "file of a portal",
+                    sources.Portals.Portals.SelectMany(p => p.Municipalities.Where(m => known.Contains(m.IstatCode)).Select(m => ($"{p.Id} {m.IstatCode}", m))),
+                    database.Portals.SelectMany(p => p.Municipalities.Select(m => ($"{p.Id} {m.IstatCode}", m))),
+                    AppJsonContext.Default.PortalPage);
+            }),
+            Part(async differences =>
+            {
                 var database = await Read(DatabaseReader.Services);
                 Compare(
                     differences, "service page",
