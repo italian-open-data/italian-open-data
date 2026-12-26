@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-25 23:54 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-26 01:49 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -11,10 +11,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Result | Municipalities | Share |
 |---|---:|---:|
 | Known transparency platform | 5148 | 65 % |
-| Unknown platform: to study | 67 | 1 % |
+| Unknown platform: to study | 66 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1583 | 20 % |
-| Website unreachable | 1073 | 14 % |
+| Website unreachable | 1074 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
