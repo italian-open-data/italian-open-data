@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-26 10:38 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-26 12:42 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,33 +10,33 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5156 | 65 % |
+| Known transparency platform | 5166 | 65 % |
 | Unknown platform: to study | 66 | 1 % |
-| No 'Amministrazione trasparente' link found | 23 | 0 % |
-| robots.txt forbids automated access | 1587 | 20 % |
-| Website unreachable | 1062 | 13 % |
+| No 'Amministrazione trasparente' link found | 6 | 0 % |
+| robots.txt forbids automated access | 1590 | 20 % |
+| Website unreachable | 1066 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 2170 | available |
-| *not recognised* | 1514 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 789 | available |
-| Siscom (`siscom`) | 736 | available |
+| Halley Informatica (`halley`) | 2174 | available |
+| *not recognised* | 1503 | – |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 790 | available |
+| Siscom (`siscom`) | 737 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
-| The municipality's own site (sections of the law, no known vendor) (`section-index`) | 278 | available |
-| OpenCity Italia (OpenContent) (`opencity`) | 206 | available |
+| The municipality's own site (sections of the law, no known vendor) (`section-index`) | 281 | available |
+| OpenCity Italia (OpenContent) (`opencity`) | 205 | available |
 | Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 187 | available |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 162 | available |
 | MyCity (`mycity`) | 121 | available |
 | Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 111 | available |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 102 | available |
 | DG eGov PA (`dg-egov`) | 75 | available |
 | CIC (Piedmont) (`cic`) | 71 | available |
-| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 63 | none |
-| eTrasparenza (`etrasparenza`) | 49 | none |
+| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 64 | none |
+| eTrasparenza (`etrasparenza`) | 50 | none |
 | Italsoft Nuvola PA (`italsoft-nuvolapa`) | 42 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
 | ComuneWeb (comuneweb.it) (`comuneweb`) | 40 | none |
@@ -49,35 +49,36 @@ Which software each municipality uses for its website and its *Amministrazione t
 | trasparenzaPA.it (A Software Factory) (`trasparenzapa`) | 26 | available |
 | APKAPPA, portal before Hypersic (`apkappa-trasparenza`) | 25 | none |
 | Diaphanum (diaphanum.it) (`diaphanum`) | 19 | none |
+| MyPortal (Veneto Region) (`myportal-veneto`) | 17 | available |
 | URBI (PA Digitale) (`urbi`) | 17 | none |
 | ActaGov / ActaCivic (ActaInfo) (`actagov`) | 16 | available |
-| MyPortal (Veneto Region) (`myportal-veneto`) | 16 | available |
 | PA33 / Enti33 (`pa33`) | 16 | available |
+| Traspare (`traspare`) | 16 | available |
 | Plone with Volto (io-Comune), section on the municipality's own site (`plone-volto`) | 15 | available |
-| Traspare (`traspare`) | 15 | available |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 13 | available |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 10 | available |
-| ConTrasparenza (`contrasparenza`) | 9 | available |
+| ConTrasparenza (`contrasparenza`) | 8 | available |
 | OnlinePA (`onlinepa`) | 6 | available |
 | Intradata (`intradata`) | 4 | none |
 | Portale Trasparenza (portaletrasparenza.net) (`portaletrasparenza`) | 4 | none |
 | Akropolis (`akropolis`) | 3 | none |
 | GisMaster (`gismaster`) | 2 | none |
 | Institutional portal at /sito/ (kprt-root) (`kprt`) | 2 | none |
+| Drupal behind an Angular site, section on the municipality's own site (`drupal-entity`) | 1 | available |
 
 ## Institutional websites: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3930 | – |
-| Halley Informatica (hosted website) (`halley`) | 1055 | planned |
-| Municipium (Maggioli) (`municipium`) | 1043 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 780 | planned |
-| WordPress (other theme) (`wordpress`) | 424 | none |
+| *not recognised* | 3929 | – |
+| Halley Informatica (hosted website) (`halley`) | 1056 | planned |
+| Municipium (Maggioli) (`municipium`) | 1042 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 779 | planned |
+| WordPress (other theme) (`wordpress`) | 425 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
 | Siscom (`siscom`) | 89 | planned |
-| Joomla (`joomla`) | 50 | none |
+| Joomla (`joomla`) | 51 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 Municipality by municipality: the [database](../docs/STORAGE.md), and the page "Why not updated" of the site for those that could not be read.
