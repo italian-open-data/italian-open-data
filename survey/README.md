@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-26 03:34 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-26 05:48 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,20 +10,20 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5147 | 65 % |
+| Known transparency platform | 5156 | 65 % |
 | Unknown platform: to study | 66 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
-| robots.txt forbids automated access | 1583 | 20 % |
-| Website unreachable | 1075 | 14 % |
+| robots.txt forbids automated access | 1587 | 20 % |
+| Website unreachable | 1062 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 2163 | available |
-| *not recognised* | 1523 | – |
+| Halley Informatica (`halley`) | 2170 | available |
+| *not recognised* | 1514 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 789 | available |
-| Siscom (`siscom`) | 734 | available |
+| Siscom (`siscom`) | 736 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
 | The municipality's own site (sections of the law, no known vendor) (`section-index`) | 278 | available |
@@ -69,14 +69,14 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3933 | – |
+| *not recognised* | 3930 | – |
 | Halley Informatica (hosted website) (`halley`) | 1055 | planned |
 | Municipium (Maggioli) (`municipium`) | 1043 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 779 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 780 | planned |
 | WordPress (other theme) (`wordpress`) | 424 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
-| Siscom (`siscom`) | 87 | planned |
+| Siscom (`siscom`) | 89 | planned |
 | Joomla (`joomla`) | 50 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
