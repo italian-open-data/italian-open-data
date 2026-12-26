@@ -192,10 +192,10 @@ public static class SitePages
         b.Append($"<section class=\"card\"><h2>{L.T("What there is", "Che cosa c'è")}</h2><p><span class=\"badge g-{Reading.Key(reading.Group)}\">{E(Reading.One(reading.Group))}</span> ");
         if (Reading.IsRead(reading.Group))
         {
-            b.Append(E(L.T($"{reading.Found} of {reading.Expected} mandatory datasets found", $"dati obbligatori trovati: {reading.Found} su {reading.Expected}") + (reading.Found == 0 ? "" : Reading.OpenOf(reading.Open))));
+            b.Append(E(L.T($"{reading.Found} of {reading.Total} mandatory datasets found", $"dati obbligatori trovati: {reading.Found} su {reading.Total}") + (reading.Found == 0 ? "" : Reading.OpenOf(reading.Open))));
             if (reading.Waiting > 0)
             {
-                b.Append(E(L.T($", {reading.Waiting} more to look for at the next reading", $", altri {reading.Waiting} da cercare alla prossima lettura")));
+                b.Append(E(Reading.StillToLookFor(reading.Waiting)));
             }
         }
 

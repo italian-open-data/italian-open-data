@@ -8,7 +8,7 @@ namespace ItalianOpenData.Site;
 /// <summary>How the reading of a municipality ended, over the datasets every municipality must publish (category A).</summary>
 public enum ReadingGroup
 {
-    /// <summary>Every dataset has a sure answer: found, or its section is empty.</summary>
+    /// <summary>Every mandatory dataset has a sure answer: found, or its section is empty.</summary>
     Full,
 
     /// <summary>Read, but for some datasets we do not know yet.</summary>
@@ -116,13 +116,16 @@ public sealed class Reading
     public int Open { get; private init; }
 
     /// <summary>
-    /// Datasets of category A that entered the catalog after the last reading: they are looked for at the next one, and
-    /// until then they say nothing of the municipality, for or against.
+    /// Datasets of category A that entered the catalog after the last reading: they are looked for at the next one. Until
+    /// then they are not missing, but the municipality is not read in full either.
     /// </summary>
     public int Waiting { get; init; }
 
-    /// <summary>Whether every dataset of category A looked for was found.</summary>
-    public bool IsComplete => Expected > 0 && Found == Expected;
+    /// <summary>The mandatory datasets the municipality could have, looked for or not: "13 of 36", never "13 of 13" with 23 to look for.</summary>
+    public int Total => Expected + Waiting;
+
+    /// <summary>Whether every dataset of category A was looked for and found.</summary>
+    public bool IsComplete => Waiting == 0 && Expected > 0 && Found == Expected;
 
     /// <summary>
     /// Whether the municipality enters the rankings: a sure answer for every dataset of category A, every link checked
@@ -189,11 +192,13 @@ public sealed class Reading
         var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
         var read = found > 0 || mandatory.Any(d => findings.ContainsKey(d.Id));
 
+        var waiting = all.Count(d => !mandatory.Contains(d) && !nationalOnly.Contains(d.Id));
+
         // The attempt that went furthest speaks: the transparency section, otherwise the survey of the site.
         var attempt = discovery is not null ? discovery.Attempt() : survey?.Attempt();
         var reason = attempt?.Reason ?? Reason.Ok;
         var group = read
-            ? found <= AlmostNothingAtMost ? ReadingGroup.AlmostNothing : sure ? ReadingGroup.Full : ReadingGroup.Partial
+            ? found <= AlmostNothingAtMost ? ReadingGroup.AlmostNothing : sure && waiting == 0 ? ReadingGroup.Full : ReadingGroup.Partial
             : GroupOf(reason);
 
         var reasons = new List<ReadingReason>();
@@ -228,6 +233,11 @@ public sealed class Reading
                 reasons.Add(new ReadingReason("unclear", L.T("sections not understood", "sezioni non capite"), Remedy.OurWork));
             }
 
+            if (waiting > 0)
+            {
+                reasons.Add(new ReadingReason("new", L.T("new datasets still to look for", "dati nuovi ancora da cercare"), Remedy.OurWork));
+            }
+
             if (notChecked > 0)
             {
                 reasons.Add(new ReadingReason("unchecked", L.T("files still to check", "file ancora da controllare"), Remedy.Wait));
@@ -249,8 +259,8 @@ public sealed class Reading
             Found = found + listed.Count,
             Open = Math.Min(m.Datasets.Index().Count(x => x.Item.Category == Category && states[x.Index] == DatasetState.Available), found + listed.Count),
             Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id) && !nationalOnly.Contains(d.Id)) + listed.Count,
-            Waiting = all.Count(d => !mandatory.Contains(d) && !nationalOnly.Contains(d.Id)),
-            InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
+            Waiting = waiting,
+            InRankings = sure && waiting == 0 && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
     }
 
@@ -309,6 +319,9 @@ public sealed class Reading
     /// <summary>What follows "10 of 13 mandatory datasets found": without it, the tiles, which count what opens, seem not to add up.</summary>
     public static string OpenOf(int open) => L.T($", {open} with a file that opens", $", {open} con un file che si apre");
 
+    /// <summary>What follows it when some entered the catalog after the last reading.</summary>
+    public static string StillToLookFor(int waiting) => L.T($", {waiting} still to look for", $", {waiting} ancora da cercare");
+
     public static string Label(ReadingGroup group) => group switch
     {
         ReadingGroup.Full => L.T("Read in full", "Letti per intero"),
@@ -332,8 +345,8 @@ public sealed class Reading
 
     public static string Explain(ReadingGroup group) => group switch
     {
-        ReadingGroup.Full => L.T("a sure answer, found or missing, for every mandatory dataset we looked for", "una risposta certa, trovato o mancante, per ogni dato obbligatorio cercato"),
-        ReadingGroup.Partial => L.T("for some of the datasets we looked for we do not know yet", "per alcuni dei dati cercati non lo sappiamo ancora"),
+        ReadingGroup.Full => L.T("a sure answer, found or missing, for every mandatory dataset", "una risposta certa, trovato o mancante, per ogni dato obbligatorio"),
+        ReadingGroup.Partial => L.T("for some of the mandatory datasets we do not know yet, or have not looked yet", "per alcuni dei dati obbligatori non lo sappiamo ancora, o non li abbiamo ancora cercati"),
         ReadingGroup.AlmostNothing => L.T("at most 2 datasets found; our reader may have missed some", "al massimo 2 dati trovati; al nostro lettore può essere sfuggito qualcosa"),
         ReadingGroup.Blocked => L.T("robots.txt, access denied, anti-bot page, too many requests", "robots.txt, accesso negato, pagina anti-bot, troppe richieste"),
         ReadingGroup.NoAnswer => L.T("the site does not answer our servers, or its address leads nowhere", "il sito non risponde ai nostri server, o l'indirizzo non porta a nulla"),

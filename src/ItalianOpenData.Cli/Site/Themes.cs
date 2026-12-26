@@ -16,8 +16,9 @@ public sealed record Theme(string Id, string Name, string? About, bool Optional,
 /// <summary>How much of a theme a municipality has.</summary>
 /// <param name="Open">Datasets with a file that opens.</param>
 /// <param name="Total">Datasets it could have (without the ones that do not apply to it).</param>
-/// <param name="Unknown">Datasets of which we cannot say whether they are there.</param>
-public sealed record ThemeCount(int Open, int Total, int Unknown, bool AnyFound, bool AnyMissing)
+/// <param name="Unknown">Datasets we looked for, of which we cannot say whether they are there.</param>
+/// <param name="Waiting">Mandatory datasets new in the catalog, to look for at the next reading: they are in the total, so that a theme is not all there before we have looked.</param>
+public sealed record ThemeCount(int Open, int Total, int Unknown, int Waiting, bool AnyFound, bool AnyMissing)
 {
     /// <summary>We cannot say anything: a site that blocks us, or datasets nobody has looked for.</summary>
     public bool NothingKnown => !AnyFound && !AnyMissing;
@@ -61,13 +62,14 @@ public static class Themes
             .ToList();
     }
 
-    /// <summary>What does not apply, was not looked for yet (new in the catalog) is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
+    /// <summary>What does not apply, is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
     {
         var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent or DatasetState.NotInTimetables)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
-        return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count, own.Count - found - missing, found > 0, missing > 0);
+        var waiting = theme.Optional ? 0 : theme.Counted.Count(p => states[p] == DatasetState.NotSearched);
+        return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count + waiting, own.Count - found - missing, waiting, found > 0, missing > 0);
     }
 
     /// <summary>The dataset is there, whether or not its files open.</summary>

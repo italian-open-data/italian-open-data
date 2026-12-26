@@ -140,6 +140,7 @@ public static class MunicipalitiesPage
             w.WriteString("open", L.T("open", "si aprono"));
             w.WriteString("unknown", L.T("not known", "non lo sappiamo"));
             w.WriteString("found", L.T("found", "trovati"));
+            w.WriteString("waiting", L.T("still to look for", "ancora da cercare"));
             w.WriteString("locale", L.Code);
             w.WriteEndObject();
 
@@ -154,7 +155,7 @@ public static class MunicipalitiesPage
                 w.WriteNumberValue((int)r.Group);
                 w.WriteStringValue(string.Concat(r.States.Select(s => (char)s)));
                 w.WriteNumberValue(r.Found);
-                w.WriteNumberValue(r.Expected);
+                w.WriteNumberValue(r.Total);
                 w.WriteNumberValue(r.Score.LinksWorking);
                 w.WriteNumberValue(r.Score.LinksTotal);
                 w.WriteStartArray();
@@ -174,6 +175,7 @@ public static class MunicipalitiesPage
                     w.WriteNullValue();
                 }
 
+                w.WriteNumberValue(r.Waiting);
                 w.WriteEndArray();
             }
 
@@ -206,19 +208,19 @@ public static class MunicipalitiesPage
         const form=document.getElementById('filters'),body=document.querySelector('#list tbody'),more=document.getElementById('more'),count=document.getElementById('count');
         const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
         const states=Object.fromEntries(D.states),number=new Intl.NumberFormat(W.locale,{useGrouping:'always'}),score=new Intl.NumberFormat(W.locale,{minimumFractionDigits:1,maximumFractionDigits:1});
-        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],read:D.groups[r[4]][2]==='1'}));
+        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],waiting:r[13],read:D.groups[r[4]][2]==='1'}));
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
         const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number),counted:t[5].split(',').map(Number)}));
-        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet, "v" and "z" may have nothing to publish, "b" is in no timetable collected.
-        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0vzb'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
-        return{open,total:s.length,unknown:s.length-found-missing,nothing:!found&&!missing,css:s.length&&open===s.length?'full':open?'part':found?'closed':'none'}};
+        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet (in the total of a mandatory theme), "v" and "z" may have nothing to publish, "b" is in no timetable collected.
+        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0vzb'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length,waiting=t.optional?0:t.counted.filter(p=>r.states[p]==='-').length,total=s.length+waiting;
+        return{open,total,waiting,unknown:s.length-found-missing,nothing:!found&&!missing,css:total&&open===total?'full':open?'part':found?'closed':'none'}};
         // The same count as Reading.Open.
         const opens=r=>Math.min(r.found,D.datasets.filter((d,p)=>d[0][0]==='A'&&r.states[p]==='o').length);
         const tile=(r,t)=>{const c=tally(r,t),b=el('button','th tile '+c.css+(t.optional?' opt':'')),i=el('i','i i-'+t.id);b.type='button';i.setAttribute('aria-hidden','true');
         b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));
-        b.dataset.tip=t.name+': '+(c.nothing?W.unknown:(t.optional?c.open+' '+W.found:c.open+' '+W.of+' '+c.total+' '+W.open)+(c.unknown?' · '+c.unknown+' '+W.unknown:''));
+        b.dataset.tip=t.name+': '+(c.nothing?W.unknown:(t.optional?c.open+' '+W.found:c.open+' '+W.of+' '+c.total+' '+W.open)+(c.unknown?' · '+c.unknown+' '+W.unknown:'')+(c.waiting?' · '+c.waiting+' '+W.waiting:''));
         b.setAttribute('aria-label',r.name+', '+b.dataset.tip);b.setAttribute('aria-expanded','false');return b};
         // The names are there at once, their addresses when the file of the municipality arrives.
         const files=new Map(),file=istat=>{if(!files.has(istat))files.set(istat,iod.load('../data/municipalities/'+istat+'.json.gz').then(m=>new Map(m.datasets.map(d=>[d.id,d.link]))));return files.get(istat)};
@@ -229,7 +231,7 @@ public static class MunicipalitiesPage
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';const tiles=el('div','tiles');let open=null;
         for(const t of themes){const b=tile(r,t);b.addEventListener('click',()=>{const was=open;if(open){open.b.setAttribute('aria-expanded','false');open.p.remove();open=null}
         if(was?.b!==b){open={b,p:panel(r,t)};b.setAttribute('aria-expanded','true');tr.after(open.p)}tr.classList.toggle('open',!!open)});tiles.append(b)}
-        const data=cell('data',tiles);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory+(r.found?', '+opens(r)+' '+W.opens:'')));
+        const data=cell('data',tiles);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory+(r.found?', '+opens(r)+' '+W.opens:'')+(r.waiting?', '+r.waiting+' '+W.waiting:'')));
         const badge=el('span','badge g-'+r.group[0],r.group[1]);if(r.at)badge.dataset.tip=W.tried+': '+r.at;
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
         const files=cell('num files',!r.links||!r.working&&r.why.some(w=>w[0]==='unchecked')?'–':number.format(r.working)+' / '+number.format(r.links));

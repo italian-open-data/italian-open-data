@@ -51,8 +51,12 @@ public static class Overview
         b.Append("</tbody></table>");
         var complete = readings.Count(r => r.IsComplete);
         b.Append(L.T(
-            $"<p><b>{Num(complete)}</b> municipalities publish all the mandatory datasets we looked for.</p>",
-            $"<p><b>{Num(complete)}</b> comuni pubblicano tutti i dati obbligatori che abbiamo cercato.</p>"));
+            $"<p>All the mandatory datasets found in <b>{Num(complete)}</b> {(complete == 1 ? "municipality" : "municipalities")}.</p>",
+            $"<p>Tutti i dati obbligatori trovati in <b>{Num(complete)}</b> {(complete == 1 ? "comune" : "comuni")}.</p>"));
+        if (readings.Count(r => Reading.IsRead(r.Group) && r.Waiting > 0) is > 0 and var waiting)
+        {
+            b.Append($"<p class=\"note\">{L.T($"In {Num(waiting)} municipalities already read, the datasets we added to the catalog later are still to look for: it happens at their next reading.", $"In {Num(waiting)} comuni già letti restano da cercare i dati che abbiamo aggiunto dopo al catalogo: succede alla loro prossima lettura.")}</p>");
+        }
         if (region is null)
         {
             b.Append($"<p class=\"note\"><a href=\"municipalities/index.html\">{L.T("All the municipalities, with the data of each and the reasons", "Tutti i comuni, con i dati di ognuno e i motivi")}</a> · <a href=\"{RegionSummary.Index}\">{L.T("Region by region", "Regione per regione")}</a></p>");
@@ -187,7 +191,8 @@ public static class Overview
 
     private static string Num(int value) => L.N(value, "#,0");
 
-    internal static string Share(int count, int total) => L.N(100.0 * count / total, "0") + "%";
+    /// <summary>A share without decimals, except below 1%: a few are not none.</summary>
+    internal static string Share(int count, int total) => L.N(100.0 * count / total, count > 0 && 100.0 * count / total < 1 ? "0.0" : "0") + "%";
 
     private static string E(string text) => WebUtility.HtmlEncode(text);
 }
