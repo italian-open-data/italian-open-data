@@ -22,7 +22,20 @@
           "publisher": { "type": "string" },
           "publisher_type": { "enum": ["operator", "municipality", "region"] },
           "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
-          "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data or its terms." }
+          "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data or its terms." },
+          "realtime": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "The live data (GTFS-Realtime, binary or in JSON) that go with this timetable.",
+            "anyOf": [{ "required": ["vehicle_positions"] }, { "required": ["trip_updates"] }, { "required": ["service_alerts"] }],
+            "properties": {
+              "vehicle_positions": { "type": "string", "format": "uri", "description": "Where the buses are." },
+              "trip_updates": { "type": "string", "format": "uri", "description": "The delays." },
+              "service_alerts": { "type": "string", "format": "uri", "description": "The notices to travellers." },
+              "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
+              "landing_page": { "type": "string", "format": "uri" }
+            }
+          }
         }
       }
     }

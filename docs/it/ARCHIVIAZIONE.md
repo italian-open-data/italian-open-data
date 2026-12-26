@@ -148,6 +148,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare. `held_since`: una lettura ha trovato meno di quanto la scheda elenca; la scheda resta finché una seconda lettura, almeno un giorno dopo, dice lo stesso |
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
+| `transit_realtime` | I dati in tempo reale che vanno con un orario: dove chiederli, e se rispondono |
 | `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |
 | `service_page` | Le pagine di luoghi ed eventi sui siti dei comuni: dove sono e quanto elencano |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
@@ -186,6 +187,19 @@ ufficiali, conta che cosa coprono e li butta. Il database conserva l'indirizzo d
 
 Confini: ISTAT, edizione 2026, distribuiti da [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) con
 licenza CC BY 4.0. Si scaricano quando un orario è da leggere, e non si conservano.
+
+#### Dati in tempo reale degli autobus
+
+Qualcuno pubblica anche dove sono adesso i suoi autobus (GTFS-Realtime). L'indice conserva **dove chiederlo, mai la risposta**: `iod transit` interroga
+ogni indirizzo una volta per giro, pochi secondi in tutto, legge quanti autobus, corse o avvisi ci sono e l'ora più recente, e butta il resto.
+
+- I comuni sono quelli dell'orario con cui va (`feed_id`).
+- **`item_count` 0 non è un guasto**: di notte non ci sono autobus. Una fonte morta si riconosce da un indirizzo che non risponde da un giorno, o la
+  cui ora più recente (`data_at`) ha più di un giorno.
+- **`open_to_pages`** dice se la pagina di un altro sito può leggerlo nel browser (CORS). Altrimenti serve un programma o un server.
+- Un indirizzo che risponde si interroga a ogni giro; uno che fallisce dopo 1 ora, 2, 4… fino a una volta al giorno.
+- Un'altra risposta buona non basta per pubblicare una nuova edizione del database, a meno che l'ultimo controllo salvato non abbia 6 ore: un giro che
+  non ha altro da dire resta corto.
 
 ### Elenchi nazionali
 

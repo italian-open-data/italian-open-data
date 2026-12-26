@@ -18,16 +18,22 @@ public static class BusTimetables
     /// <summary>One official source, and what it has in one municipality.</summary>
     public sealed record Source(TransitFeedState Feed, TransitService Service)
     {
+        /// <summary>The live data that go with it, the positions first.</summary>
+        public IReadOnlyList<RealtimeState> Live { get; init; } = [];
+
         public bool IsExpired(DateOnly today) => Feed.ValidUntil is { } until && until < today;
     }
 
     /// <summary>The sources of every municipality that has some: the ones still valid first, then the ones with more stops.</summary>
-    public static ILookup<string, Source> ByMunicipality(TransitFile? transit, DateOnly today) =>
-        (transit?.Feeds ?? [])
-            .SelectMany(f => f.Municipalities.Select(m => new Source(f, m)))
+    public static ILookup<string, Source> ByMunicipality(TransitFile? transit, DateOnly today)
+    {
+        var live = LiveBuses.ByTimetable(transit);
+        return (transit?.Feeds ?? [])
+            .SelectMany(f => f.Municipalities.Select(m => new Source(f, m) { Live = live[f.Id].ToList() }))
             .Where(s => s.Service.StopCount > 0)
             .OrderBy(s => s.IsExpired(today)).ThenByDescending(s => s.Service.StopCount).ThenBy(s => s.Feed.Id, StringComparer.Ordinal)
             .ToLookup(s => s.Service.IstatCode, StringComparer.Ordinal);
+    }
 
     /// <summary>Whether the index has read some timetable: until then, the pages say nothing about them.</summary>
     public static bool AreIndexed(SitePages.Inputs input) => input.Transit is { Feeds.Count: > 0 };
@@ -126,6 +132,7 @@ public static class BusTimetables
             b.Append($"<p class=\"note bad\">{E(L.T($"The last attempt to read it failed{reason}: these are the figures of the last good reading.", $"L'ultimo tentativo di leggerlo non è riuscito{reason}: questi sono i numeri dell'ultima lettura buona."))}</p>");
         }
 
+        LiveBuses.Append(b, source.Live);
         b.Append("</li>");
     }
 

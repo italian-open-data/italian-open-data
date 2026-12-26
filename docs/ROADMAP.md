@@ -58,7 +58,9 @@ publishes it, its format, license and date. A file may be opened to learn what i
 3. Lines with all their stops in one municipality are told from the ones that pass through: 236 municipalities have some.
 4. **On the site since 2026-12-24**: the page of each municipality says who publishes the timetable, the stops, the
    lines, until when it is valid and the official link; “Buses”, under the local services, opens the file.
-5. Then real time (GTFS-Realtime), where the operator publishes it. *First look on 25 December 2026* ([study](DATA-STUDY.md)): Rome and Bari work.
+5. **Real time since 2026-12-26** (GTFS-Realtime): South Tyrol, Tuscany, Rome, Bari, and Turin if it answers: 441 municipalities. At every run each
+   address is asked once, to say whether it answers and how fresh it is; the index gives the address and never keeps a bus ([study](DATA-STUDY.md)).
+   Showing the buses on a map is for the portal, which would ask the addresses itself: today a web page can read only South Tyrol's, the others need a server.
 
 **Decided on 2026-12-23: official sources only, for now**: feeds published by the operator, the municipality or the
 region. A feed reworked by others is not indexed, even where it is the only one.
@@ -183,7 +185,7 @@ Each step is measured before the next one starts.
       **Contracts above the European thresholds done on 25 December 2026** (C05): 6,228 calls and results in a year, in 1,189 municipalities, from the EU tender journal (TED); 27 MB a week. The smaller contracts stay with ANAC, which does not let programs in.
       **Traffic zones and markets done on 25 December 2026** (B05, B09): 571 municipalities allowed to watch their zone with cameras, from the Ministry of Transport, and 1,425 markets in 1,000 municipalities of Lombardy, the first list of a region. Half a megabyte a week.
       **Wi-Fi done on 25 December 2026** for Friuli-Venezia Giulia (B08): 749 hotspots in 179 municipalities of 215, 332 of them working. For the rest of Italy we wait for Piazza Wifi Italia to answer.
-      **Defibrillators done on 25 December 2026** for the province of Bolzano (B06): 381 defibrillators, 284 of them within reach at any hour, in 102 municipalities of 116. For the other regions, the letters of January.
+      **Defibrillators done on 25 December 2026** for the province of Bolzano (B06): 381 defibrillators, 284 of them within reach at any hour, in 102 municipalities of 116. For the other regions, the letters, after 10 January.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
       catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
       agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*

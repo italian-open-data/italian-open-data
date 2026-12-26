@@ -76,6 +76,7 @@ public static class DatabaseVerifier
                     sources.Transit.Feeds.Select(f => (f.Id, f with { Municipalities = f.Municipalities.Where(s => known.Contains(s.IstatCode)).ToList() })),
                     database.Feeds.Select(f => (f.Id, f)),
                     AppJsonContext.Default.TransitFeedState);
+                Compare(differences, "live data", sources.Transit.Realtime.Select(r => ($"{r.FeedId} {r.Kind}", r)), database.Realtime.Select(r => ($"{r.FeedId} {r.Kind}", r)), AppJsonContext.Default.RealtimeState);
             }),
             Part(async differences =>
             {

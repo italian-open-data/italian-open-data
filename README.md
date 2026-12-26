@@ -55,7 +55,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod survey     each municipality at least every 30 days: which platform, may a program read the site?
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
-  iod transit    each official bus timetable at least every 7 days: which municipalities it covers
+  iod transit    each official bus timetable at least every 7 days: which municipalities it covers; the addresses of live data at every run: whether they answer
   iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel stations, large contracts, traffic zones, markets, Wi-Fi hotspots and defibrillators of each municipality
   iod services   the pages of places and events of each municipality at least every 30 days: where they are, how much they list
         │
@@ -113,7 +113,7 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod extract` · `iod compare` | copy a few municipalities to a small database, to try something; compare two databases |
 | `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
 | `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; what people wrote in `corrections/` is never touched, and a reading that finds less than the record lists is held |
-| `iod transit [<feed>]` | read the official bus timetables of [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml): stops and lines in each municipality; no timetable is kept |
+| `iod transit [<feed>]` | read the official bus timetables of [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml): stops and lines in each municipality; whether their live data answer; no timetable and no position is kept |
 | `iod national [<source>]` | read the national lists of [`catalog/national-sources.yaml`](catalog/national-sources.yaml): how many residents, pharmacies, schools, employees, digital projects, fuel stations, large contracts, markets, Wi-Fi hotspots and defibrillators each municipality has, whether it watches a traffic zone with cameras, where its waste figures are and when it last voted; no list is kept |
 | `iod services` | find the pages of places and events on the municipalities' own sites and count what they list; the lists are not kept |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |

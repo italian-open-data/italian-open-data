@@ -43,6 +43,7 @@ public sealed class TransitIndexer(PoliteFetcher web, Func<DateTimeOffset> clock
 
         return new TransitFile
         {
+            Realtime = known.Realtime,
             Feeds = catalog.Feeds.Where(f => states.ContainsKey(f.Id)).Select(f => Described(states[f.Id], f)).OrderBy(f => f.Id, StringComparer.Ordinal).ToList(),
         };
     }

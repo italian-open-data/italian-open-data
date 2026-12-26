@@ -163,7 +163,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Wi-Fi (B08) | Friuli-Venezia Giulia Region | **Done on 25 December** for that region: 749 hotspots in 179 municipalities of 215, 332 of them working. No national source that answers, see below |
 | Parking (B05) | Each municipality, in its own way | No national source that answers, see below |
 | Defibrillators (B06) | The emergency service of each region | **Done on 25 December** for the province of Bolzano, in 102 municipalities of 116; open in few other places, see below |
-| Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
+| Buses in real time (B02) | Transport operators | **Done on 26 December**: where to ask for them, in 441 municipalities, see below |
 
 "403 from here" means the site refuses this environment: GitHub's servers may get another answer. We never work around a
 refusal.
@@ -231,17 +231,22 @@ Tried on 25 December 2026, official sources only and only where robots.txt allow
 To be in the list of the traffic zones means being allowed to use cameras: a municipality that is not there can have a zone watched by its police. A
 municipality outside Lombardy does not have "no market": we do not know. The site says both. We keep how many there are and the link, not the lists.
 
-### Buses in real time: Rome, Bari and perhaps Turin
+### Buses in real time: South Tyrol, Tuscany, Rome, Bari and perhaps Turin
 
-| Operator | What it publishes | Tried on 25 December |
-|---|---|---|
-| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: positions, delays, alerts | **It works**: 570 vehicles, 20 seconds old |
-| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | GTFS-RT as JSON: positions, delays | **It works**: positions of the same minute |
-| [GTT Turin](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT: positions, delays, alerts; its own licence, marked non-commercial | The server does not answer from here |
+Tried on 26 December 2026, in the morning of a holiday. The timetable that goes with each says which municipalities it serves.
 
-The other operators of the timetable list are still to be asked one by one. The index would keep the address and whether the feed is
-alive, looked at with each update, not the positions: those change every few seconds, and showing them needs a server
-(see the [roadmap](ROADMAP.md)). The page of Bari also led to its official timetable, which the index lacked: 4 municipalities.
+| Publisher | What it publishes | Municipalities | Answer | A web page can read it |
+|---|---|---|---|---|
+| [STA, South Tyrol](https://gtfs.api.opendatahub.com/v1/dataset) | JSON: positions, delays, notices; CC0 | 126, 10 of them outside the province | 223 buses, 90 seconds old | **Yes** |
+| [Tuscany Region](https://dati.toscana.it/dataset/rt-oraritr) (Autolinee Toscane) | GTFS-RT: positions, delays, notices; CC BY | 300 | 266 buses, 4 minutes old | No |
+| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: positions, delays, notices; no licence found | 11 | 776 buses, 15 seconds old | No |
+| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | JSON: positions, delays; no licence found | 4 | 42 buses, 26 seconds old | No |
+| [GTT Turin](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT; marked non-commercial | 276 | None from here: GitHub's servers will try | ? |
+
+**Done**: 441 municipalities, 717 if Turin answers. The index keeps the address, the licence, the format, whether it answers, how
+fresh and how full the last answer was; **never a bus, a trip or a position**: who wants them asks the address
+([STORAGE.md](STORAGE.md#live-data-of-the-buses)). No feed was found for Bologna (a service that answers stop by stop), Milan, Genoa,
+Palermo and Trento; Cagliari refuses programs. South Tyrol also brought its timetable: from 6 municipalities to all 116.
 
 ## Proposed order
 

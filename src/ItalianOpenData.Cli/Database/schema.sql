@@ -264,6 +264,26 @@ CREATE TABLE transit_service (
 ) WITHOUT ROWID;
 CREATE INDEX transit_service_feed ON transit_service (feed_id);
 
+-- The live data (GTFS-Realtime) that go with a timetable: where to ask for them, and whether they answer. Never a bus,
+-- a trip or a position. After a failure, what is below answered_at is still of the last good answer.
+CREATE TABLE transit_realtime (
+  feed_id         TEXT NOT NULL REFERENCES transit_feed ON DELETE CASCADE,
+  kind            TEXT NOT NULL,                -- vehicle_positions, trip_updates, service_alerts
+  address         TEXT NOT NULL,
+  license         TEXT,                         -- null when we found none stated
+  landing_page    TEXT,
+  attempted_at    TEXT NOT NULL,
+  reason          TEXT,
+  problem         TEXT,
+  failures        INTEGER NOT NULL DEFAULT 0,
+  answered_at     TEXT,                         -- null: never
+  format          TEXT,                         -- GTFS-RT (binary) or JSON
+  data_at         TEXT,                         -- the newest time in the answer
+  item_count      INTEGER NOT NULL,             -- buses, trips or notices in it: none at night is no fault
+  open_to_pages   INTEGER NOT NULL,             -- 1: the page of another site can read it by itself (CORS)
+  PRIMARY KEY (feed_id, kind)
+) WITHOUT ROWID;
+
 -- ---- National lists: where they are and how much each has in a municipality, never the lists themselves ----
 
 -- The lists of catalog/national-sources.yaml. After a failure, what is below read_at is still of the last good reading.

@@ -114,6 +114,7 @@ robots.txt o una pagina anti-bot.
 L'azienda, il comune o la regione pubblica i suoi orari in GTFS? Aggiungi l'indirizzo a
 [`catalog/transit-feeds.yaml`](../../catalog/transit-feeds.yaml) (il file spiega ogni campo), lancia `iod validate` e
 `iod transit <id>` per vedere quali comuni copre. Solo fonti ufficiali: mai un file rielaborato da altri.
+Se chi pubblica ha anche i dati in tempo reale (GTFS-Realtime), aggiungi i loro indirizzi sotto `realtime` della stessa voce.
 
 ## Usare lo strumento in locale
 

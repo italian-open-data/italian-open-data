@@ -190,7 +190,7 @@ bool Validate()
     Print(diagnostics);
     if (catalog is not null)
     {
-        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables")}{(national is null ? "" : $", {national.Sources.Count} national lists")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables, {transit.Feeds.Count(f => f.Realtime is not null)} with live data")}{(national is null ? "" : $", {national.Sources.Count} national lists")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
     }
 
     return catalog is not null && !diagnostics.HasErrors;
@@ -736,6 +736,17 @@ async Task<int> RunTransit(IndexData index)
     var due = positional.Count > 0 ? catalog.Feeds.Where(f => positional.Contains(f.Id)).ToList()
         : MaxAge() is { } maxAge ? TransitIndexer.Due(catalog, index.Transit, maxAge, now)
         : catalog.Feeds.ToList();
+
+    // The live data first: a few seconds, at every run.
+    var live = RealtimeChecker.Due(catalog, index.Transit, now).Where(x => positional.Count == 0 || positional.Contains(x.Feed.Id)).ToList();
+    Console.WriteLine($"transit: {live.Count} addresses of live data{Rotated(live.Count, RealtimeChecker.All(catalog).Count())}");
+    IReadOnlyList<RealtimeState> asked = [];
+    if (live.Count > 0)
+    {
+        using var client = FileClient();
+        asked = await new RealtimeChecker(LiveFetcher(client), Clock, Console.Out).RunAsync(live, index.Transit, CancellationToken.None);
+    }
+
     Console.WriteLine($"transit: {due.Count} bus timetables{(positional.Count > 0 ? "" : Rotated(due.Count, catalog.Feeds.Count))}");
     IReadOnlyList<TransitFeedState> read = [];
     if (due.Count > 0)
@@ -748,6 +759,8 @@ async Task<int> RunTransit(IndexData index)
         if (!boundaries.Ok)
         {
             Console.WriteLine($"transit: nothing read, the boundaries of the municipalities did not arrive: {boundaries.Problem}");
+            index.Changed |= RealtimeChecker.IsNews(index.Transit, asked);
+            index.Transit.Realtime = RealtimeChecker.Merge(catalog, index.Transit, asked);
             return 0;
         }
 
@@ -757,7 +770,8 @@ async Task<int> RunTransit(IndexData index)
     }
 
     var merged = TransitIndexer.Merge(catalog, index.Transit, read);
-    index.Changed |= read.Count > 0 || !merged.Feeds.Select(f => (f.Id, f.Publisher, f.PublisherType, f.License, f.LandingPage))
+    merged.Realtime = RealtimeChecker.Merge(catalog, merged, asked);
+    index.Changed |= read.Count > 0 || RealtimeChecker.IsNews(index.Transit, asked) || !merged.Realtime.Select(r => (r.FeedId, r.Kind, r.License, r.LandingPage)).SequenceEqual(index.Transit.Realtime.Select(r => (r.FeedId, r.Kind, r.License, r.LandingPage))) || !merged.Feeds.Select(f => (f.Id, f.Publisher, f.PublisherType, f.License, f.LandingPage))
         .SequenceEqual(index.Transit.Feeds.Select(f => (f.Id, f.Publisher, f.PublisherType, f.License, f.LandingPage)));
     index.Transit = merged;
     return 0;
@@ -893,6 +907,16 @@ HttpClient FileClient() => new(new SocketsHttpHandler
     SslOptions = OlderTls.Options(),
 })
 { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+
+// For live data: an answer that takes long is of no use to who waits for a bus. The pages that would like to read it are the site's.
+PoliteFetcher LiveFetcher(HttpClient client) => new(client, new FetcherOptions
+{
+    UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
+    DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+    Timeout = TimeSpan.FromSeconds(15),
+    DownloadTimeout = TimeSpan.FromSeconds(25),
+    Origin = Uri.TryCreate(RepositoryUrl(), UriKind.Absolute, out var url) && url.Segments.Length > 1 ? $"https://{url.Segments[1].Trim('/')}.github.io" : null,
+}, WebProviders());
 
 PoliteFetcher FileFetcher(HttpClient client) => new(client, new FetcherOptions
 {

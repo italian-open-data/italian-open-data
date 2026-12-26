@@ -4,6 +4,51 @@ namespace ItalianOpenData.Transit;
 public sealed class TransitFile
 {
     public List<TransitFeedState> Feeds { get; init; } = [];
+
+    /// <summary>The live data that go with them, one by one: by timetable, then by kind.</summary>
+    public List<RealtimeState> Realtime { get; set; } = [];
+}
+
+/// <summary>
+/// One address of live data: whether it answers, and how fresh and how full the last good answer was. Never a bus, a
+/// trip or a position: who wants them asks the address.
+/// </summary>
+public sealed record RealtimeState
+{
+    /// <summary>The timetable it goes with.</summary>
+    public required string FeedId { get; init; }
+
+    /// <summary>vehicle_positions, trip_updates or service_alerts.</summary>
+    public required string Kind { get; init; }
+
+    public required string Address { get; init; }
+
+    public string? License { get; init; }
+
+    public string? LandingPage { get; init; }
+
+    public required DateTimeOffset AttemptedAt { get; init; }
+
+    public string? Reason { get; init; }
+
+    public string? Problem { get; init; }
+
+    public int Failures { get; init; }
+
+    /// <summary>When it last answered well: what follows is of that moment. Null: never.</summary>
+    public DateTimeOffset? AnsweredAt { get; init; }
+
+    /// <summary>GTFS-RT (binary) or JSON.</summary>
+    public string? Format { get; init; }
+
+    /// <summary>The newest time in the answer.</summary>
+    public DateTimeOffset? DataAt { get; init; }
+
+    /// <summary>Buses, trips or notices in the answer. None at night is no fault.</summary>
+    public int ItemCount { get; init; }
+
+    /// <summary>Whether the page of another site can read it by itself (CORS); otherwise it takes a server in between.</summary>
+    public bool OpenToPages { get; init; }
 }
 
 /// <summary>

@@ -58,7 +58,9 @@ pubblica, il formato, la licenza e la data. Un file si può aprire per capire ch
 3. Le linee con tutte le fermate in un solo comune sono distinte da quelle di passaggio: ne hanno 236 comuni.
 4. **Sul sito dal 2026-12-24**: nella pagina di ogni comune chi pubblica l'orario, le fermate, le linee, fino a quando vale
    e il link ufficiale; «Autobus», tra i servizi locali, apre il file.
-5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica. *Primo sguardo il 25 dicembre 2026* ([studio](STUDIO-DATI.md)): Roma e Bari funzionano.
+5. **Tempo reale dal 2026-12-26** (GTFS-Realtime): Alto Adige, Toscana, Roma, Bari, e Torino se risponde: 441 comuni. A ogni giro si interroga una volta
+   ogni indirizzo, per dire se risponde e quanto è fresco; l'indice dà l'indirizzo e non conserva mai un autobus ([studio](STUDIO-DATI.md)).
+   Mostrare gli autobus su una mappa tocca al portale, che interrogherebbe da sé gli indirizzi: oggi una pagina web può leggere solo l'Alto Adige, per gli altri serve un server.
 
 **Deciso il 2026-12-23: per ora solo fonti ufficiali**, cioè feed pubblicati dall'azienda, dal comune o dalla
 regione. Un feed rielaborato da altri non si indicizza, nemmeno dove è l'unico.
@@ -186,7 +188,7 @@ Ogni passo si misura prima di iniziare il successivo.
       **Contratti sopra le soglie europee fatti il 25 dicembre 2026** (C05): 6.228 bandi ed esiti in un anno, in 1.189 comuni, dalla gazzetta europea degli appalti (TED); 27 MB a settimana. I contratti più piccoli restano all'ANAC, che non lascia entrare i programmi.
       **ZTL e mercati fatti il 25 dicembre 2026** (B05, B09): 571 comuni autorizzati a controllare la ZTL con le telecamere, dal Ministero dei trasporti, e 1.425 mercati in 1.000 comuni della Lombardia, il primo elenco di una Regione. Mezzo megabyte a settimana.
       **Wi-Fi fatto il 25 dicembre 2026** per il Friuli-Venezia Giulia (B08): 749 punti in 179 comuni su 215, di cui 332 funzionanti. Per il resto d'Italia si aspetta che Piazza Wifi Italia risponda.
-      **Defibrillatori fatti il 25 dicembre 2026** per la provincia di Bolzano (B06): 381 defibrillatori, di cui 284 raggiungibili a ogni ora, in 102 comuni su 116. Per le altre regioni, le lettere di gennaio.
+      **Defibrillatori fatti il 25 dicembre 2026** per la provincia di Bolzano (B06): 381 defibrillatori, di cui 284 raggiungibili a ogni ora, in 102 comuni su 116. Per le altre regioni, le lettere, dopo il 10 gennaio.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, registro degli accessi,
       accessibilità e catalogo dei dati; carta dei servizi, procedimenti, criteri dei contributi; statuto e regolamenti, organigramma;
       contratti integrativi, relazione sulla performance. *Costruito il 24 dicembre 2026 (A20–A31), si riempie durante il normale

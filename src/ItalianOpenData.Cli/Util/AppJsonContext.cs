@@ -25,6 +25,7 @@ namespace ItalianOpenData.Util;
 [JsonSerializable(typeof(Municipality))]
 [JsonSerializable(typeof(DatasetRecord))]
 [JsonSerializable(typeof(TransitFeedState))]
+[JsonSerializable(typeof(RealtimeState))]
 [JsonSerializable(typeof(NationalSourceState))]
 [JsonSerializable(typeof(ServicePage))]
 internal sealed partial class AppJsonContext : JsonSerializerContext;

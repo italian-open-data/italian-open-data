@@ -162,7 +162,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Wi-Fi (B08) | Regione Friuli-Venezia Giulia | **Fatto il 25 dicembre** per quella regione: 749 punti in 179 comuni su 215, di cui 332 funzionanti. Nessuna fonte nazionale che risponda, vedi sotto |
 | Parcheggi (B05) | Ogni comune, a modo suo | Nessuna fonte nazionale che risponda, vedi sotto |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Fatto il 25 dicembre** per la provincia di Bolzano, in 102 comuni su 116; aperti in pochi altri posti, vedi sotto |
-| Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
+| Autobus in tempo reale (B02) | Aziende di trasporto | **Fatto il 26 dicembre**: dove chiederli, in 441 comuni, vedi sotto |
 
 "403 da qui" vuol dire che il sito rifiuta questo ambiente: i server di GitHub potrebbero avere un'altra risposta. Non
 aggiriamo nessun rifiuto.
@@ -230,17 +230,22 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 Essere nell'elenco delle ZTL vuol dire poter usare le telecamere: un comune che non c'è può avere una ZTL controllata dai vigili. Un comune fuori dalla
 Lombardia non ha «nessun mercato»: non lo sappiamo. Il sito dice tutte e due le cose. Si tiene quanti ce ne sono e il link, non gli elenchi.
 
-### Autobus in tempo reale: Roma, Bari e forse Torino
+### Autobus in tempo reale: Alto Adige, Toscana, Roma, Bari e forse Torino
 
-| Azienda | Che cosa pubblica | Provato il 25 dicembre |
-|---|---|---|
-| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: posizioni, ritardi, avvisi | **Funziona**: 570 mezzi, di 20 secondi prima |
-| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | GTFS-RT in JSON: posizioni, ritardi | **Funziona**: posizioni dello stesso minuto |
-| [GTT Torino](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT: posizioni, ritardi, avvisi; licenza propria, segnata non commerciale | Il server non risponde da qui |
+Provati il 26 dicembre 2026, una mattina di festa. L'orario che va insieme a ognuno dice quali comuni serve.
 
-Le altre aziende dell'elenco degli orari sono ancora da guardare una per una. L'indice terrebbe l'indirizzo e se il feed è vivo,
-controllato a ogni aggiornamento, non le posizioni: cambiano ogni pochi secondi e per mostrarle serve un server
-(vedi la [roadmap](ROADMAP.md)). La pagina di Bari ha portato anche al suo orario ufficiale, che all'indice mancava: 4 comuni.
+| Chi pubblica | Che cosa pubblica | Comuni | Risposta | Una pagina web può leggerli |
+|---|---|---|---|---|
+| [STA, Alto Adige](https://gtfs.api.opendatahub.com/v1/dataset) | JSON: posizioni, ritardi, avvisi; CC0 | 126, di cui 10 fuori provincia | 223 bus, di 90 secondi prima | **Sì** |
+| [Regione Toscana](https://dati.toscana.it/dataset/rt-oraritr) (Autolinee Toscane) | GTFS-RT: posizioni, ritardi, avvisi; CC BY | 300 | 266 bus, di 4 minuti prima | No |
+| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: posizioni, ritardi, avvisi; licenza non trovata | 11 | 776 bus, di 15 secondi prima | No |
+| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | JSON: posizioni, ritardi; licenza non trovata | 4 | 42 bus, di 26 secondi prima | No |
+| [GTT Torino](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT; segnato non commerciale | 276 | Nessuna da qui: proveranno i server di GitHub | ? |
+
+**Fatto**: 441 comuni, 717 se Torino risponde. L'indice conserva l'indirizzo, la licenza, il formato, se risponde, quanto era fresca e
+quanto piena l'ultima risposta; **mai un autobus, una corsa o una posizione**: chi li vuole li chiede all'indirizzo
+([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#dati-in-tempo-reale-degli-autobus)). Niente per Bologna (un servizio che risponde fermata per fermata),
+Milano, Genova, Palermo e Trento; Cagliari rifiuta i programmi. L'Alto Adige ha portato anche il suo orario: da 6 comuni a tutti i 116.
 
 ## Ordine proposto
 

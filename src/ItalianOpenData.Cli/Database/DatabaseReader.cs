@@ -448,6 +448,26 @@ public static class DatabaseReader
             .Select(r => (Feed: r.Text(0), Service: new TransitService(r.Text(1), r.Int(2), r.Int(3), r.Int(4)))).ToLookup(s => s.Feed, s => s.Service, StringComparer.Ordinal);
         return new TransitFile
         {
+            Realtime = !HasTable(connection, "transit_realtime") ? [] :
+                Rows(connection, "SELECT feed_id, kind, address, license, landing_page, attempted_at, reason, problem, failures, answered_at, format, data_at, item_count, open_to_pages FROM transit_realtime ORDER BY feed_id, kind")
+                .Select(r => new RealtimeState
+                {
+                    FeedId = r.Text(0),
+                    Kind = r.Text(1),
+                    Address = r.Text(2),
+                    License = r.TextOrNull(3),
+                    LandingPage = r.TextOrNull(4),
+                    AttemptedAt = r.TimeOrNull(5)!.Value,
+                    Reason = r.TextOrNull(6),
+                    Problem = r.TextOrNull(7),
+                    Failures = r.Int(8),
+                    AnsweredAt = r.TimeOrNull(9),
+                    Format = r.TextOrNull(10),
+                    DataAt = r.TimeOrNull(11),
+                    ItemCount = r.Int(12),
+                    OpenToPages = r.Int(13) == 1,
+                })
+                .ToList(),
             Feeds = Rows(connection, """
                 SELECT id, address, publisher, publisher_type, license, landing_page, attempted_at, reason, problem, failures,
                        reader_version, read_at, bytes, last_modified, valid_from, valid_until, stop_count, route_count, stops_elsewhere

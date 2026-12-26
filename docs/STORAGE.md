@@ -149,6 +149,7 @@ comment on every table that needs one. The program builds the database from that
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check. `held_since`: a reading found less than the record lists; it stays until a second reading, a day later or more, says the same |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
+| `transit_realtime` | The live data that go with a timetable: where to ask for them, and whether they answer |
 | `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |
 | `service_page` | The pages of places and events on the municipalities' own sites: where they are and how much they list |
 | `score`, `municipality_score` | The scores, computed again at every update |
@@ -186,6 +187,19 @@ sources only, counts what they cover and throws them away. The database keeps th
 
 Boundaries: ISTAT, 2026 edition, distributed by [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy)
 under CC BY 4.0. They are downloaded when a timetable is due, and not kept.
+
+#### Live data of the buses
+
+Some publishers also say where their buses are now (GTFS-Realtime). The index keeps **where to ask, never the answer**: `iod transit` asks each address
+once per run, a few seconds in all, reads how many buses, trips or notices there are and the newest time, and throws it away.
+
+- The municipalities are the ones of the timetable it goes with (`feed_id`).
+- **`item_count` 0 is no fault**: at night there are no buses. What tells a dead source is an address that has given no answer for a day, or whose
+  newest time (`data_at`) is more than a day old.
+- **`open_to_pages`** says whether the page of another site can read it in the browser (CORS). Otherwise it takes a program or a server.
+- An address that answers is asked at every run; one that fails, after 1 hour, 2, 4… up to once a day.
+- Another good answer is not enough to publish a new edition of the database, unless the last check saved is 6 hours old: a run with nothing else to
+  say stays short.
 
 ### National lists
 

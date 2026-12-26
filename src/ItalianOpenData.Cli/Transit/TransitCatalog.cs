@@ -19,6 +19,20 @@ public sealed record TransitFeed(string Id, string Address, string Publisher, Pu
     public Uri? VersionPage { get; init; }
 
     public Regex? VersionPattern { get; init; }
+
+    /// <summary>Where its buses are now, when the publisher says it too.</summary>
+    public RealtimeFeed? Realtime { get; init; }
+}
+
+/// <summary>The live data (GTFS-Realtime) that go with a timetable: which municipalities they serve is what the timetable says.</summary>
+/// <param name="Addresses">The address of each kind: at least one.</param>
+public sealed record RealtimeFeed(IReadOnlyDictionary<RealtimeKind, string> Addresses, string? License, string? LandingPage);
+
+public enum RealtimeKind
+{
+    VehiclePositions,
+    TripUpdates,
+    ServiceAlerts,
 }
 
 /// <summary>The official bus timetables, from <c>catalog/transit-feeds.yaml</c>.</summary>
@@ -51,6 +65,7 @@ public sealed class TransitCatalog
             var landing = Address(item, "landing_page");
             var page = Address(item, "version_page");
             var pattern = Pattern(item, "version_pattern");
+            var realtime = item.Map("realtime") is { } live ? Realtime(live) : null;
             item.ReportUnknownKeys();
             if (id is null || address is null || publisher is null || type is null)
             {
@@ -77,11 +92,33 @@ public sealed class TransitCatalog
             {
                 VersionPage = page is null ? null : new Uri(page),
                 VersionPattern = pattern,
+                Realtime = realtime,
             });
         }
 
         map.ReportUnknownKeys();
         return version is null || map.Diagnostics.HasErrors ? null : new TransitCatalog { Version = version, Feeds = feeds };
+    }
+
+    private static RealtimeFeed? Realtime(YamlMap item)
+    {
+        var addresses = new SortedDictionary<RealtimeKind, string>();
+        foreach (var kind in Enum.GetValues<RealtimeKind>())
+        {
+            if (Address(item, EnumText.ToSnake(kind)) is { } address)
+            {
+                addresses[kind] = address;
+            }
+        }
+
+        var feed = new RealtimeFeed(addresses, item.String("license"), Address(item, "landing_page"));
+        item.ReportUnknownKeys();
+        if (addresses.Count == 0)
+        {
+            item.Error("live data need an address: vehicle_positions, trip_updates or service_alerts");
+        }
+
+        return feed;
     }
 
     private static bool IsWeb(string address) => Uri.TryCreate(address, UriKind.Absolute, out var url) && url.Scheme is "http" or "https";

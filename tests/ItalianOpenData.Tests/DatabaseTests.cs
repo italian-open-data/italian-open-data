@@ -245,13 +245,21 @@ public sealed class DatabaseTests : IDisposable
             Municipalities = [new TransitService("071020", 10, 3, 1), new TransitService("071999", 1, 1, 0)],
         };
 
-        var result = Build(Sources([], transit: new TransitFile { Feeds = [feed] })); // it compares what it reads back
+        var live = new RealtimeState
+        {
+            FeedId = "bus", Kind = "vehicle_positions", Address = "https://bus.example/live", License = "CC0-1.0", LandingPage = "https://bus.example/", AttemptedAt = Now, Reason = "timeout", Problem = "no answer within 25 s",
+            Failures = 1, AnsweredAt = Now.AddHours(-2), Format = "JSON", DataAt = Now.AddHours(-2).AddSeconds(-40), ItemCount = 219, OpenToPages = true,
+        };
+        var never = new RealtimeState { FeedId = "bus", Kind = "trip_updates", Address = "https://bus.example/trips", AttemptedAt = Now, Reason = "timeout", Problem = "no answer within 25 s", Failures = 1 };
+
+        var result = Build(Sources([], transit: new TransitFile { Feeds = [feed], Realtime = [never, live] })); // it compares what it reads back
 
         Assert.Contains("1 bus services in municipalities that are not in the index", result.LeftOut);
         Assert.Equal(["071020|bus|10|3|1"], Query("SELECT * FROM transit_service"));
+        Assert.Equal(["bus|trip_updates|0", "bus|vehicle_positions|219"], Query("SELECT feed_id, kind, item_count FROM transit_realtime"));
         using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
         {
-            using var drop = new SqliteCommand("DROP TABLE transit_service; DROP TABLE transit_feed; DROP TABLE run_step", connection);
+            using var drop = new SqliteCommand("DROP TABLE transit_realtime; DROP TABLE transit_service; DROP TABLE transit_feed; DROP TABLE run_step", connection);
             drop.ExecuteNonQuery();
         }
 

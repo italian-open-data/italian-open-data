@@ -22,6 +22,9 @@ public sealed class FetcherOptions
     public TimeSpan DownloadTimeout { get; init; } = TimeSpan.FromMinutes(15);
 
     public required string UserAgent { get; init; }
+
+    /// <summary>The site whose pages would like to read the answers: some servers say who may (<see cref="WebPage.OpenToPages"/>) only when it is named.</summary>
+    public string? Origin { get; init; }
 }
 
 /// <summary>What robots.txt says for a site, plus what it reveals about the site (its text and Server header).</summary>
@@ -49,6 +52,9 @@ public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, 
     public byte[]? Content { get; init; }
 
     public DateTimeOffset? LastModified { get; init; }
+
+    /// <summary>For a file: whether its server lets the pages of any site, or of <see cref="FetcherOptions.Origin"/>, read it in the browser (CORS).</summary>
+    public bool OpenToPages { get; init; }
 }
 
 /// <summary>
@@ -237,6 +243,11 @@ public sealed class PoliteFetcher
             }
 
             request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
+            if (_options.Origin is { } origin)
+            {
+                request.Headers.TryAddWithoutValidation("Origin", origin);
+            }
+
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
             _providers.Answered(url);
             answered = true;
@@ -265,7 +276,7 @@ public sealed class PoliteFetcher
                 return Final(await ReadFileAsync(response, maxBytes, timeout.Token) is { } bytes
                     ? HtmlLinks.IsBotChallenge(StartOfPage(bytes))
                         ? new WebPage(false, final, status, null, "anti-bot challenge page instead of content (retry later)", server, robots)
-                        : new WebPage(true, final, status, null, null, server, robots) { Content = bytes, LastModified = response.Content.Headers.LastModified }
+                        : new WebPage(true, final, status, null, null, server, robots) { Content = bytes, LastModified = response.Content.Headers.LastModified, OpenToPages = OpensToPages(response) }
                     : new WebPage(false, final, status, null, $"the file is larger than {maxBytes / 1024 / 1024} MB", server, robots));
             }
 
@@ -326,6 +337,9 @@ public sealed class PoliteFetcher
             _ => inner,
         };
     }
+
+    private bool OpensToPages(HttpResponseMessage response) =>
+        response.Headers.TryGetValues("Access-Control-Allow-Origin", out var allowed) && allowed.Any(a => a.Trim() == "*" || a.Trim() == _options.Origin);
 
     private static string? ServerHeader(HttpResponseMessage response) =>
         response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;

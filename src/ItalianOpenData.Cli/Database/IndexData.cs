@@ -209,7 +209,7 @@ public sealed class IndexData
         Repository = new Repository { Root = Repository.Root, Catalog = Repository.Catalog, Municipalities = Repository.Municipalities.Where(m => istatCode(m.Info.IstatCode)).ToList() };
         Survey = new SurveyFile { UpdatedAt = Survey.UpdatedAt, PlatformsVersion = Survey.PlatformsVersion, Municipalities = Survey.Municipalities.Where(e => istatCode(e.IstatCode)).ToList() };
         Discoveries = new DiscoveryFile { UpdatedAt = Discoveries.UpdatedAt, SectionsVersion = Discoveries.SectionsVersion, Municipalities = Discoveries.Municipalities.Where(m => istatCode(m.IstatCode)).ToList() };
-        Transit = new TransitFile { Feeds = Transit.Feeds.Select(f => f with { Municipalities = f.Municipalities.Where(s => istatCode(s.IstatCode)).ToList() }).ToList() };
+        Transit = new TransitFile { Realtime = Transit.Realtime, Feeds = Transit.Feeds.Select(f => f with { Municipalities = f.Municipalities.Where(s => istatCode(s.IstatCode)).ToList() }).ToList() };
         National = new NationalFile { Sources = National.Sources.Select(s => s with { Municipalities = s.Municipalities.Where(c => istatCode(c.IstatCode)).ToList() }).ToList() };
         Services = new ServiceFile { Pages = Services.Pages.Where(p => istatCode(p.IstatCode)).ToList() };
         foreach (var key in History.Values.Keys.Where(k => !istatCode(k.IstatCode)).ToList())

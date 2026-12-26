@@ -74,7 +74,7 @@ public enum DatasetState
     /// <summary>Like <see cref="MayBeNone"/>: its section lists only what is too old to be kept.</summary>
     NothingRecent = 'z',
 
-    /// <summary>Not in any of the official bus timetables the index reads: there may be others.</summary>
+    /// <summary>Not in any of the official bus timetables, or of the live data, the index reads: there may be others.</summary>
     NotInTimetables = 'b',
 }
 
@@ -155,11 +155,11 @@ public sealed class Reading
         var services = (input.Services?.Pages ?? []).ToLookup(p => p.IstatCode, StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList()),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList(), LiveBuses.AreIndexed(input)),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null, bool live = false)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
@@ -169,6 +169,7 @@ public sealed class Reading
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
             : !d.AvailableAnywhere && ServiceLists.StateOf(services?.FirstOrDefault(p => p.Dataset == d.Id)) is { } page ? page
+            : d.Id == LiveBuses.Dataset && live && !d.AvailableAnywhere ? LiveBuses.StateOf(buses ?? [])
             : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && d.Id == BusTimetables.Dataset && buses is not null ? DatasetState.NotInTimetables
             : state).ToList();
         var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
@@ -341,7 +342,7 @@ public sealed class Reading
         DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
         DatasetState.MayBeNone => L.T("empty section: there may be nothing to publish", "sezione vuota: forse non c'è nulla da pubblicare"),
         DatasetState.NothingRecent => L.T("nothing recent", "niente di recente"),
-        DatasetState.NotInTimetables => L.T("not in the timetables collected so far", "non negli orari raccolti finora"),
+        DatasetState.NotInTimetables => L.T("not in the sources collected so far", "non nelle fonti raccolte finora"),
         DatasetState.NoneListed => L.T("none in the national list", "nulla nell'elenco nazionale"),
         _ => L.T("not searched yet", "non ancora cercato"),
     };

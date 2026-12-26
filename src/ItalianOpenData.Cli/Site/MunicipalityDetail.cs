@@ -65,7 +65,8 @@ public static class MunicipalityDetail
                 w.WriteString("id", d.Id);
                 var service = reading.Service(d.Id);
                 var lists = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
-                w.WriteString("status", lists.Count > 0 || service is not null && reading.States[place] == DatasetState.Available ? "published" : reading.States[place] == DatasetState.NoneListed && !NationalLists.NoneIsNotAll(d.Id) ? "not_applicable" : d.Status);
+                var live = d.Id == LiveBuses.Dataset && reading.Buses.Any(b => b.Live.Count > 0);
+                w.WriteString("status", lists.Count > 0 || (service is not null || live) && reading.States[place] == DatasetState.Available ? "published" : reading.States[place] == DatasetState.NoneListed && !NationalLists.NoneIsNotAll(d.Id) ? "not_applicable" : d.Status);
                 w.WriteString("frequency", d.Frequency);
                 w.WriteString("priority", d.Priority);
                 w.WriteString("holder", d.Holder);
@@ -100,6 +101,11 @@ public static class MunicipalityDetail
                 if (lists.Count > 0)
                 {
                     National(w, lists, m);
+                }
+
+                if (live)
+                {
+                    LiveBuses.Write(w, reading.Buses);
                 }
 
                 if (service is not null)
@@ -366,6 +372,7 @@ public static class MunicipalityDetail
             Map(w, "frequency", Words(datasets.Select(d => d.Frequency).Distinct(), L.Frequency));
             Map(w, "priority", Words(["high", "medium", "low"], p => L.T($"{L.Priority(p)} priority", $"priorità {L.Priority(p)}")));
             Map(w, "holder", Words(["municipality", "other"], L.Holder));
+            Map(w, "live", Words(["vehicle_positions", "trip_updates", "service_alerts"], LiveBuses.Name));
             Map(w, "search", Words(Enum.GetValues<DiscoveryOutcome>().Select(EnumText.ToSnake), SitePages.DiscoveryOutcomeLabel));
             Map(w, "outcome", Words(Enum.GetValues<Outcome>().Select(EnumText.ToSnake), L.Outcome));
             Map(w, "words",
@@ -393,6 +400,7 @@ public static class MunicipalityDetail
                 ("s_empty", L.T("The municipality's site has a page for this, now empty", "Il sito del comune ha una pagina apposita, ora vuota")),
                 ("s_unclear", L.T("The municipality's site has a page for this: a program cannot read what it lists", "Il sito del comune ha una pagina apposita: un programma non riesce a leggere che cosa contiene")),
                 ("s_no_link", L.T("The home page of the municipality's site has no link to a page for this", "La pagina iniziale del sito del comune non ha un collegamento a una pagina apposita")),
+                ("no_answer", L.T("does not answer", "non risponde")),
                 ("s_failed", L.T("At the last attempt the page of the municipality's site could not be read", "All'ultimo tentativo la pagina del sito del comune non era leggibile")),
                 ("also", L.T("Also published by", "Pubblicato anche da")),
                 ("proposed", L.T("proposed automatically by iod discover", "proposta in automatico da iod discover")),
@@ -454,7 +462,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}if(!d.search&&!d.editions&&!d.national&&!s)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

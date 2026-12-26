@@ -112,6 +112,7 @@ robots.txt refusal or an anti-bot page.
 Does the operator, the municipality or the region publish its timetables in GTFS? Add the address to
 [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml) (the file explains every field), run `iod validate` and
 `iod transit <id>` to see which municipalities it covers. Official sources only: never a file reworked by others.
+If the publisher also has live data (GTFS-Realtime), add their addresses under `realtime` of the same entry.
 
 ## Run the tool locally
 

@@ -14,12 +14,29 @@
 #   publisher_type:  operator, municipality or region
 #   license:         as the publisher states it (an SPDX name when there is one); left out when we found none stated
 #   landing_page:    the publisher's page about the data or its terms
+#   realtime:        the live data (GTFS-Realtime, binary or in JSON) that go with this timetable, if the publisher has
+#                    some: vehicle_positions (where the buses are), trip_updates (delays), service_alerts (notices), with
+#                    their own license and landing_page. Each address is asked once per run, to say whether it answers
+#                    and how fresh it is: no bus is kept
 #
 # Only feeds with buses: railways, ferries, trams on their own and flights are left out. A feed that expired, or that
 # does not open, stays: the index says so. To try one: `iod transit <id>`.
 version: "0.1"
 feeds:
   # --- Whole regions ---
+  - id: alto-adige
+    # The whole province: buses, trains and cable cars; only the buses are counted.
+    address: https://gtfs.api.opendatahub.com/v1/dataset/sta-time-tables/raw
+    publisher: STA, Strutture Trasporto Alto Adige (Open Data Hub)
+    publisher_type: region
+    license: CC0-1.0
+    landing_page: https://gtfs.api.opendatahub.com/v1/dataset
+    realtime:
+      vehicle_positions: https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/vehicle-positions
+      trip_updates: https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/trip-updates
+      service_alerts: https://gtfs.api.opendatahub.com/v1/realtime/sta-time-tables/service-alerts
+      license: CC0-1.0
+      landing_page: https://gtfs.api.opendatahub.com/v1/dataset
   - id: calabria-core
     address: https://mobilita.regione.calabria.it/gtfs/otp_gtfs.zip
     publisher: Regione Calabria (CORE, Centrale Operativa Regionale)
@@ -29,6 +46,13 @@ feeds:
     address: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs
     publisher: Regione Toscana
     publisher_type: region
+    realtime:
+      # Every operator of the timetable is Autolinee Toscane, whose buses these are.
+      vehicle_positions: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/vehicle-positions
+      trip_updates: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/trip-updates
+      service_alerts: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/alerts
+      license: CC-BY
+      landing_page: https://dati.toscana.it/dataset/rt-oraritr
   - id: sardegna-autolinee-private
     # The private operators under contract with the region; the public ones publish their own.
     address: https://www.sardegnamobilita.it/opendata/R_SARDEGTRASP_00007_1_dati_privati.zip
@@ -44,6 +68,11 @@ feeds:
     publisher_type: operator
     license: GTT's own licence
     landing_page: https://www.gtt.to.it/gtt_gtfs_license.html
+    realtime:
+      # The municipality's portal says CC-BY for the dataset and CC-BY-NC-4.0 for this file: the stricter of the two.
+      vehicle_positions: https://percorsieorari.gtt.to.it/das_gtfsrt/vehicle_position.aspx
+      license: CC-BY-NC-4.0
+      landing_page: https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt
   - id: atap-biella-vercelli
     address: https://www.magellanoprogetti.it/atap/google_transit.zip
     publisher: ATAP, Azienda Trasporti Automobilistici Pubblici
@@ -98,6 +127,11 @@ feeds:
     publisher: Roma Servizi per la Mobilità
     publisher_type: operator
     landing_page: https://romamobilita.it/it/tecnologie/open-data/dataset
+    realtime:
+      vehicle_positions: https://romamobilita.it/sites/default/files/rome_rtgtfs_vehicle_positions_feed.pb
+      trip_updates: https://romamobilita.it/sites/default/files/rome_rtgtfs_trip_updates_feed.pb
+      service_alerts: https://romamobilita.it/sites/default/files/rome_rtgtfs_service_alerts_feed.pb
+      landing_page: https://romamobilita.it/sistemi-e-tecnologie/open-data/
   - id: eav-campania
     address: https://www.wimob.it/cfile/download.php?file=google-transit.zip
     publisher: EAV, Ente Autonomo Volturno
@@ -112,6 +146,11 @@ feeds:
     publisher: AMTAB Bari
     publisher_type: operator
     landing_page: https://www.amtab.it/it/openmobilitydata
+    realtime:
+      # "Vechicle" is how the operator writes it.
+      vehicle_positions: https://avl.amtab.it/WSExportGTFS_RT/api/gtfs/VechiclePosition
+      trip_updates: https://avl.amtab.it/WSExportGTFS_RT/api/gtfs/TripUpdates
+      landing_page: https://www.amtab.it/it/openmobilitydata
   - id: stc-cerignola
     address: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
     publisher: Comune di Cerignola

@@ -458,6 +458,8 @@ public static class DatabaseBuilder
             "transit_feed", "id", "address", "publisher", "publisher_type", "license", "landing_page", "attempted_at", "reason", "problem", "failures",
             "reader_version", "read_at", "bytes", "last_modified", "valid_from", "valid_until", "stop_count", "route_count", "stops_elsewhere");
         var service = table("transit_service", "istat_code", "feed_id", "stop_count", "route_count", "local_route_count");
+        var realtime = table(
+            "transit_realtime", "feed_id", "kind", "address", "license", "landing_page", "attempted_at", "reason", "problem", "failures", "answered_at", "format", "data_at", "item_count", "open_to_pages");
         var missing = 0;
         foreach (var f in transit.Feeds)
         {
@@ -475,6 +477,11 @@ public static class DatabaseBuilder
                     missing++;
                 }
             }
+        }
+
+        foreach (var r in transit.Realtime)
+        {
+            realtime.Add(r.FeedId, r.Kind, r.Address, r.License, r.LandingPage, r.AttemptedAt, r.Reason, r.Problem, r.Failures, r.AnsweredAt, r.Format, r.DataAt, r.ItemCount, r.OpenToPages);
         }
 
         Note(leftOut, missing, "bus services in municipalities that are not in the index");
