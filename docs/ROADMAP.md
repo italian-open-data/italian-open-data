@@ -380,7 +380,10 @@ for buses, in real time.
 - **To decide:** load the data in memory or from a database. One municipality weighs a few hundred KB: a file
   per municipality is enough for the game, and SQLite in the browser (sql.js, DuckDB-Wasm) for queries across
   municipalities.
-- Real time (GTFS-RT) cannot come from GitHub Actions (every hour at best): it needs a server (see below).
+- **Real-time data the game can already use**, with addresses and examples, are in [REAL-TIME.md](REAL-TIME.md): the buses in 441 municipalities (South Tyrol, Tuscany,
+  Rome, Bari), the free places of the car parks in 17 municipalities of the province of Bolzano, and every day the fuel prices of all Italy. **The index gives the
+  address, the game asks the source.**
+- They cannot come from GitHub Actions (every hour at best). South Tyrol's can be read by the game itself, in the browser; the others need a small server that asks and passes them on (see below).
 - **Extra, to weigh last:** the weather, shown in the same game style (rain, sun, snow over the city). It would come
   from an open weather source, still to choose, read live by the game and not stored in the index.
 

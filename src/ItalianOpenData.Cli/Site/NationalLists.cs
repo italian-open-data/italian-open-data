@@ -73,7 +73,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.HotspotWorking, "hotspot_faulty", "hotspot_unknown", "defibrillator_always", "defibrillator", NationalReaders.Parking, NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -138,7 +138,8 @@ public static class NationalLists
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
-        dataset == Traffic && reading.National.Any(s => s.List.Dataset == dataset) ? L.T("zone with cameras", "ZTL con telecamere") :
+        dataset == Traffic && reading.National.Where(s => s.List.Dataset == dataset).SelectMany(s => s.Counts).OrderBy(c => Array.IndexOf(Kinds, c.Kind)).ToList() is { Count: > 0 } traffic
+            ? string.Join(" · ", traffic.Select(c => c.Kind == NationalReaders.Parking ? $"{Num(c.Count)} {L.T("parking", c.Count == 1 ? "parcheggio" : "parcheggi")}" : L.T("zone with cameras", "ZTL con telecamere"))) :
         dataset == Wifi && reading.National.Where(s => s.List.Dataset == dataset).ToList() is { Count: > 0 } hotspots ? Working(hotspots.Sum(s => s.Counts.Where(c => c.Kind == NationalReaders.HotspotWorking).Sum(c => c.Count))) :
         reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s) && !IsVote(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
 
@@ -198,6 +199,11 @@ public static class NationalLists
                 b.Append("</ul>");
             }
 
+            if (own.Exists(s => s.Counts.Any(c => c.Kind == NationalReaders.Parking)))
+            {
+                b.Append($"<p class=\"note\">{L.T("The free places change every few minutes: the official file has them, any web page can read it, and we do not copy them.", "I posti liberi cambiano ogni pochi minuti: sono nel file ufficiale, che qualunque pagina web può leggere, e noi non li copiamo.")}</p>");
+            }
+
             if (own.Exists(s => s.Counts.Any(c => c.Kind is "nursery" or "primary" or "lower_secondary" or "upper_secondary")))
             {
                 b.Append($"<p class=\"note\">{L.T("Places counted level by level: a building with two levels counts twice. Schools inside hospitals and prisons are left out.", "Sedi contate grado per grado: un edificio con due gradi vale due. Sono escluse le scuole negli ospedali e nelle carceri.")}");
@@ -233,7 +239,7 @@ public static class NationalLists
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(list.DataDate is null ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
-            var format = Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
+            var format = source.Counts[0].Kind == NationalReaders.Parking ? "JSON" : Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
             b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : OfProvince(list) ? L.T("The file for all the province", "Il file di tutta la provincia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
         }
 
@@ -295,6 +301,8 @@ public static class NationalLists
         (NationalReaders.HotspotWorking, _) => L.T("working", count == 1 ? "funzionante" : "funzionanti"),
         ("hotspot_faulty", _) => L.T("with problems", "con problemi"),
         ("hotspot_unknown", _) => L.T("not known if working", "di stato non noto"),
+        (NationalReaders.Parking, true) => L.T("area that tells its free places", "area che dice quanti posti liberi ha"),
+        (NationalReaders.Parking, _) => L.T("areas that tell their free places", "aree che dicono quanti posti liberi hanno"),
         ("defibrillator_always", _) => L.T("within reach at any hour", count == 1 ? "raggiungibile a ogni ora" : "raggiungibili a ogni ora"),
         ("defibrillator", _) => L.T("with no hours given", "senza orario indicato"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),

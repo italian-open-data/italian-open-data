@@ -176,7 +176,7 @@ Il comune virtuale navigabile anche su mappa, a strati che si accendono e spengo
   raccolta rifiuti, fermate.
 - **Che cambiano nel giorno**: defibrillatori e uffici **aperti ora** (dagli orari), eventi di oggi, giorno di
   raccolta.
-- **In tempo reale**: posizioni degli autobus, dove l'azienda le pubblica (GTFS-Realtime).
+- **In tempo reale**: posizioni degli autobus e posti liberi nei parcheggi, dove sono pubblicati: quali, dove e come leggerli è in [TEMPO-REALE.md](TEMPO-REALE.md).
 - **Della trasparenza**: cosa manca e perché, cosa è chiuso ai programmi.
 
 **Defibrillatori (B06), un buon primo strato**:
@@ -264,7 +264,7 @@ L'Italia è la mappa di un mondo da esplorare. Ogni comune è un paese, e ogni d
 - **Traguardi per i comuni**: "primo CSV", "tutto aggiornato", "porte aperte ai robot". Solo rinforzi
   positivi, da mostrare anche nella pagella e nel badge (idea 2).
 - **Viaggio nel tempo**: con la storia dell'indice si vede il paese crescere.
-- **Un mondo vivo**: gli autobus si muovono dove il tempo reale è pubblicato.
+- **Un mondo vivo**: gli autobus si muovono e i parcheggi si riempiono dove il tempo reale è pubblicato ([quali dati, e come recuperarli](TEMPO-REALE.md#nel-gioco)).
 - **Classifiche** solo tra comuni della stessa dimensione.
 - **Nessun account e nessun dato personale**: i progressi del giocatore restano nel suo browser.
 

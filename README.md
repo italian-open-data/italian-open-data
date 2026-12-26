@@ -56,7 +56,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
   iod transit    each official bus timetable at least every 7 days: which municipalities it covers; the addresses of live data at every run: whether they answer
-  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel stations, large contracts, traffic zones, markets, Wi-Fi hotspots and defibrillators of each municipality
+  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel stations, large contracts, traffic zones, markets, Wi-Fi hotspots, defibrillators and car parks of each municipality
   iod services   the pages of places and events of each municipality at least every 30 days: where they are, how much they list
         │
         ▼
@@ -94,6 +94,7 @@ were never read, run after run until they are all read.
 
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
 - [How much public data can a municipality give?](docs/DATA-STUDY.md): the mandatory and optional data, and which we can add
+- [Real-time data](docs/REAL-TIME.md): buses and car parks, which there are and how to get them, for apps, maps and the game
 - [Storage](docs/STORAGE.md): how the data are kept, one SQLite database for everyone. The latest version is [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)

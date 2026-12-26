@@ -161,7 +161,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Facilities (B04), events (B07) | Each municipality | **Built on 25 December** (`iod services`): the home page links them, see below |
 | Traffic zones (B05) and markets (B09) | Ministry of Transport; Lombardy Region | **Done on 25 December**: 571 municipalities with cameras in all Italy; 1,425 markets in 1,000 municipalities of Lombardy. See below |
 | Wi-Fi (B08) | Friuli-Venezia Giulia Region | **Done on 25 December** for that region: 749 hotspots in 179 municipalities of 215, 332 of them working. No national source that answers, see below |
-| Parking (B05) | Each municipality, in its own way | No national source that answers, see below |
+| Parking (B05) | Each municipality, in its own way | **Done on 26 December** for 17 municipalities of the province of Bolzano, with the free places in real time; elsewhere no source, see below |
 | Defibrillators (B06) | The emergency service of each region | **Done on 25 December** for the province of Bolzano, in 102 municipalities of 116; open in few other places, see below |
 | Buses in real time (B02) | Transport operators | **Done on 26 December**: where to ask for them, in 441 municipalities, see below |
 
@@ -227,6 +227,8 @@ Tried on 25 December 2026, official sources only and only where robots.txt allow
 | Wi-Fi | [Piazza Wifi Italia](https://wifi.italia.it), Umbria | They should have open data, but close our connection | To be tried again |
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), European Commission | Maps in PDF of 2022, with dots | No |
 | Parking | Open data portals: Lombardy, Trento, Lecce | A list per municipality, about 50 in Lombardy, nearly all still at 2021 | No |
+| Parking | [Open Data Hub](https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation) of South Tyrol (CC0) | 74 areas in 17 municipalities tell their free places, now. Left out: the ones silent for over a week (Trento and Rovereto stopped in 2023), the places for subscribers, a public toilet | **Done**: where to ask, never how many places |
+| Charging stations | The same Open Data Hub | About 1,180 in 303 municipalities, mostly between Trento and Bolzano; some may be there twice | To be decided: the catalog has no such dataset |
 
 To be in the list of the traffic zones means being allowed to use cameras: a municipality that is not there can have a zone watched by its police. A
 municipality outside Lombardy does not have "no market": we do not know. The site says both. We keep how many there are and the link, not the lists.

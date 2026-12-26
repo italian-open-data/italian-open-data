@@ -368,6 +368,31 @@ public class NationalTests
     }
 
     [Fact]
+    public async Task Of_the_parking_areas_it_counts_the_ones_that_still_tell_their_free_places()
+    {
+        static string Area(string code, string name, string time, double east) =>
+            $$"""{"tname":"free","mvalue":57,"mvalidtime":"{{time}} 08:50:00.000+0000","scode":"{{code}}","sname":"{{name}}","scoordinate":{"srid":4326,"x":{{east.ToString(System.Globalization.CultureInfo.InvariantCulture)}},"y":45.05} }""";
+        var rows = string.Join(',',
+            Area("1", "Piazza", "2026-12-24", 10.05), Area("1", "Piazza", "2026-12-24", 10.05), // free and occupied
+            Area("2", "Stazione", "2026-12-18", 10.05), Area("3", "Stazione Privato", "2026-12-24", 10.05), Area("4", "Bagno Duomo", "2026-12-24", 10.05),
+            Area("5", "Passo", "2026-12-02", 10.05), Area("6", "Direzionale", "2017-10-22", 10.05), Area("7", "Est", "2026-12-24", 10.15), Area("8", "Zurigo", "2026-12-24", 8.5));
+        var source = Source with { Id = "parking", Reader = NationalReader.Parking, Address = "https://health.example/latest?limit=-1", VersionPage = null, VersionPattern = null, Region = "Bolzano" };
+
+        var state = await ReadAsync(new Web(new() { ["/latest?limit=-1"] = $"{{\"offset\":0,\"data\":[{rows}]}}" }), null, source);
+        Assert.Equal((null, Today, 4, 1), (state.Problem, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal([new("001001", "parking", 2), new("001002", "parking", 1)], state.Municipalities);
+
+        var html = Page(Inputs("001001", state));
+        Assert.Contains("<b>2</b> areas that tell their free places", html, StringComparison.Ordinal);
+        Assert.Contains("The file for all the province (JSON)", html, StringComparison.Ordinal);
+
+        foreach (var wrong in new[] { "{\"data\":[{\"scode\":", "{\"error\":\"no\"}", "[]", "{\"data\":[]}" })
+        {
+            Assert.Equal("unreadable", (await ReadAsync(new Web(new() { ["/latest?limit=-1"] = wrong }), null, source)).Reason);
+        }
+    }
+
+    [Fact]
     public async Task The_defibrillators_of_a_province_have_no_day_and_say_nothing_of_the_other_one()
     {
         var source = Source with { Id = "aed", Reader = NationalReader.Defibrillators, Address = "https://health.example/ows?f=csv", VersionPage = null, VersionPattern = null, Region = "Bolzano" };
@@ -491,7 +516,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((22, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((23, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.IO.Compression;
 using System.Text;
+using System.Text.Json;
 using System.Text.RegularExpressions;
 using ItalianOpenData.Transit;
 
@@ -43,6 +44,11 @@ public static partial class NationalReaders
         if (reader == NationalReader.TrafficZones)
         {
             return TrafficZones(PdfText.Lines(file));
+        }
+
+        if (reader == NationalReader.Parking)
+        {
+            return CarParks(file).Where(p => p.Last.AddDays(DaysStill) >= today).Select(p => new NationalItem(Parking, p.Code, null, null, null, p.Position));
         }
 
         return Read(reader, new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8), today);
@@ -256,10 +262,54 @@ public static partial class NationalReaders
         }
     }
 
+    /// <summary>A parking area that says how many places are free, now.</summary>
+    internal const string Parking = "parking";
+
+    /// <summary>An area that has said nothing for longer than this is left out: closed for the season, or forgotten (some stopped in 2017).</summary>
+    private const int DaysStill = 7;
+
+    /// <summary>
+    /// The parking areas of the Open Data Hub of South Tyrol, each with the last time it told its free places: the number itself is
+    /// not looked at. An area comes in several rows (free, occupied). The places kept for subscribers ("Privato") are the same car
+    /// park once more, and a public toilet is among them too ("Bagno").
+    /// </summary>
+    private static List<(string Code, (double, double)? Position, DateOnly Last)> CarParks(byte[] file)
+    {
+        try
+        {
+            using var document = JsonDocument.Parse(file);
+            if (document.RootElement.ValueKind != JsonValueKind.Object || !document.RootElement.TryGetProperty("data", out var rows) || rows.ValueKind != JsonValueKind.Array)
+            {
+                throw new InvalidDataException("the answer has no list of parking areas");
+            }
+
+            return rows.EnumerateArray()
+                .Select(r => (Code: Text(r, "scode"), Name: Text(r, "sname"), Last: Text(r, "mvalidtime"), Row: r))
+                .Where(r => r.Code.Length > 0 && !r.Name.EndsWith(" Privato", StringComparison.OrdinalIgnoreCase) && !r.Name.StartsWith("Bagno ", StringComparison.OrdinalIgnoreCase))
+                .GroupBy(r => r.Code, StringComparer.Ordinal)
+                .Select(g => (g.Key, Position(g.First().Row), g.Max(r => Day(r.Last))))
+                .ToList();
+        }
+        catch (JsonException)
+        {
+            throw new InvalidDataException("the answer is not JSON, or was cut short");
+        }
+
+        static string Text(JsonElement row, string name) => row.TryGetProperty(name, out var value) && value.ValueKind == JsonValueKind.String ? value.GetString()! : string.Empty;
+
+        static DateOnly Day(string time) => time.Length >= 10 && DateOnly.TryParseExact(time.AsSpan(0, 10), "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day)
+            ? day : throw new InvalidDataException($"'{time}' is not a time");
+
+        static (double, double)? Position(JsonElement row) =>
+            row.TryGetProperty("scoordinate", out var at) && at.ValueKind == JsonValueKind.Object
+            && at.TryGetProperty("y", out var north) && at.TryGetProperty("x", out var east) && north.ValueKind == JsonValueKind.Number && east.ValueKind == JsonValueKind.Number
+                ? (north.GetDouble(), east.GetDouble()) : null;
+    }
+
     private const string ProjectState = "stato_candidatura";
 
     /// <summary>Whether the reader finds the day of the data by itself, or knows that there is none, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators;
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators or NationalReader.Parking;
 
     /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it. Null: the publisher gives none.</summary>
     internal static DateOnly? LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
@@ -267,6 +317,11 @@ public static partial class NationalReaders
         if (reader == NationalReader.Defibrillators)
         {
             return null;
+        }
+
+        if (reader == NationalReader.Parking)
+        {
+            return CarParks(file).Select(p => p.Last).Where(day => day <= today).DefaultIfEmpty().Max() is { Year: > 1 } latest ? latest : throw new InvalidDataException("no parking area has a time");
         }
 
         if (reader is NationalReader.Markets or NationalReader.WifiHotspots)

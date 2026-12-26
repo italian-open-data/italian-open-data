@@ -380,8 +380,10 @@ periodicamente e, per gli autobus, in tempo reale.
 - Legge i file del traguardo 2, mai le fonti direttamente.
 - **Da decidere:** dati in memoria o da database. Un comune pesa poche centinaia di KB: un file per comune
   basta al gioco, e SQLite nel browser (sql.js, DuckDB-Wasm) per le ricerche tra più comuni.
-- Il tempo reale (GTFS-RT) non può venire dalle GitHub Actions (al massimo ogni ora): serve un server (vedi
-  sotto).
+- **I dati in tempo reale che il gioco può già usare**, con gli indirizzi e gli esempi, sono in [TEMPO-REALE.md](TEMPO-REALE.md): gli autobus in 441 comuni (Alto Adige,
+  Toscana, Roma, Bari), i posti liberi dei parcheggi in 17 comuni della provincia di Bolzano, e ogni giorno i prezzi dei carburanti di tutta Italia. **L'indice dà
+  l'indirizzo, il gioco chiede alla fonte.**
+- Non possono venire dalle GitHub Actions (al massimo ogni ora). Quelli dell'Alto Adige il gioco può leggerli da sé, nel browser; per gli altri serve un piccolo server che chiede e passa i dati (vedi sotto).
 - **Extra, da valutare per ultimo:** il meteo, mostrato nello stesso stile di gioco (pioggia, sole, neve sulla
   città). Verrebbe da una fonte meteo aperta, ancora da scegliere, letta dal gioco in diretta e non salvata
   nell'indice.

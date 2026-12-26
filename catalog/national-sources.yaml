@@ -280,6 +280,19 @@ sources:
     license: CC0-1.0
     landing_page: https://data.civis.bz.it/dataset/collocazione-defibrillatori
 
+  # The parking areas of South Tyrol that tell their free places in real time: where to ask, and how many areas; never how many places.
+  # CC0 is what the Open Data Hub says of the whole list; of the areas in Val Gardena it says no licence of their own.
+  - id: parking-bolzano
+    dataset: B05
+    reader: parking
+    region: Bolzano
+    title: Parking
+    title_it: Parcheggi
+    address: https://mobility.api.opendatahub.com/v2/flat,node/ParkingStation/free,occupied/latest?limit=-1&where=sactive.eq.true
+    publisher: Open Data Hub - NOI Techpark Alto Adige
+    license: CC0-1.0
+    landing_page: https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation
+
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
 #

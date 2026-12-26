@@ -320,6 +320,7 @@ CREATE TABLE national_count (
                                                 -- residents; employees; project_paid, project_running; fuel_station, motorway_fuel_station;
                                                 -- tender_call, tender_award (of the last year); market, market_undated;
                                                 -- hotspot_working, hotspot_faulty, hotspot_unknown;
+                                                -- parking: areas that tell their free places in real time, never how many;
                                                 -- defibrillator_always (reached at any hour), defibrillator (not said);
                                                 -- traffic_cameras: allowed to watch its limited traffic zone with them;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);

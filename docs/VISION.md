@@ -176,7 +176,7 @@ The virtual municipality can be browsed on a map too, in layers that switch on a
   zones, waste collection zones, stops.
 - **Changing during the day**: defibrillators and offices **open now** (from their hours), today's events,
   collection day.
-- **Real time**: bus positions, where the company publishes them (GTFS-Realtime).
+- **Real time**: bus positions and free places in the car parks, where they are published: which, where and how to read them is in [REAL-TIME.md](REAL-TIME.md).
 - **Transparency**: what is missing and why, what is closed to programs.
 
 **Defibrillators (B06), a good first layer**:
@@ -264,7 +264,7 @@ index already computes:
 - **Achievements for municipalities**: "first CSV", "all up to date", "doors open to robots". Positive
   reinforcement only, also shown in the report card and badge (idea 2).
 - **Time travel**: with the index's history the town is seen growing.
-- **A living world**: buses move where real time is published.
+- **A living world**: buses move and car parks fill up where real time is published ([which data, and how to get them](REAL-TIME.md#in-the-game)).
 - **Leaderboards** only among municipalities of the same size.
 - **No accounts and no personal data**: the player's progress stays in their browser.
 

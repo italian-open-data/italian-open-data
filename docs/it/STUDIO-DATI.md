@@ -160,7 +160,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Strutture (B04), eventi (B07) | Ogni comune | **Costruito il 25 dicembre** (`iod services`): li indica la pagina iniziale, vedi sotto |
 | ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Fatti il 25 dicembre**: 571 comuni con le telecamere in tutta Italia; 1.425 mercati in 1.000 comuni della Lombardia. Vedi sotto |
 | Wi-Fi (B08) | Regione Friuli-Venezia Giulia | **Fatto il 25 dicembre** per quella regione: 749 punti in 179 comuni su 215, di cui 332 funzionanti. Nessuna fonte nazionale che risponda, vedi sotto |
-| Parcheggi (B05) | Ogni comune, a modo suo | Nessuna fonte nazionale che risponda, vedi sotto |
+| Parcheggi (B05) | Ogni comune, a modo suo | **Fatto il 26 dicembre** per 17 comuni della provincia di Bolzano, con i posti liberi in tempo reale; altrove nessuna fonte, vedi sotto |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Fatto il 25 dicembre** per la provincia di Bolzano, in 102 comuni su 116; aperti in pochi altri posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Fatto il 26 dicembre**: dove chiederli, in 441 comuni, vedi sotto |
 
@@ -226,6 +226,8 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 | Wi-Fi | [Piazza Wifi Italia](https://wifi.italia.it), Umbria | Avrebbero dati aperti, ma chiudono la nostra connessione | Da riprovare |
 | Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), Commissione europea | Mappe in PDF del 2022, con dei puntini | No |
 | Parcheggi | Portali aperti: Lombardia, Trento, Lecce | Un elenco per comune, 50 circa in Lombardia, quasi tutti fermi al 2021 | No |
+| Parcheggi | [Open Data Hub](https://databrowser.opendatahub.com/dataset/table/mobility/v2/flat/ParkingStation) dell'Alto Adige (CC0) | 74 aree in 17 comuni dicono i posti liberi, adesso. Lasciate fuori: quelle mute da più di una settimana (Trento e Rovereto sono fermi al 2023), i posti per abbonati, un bagno pubblico | **Fatto**: dove chiederli, mai quanti posti |
+| Colonnine di ricarica | Lo stesso Open Data Hub | Circa 1.180 in 303 comuni, soprattutto tra Trento e Bolzano; qualcuna può esserci due volte | Da decidere: nel catalogo questo dato non c'è |
 
 Essere nell'elenco delle ZTL vuol dire poter usare le telecamere: un comune che non c'è può avere una ZTL controllata dai vigili. Un comune fuori dalla
 Lombardia non ha «nessun mercato»: non lo sappiamo. Il sito dice tutte e due le cose. Si tiene quanti ce ne sono e il link, non gli elenchi.

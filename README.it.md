@@ -56,7 +56,7 @@ OGNI ORA, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio, 
   iod discover   ogni comune con un adattatore almeno ogni 30 giorni: la sua "Amministrazione trasparente"
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
   iod transit    ogni orario ufficiale degli autobus almeno ogni 7 giorni: quali comuni copre; gli indirizzi in tempo reale a ogni giro: se rispondono
-  iod national   ogni elenco nazionale almeno ogni 7 giorni: abitanti, farmacie, scuole, dipendenti, rifiuti, voti, multe, progetti digitali, distributori, grandi appalti, ZTL, mercati, Wi-Fi e defibrillatori di ogni comune
+  iod national   ogni elenco nazionale almeno ogni 7 giorni: abitanti, farmacie, scuole, dipendenti, rifiuti, voti, multe, progetti digitali, distributori, grandi appalti, ZTL, mercati, Wi-Fi, defibrillatori e parcheggi di ogni comune
   iod services   le pagine di luoghi ed eventi di ogni comune almeno ogni 30 giorni: dove sono, quanto elencano
         │
         ▼
@@ -102,6 +102,7 @@ internazionale e permettere a chiunque di riusarlo o di contribuire. La document
 tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
 - [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
+- [Dati in tempo reale](docs/it/TEMPO-REALE.md): autobus e parcheggi, quali ci sono e come recuperarli, per app, mappe e per il gioco
 - [Quanti dati pubblici può dare un comune?](docs/it/STUDIO-DATI.md): i dati obbligatori e facoltativi, e quali possiamo aggiungere
 - [Archiviazione](docs/it/ARCHIVIAZIONE.md): come sono conservati i dati, un solo database SQLite per tutti. L'ultima versione [si può scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Piano d'azione](docs/it/PIANO.md)
