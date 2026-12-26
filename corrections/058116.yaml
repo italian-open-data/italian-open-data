@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Ladispoli: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# The home page is built by JavaScript from data its robots.txt closes to programs; the portal it links is open.
+istat_code: "058116"
+municipality:
+  transparency_section: https://ladispoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza

@@ -14,7 +14,10 @@ namespace ItalianOpenData.Survey;
 /// and <c>api/organization/</c> there has <c>amm_trasp_link</c>.</item>
 /// <item>Volto, the front end of Plone (io-Comune: the provinces of Modena and Reggio Emilia above all): the menus and the
 /// footer are data inside the page, <c>window.__data</c>.</item>
-/// <item>Sites at <c>/sito/</c> (<c>kprt-root</c>) take everything from <c>/kapi</c>, which nearly all forbid: closed.</item>
+/// <item>Sites at <c>/sito/</c> (<c>kprt-root</c>, or <c>app-root</c> in newer ones) take everything from <c>/kapi</c>, which nearly all forbid: closed.</item>
+/// <item>Comunix (gem2go, municipalities of Alto Adige): the link is added to the page after it is shown, always to the same address.</item>
+/// <item>Sites that show the contents of a Drupal (Padova): the section is a page of the site, when its data has it
+/// (<see cref="Discovery.Adapters.DrupalEntityAdapter"/>).</item>
 /// </list>
 /// </summary>
 public static partial class ScriptHome
@@ -25,8 +28,10 @@ public static partial class ScriptHome
     /// </summary>
     public static Uri? ContentAddress(string html, Uri page) =>
         html.Contains("cookieconsent-myportal", StringComparison.Ordinal) ? new Uri(page, "/myportal/")
-        : html.Contains("<kprt-root", StringComparison.Ordinal) ? new Uri(page, "/kapi/api/")
+        : html.Contains("<kprt-root", StringComparison.Ordinal) || IsSito(html) ? new Uri(page, "/kapi/api/")
         : null;
+
+    private static bool IsSito(string html) => html.Contains("<base href=\"/sito/\"", StringComparison.Ordinal) && html.Contains("assets/env.js", StringComparison.Ordinal);
 
     /// <summary>The links the page would show, as far as they are about transparency; empty when the site is of another kind.</summary>
     public static async Task<IReadOnlyList<HtmlLink>> LinksAsync(PoliteFetcher web, string html, Uri page, CancellationToken cancellationToken)
@@ -52,12 +57,23 @@ public static partial class ScriptHome
             }
         }
 
+        if (html.Contains("comunixAgid", StringComparison.OrdinalIgnoreCase))
+        {
+            return [new HtmlLink("Amministrazione trasparente", new Uri(page, "/Hp/AmministrazioneTrasparente"))];
+        }
+
+        if (html.Contains("<app-root", StringComparison.Ordinal) && !IsSito(html))
+        {
+            var section = new Uri(page, Discovery.Adapters.DrupalEntityAdapter.SectionPath);
+            return (await DrupalContentsAsync(web, html, section, cancellationToken)).Count > 0 ? [new HtmlLink("Amministrazione trasparente", section)] : [];
+        }
+
         return [];
     }
 
     internal static IReadOnlyList<HtmlLink> MyPortalLinks(string script, Uri page) =>
         MenuEntryRegex().Matches(script)
-            .Select(m => (Url: m.Groups[1].Value, Label: m.Groups[2].Value))
+            .Select(m => (Url: m.Groups["url"].Value, Label: m.Groups["label"].Value))
             .Where(l => l.Label.Contains("trasparen", StringComparison.OrdinalIgnoreCase))
             .Distinct()
             .Select(l => Uri.TryCreate(page, l.Url, out var url) && url.Scheme is "http" or "https" ? new HtmlLink(l.Label, url) : (HtmlLink?)null)
@@ -110,6 +126,18 @@ public static partial class ScriptHome
             : [];
     }
 
+    /// <summary>What a page has below it on a site that shows the contents of a Drupal; empty for a site of another kind.</summary>
+    public static async Task<IReadOnlyList<HtmlLink>> DrupalContentsAsync(PoliteFetcher web, string html, Uri page, CancellationToken cancellationToken)
+    {
+        if (!html.Contains("<app-root", StringComparison.Ordinal))
+        {
+            return [];
+        }
+
+        var answer = await web.GetScriptAsync(Discovery.Adapters.DrupalEntityAdapter.Data(page), cancellationToken);
+        return answer.Ok && Discovery.Adapters.DrupalEntityAdapter.Parse(answer.Html!, page) is { } contents ? contents.Below.Select(b => b.Link).ToList() : [];
+    }
+
     /// <summary>Characters an item of the data may take before its title.</summary>
     private const int MaxVoltoItem = 4000;
 
@@ -123,7 +151,8 @@ public static partial class ScriptHome
             ? [new HtmlLink("Amministrazione trasparente", url)]
             : [];
 
-    [GeneratedRegex(@"url:""([^""]+)"",label:""([^""]*)""", RegexOptions.CultureInvariant)]
+    /// <summary>The address comes first in some sites and last in others, after the label and at times a description.</summary>
+    [GeneratedRegex(@"\burl:""(?<url>[^""]+)"",label:""(?<label>[^""]*)""|\blabel:""(?<label>[^""]*)"",(?:description:""[^""]*"",)?url:""(?<url>[^""]+)""", RegexOptions.CultureInvariant)]
     private static partial Regex MenuEntryRegex();
 
     [GeneratedRegex(@"""title"":""([^""]{0,60}amministrazione trasparente[^""]{0,60})""", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]

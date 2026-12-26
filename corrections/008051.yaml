@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Rocchetta Nervina: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# IndicePA lists www.rocchettanervina.com, the site for tourists.
+istat_code: "008051"
+municipality:
+  website: https://www.comunedirocchettanervina.it/

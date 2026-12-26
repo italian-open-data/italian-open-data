@@ -63,6 +63,26 @@ public static class Corrections
     }
 
     /// <summary>
+    /// The websites people have corrected, by ISTAT code: the survey opens these, not what IndicePA lists. Problems in the
+    /// files are said where the corrections are applied.
+    /// </summary>
+    public static IReadOnlyDictionary<string, string> Websites(string root)
+    {
+        var websites = new Dictionary<string, string>(StringComparer.Ordinal);
+        var folder = Path.Combine(root, Folder);
+        foreach (var path in Directory.Exists(folder) ? Directory.EnumerateFiles(folder, "*.yaml") : [])
+        {
+            var unread = new Diagnostics();
+            if (YamlMap.Load(path, RepoPaths.Relative(root, path), unread)?.Map("municipality") is { } fields && fields.Has("website") && RepositoryLoader.Url(fields, "website") is { } website)
+            {
+                websites[Path.GetFileNameWithoutExtension(path)] = website;
+            }
+        }
+
+        return websites;
+    }
+
+    /// <summary>
     /// Every problem in the files that can be found without the database: whether the municipality is in the index is said
     /// when they are applied. Returns how many municipalities and how many records are corrected.
     /// </summary>

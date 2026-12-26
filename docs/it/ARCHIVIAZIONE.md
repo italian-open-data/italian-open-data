@@ -111,9 +111,13 @@ datasets:
   delle schede da rivedere.
 - **Togliendola**, la scheda torna al programma dall'aggiornamento successivo. Un campo del comune tiene il valore che
   aveva, finché non lo cambia il programma o un'altra correzione.
+- **Il sito corretto è quello che il censimento apre**, al posto dell'indirizzo di IndicePA.
+- **Sul sito** la pagina di un comune mostra gli indirizzi trovati dall'ultimo censimento, o quelli della scheda dove non
+  ha trovato nulla. Un indirizzo passato ad altri (un dominio scaduto) non si mostra mai.
 
 Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, Stornara) e i campi scritti a mano sugli
-stessi tre comuni.
+stessi tre comuni. Il 26 dicembre si sono aggiunti gli indirizzi di Ladispoli, L'Aquila, Rocchetta Nervina, Carinola,
+Castelnuovo Cilento e Castelvecchio Subequo.
 
 ## Dati personali
 

@@ -55,8 +55,9 @@ public static class MunicipalityDetail
             w.WriteString("province", m.Province);
             w.WriteString("region", m.Region);
             w.WriteString("size", m.SizeClass);
-            Text(w, "website", entry?.Info.Website);
-            Text(w, "transparency_section", entry?.Info.TransparencySection);
+            var (website, section) = input.Addresses(m.IstatCode, entry?.Info);
+            Text(w, "website", website);
+            Text(w, "transparency_section", section);
             w.WriteStartArray("datasets");
             foreach (var (place, d) in m.Datasets.Index())
             {

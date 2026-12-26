@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Castelvecchio Subequo: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# IndicePA lists www.castelvecchio-subequo.it, which expired and is now a gambling site that still names the municipality. This is the
+# address the .it registry keeps for the municipality.
+istat_code: "066031"
+municipality:
+  website: https://comune.castelvecchiosubequo.aq.it/

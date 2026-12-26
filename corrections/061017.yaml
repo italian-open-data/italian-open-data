@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Carinola: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# IndicePA lists www.municipiodicarinola.it, which expired and is now a gambling site. The address the .it registry
+# keeps for the municipality is its site, whose robots.txt closes it to programs.
+istat_code: "061017"
+municipality:
+  website: https://comune.carinola.ce.it/
+  transparency_section: null

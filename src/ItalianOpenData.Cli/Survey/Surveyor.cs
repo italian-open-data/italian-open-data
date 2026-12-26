@@ -208,6 +208,20 @@ public sealed partial class Surveyor
             }
         }
 
+        var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
+        if (home.Ok && SearchEngineRegex().IsMatch(home.FinalUrl!.Host))
+        {
+            // A redirect to Google is how some sites turn programs away: nothing of the municipality's was read, but for the
+            // portal in the record, which has doors of its own.
+            home = known is null
+                ? new WebPage(false, website, null, null, $"anti-bot redirect to {home.FinalUrl.Host} instead of content", null, home.Robots)
+                : home with { FinalUrl = website, Status = null, Html = string.Empty, Server = null };
+        }
+        else if (home.Ok && MissingSiteRegex().IsMatch(home.FinalUrl!.Host))
+        {
+            home = new WebPage(false, website, null, null, $"the address does not exist any more for its vendor ({home.FinalUrl.Host})", null, home.Robots);
+        }
+
         entry.Website = (home.FinalUrl ?? website).AbsoluteUri;
         entry.WebsiteHttpStatus = home.Status;
         entry.WebsiteServer = home.Server ?? home.Robots?.Server;
@@ -251,7 +265,6 @@ public sealed partial class Surveyor
 
         // 2. The link to "Amministrazione trasparente"; failing that, any link to a known vendor's portal.
         var links = PortalAnchors(home.Html!, home.FinalUrl!);
-        var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
         var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
         if (fromHome is null && known is null)
         {
@@ -287,7 +300,8 @@ public sealed partial class Surveyor
         if (transparency is null)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
-            entry.Problem = links.Count == 0 && home.Html!.Contains("<script", StringComparison.OrdinalIgnoreCase)
+            entry.Problem = PassedOn(home.Html!, links.Count, municipality.Name) ? OfficialAddress.PassedOn
+                : links.Count == 0 && home.Html!.Contains("<script", StringComparison.OrdinalIgnoreCase)
                 ? "the home page is built by JavaScript: it has no link a program can follow"
                 : "no link to 'Amministrazione trasparente' on the home page";
             return entry;
@@ -317,7 +331,7 @@ public sealed partial class Surveyor
             entry.TakeSection(new SurveyEntry
             {
                 IstatCode = entry.IstatCode, Name = entry.Name, IpaCode = entry.IpaCode, Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink),
-                Problem = "website: it never names the municipality (the address may have passed to somebody else)",
+                Problem = OfficialAddress.PassedOn,
             });
         }
 
@@ -356,6 +370,16 @@ public sealed partial class Surveyor
         var telling = words.Where(w => w.Length >= 4).ToArray();
         return (telling.Length > 0 ? telling : words).Any(w => text.Contains($"-{w}-", StringComparison.Ordinal));
     }
+
+    /// <summary>
+    /// Whether a home page without the link to the section is somebody else's, who bought the domain when it expired: it never
+    /// names the municipality, or it is about gambling (Castelvecchio Subequo: the buyers keep the name, that people search).
+    /// </summary>
+    internal static bool PassedOn(string html, int links, string municipality) =>
+        (links >= MinLinksOfASite && !Names(html, municipality)) || GamblingRegex().Count(HtmlLinks.VisibleText(html)) >= MinGamblingWords;
+
+    /// <summary>A municipality may write about gambling too, against it or for its own casino: not at every line of a home page without the section.</summary>
+    private const int MinGamblingWords = 10;
 
     /// <summary>What the page a link leads to is: written in the entry with the address, the platform and the result.</summary>
     private async Task RecogniseAsync(SurveyEntry entry, Uri transparency, Uri? known, Uri? fromHome, IpaMunicipality municipality, CancellationToken cancellationToken)
@@ -433,6 +457,11 @@ public sealed partial class Surveyor
                 {
                     platform = _platforms.Volto;
                 }
+            }
+
+            if (platform is null && SectionsLinked(await ScriptHome.DrupalContentsAsync(_web, page.Html!, page.FinalUrl!, cancellationToken), page.FinalUrl!, MainSections) >= 5)
+            {
+                platform = _platforms.DrupalEntity;
             }
 
             if (platform is null)
@@ -613,6 +642,16 @@ public sealed partial class Surveyor
 
     [GeneratedRegex(@"^(?:www\.)?(?:google|bing)\.[a-z.]+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex SearchEngineRegex();
+
+    /// <summary>Whether an address is a search engine's, where some sites send the programs that visit them.</summary>
+    internal static bool IsSearchEngine(string? address) => Uri.TryCreate(address, UriKind.Absolute, out var url) && SearchEngineRegex().IsMatch(url.Host);
+
+    /// <summary>Where a vendor sends who asks for a site it no longer has.</summary>
+    [GeneratedRegex(@"^notfound\.municipiumapp\.it$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex MissingSiteRegex();
+
+    [GeneratedRegex(@"\bcasin[oò]\b|\bscommesse\b|\bslot machine\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex GamblingRegex();
 
     /// <summary>CNAME targets and addresses for a host, through DNS-over-HTTPS; null if unavailable.</summary>
     private async Task<List<string>?> ResolveAsync(string host, CancellationToken cancellationToken)

@@ -36,6 +36,13 @@ public static class SitePages
         NationalFile? National = null,
         ServiceFile? Services = null)
     {
+        /// <summary>The websites people have corrected, by ISTAT code: shown at once, before the next survey opens them.</summary>
+        public IReadOnlyDictionary<string, string> CorrectedWebsites { get; init; } = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        /// <summary>The website and the transparency section to show for a municipality.</summary>
+        public (string? Website, string? Section) Addresses(string istatCode, Model.Municipality? record) =>
+            OfficialAddress.ToShow(record, Survey?.Municipalities.FirstOrDefault(e => e.IstatCode == istatCode), CorrectedWebsites.GetValueOrDefault(istatCode));
+
         private readonly Dictionary<string, IReadOnlyDictionary<string, Reading>> _readings = new(StringComparer.Ordinal);
 
         /// <summary>How the reading of every municipality ended, by ISTAT code, in the language of the page being written.</summary>
@@ -70,12 +77,13 @@ public static class SitePages
         b.Append(CultureInfo.InvariantCulture, $"<p class=\"sub\">ISTAT {E(m.IstatCode)} · {L.T($"{L.Size(m.SizeClass)} municipality", $"comune {L.Size(m.SizeClass)}")}{E(population)}</p>");
 
         var links = new List<string>();
-        if (info?.Website is { } website)
+        var addresses = input.Addresses(m.IstatCode, info);
+        if (addresses.Website is { } website)
         {
             links.Add($"<a href=\"{E(website)}\">{L.T("Website", "Sito")}</a>");
         }
 
-        if (info?.TransparencySection is { } transparency)
+        if (addresses.Section is { } transparency)
         {
             links.Add($"<a href=\"{E(transparency)}\">Amministrazione trasparente</a>");
         }
@@ -287,7 +295,7 @@ public static class SitePages
             }
 
             var site = e.WebsitePlatform is null ? "–" : E(PlatformName(input.Platforms, PlatformKind.Website, e.WebsitePlatform));
-            if ((e.Website ?? e.WebsiteListed) is { } url)
+            if (input.Addresses(e.IstatCode, null).Website is { } url)
             {
                 site = $"<a href=\"{E(url)}\">{site}</a>";
             }

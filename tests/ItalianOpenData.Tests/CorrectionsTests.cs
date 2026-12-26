@@ -47,6 +47,18 @@ public sealed class CorrectionsTests : IDisposable
         Assert.Equal(DatasetStatus.Published, entry.Datasets["A07"].Status);
     }
 
+    [Theory]
+    [InlineData("website: https://www.giusto.it/", "https://www.giusto.it/")]
+    [InlineData("website: null", null)]
+    [InlineData("transparency_section: https://www.giusto.it/at", null)]
+    public void The_survey_opens_the_website_people_have_corrected(string field, string? expected)
+    {
+        Apply($"istat_code: \"071020\"\nmunicipality:\n  {field}\n");
+
+        Assert.Equal(expected, Corrections.Websites(_root).GetValueOrDefault("071020"));
+        Assert.Empty(Corrections.Websites(Path.Combine(_root, "nowhere")));
+    }
+
     [Fact]
     public void Only_the_fields_named_change_and_null_empties_one()
     {

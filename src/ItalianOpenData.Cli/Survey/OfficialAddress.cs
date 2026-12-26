@@ -18,6 +18,40 @@ public static class OfficialAddress
                 || problem.Contains("the address does not exist", StringComparison.Ordinal)
                 || problem.Contains("The remote certificate is invalid", StringComparison.Ordinal)));
 
+    /// <summary>The problem of a website that is no longer the municipality's: its address is not to be shown to anybody.</summary>
+    public const string PassedOn = "website: it is not the municipality's (the address may have passed to somebody else)";
+
+    public static bool IsPassedOn(SurveyEntry entry) => entry.Problem?.Contains("passed to somebody else", StringComparison.Ordinal) == true;
+
+    /// <summary>
+    /// The website and the transparency section to show for a municipality: what the last survey found, or, where it found
+    /// nothing, what the record has. Never an address that passed to somebody else.
+    /// </summary>
+    /// <param name="corrected">The website people have corrected: until a survey has opened it, what the last one found is another site's.</param>
+    public static (string? Website, string? Section) ToShow(Model.Municipality? record, SurveyEntry? survey, string? corrected = null)
+    {
+        if (corrected is not null && (survey?.Website is null || !Uri.TryCreate(survey.Website, UriKind.Absolute, out var opened) || !HtmlLinks.SameSite(opened.Host, new Uri(corrected).Host)))
+        {
+            return (corrected, record?.TransparencySection);
+        }
+
+        if (survey is null)
+        {
+            return (record?.Website, record?.TransparencySection);
+        }
+
+        if (IsPassedOn(survey))
+        {
+            return (Kept(record?.Website), Kept(record?.TransparencySection));
+        }
+
+        var found = survey.Result != Yaml.EnumText.ToSnake(SurveyClass.WebsiteUnreachable) && !Surveyor.IsSearchEngine(survey.Website) ? survey.Website : null;
+        return (found ?? record?.Website ?? HtmlLinks.NormalizeWebsite(survey.WebsiteListed)?.AbsoluteUri, survey.TransparencyUrl ?? record?.TransparencySection);
+
+        string? Kept(string? url) =>
+            Uri.TryCreate(url, UriKind.Absolute, out var address) && !new[] { survey.Website, survey.WebsiteListed }.Any(a => HtmlLinks.NormalizeWebsite(a) is { } lost && HtmlLinks.SameSite(lost.Host, address.Host)) ? url : null;
+    }
+
     /// <summary>The problem of a municipality without an address to try.</summary>
     public const string NoAddress = "no usable website address in IndicePA";
 

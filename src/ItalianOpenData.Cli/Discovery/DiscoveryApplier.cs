@@ -167,7 +167,7 @@ public static partial class DiscoveryApplier
         Region = place.Region,
         SizeClass = population switch { { Value: > 100_000 } => SizeClass.Large, { Value: >= 10_000 } => SizeClass.Medium, _ => SizeClass.Small },
         Population = population is null ? null : new Population(population.Value, population.Year, population.Source),
-        Website = Usable(entry.Website ?? HtmlLinks.NormalizeWebsite(entry.WebsiteListed)?.AbsoluteUri),
+        Website = OfficialAddress.IsPassedOn(entry) ? null : Usable(entry.Website ?? HtmlLinks.NormalizeWebsite(entry.WebsiteListed)?.AbsoluteUri),
         TransparencySection = Usable(entry.TransparencyUrl),
         Services = new Dictionary<string, bool?>(StringComparer.Ordinal) { ["urban_public_transport"] = null }, // not checked yet
     };

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Castelnuovo Cilento: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# IndicePA lists castelnuovocilento.eu, which expired and is now a gambling site that still names the municipality. This is the
+# address the .it registry keeps for the municipality.
+istat_code: "065032"
+municipality:
+  website: https://www.comune.castelnuovocilento.sa.it/

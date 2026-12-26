@@ -50,6 +50,11 @@ public class SurveyorTests
                 kind: transparency
                 adapter: available
                 match_volto: true
+              - id: drupal-entity
+                name: Drupal behind an Angular site
+                kind: transparency
+                adapter: available
+                match_drupal_entity: true
             """), PlatformCatalog.FileName, new Diagnostics());
         return PlatformCatalog.Parse(map!)!;
     }
@@ -211,6 +216,7 @@ public class SurveyorTests
     [InlineData("""<script src="/x/myportal/cookie/cookieconsent-myportal-init.js"></script>""", "/myportal/", "robots_blocked")]
     [InlineData("<kprt-root></kprt-root><script src=\"main.js\"></script>", "/kapi", "robots_blocked")]
     [InlineData("<kprt-root></kprt-root><script src=\"main.js\"></script>", "/other", "no_transparency_link")]
+    [InlineData("<base href=\"/sito/\"><script src=\"./assets/env.js\"></script><app-root></app-root>", "/kapi", "robots_blocked")]
     public async Task A_site_whose_content_is_forbidden_is_closed_and_not_without_a_link(string body, string forbidden, string expected)
     {
         var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
@@ -336,7 +342,7 @@ public class SurveyorTests
         if (result == "no_transparency_link")
         {
             // The address reserved to the municipality is tried next: here nobody answers.
-            Assert.StartsWith("website: it never names the municipality", entry.Problem, StringComparison.Ordinal);
+            Assert.Equal(OfficialAddress.PassedOn, entry.Problem);
         }
 
         Assert.Equal((result, url), (entry.Result, entry.TransparencyUrl));
@@ -417,5 +423,101 @@ public class SurveyorTests
         Assert.Equal(Site + "sito/", entry.Website);
         Assert.Equal("no_transparency_link", entry.Result);
         Assert.Contains("built by JavaScript", entry.Problem, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task The_label_of_a_myportal_menu_may_come_before_its_address()
+    {
+        var entry = await Survey(new(StringComparer.Ordinal)
+        {
+            [Site] = MyPortal,
+            [Site + "build.js"] = $$"""x={items:[{label:"Albo",url:"/albo"},{label:"Amministrazione trasparente",description:"Atti",url:"{{Portal}}"},{label:"Note legali",url:"/note"}]}""",
+            [Portal] = "<p>portale</p>",
+        });
+
+        Assert.Equal(("known_platform", Portal), (entry.Result, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData(6, "known_platform", "drupal-entity")]
+    [InlineData(2, "unknown_platform", null)]
+    public async Task The_section_of_a_site_made_of_the_contents_of_a_drupal_is_found_in_its_data(int sections, string result, string? platform)
+    {
+        const string Shell = "<html><head><title>Comune di Esempio</title></head><body><app-root></app-root><script src=\"main.js\"></script></body></html>";
+        string[] names = ["Organizzazione", "Personale", "Performance", "Bilanci", "Opere pubbliche", "Enti controllati"];
+        var list = string.Join(",", names.Take(sections).Select(n => $$"""{"title":"{{n}}","path":{"alias":"/{{n.Replace(' ', '-')}}"} }"""));
+        var entry = await Survey(new(StringComparer.Ordinal)
+        {
+            [Site] = Shell,
+            [Site + "amministrazione-trasparente"] = Shell,
+            [Site + "api/entity?path=/amministrazione-trasparente"] = $$"""{"data":{"title":"Amministrazione trasparente","information_partials":[{"information_loader_informazioni":[{{list}}]}]} }""",
+        });
+
+        Assert.Equal((result, platform, Site + "amministrazione-trasparente"), (entry.Result, entry.TransparencyPlatform, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("""<script src="_content/comunixAgid.min.js"></script><div>Comun de Mareo</div>""", Site + "Hp/AmministrazioneTrasparente")]
+    [InlineData("""<map name="m"><area shape="rect" coords="1,2,3,4" href="/at" alt="Amministrazione trasparente"></map>""", Site + "at")]
+    public async Task The_link_may_be_added_by_a_script_or_be_the_area_of_an_image(string body, string url)
+    {
+        var entry = await Survey(new(StringComparer.Ordinal) { [Site] = $"<title>Comune di Esempio</title>{body}", [url] = "<p>Sezioni</p>" });
+        Assert.Equal(url, entry.TransparencyUrl);
+    }
+
+    [Theory]
+    [InlineData("https://www.google.com/", "<a href='/about'>About</a>", "anti-bot")]
+    [InlineData("https://notfound.municipiumapp.it/?domain=x", "<p>non raggiungibile</p>", "does not exist")]
+    public async Task A_home_page_that_sends_programs_elsewhere_is_not_a_page_without_the_link(string target, string page, string problem)
+    {
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal) { [Site] = $"""<meta http-equiv="refresh" content="0;url={target}">""", [target] = page, [Portal] = "<p>portale</p>" };
+
+        var closed = await Survey(pages);
+        Assert.Equal(("website_unreachable", Site), (closed.Result, closed.Website));
+        Assert.Contains(problem, closed.Problem, StringComparison.Ordinal);
+
+        // The portal in the record has doors of its own.
+        if (problem == "anti-bot")
+        {
+            var known = await Survey(pages, Portal);
+            Assert.Equal(("known_platform", Site, Portal), (known.Result, known.Website, known.TransparencyUrl));
+        }
+    }
+
+    [Fact]
+    public async Task A_gambling_site_that_kept_the_name_of_the_municipality_is_not_its_own()
+    {
+        const string Reserved = "https://comune.esempio.bt.it/";
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<title>Comune di Esempio</title>" + string.Concat(Enumerable.Repeat("<p>Il casinò di Esempio</p>", 10)),
+        };
+        Assert.True(OfficialAddress.IsPassedOn(await Survey(pages)));
+
+        pages[Reserved] = $"<title>Comune di Esempio</title><a href=\"{Portal}\">Amministrazione trasparente</a>";
+        pages[Portal] = "<p>portale</p>";
+        Assert.Equal((Reserved, "known_platform"), ((await Survey(pages)) is var found ? found.Website : null, found.Result));
+    }
+
+    [Theory]
+    [InlineData("https://nuovo.it/", "https://nuovo.it/at", "known_platform", null, "https://nuovo.it/", "https://nuovo.it/at")]
+    [InlineData("https://vecchio.it/", null, "website_unreachable", "website: no answer", "https://vecchio.it/", "https://vecchio.it/at")]
+    [InlineData("https://www.google.com/", "https://portale.it/", "known_platform", null, "https://vecchio.it/", "https://portale.it/")]
+    [InlineData("https://www.vecchio.it/", null, "no_transparency_link", OfficialAddress.PassedOn, null, null)]
+    [InlineData("https://altro.it/", null, "no_transparency_link", OfficialAddress.PassedOn, "https://vecchio.it/", "https://vecchio.it/at")]
+    public void People_are_shown_the_addresses_last_found_and_never_one_that_passed_to_others(string website, string? section, string result, string? problem, string? shownWebsite, string? shownSection)
+    {
+        var area = new ItalianOpenData.Model.AreaRef("110", "BT", "BT");
+        var record = new ItalianOpenData.Model.Municipality { IstatCode = "110099", Name = "Esempio", Province = area, Region = area, SizeClass = ItalianOpenData.Model.SizeClass.Small, Website = "https://vecchio.it/", TransparencySection = "https://vecchio.it/at", Services = new Dictionary<string, bool?>(StringComparer.Ordinal) };
+        var survey = new SurveyEntry { IstatCode = "110099", Name = "Esempio", IpaCode = "c_x", Website = website, TransparencyUrl = section, Result = result, Problem = problem };
+
+        Assert.Equal((shownWebsite, shownSection), OfficialAddress.ToShow(record, survey));
+
+        // What people have corrected is shown at once, and gives way to the page of that site the survey opens.
+        Assert.Equal(("https://giusto.it/", "https://vecchio.it/at"), OfficialAddress.ToShow(record, survey, "https://giusto.it/"));
+        survey.Website = "https://www.giusto.it/home";
+        survey.Result = "known_platform";
+        survey.Problem = null;
+        Assert.Equal("https://www.giusto.it/home", OfficialAddress.ToShow(record, survey, "https://giusto.it/").Website);
     }
 }

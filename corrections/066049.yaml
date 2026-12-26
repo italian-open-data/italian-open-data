@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# L'Aquila: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+# The home page is built by JavaScript from data that only the page may ask for. The portal, named in the municipality's
+# notices, answers only from some countries: people in Italy open it, our program does not.
+istat_code: "066049"
+municipality:
+  transparency_section: https://trasparenza.comune.laquila.it/

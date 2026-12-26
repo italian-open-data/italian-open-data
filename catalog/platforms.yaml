@@ -20,7 +20,7 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.13"
+version: "0.14"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: actagov
@@ -422,6 +422,15 @@ platforms:
     adapter: available
     match_volto: true
     seen_in: Reggio Emilia, Bibbiano, Canossa, Sant'Ilario d'Enza, Campegine
+
+  - id: drupal-entity
+    name: Drupal behind an Angular site, section on the municipality's own site
+    kind: transparency
+    # Pages built by JavaScript from the site's public API, which gives the contents of a page by its address
+    # (/api/entity?path=/bilanci) and which the adapter asks too.
+    adapter: available
+    match_drupal_entity: true
+    seen_in: Padova
 
   - id: section-index
     name: The municipality's own site (sections of the law, no known vendor)

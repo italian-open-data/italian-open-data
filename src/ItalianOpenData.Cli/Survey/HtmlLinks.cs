@@ -11,6 +11,10 @@ public static partial class HtmlLinks
     [GeneratedRegex(@"<a\b([^>]*)>(.*?)</a\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
     private static partial Regex AnchorRegex();
 
+    /// <summary>The areas of an image that lead somewhere (Longano): their text is what the image says.</summary>
+    [GeneratedRegex(@"<area\b([^>]*)>", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex AreaRegex();
+
     [GeneratedRegex(@"\sdata-mainurl=""([^""]*)""", RegexOptions.IgnoreCase)]
     private static partial Regex MainUrlRegex();
 
@@ -20,7 +24,7 @@ public static partial class HtmlLinks
     [GeneratedRegex(@"\bhref\s*=\s*(?:""([^""]*)""|'([^']*)'|([^\s>]+))", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex HrefRegex();
 
-    [GeneratedRegex(@"\b(?:title|aria-label)\s*=\s*[""']([^""']*)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"\b(?:title|aria-label|alt)\s*=\s*[""']([^""']*)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex TitleRegex();
 
     /// <summary>Comments too, whichever starts first: a script half inside a comment would take the page with it.</summary>
@@ -47,7 +51,7 @@ public static partial class HtmlLinks
     {
         var clean = ScriptRegex().Replace(html, " ");
         var links = new List<HtmlLink>();
-        foreach (Match m in AnchorRegex().Matches(clean))
+        foreach (var m in AnchorRegex().Matches(clean).Concat(AreaRegex().Matches(clean)))
         {
             var attributes = m.Groups[1].Value;
             var href = HrefRegex().Match(attributes);
@@ -97,11 +101,17 @@ public static partial class HtmlLinks
 
     /// <summary>
     /// The address a page sends the browser to with <c>&lt;meta http-equiv="refresh" content="0;URL=…"&gt;</c>, the
-    /// HTML form of a redirect (Barletta's home page is only that); null when there is none.
+    /// HTML form of a redirect (Barletta's home page is only that), or with a script when the page is nothing but that
+    /// (Cervino); null when there is none.
     /// </summary>
     public static Uri? MetaRefresh(string html, Uri pageUrl)
     {
         var m = MetaRefreshRegex().Match(html);
+        if (!m.Success)
+        {
+            m = ScriptRedirectRegex().Match(html);
+        }
+
         if (!m.Success)
         {
             return null;
@@ -115,6 +125,10 @@ public static partial class HtmlLinks
 
     [GeneratedRegex(@"<meta\b[^>]*http-equiv\s*=\s*[""']?refresh[""']?[^>]*content\s*=\s*[""']\s*\d+\s*;\s*url\s*=\s*([^""'>]+)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex MetaRefreshRegex();
+
+    /// <summary>The whole page: a script that only says where to go. With anything else in it (a cookie, a condition) it is not a redirect.</summary>
+    [GeneratedRegex(@"^\s*(?:<!doctype[^>]*>\s*)?<html[^>]*>\s*(?:<head>\s*</head>\s*)?(?:<(?:head|body)[^>]*>\s*)?<script[^>]*>\s*(?:window\.|document\.|self\.|top\.)?location(?:\.href)?\s*=\s*[""']([^""']+)[""']\s*;?\s*</script>\s*(?:</(?:head|body)>\s*)?(?:<body[^>]*>\s*</body>\s*)?</html>\s*$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex ScriptRedirectRegex();
 
     public static string? Generator(string html)
     {
@@ -253,7 +267,7 @@ public static partial class HtmlLinks
     }
 
     private static readonly string[] ChallengeTitles =
-        ["<title>One moment, please", "<title>Just a moment", "<title>Attention Required", "<title>Un momento", "<title>Bot Verification"];
+        ["<title>One moment, please", "<title>Just a moment", "<title>Attention Required", "<title>Un momento", "<title>Bot Verification", "Verifica in corso</title>"];
 
     /// <summary>
     /// True for anti-bot interstitials ("One moment, please...", "Just a moment..."): small pages that only reload

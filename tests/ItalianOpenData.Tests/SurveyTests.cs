@@ -294,6 +294,9 @@ public class HtmlLinksTests
             HtmlLinks.MetaRefresh("""<META HTTP-EQUIV='Refresh' CONTENT='5; url=/home'>""", Home)?.AbsoluteUri);
         Assert.Null(HtmlLinks.MetaRefresh("""<meta http-equiv="refresh" content="300">""", Home));
         Assert.Null(HtmlLinks.MetaRefresh("<title>Comune</title>", Home));
+        Assert.Equal("http://www.example.it/", HtmlLinks.MetaRefresh("<html><body><script>window.location='http://www.example.it'</script></body></html>", Home)?.AbsoluteUri);
+        Assert.Null(HtmlLinks.MetaRefresh("<html><body><script>document.cookie='a=1'; window.location='http://www.example.it'</script></body></html>", Home));
+        Assert.Null(HtmlLinks.MetaRefresh("<html><body><p>Comune</p><script>window.location='http://www.example.it'</script></body></html>", Home));
     }
 
     [Fact]
@@ -302,6 +305,7 @@ public class HtmlLinksTests
         Assert.True(HtmlLinks.IsBotChallenge("<html><head><title>One moment, please...</title></head></html>"));
         Assert.True(HtmlLinks.IsBotChallenge("<title>Just a moment...</title>"));
         Assert.True(HtmlLinks.IsBotChallenge("<html><title>Bot Verification</title><script>grecaptcha</script></html>"));
+        Assert.True(HtmlLinks.IsBotChallenge("<title>Comune di Malcesine - Verifica in corso</title>"));
         Assert.False(HtmlLinks.IsBotChallenge("<title>Comune di Cagnano Varano</title>"));
     }
 

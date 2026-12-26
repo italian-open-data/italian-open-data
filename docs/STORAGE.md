@@ -111,9 +111,13 @@ datasets:
   records to review.
 - **Removing it** gives the record back to the program at the next update. A field of the municipality keeps the value it
   had, until the program or another correction changes it.
+- **A corrected website is the one the survey opens**, in place of the address IndicePA lists.
+- **On the site** a municipality's page shows the addresses the last survey found, or the record's where it found nothing.
+  An address that passed to somebody else (an expired domain) is never shown.
 
 The first corrections are the 63 records verified in December (Foggia, Cerignola, Stornara) and the fields written by
-hand about the same three municipalities.
+hand about the same three municipalities. On 26 December came the addresses of Ladispoli, L'Aquila, Rocchetta Nervina,
+Carinola, Castelnuovo Cilento and Castelvecchio Subequo.
 
 ## Personal data
 

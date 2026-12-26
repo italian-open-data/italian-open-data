@@ -482,7 +482,9 @@ async Task<int> RunSurvey(IndexData index)
         Console.WriteLine($"survey: {replaced}: read again from nothing");
     }
 
-    var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
+    var corrected = Corrections.Websites(root);
+    var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal)))
+        .Select(m => corrected.TryGetValue(m.IstatCode, out var website) ? m with { Website = website } : m).ToList();
     var previousSurvey = index.Survey.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
     var discovered = index.Discoveries.Municipalities;
     var misread = discovered.Where(m => m.NothingRecognised).Select(m => (m.IstatCode, m.Platform)).ToHashSet();
@@ -535,6 +537,11 @@ async Task<int> RunSurvey(IndexData index)
     var web = WebProviders();
     var surveyor = new Surveyor(client, platforms, surveyOptions, Clock, Console.Out, web);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
+    foreach (var entry in entries.Where(e => corrected.ContainsKey(e.IstatCode)))
+    {
+        entry.WebsiteListed = all.First(m => m.IstatCode == entry.IstatCode).Website; // what IndicePA lists stays written as it is
+    }
+
     var done = entries.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
     ReportStep("survey", "municipalities", new StepCount(selected.Count, entries.Count, entries.Count(e => Reasons.IsTemporary(e.Attempt().Reason)), selected.Count(m => !done.Contains(m.IstatCode) && surveyor.IsLeftAlone(m))));
 
@@ -648,7 +655,7 @@ async Task<int> RunDiscover(IndexData index)
     }, WebProviders());
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new PloneAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new PloneAdapter(), new DrupalEntityAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
             new ContrasparenzaAdapter(), new DgEgovAdapter(), new SipalAdapter(), new Pa33Adapter(), new OnlinePaAdapter(), new GvccAdapter(),
             new SectionPagesAdapter(SectionPagesAdapter.MyCity), new SectionPagesAdapter(SectionPagesAdapter.ComuneFacile), new SectionPagesAdapter(SectionPagesAdapter.Cic), new SectionPagesAdapter(SectionPagesAdapter.Csc), new SectionPagesAdapter(SectionPagesAdapter.TrasparenzaPa), new SectionPagesAdapter(SectionPagesAdapter.Mem),
             new SectionIndexAdapter()],
@@ -1078,7 +1085,10 @@ int Site(IndexData? index = null)
         Overview.ReadChecked(root),
         index.Transit,
         index.National,
-        index.Services);
+        index.Services)
+    {
+        CorrectedWebsites = Corrections.Websites(root),
+    };
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 
