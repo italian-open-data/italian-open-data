@@ -89,6 +89,8 @@ public sealed class Reading
 
     private const string Category = "A";
 
+    private const string Queue = "queue";
+
     public required MunicipalityScore Score { get; init; }
 
     public required ReadingGroup Group { get; init; }
@@ -98,6 +100,9 @@ public sealed class Reading
 
     /// <summary>The main reason first; empty when everything was read.</summary>
     public required IReadOnlyList<ReadingReason> Reasons { get; init; }
+
+    /// <summary>Why the last attempt did not read the municipality; null when it did, or when nobody has tried yet.</summary>
+    public ReadingReason? Obstacle { get; init; }
 
     /// <summary>The last time the tool tried: the transparency section if it got there, the survey otherwise.</summary>
     public DateTimeOffset? At { get; init; }
@@ -198,7 +203,7 @@ public sealed class Reading
         }
         else if (!read)
         {
-            reasons.Add(new ReadingReason("queue", L.T("in the queue", "in coda"), Remedy.OurWork));
+            reasons.Add(new ReadingReason(Queue, L.T("in the queue", "in coda"), Remedy.OurWork));
         }
 
         var links = mandatory.Sum(d => d.LinksTotal);
@@ -235,6 +240,7 @@ public sealed class Reading
             Group = group,
             States = states,
             Reasons = reasons,
+            Obstacle = reason == Reason.Ok ? null : reasons[0],
             At = attempt?.At,
             Buses = buses ?? [],
             National = lists,
@@ -247,6 +253,13 @@ public sealed class Reading
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
     }
+
+    /// <summary>
+    /// Why nobody has looked for a dataset of the transparency section: what stopped the last attempt, otherwise it is in
+    /// the queue. Null for any other state, which says why by itself.
+    /// </summary>
+    public string? WhyNotSearched(int place) =>
+        Score.Datasets[place].Category == Category && States[place] is DatasetState.NotSearched or DatasetState.Unreadable ? Obstacle?.Key ?? Queue : null;
 
     private static ReadingGroup GroupOf(Reason reason) => reason switch
     {

@@ -104,6 +104,7 @@ tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 - [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
 - [Dati in tempo reale](docs/it/TEMPO-REALE.md): autobus e parcheggi, quali ci sono e come recuperarli, per app, mappe e per il gioco
 - [Quanti dati pubblici può dare un comune?](docs/it/STUDIO-DATI.md): i dati obbligatori e facoltativi, e quali possiamo aggiungere
+- [Il file di un comune](docs/it/FILE-DEL-COMUNE.md): che cosa sappiamo di ogni dato, e perché non c'è quando non c'è
 - [Archiviazione](docs/it/ARCHIVIAZIONE.md): come sono conservati i dati, un solo database SQLite per tutti. L'ultima versione [si può scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)

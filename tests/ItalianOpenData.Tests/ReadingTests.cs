@@ -9,6 +9,7 @@ using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Util;
 
 namespace ItalianOpenData.Tests;
 
@@ -114,6 +115,47 @@ public class ReadingTests
             Assert.Equal(DatasetState.Missing, Read(town, null, discovery).States[1]);
         }
     }
+
+    /// <summary>Who uses the file must not take a closed door, or something still in the queue, for a gap.</summary>
+    [Fact]
+    public void The_file_of_a_municipality_says_why_a_dataset_is_not_there()
+    {
+        var town = Town(Dataset("A01", "published", 1, 1), Dataset("A02", "missing"), Dataset("A03", "to_verify"), Dataset("B03", "to_verify"));
+        var root = Json(Inputs(null, town));
+        Assert.Equal(MunicipalityDetail.SchemaVersion, root.GetProperty("schema_version").GetInt32());
+        Assert.Equal(["available", "missing", "not_searched", "not_searched"], root.GetProperty("datasets").EnumerateArray().Select(d => d.GetProperty("state").GetString()));
+        Assert.Equal([null, null, "queue", null], root.GetProperty("datasets").EnumerateArray().Select(d => d.TryGetProperty("reason", out var r) ? r.GetString() : null)); // B03 is not looked for on the site
+
+        var closed = Read(Town(Dataset("A01", "to_verify"), Dataset("A02", "missing")), Survey("robots_txt"));
+        Assert.Equal(("robots_txt", null), (closed.WhyNotSearched(0), closed.WhyNotSearched(1)));
+
+        // Read once, and closed since: what was not looked for then waits for the door to open.
+        var since = Read(Town(Dataset("A01", "published", 1, 1), Dataset("A02", "to_verify")), null, Discovery("unreachable", ("A01", "found")));
+        Assert.Equal("unreachable", since.WhyNotSearched(1));
+    }
+
+    [Fact]
+    public void The_file_of_a_municipality_tells_the_last_attempt_and_who_must_act()
+    {
+        var survey = Survey("robots_txt");
+        survey.SurveyedAt = new DateTimeOffset(2026, 12, 26, 10, 30, 0, TimeSpan.FromHours(1));
+        var input = Inputs(null, Town(Dataset("A01", "to_verify"))) with { Survey = new SurveyFile { Municipalities = [survey] } };
+        Assert.Equal("""{"result":"blocked","last_attempt":"2026-12-26T09:30:00Z","reasons":[{"reason":"robots_txt","remedy":"ask_permission"}]}""", Json(input).GetProperty("reading").GetRawText());
+    }
+
+    /// <summary>The words of the file are a contract with the applications that read it.</summary>
+    [Theory]
+    [InlineData("docs/MUNICIPALITY-FILE.md")]
+    [InlineData("docs/it/FILE-DEL-COMUNE.md")]
+    public void Every_word_of_the_file_is_documented(string page)
+    {
+        var text = File.ReadAllText(Path.Combine(RepoPaths.FindRoot(AppContext.BaseDirectory)!, page));
+        var words = Enum.GetValues<DatasetState>().Select(EnumText.ToSnake).Concat(Enum.GetValues<ReadingGroup>().Select(EnumText.ToSnake))
+            .Concat(Enum.GetValues<Reason>().Where(r => r != Reason.Ok).Select(Reasons.ToText)).Concat(Enum.GetValues<Remedy>().Where(r => r != Remedy.None).Select(EnumText.ToSnake));
+        Assert.All(words, w => Assert.Contains($"`{w}`", text, StringComparison.Ordinal));
+    }
+
+    private static JsonElement Json(SitePages.Inputs input) => JsonDocument.Parse(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])).RootElement;
 
     [Fact]
     public void A_municipality_read_is_full_partial_or_almost_nothing()

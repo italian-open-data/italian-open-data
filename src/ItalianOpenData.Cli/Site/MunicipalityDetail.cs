@@ -24,6 +24,9 @@ public static class MunicipalityDetail
 {
     private static readonly JsonWriterOptions Options = new() { Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping }; // a file of its own, never inside a page
 
+    /// <summary>The version of the format (docs/MUNICIPALITY-FILE.md): it goes up when a field changes meaning or goes away, not when one is added.</summary>
+    public const int SchemaVersion = 1;
+
     /// <summary>The script that shows the file on the page, with the words of its language.</summary>
     public const string ScriptFile = "detail.js";
 
@@ -46,10 +49,13 @@ public static class MunicipalityDetail
         var entry = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode);
         var discovery = input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
         var reading = input.Readings[m.IstatCode];
+        var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
+        var nationalOnly = (input.National?.Sources ?? []).Select(s => s.Dataset).ToHashSet(StringComparer.Ordinal); // nobody looks for them on the site of the municipality
         using var stream = new MemoryStream();
         using (var w = new Utf8JsonWriter(stream, Options))
         {
             w.WriteStartObject();
+            w.WriteNumber("schema_version", SchemaVersion);
             w.WriteString("istat", m.IstatCode);
             w.WriteString("name", m.Name);
             w.WriteString("province", m.Province);
@@ -58,6 +64,7 @@ public static class MunicipalityDetail
             var (website, section) = input.Addresses(m.IstatCode, entry?.Info);
             Text(w, "website", website);
             Text(w, "transparency_section", section);
+            Outcome(w, reading);
             w.WriteStartArray("datasets");
             foreach (var (place, d) in m.Datasets.Index())
             {
@@ -68,6 +75,17 @@ public static class MunicipalityDetail
                 var lists = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
                 var live = d.Id == LiveBuses.Dataset && reading.Buses.Any(b => b.Live.Count > 0);
                 w.WriteString("status", lists.Count > 0 || (service is not null || live) && reading.States[place] == DatasetState.Available ? "published" : reading.States[place] == DatasetState.NoneListed && !NationalLists.NoneIsNotAll(d.Id) ? "not_applicable" : d.Status);
+                w.WriteString("state", EnumText.ToSnake(reading.States[place]));
+                if (!nationalOnly.Contains(d.Id))
+                {
+                    Text(w, "reason", reading.WhyNotSearched(place));
+                }
+
+                if (onlyIfAny.Contains(d.Id))
+                {
+                    w.WriteBoolean("only_if_any", true);
+                }
+
                 w.WriteString("frequency", d.Frequency);
                 w.WriteString("priority", d.Priority);
                 w.WriteString("holder", d.Holder);
@@ -122,6 +140,25 @@ public static class MunicipalityDetail
         }
 
         return stream.ToArray();
+    }
+
+    /// <summary>How the reading of the municipality ended, when we last tried, what went wrong and who must act.</summary>
+    private static void Outcome(Utf8JsonWriter w, Reading reading)
+    {
+        w.WriteStartObject("reading");
+        w.WriteString("result", Reading.Key(reading.Group));
+        Text(w, "last_attempt", reading.At?.ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture));
+        w.WriteStartArray("reasons");
+        foreach (var reason in reading.Reasons)
+        {
+            w.WriteStartObject();
+            w.WriteString("reason", reason.Key);
+            w.WriteString("remedy", EnumText.ToSnake(reason.Remedy));
+            w.WriteEndObject();
+        }
+
+        w.WriteEndArray();
+        w.WriteEndObject();
     }
 
     /// <summary>The page of the municipality's site with these, and how many it lists.</summary>

@@ -237,7 +237,8 @@ comune: JSON compresso con gzip, circa 2 KB l'uno. La pagina del comune lo legge
 usarlo. Per ogni dato: `id`, `status`, periodo `latest` ed `expected`, `best_format`; `search`, quello che il programma ha
 trovato nella sezione del sito; `editions`, ognuna con i suoi `files` (`url`, `outcome` e data dell'ultimo controllo,
 `format`, `bytes`, oppure `http_status` e `failing_since` se non si apre); `other_sources`; chi ha verificato la scheda.
-Contiene indirizzi, mai documenti; delle pubblicazioni che nominano persone, solo il numero.
+Contiene indirizzi, mai documenti; delle pubblicazioni che nominano persone, solo il numero. Dal 26 dicembre 2026 dice
+anche perché un dato non c'è (`state`, `reason`, `reading`): ogni campo e ogni parola sono in [FILE-DEL-COMUNE.md](FILE-DEL-COMUNE.md).
 
 Nessuno script o font esterno, tema chiaro e scuro, funziona sui telefoni.
 

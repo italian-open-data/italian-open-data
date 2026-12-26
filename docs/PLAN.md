@@ -226,7 +226,8 @@ municipality: JSON compressed with gzip, about 2 KB each. The page of the munici
 anybody can use it. For every dataset: `id`, `status`, `latest` and `expected` period, `best_format`; `search`, what the
 program found in the section of the site; `editions`, each with its `files` (`url`, `outcome` and date of the last check,
 `format`, `bytes`, or `http_status` and `failing_since` when it does not open); `other_sources`; who verified the record. It
-holds addresses, never documents; of the publications that name people, only how many they are.
+holds addresses, never documents; of the publications that name people, only how many they are. Since 26 December 2026 it
+also says why a dataset is not there (`state`, `reason`, `reading`): every field and word is in [MUNICIPALITY-FILE.md](MUNICIPALITY-FILE.md).
 
 No external scripts or fonts, light and dark theme, works on phones.
 

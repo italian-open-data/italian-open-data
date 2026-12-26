@@ -1,0 +1,104 @@
+# Il file di un comune
+
+*[English](../MUNICIPALITY-FILE.md)*
+
+Tutto quello che l'indice sa dei dati di un comune sta in un file, per app, mappe e per il gioco:
+
+`https://italian-open-data.github.io/italian-open-data/data/municipalities/<codice ISTAT>.json.gz`
+
+Cerignola, per esempio, è `071020`. È JSON compresso con gzip, e qualunque pagina web può leggerlo ([un esempio](TEMPO-REALE.md#come-trovare-quelli-di-un-comune)). Contiene indirizzi, mai documenti; delle
+pubblicazioni che nominano persone, solo il numero.
+
+## Chiuso, mancante e non ancora letto sono cose diverse
+
+**Solo `missing` è una mancanza del comune.** Tutto il resto dice che cosa non abbiamo potuto vedere, o che forse non c'è nulla da pubblicare. Chi mostra i dati deve tenerli distinti.
+
+## Il comune
+
+| Campo | Che cosa dice |
+|---|---|
+| `schema_version` | La versione di questo formato. Sale quando un campo cambia significato o sparisce; campi nuovi si possono aggiungere in ogni momento |
+| `istat`, `name`, `province`, `region`, `size` | Di quale comune si tratta |
+| `website`, `transparency_section` | I suoi indirizzi |
+| `reading` | Com'è finita l'ultima lettura: `result`, `last_attempt` (UTC) e `reasons`, il motivo principale per primo, ognuno con chi deve agire (`remedy`) |
+| `datasets` | Una voce per ogni dato del [catalogo](../../catalog/expected.yaml) |
+
+```json
+"reading": {
+  "result": "no_answer",
+  "last_attempt": "2026-12-26T05:12:40Z",
+  "reasons": [{ "reason": "unreachable", "remedy": "ask_permission" }]
+}
+```
+
+| `result` | |
+|---|---|
+| `full` | Letto: una risposta certa per ogni dato obbligatorio cercato |
+| `partial` | Letto, ma alcune risposte non sono certe |
+| `almost_nothing` | Letto, e al massimo 2 dati obbligatori trovati; al nostro lettore può essere sfuggito qualcosa |
+| `blocked` | Il sito o la sua sezione trasparenza non lascia entrare i programmi |
+| `no_answer` | Il sito non risponde ai nostri server, o risponde con un errore |
+| `not_yet_read` | In coda, o su una piattaforma che non sappiamo ancora leggere |
+
+| `reason` | |
+|---|---|
+| `robots_txt` | robots.txt vieta i programmi |
+| `anti_bot` | Una pagina anti-bot al posto del contenuto |
+| `refused` | Il server rifiuta la richiesta |
+| `rate_limited` | Il server dice che chiediamo troppo |
+| `not_found` | L'indirizzo non porta a nulla |
+| `no_transparency_link` | La pagina iniziale non ha un link alla sezione trasparenza che un programma possa seguire |
+| `unreadable` | Il file è vuoto, rovinato, o al suo posto c'è una pagina web |
+| `unknown_platform` | Non conosciamo la piattaforma del sito |
+| `no_adapter` | Conosciamo la piattaforma, ma non sappiamo ancora leggerla |
+| `server_error` | Il server risponde con un errore |
+| `unreachable` | Nessuna risposta, o la connessione viene chiusa |
+| `incomplete` | La pagina è arrivata, ma incompleta |
+| `queue` | Nella nostra coda |
+| `unclear` | Alcune sezioni non sono state capite |
+| `unchecked` | Alcuni file sono ancora da controllare |
+
+Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_txt` vuol dire che la maggior parte dei file controllati è vietata dal robots.txt.
+
+| `remedy` | |
+|---|---|
+| `ask_permission` | Il comune, o il suo fornitore, deve aprire ai programmi |
+| `fix_site` | Il comune deve correggere il sito |
+| `our_work` | Tocca a noi |
+| `wait` | Nessuno: riproviamo noi |
+
+## Ogni dato
+
+| Campo | Che cosa dice |
+|---|---|
+| `id` | Il codice nel catalogo: A è ciò che la legge rende obbligatorio, B i servizi, C ciò che pubblicano altri enti |
+| `state` | Che cosa ne sappiamo, in una parola: la tabella qui sotto |
+| `reason` | Solo quando nessuno ha potuto cercarlo: uno dei motivi qui sopra |
+| `only_if_any` | `true` quando è dovuto solo se il caso esiste (un paese può non avere società partecipate) |
+| `status` | La risposta più generale dell'indice: `published`, `missing`, `to_verify`, `unreadable`, `not_applicable`. Per mostrare i dati si usa `state` |
+| `link` | L'indirizzo migliore da aprire |
+| `latest`, `expected`, `best_format` | L'ultimo periodo che si apre, quello che ci aspettiamo, il formato migliore |
+| `search` | Che cosa ha trovato il programma nella sezione del sito |
+| `editions`, `other_sources` | Ogni file, con il suo ultimo controllo |
+| `national` | Che cosa hanno qui gli elenchi nazionali e regionali |
+| `service_page` | La pagina del suo sito che ne parla |
+| `realtime` | I dati dal vivo: [TEMPO-REALE.md](TEMPO-REALE.md) |
+
+| `state` | Che cosa vuol dire | In breve |
+|---|---|---|
+| `available` | Almeno un file o una fonte ufficiale si apre | c'è |
+| `unchecked` | Trovato, i file sono ancora da controllare | c'è |
+| `closed` | Trovato, ma nessun file si apre; ogni file dice perché in `outcome` | c'è, ma chiuso |
+| `expired` | Trovato, ma il suo ultimo giorno è passato (orari, dati dal vivo) | vecchio |
+| `no_period` | Trovato, ma senza un file o un periodo chiaro | c'è, poco chiaro |
+| `missing` | Cercato, e non c'è: la sezione è vuota, o una persona l'ha cercato invano | **una mancanza** |
+| `may_be_none` | La sezione è vuota, e forse non c'è nulla da pubblicare | non è una mancanza |
+| `nothing_recent` | La sezione elenca solo cose vecchie, e forse non c'è nulla di nuovo da pubblicare | non è una mancanza |
+| `none_listed` | L'elenco nazionale è stato letto, e qui non ha nulla | qui nulla, per quell'elenco |
+| `not_applicable` | Non si applica a questo comune | non è una mancanza |
+| `not_recognised` | La sezione elenca qualcosa, ma niente di riconosciuto come questo dato | non lo sappiamo |
+| `section_not_found` | Non abbiamo trovato una sezione con quel nome | non lo sappiamo |
+| `section_unreadable` | La pagina della sezione non si è lasciata leggere | non lo sappiamo |
+| `not_in_timetables` | Non è nelle fonti raccolte finora; possono essercene altre | non lo sappiamo |
+| `unreadable` | Il sito è chiuso: nessuno ha potuto guardare; vedi `reason` | non lo sappiamo |
+| `not_searched` | Nessuno ha ancora cercato; `reason` dice perché. Senza `reason`, il programma non ha ancora una fonte per questo dato qui | non lo sappiamo |

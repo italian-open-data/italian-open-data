@@ -95,6 +95,7 @@ were never read, run after run until they are all read.
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
 - [How much public data can a municipality give?](docs/DATA-STUDY.md): the mandatory and optional data, and which we can add
 - [Real-time data](docs/REAL-TIME.md): buses and car parks, which there are and how to get them, for apps, maps and the game
+- [The file of a municipality](docs/MUNICIPALITY-FILE.md): what we know of each dataset, and why it is not there when it is not
 - [Storage](docs/STORAGE.md): how the data are kept, one SQLite database for everyone. The latest version is [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
