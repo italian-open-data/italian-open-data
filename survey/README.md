@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-26 18:16 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-26 20:05 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5170 | 65 % |
+| Known transparency platform | 5171 | 66 % |
 | Unknown platform: to study | 66 | 1 % |
 | No 'Amministrazione trasparente' link found | 6 | 0 % |
 | robots.txt forbids automated access | 1591 | 20 % |
-| Website unreachable | 1061 | 13 % |
+| Website unreachable | 1060 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2177 | available |
-| *not recognised* | 1498 | – |
+| *not recognised* | 1497 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 790 | available |
 | Siscom (`siscom`) | 737 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -57,7 +57,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Plone with Volto (io-Comune), section on the municipality's own site (`plone-volto`) | 15 | available |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 13 | available |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 10 | available |
-| ConTrasparenza (`contrasparenza`) | 8 | available |
+| ConTrasparenza (`contrasparenza`) | 9 | available |
 | OnlinePA (`onlinepa`) | 6 | available |
 | Intradata (`intradata`) | 4 | none |
 | Portale Trasparenza (portaletrasparenza.net) (`portaletrasparenza`) | 4 | none |
@@ -70,10 +70,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3924 | – |
+| *not recognised* | 3923 | – |
 | Halley Informatica (hosted website) (`halley`) | 1057 | planned |
 | Municipium (Maggioli) (`municipium`) | 1042 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 781 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 782 | planned |
 | WordPress (other theme) (`wordpress`) | 427 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
