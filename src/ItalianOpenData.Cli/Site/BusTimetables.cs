@@ -38,15 +38,6 @@ public static class BusTimetables
     /// <summary>Whether the index has read some timetable: until then, the pages say nothing about them.</summary>
     public static bool AreIndexed(SitePages.Inputs input) => input.Transit is { Feeds.Count: > 0 };
 
-    /// <summary>Where the services of category B come from, for the notes of the pages.</summary>
-    public static string WhereServicesComeFrom(SitePages.Inputs input) => AreIndexed(input)
-        ? L.T("Buses come from the official timetables of operators, municipalities and regions. The waste calendar and the other local services were searched by hand, in a few municipalities only.",
-            "Gli autobus vengono dagli orari ufficiali di aziende, comuni e regioni. Il calendario dei rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")
-            + (NationalLists.AreIndexed(input) ? L.T(" Waste figures, elections, pharmacies, schools and car parks come from national and regional lists.", " I dati sui rifiuti, le elezioni, le farmacie, le scuole e i parcheggi vengono da elenchi nazionali e regionali.") : "")
-                + (input.Services is { Pages.Count: > 0 } ? L.T(" Facilities and events are pages of the municipalities' sites.", " Le strutture e gli eventi sono pagine dei siti dei comuni.") : "")
-        : L.T("Transport, waste and the other local services were searched by hand, in a few municipalities only.",
-            "Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.");
-
     /// <summary>One timetable, among the sources of a municipality.</summary>
     public static DataSource AsSource(Source source, DateOnly today)
     {

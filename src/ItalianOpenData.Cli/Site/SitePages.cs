@@ -196,9 +196,10 @@ public static class SitePages
         var sections = (input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode)?.Datasets ?? [])
             .GroupBy(x => x.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().SectionUrls.FirstOrDefault(), StringComparer.Ordinal);
         b.Append($"<section class=\"card\"><h2>{L.T("What there is", "Che cosa c'è")}</h2><p><span class=\"badge g-{Reading.Key(reading.Group)}\">{E(Reading.One(reading.Group))}</span> ");
+        b.Append(E(L.T($"mandatory datasets that can be opened: {reading.MandatoryOpen} of {reading.MandatoryTotal}", $"dati obbligatori che si aprono: {reading.MandatoryOpen} su {reading.MandatoryTotal}")));
         if (Reading.IsRead(reading.Group))
         {
-            b.Append(E(L.T($"{reading.Found} of {reading.Total} mandatory datasets found", $"dati obbligatori trovati: {reading.Found} su {reading.Total}") + (reading.Found == 0 ? "" : Reading.OpenOf(reading.Open))));
+            b.Append(E(L.T($"; on its own site we found {reading.OnItsSite}", $"; sul suo sito ne abbiamo trovati {reading.OnItsSite}")));
             if (reading.Waiting > 0)
             {
                 b.Append(E(Reading.StillToLookFor(reading.Waiting)));
@@ -223,10 +224,9 @@ public static class SitePages
         }
 
         b.Append($"<p class=\"note\">{L.T("Each label is a source and opens it; click a name to see them all.", "Ogni etichetta è una fonte, e la apre; un clic sul nome le mostra tutte.")} {L.T("The count is of the data with at least one source, whoever publishes them.", "Il conteggio è dei dati con almeno una fonte, chiunque li pubblichi.")}{(input.Portals is { Links.Count: > 0 } portals ? " " + Site.Portals.Note(portals) : "")}</p><div class=\"boxes\">");
-        var byPortal = Site.Portals.Places(input.Portals, reading);
         foreach (var theme in Themes.Of(input.Repository?.Catalog, m.Datasets))
         {
-            var count = Themes.Count(theme, reading.States, byPortal);
+            var count = Themes.Count(theme, reading.Seen);
             Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}", $" data-theme=\"{(theme.Id.Length == 0 ? "none" : E(theme.Id))}\" data-file=\"../{MunicipalityDetail.File(m.IstatCode)}\"");
             var rest = new List<(string Label, string Name)>();
             foreach (var place in theme.Places)

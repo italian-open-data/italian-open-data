@@ -146,6 +146,10 @@ più alto, e per molti comuni chiedono di usare proprio questi file.
 | Colonnine di ricarica (C14) | GSE | Tutte le reti: le nostre sono due |
 | Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo. Dal 26 dicembre redditi, zone sismiche, ospedali e banda larga vengono anche dalla fonte originale (più sotto) |
 
+**La fonte è un dettaglio.** *Deciso il 27 dicembre 2026.* A chi usa il sito interessa che il dato ci sia e si legga. Quindi i riquadri, i
+filtri, la pagina principale e le regioni li contano allo stesso modo chiunque li pubblichi, e non nominano mai la fonte; una fonte aggiunta
+domani, o a mano, entra nei conti da sola (`Reading.Seen`). Quali siano le fonti lo dice solo la pagina del comune.
+
 **Le regole.** Un dato può avere più fonti: ognuna ha la sua etichetta, e prima vengono quelle che apriamo noi. Quelle di Cruscotto Italia
 sono viola, con il nome di chi produce i dati ("SIOPE 2026", "ANAC 130"). Contano fra i dati consultabili, non fra quelli che il comune
 pubblica: non diciamo mai che lo faccia, e i punteggi non le vedono. Finché il suo file non è letto, ospedali e colonnine mostrano "?",

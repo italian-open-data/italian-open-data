@@ -108,13 +108,24 @@ public sealed class Reading
     /// <summary>The last time the tool tried: the transparency section if it got there, the survey otherwise.</summary>
     public DateTimeOffset? At { get; init; }
 
-    /// <summary>Datasets of category A found, and how many were looked for.</summary>
-    public required int Found { get; init; }
+    /// <summary>
+    /// The states again, whoever has the data: what any source has is available. Everything outside the page of the
+    /// municipality counts with these, so that a new source enters the counts by itself; which source it is, only that page says.
+    /// </summary>
+    public IReadOnlyList<DatasetState> Seen { get => _seen ?? States; private set => _seen = value; }
 
-    public required int Expected { get; init; }
+    private IReadOnlyList<DatasetState>? _seen;
 
-    /// <summary>Of those found, how many have a file that opens. The list of the municipalities counts the same way.</summary>
-    public int Open { get; private init; }
+    /// <summary>The mandatory datasets that can be opened, whoever has them.</summary>
+    public int MandatoryOpen => Mandatory.Count(s => s == DatasetState.Available);
+
+    /// <summary>The mandatory datasets there could be, looked for or not: without those that may have nothing to publish.</summary>
+    public int MandatoryTotal => Mandatory.Count();
+
+    private IEnumerable<DatasetState> Mandatory => Score.Datasets.Index().Where(x => x.Item.Category == Category).Select(x => Seen[x.Index]).Where(s => !Themes.IsLeftOut(s));
+
+    /// <summary>Datasets of category A found on its own site.</summary>
+    public required int OnItsSite { get; init; }
 
     /// <summary>
     /// Datasets of category A that entered the catalog after the last reading: they are looked for at the next one. Until
@@ -122,11 +133,8 @@ public sealed class Reading
     /// </summary>
     public int Waiting { get; init; }
 
-    /// <summary>The mandatory datasets the municipality could have, looked for or not: "13 of 36", never "13 of 13" with 23 to look for.</summary>
-    public int Total => Expected + Waiting;
-
-    /// <summary>Whether every dataset of category A was looked for and found.</summary>
-    public bool IsComplete => Waiting == 0 && Expected > 0 && Found == Expected;
+    /// <summary>Whether every mandatory dataset can be opened, whoever has it.</summary>
+    public bool IsComplete => MandatoryTotal > 0 && MandatoryOpen == MandatoryTotal;
 
     /// <summary>
     /// Whether the municipality enters the rankings: a sure answer for every dataset of category A, every link checked
@@ -168,8 +176,19 @@ public sealed class Reading
         var portals = (input.PortalFigures?.Portals ?? []).SelectMany(p => p.Municipalities.Select(m => (p.Id, Page: m))).ToLookup(p => p.Page.IstatCode, StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList(), LiveBuses.AreIndexed(input), portals[m.IstatCode].ToDictionary(p => p.Id, p => p.Page, StringComparer.Ordinal)),
+            m => See(Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny, services[m.IstatCode].ToList(), LiveBuses.AreIndexed(input), portals[m.IstatCode].ToDictionary(p => p.Id, p => p.Page, StringComparer.Ordinal))),
             StringComparer.Ordinal);
+
+        Reading See(Reading reading)
+        {
+            var portals = Site.Portals.Places(input.Portals, reading);
+            if (portals.Count > 0)
+            {
+                reading.Seen = reading.States.Select((s, place) => portals.Contains(place) ? DatasetState.Available : s).ToList();
+            }
+
+            return reading;
+        }
     }
 
     public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null, IReadOnlyList<ServicePage>? services = null, bool live = false, IReadOnlyDictionary<string, PortalPage>? portals = null)
@@ -193,7 +212,6 @@ public sealed class Reading
         // What a national body publishes for the municipality counts when it is there; when it is not, a union can have reported for it.
         var nationalOnly = m.Datasets.Index().Where(x => x.Item.Category == Category && x.Item.Status != "published" && (states[x.Index] == DatasetState.NoneListed || lists.Any(s => s.List.Dataset == x.Item.Id)))
             .Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
-        var listed = all.Where(d => nationalOnly.Contains(d.Id) && lists.Any(s => s.List.Dataset == d.Id)).ToList();
         var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
         var read = found > 0 || mandatory.Any(d => findings.ContainsKey(d.Id));
 
@@ -262,9 +280,7 @@ public sealed class Reading
             Services = services ?? [],
             Portals = portals ?? new Dictionary<string, PortalPage>(),
             _hasValidBuses = hasValidBuses,
-            Found = found + listed.Count,
-            Open = Math.Min(m.Datasets.Index().Count(x => x.Item.Category == Category && states[x.Index] == DatasetState.Available), found + listed.Count),
-            Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id) && !nationalOnly.Contains(d.Id)) + listed.Count,
+            OnItsSite = found,
             Waiting = waiting,
             InRankings = sure && waiting == 0 && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
@@ -322,10 +338,7 @@ public sealed class Reading
 
     public static string Key(ReadingGroup group) => Yaml.EnumText.ToSnake(group);
 
-    /// <summary>What follows "10 of 13 mandatory datasets found": without it, the tiles, which count what opens, seem not to add up.</summary>
-    public static string OpenOf(int open) => L.T($", {open} with a file that opens", $", {open} con un file che si apre");
-
-    /// <summary>What follows it when some entered the catalog after the last reading.</summary>
+    /// <summary>What follows a count when some datasets entered the catalog after the last reading.</summary>
     public static string StillToLookFor(int waiting) => L.T($", {waiting} still to look for", $", {waiting} ancora da cercare");
 
     public static string Label(ReadingGroup group) => group switch

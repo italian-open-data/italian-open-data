@@ -148,6 +148,10 @@ municipalities they ask to use these very files.
 | Charging stations (C14) | GSE | All the networks: ours are two |
 | Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog. Since 26 December incomes, earthquake zones, hospitals and broadband also come from the original source (below) |
 
+**The source is a detail.** *Decided on 27 December 2026.* Who uses the site wants to know whether the data are there and can be read. So
+the tiles, the filters, the main page and the regions count them the same way whoever publishes them, and never name the source; a source added
+tomorrow, or by hand, enters the counts by itself (`Reading.Seen`). Which sources they are, only the page of the municipality says.
+
 **The rules.** A dataset can have several sources: each has its label, and the ones we open ourselves come first. Those of Cruscotto Italia
 are violet, with the name of who produces the data ("SIOPE 2026", "ANAC 130"). They count among the data that can be looked up, not among
 what the municipality publishes: we never say that it does, and the scores do not see them. Until its file is read, hospitals and charging

@@ -51,8 +51,8 @@ public static class Overview
         b.Append("</tbody></table>");
         var complete = readings.Count(r => r.IsComplete);
         b.Append(L.T(
-            $"<p>All the mandatory datasets found in <b>{Num(complete)}</b> {(complete == 1 ? "municipality" : "municipalities")}.</p>",
-            $"<p>Tutti i dati obbligatori trovati in <b>{Num(complete)}</b> {(complete == 1 ? "comune" : "comuni")}.</p>"));
+            $"<p>All the mandatory datasets can be opened for <b>{Num(complete)}</b> {(complete == 1 ? "municipality" : "municipalities")}.</p>",
+            $"<p>Tutti i dati obbligatori si aprono per <b>{Num(complete)}</b> {(complete == 1 ? "comune" : "comuni")}.</p>"));
         if (readings.Count(r => Reading.IsRead(r.Group) && r.Waiting > 0) is > 0 and var waiting)
         {
             b.Append($"<p class=\"note\">{L.T($"In {Num(waiting)} municipalities already read, the datasets we added to the catalog later are still to look for: it happens at their next reading.", $"In {Num(waiting)} comuni già letti restano da cercare i dati che abbiamo aggiunto dopo al catalogo: succede alla loro prossima lettura.")}</p>");
@@ -78,12 +78,17 @@ public static class Overview
         b.Append("</div>");
     }
 
-    /// <summary>In how many municipalities each dataset can be opened, theme by theme.</summary>
+    /// <summary>Why some counts are low, for the notes of the pages.</summary>
+    internal static string NotLookedForEverywhere => L.T(
+        "Some local services, such as the waste calendar, Wi-Fi and defibrillators, were looked for only in a part of Italy.",
+        "Alcuni servizi locali, come il calendario dei rifiuti, il Wi-Fi e i defibrillatori, li abbiamo cercati solo in una parte d'Italia.");
+
+    /// <summary>For how many municipalities each dataset can be opened, whoever has it, theme by theme.</summary>
     internal static void Datasets(StringBuilder b, SitePages.Inputs input, List<Reading> readings, string prefix, string? region)
     {
         var datasets = readings[0].Score.Datasets;
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
-        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}{(input.Portals is { Links.Count: > 0 } portals ? " " + Portals.Note(portals) : "")}</p>");
+        b.Append($"<p class=\"note\">{L.T($"For how many municipalities the data are there and can be opened, whoever publishes them{(region is null ? "" : ", and for how many they were looked for in vain")}. ", $"Per quanti comuni il dato c'è e si apre, chiunque lo pubblichi{(region is null ? "" : ", e per quanti è stato cercato senza trovarlo")}. ")}{NotLookedForEverywhere}</p>");
         b.Append("<div class=\"boxes\">");
         foreach (var theme in Themes.Of(input.Repository?.Catalog, datasets))
         {
@@ -91,24 +96,16 @@ public static class Overview
             foreach (var place in theme.Places)
             {
                 var d = datasets[place];
-                var count = readings.Count(r => r.States[place] == DatasetState.Available);
-                var portal = input.Portals?.Links.GetValueOrDefault(d.Id);
-                var also = portal is null ? "" : $" <span class=\"chip p\">{E(portal.Name ?? portal.Portal.Name)}</span>";
-                var missing = region is null ? 0 : readings.Count(r => r.States[place] == DatasetState.Missing);
-                if (portal is not null && readings.All(r => Portals.IsOnly(d, r.States[place])))
-                {
-                    b.Append($"<li><span class=\"name\">{E(DatasetNames.Short(d))}</span><span class=\"chip p\">{E(portal.Name ?? portal.Portal.Name)}</span></li>"); // we do not look for it: a list of who has it would be empty
-                    continue;
-                }
-
+                var count = readings.Count(r => r.Seen[place] == DatasetState.Available);
+                var missing = region is null ? 0 : readings.Count(r => r.Seen[place] == DatasetState.Missing);
                 b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\">{E(DatasetNames.Short(d))}</a>");
-                if (readings.All(r => r.States[place] is DatasetState.NotSearched or DatasetState.Unreadable))
+                if (readings.All(r => r.Seen[place] is DatasetState.NotSearched or DatasetState.Unreadable))
                 {
                     b.Append($"<span>{L.T("still to look for", "ancora da cercare")}</span></li>"); // new in the catalog: a zero would accuse
                     continue;
                 }
 
-                b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}{also}</span></li>");
+                b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</span></li>");
             }
 
             b.Append("</ul></div>");

@@ -107,7 +107,7 @@ public class ReadingTests
         var discovery = outcome is null ? null : Discovery("ok", ("A01", "found"), ("A17", outcome));
         var reading = Reading.Of(town, null, discovery, new StateFile(), onlyIfAny: new HashSet<string> { "A17" });
         Assert.Equal(expected, reading.States[1]);
-        Assert.Equal(expected is DatasetState.MayBeNone or DatasetState.NothingRecent ? 1 : 2, reading.Expected);
+        Assert.Equal(expected is DatasetState.MayBeNone or DatasetState.NothingRecent ? 1 : 2, reading.MandatoryTotal);
 
         // For any other dataset an empty section is still a gap.
         if (outcome is "section_empty")
@@ -171,7 +171,7 @@ public class ReadingTests
 
         // A dataset that entered the catalog after the last reading is not missing, but the municipality is not read in full.
         var before = Read(Town([.. three, Dataset("A04", "missing"), Dataset("A05", "to_verify")]), null, Discovery("ok", ("A01", "found"), ("A02", "found"), ("A03", "found"), ("A04", "section_empty")));
-        Assert.Equal((ReadingGroup.Partial, 3, 4, 1, 5), (before.Group, before.Found, before.Expected, before.Waiting, before.Total));
+        Assert.Equal((ReadingGroup.Partial, 3, 1, 5), (before.Group, before.OnItsSite, before.Waiting, before.MandatoryTotal));
         Assert.Equal(DatasetState.NotSearched, before.States[4]);
         Assert.Equal("new", Assert.Single(before.Reasons).Key);
 
@@ -199,7 +199,7 @@ public class ReadingTests
     {
         var reading = Read(Town(Dataset("A01", "published", 2, 1), Dataset("A02", "published", 2), Dataset("A03", "published", 2, 0, "not_checked"), Dataset("A04", "missing"), Dataset("A05", "to_verify")));
         var states = reading.States;
-        Assert.Equal((3, 1), (reading.Found, reading.Open));
+        Assert.Equal((3, 1, 5), (reading.OnItsSite, reading.MandatoryOpen, reading.MandatoryTotal));
         Assert.Equal([DatasetState.Available, DatasetState.Closed, DatasetState.Unchecked, DatasetState.Missing, DatasetState.NotSearched], states);
     }
 

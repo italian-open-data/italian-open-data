@@ -60,19 +60,19 @@ public class PortalTests
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);
 
     [Theory]
-    [InlineData("nn", "full", 2, 2)] // what the portal has can be looked up, and the count says how much of it is only there
-    [InlineData("on", "full", 2, 1)]
-    [InlineData("oo", "full", 2, 0)]
-    [InlineData("/n", "full", 1, 1)] // what does not apply has nothing to look up
-    [InlineData("nnn", "part", 2, 2)]
-    [InlineData("--x", "part", 2, 2)]
-    public void What_a_portal_has_can_be_looked_up(string states, string css, int open, int byPortal)
+    [InlineData("nn", "full", 2)] // it does not matter who has them
+    [InlineData("on", "full", 2)]
+    [InlineData("oo", "full", 2)]
+    [InlineData("/n", "full", 1)] // what does not apply has nothing to look up
+    [InlineData("nnn", "part", 2)]
+    [InlineData("---", "part", 2)]
+    public void What_a_portal_has_counts_like_any_other_source(string states, string css, int open)
     {
         var theme = new Theme("budget", "Budget", null, false, Enumerable.Range(0, states.Length).ToList());
-        var list = states.Select(c => (DatasetState)c).ToList();
-        var count = Themes.Count(theme, list, Enumerable.Range(0, 2).Where(p => states[p] != '/').ToHashSet());
-        Assert.Equal((css, open, byPortal), (count.Css, count.Open, count.ByPortal));
-        Assert.Equal(0, Themes.Count(theme, list).ByPortal);
+        string[] ids = ["A03", "C15", "A04"]; // the portal has the first two in every municipality
+        var input = Inputs(states.Select((c, i) => Dataset(ids[i], c switch { 'n' => "missing", 'o' => "published", '/' => "not_applicable", _ => "to_verify" })).ToArray());
+        var count = Themes.Count(theme, input.Readings["071020"].Seen);
+        Assert.Equal((css, open), (count.Css, count.Open));
     }
 
     [Fact]
@@ -105,14 +105,16 @@ public class PortalTests
         Assert.Contains("<b>Cruscotto</b> 1,234</a>", html, StringComparison.Ordinal);
         Assert.Contains("<b>None in the national list</b>: Incomes</p>", html, StringComparison.Ordinal);
 
-        // Nor does it lead to a list of municipalities that would be empty.
+        // Outside the page of the municipality nobody is told which source it is: the filter and the counts work the same for all.
         var list = MunicipalitiesPage.Page(input);
         Assert.Contains("<option value=\"A03\">", list, StringComparison.Ordinal);
-        Assert.DoesNotContain("<option value=\"C15\">", list, StringComparison.Ordinal);
+        Assert.Contains("<option value=\"C15\">", list, StringComparison.Ordinal);
+        Assert.Contains("\"oo-\"", list, StringComparison.Ordinal);
         var overview = new StringBuilder();
         Overview.Write(overview, input);
-        Assert.Contains("has=A03", overview.ToString(), StringComparison.Ordinal);
-        Assert.DoesNotContain("has=C15", overview.ToString(), StringComparison.Ordinal);
+        Assert.Contains("has=C15", overview.ToString(), StringComparison.Ordinal);
+        Assert.All(new[] { list, overview.ToString() }, page => Assert.DoesNotContain("Cruscotto", page, StringComparison.Ordinal));
+        Assert.All(new[] { list, overview.ToString() }, page => Assert.DoesNotContain("SIOPE", page, StringComparison.Ordinal));
     }
 
     [Fact]
@@ -148,13 +150,12 @@ public class PortalTests
     }
 
     [Fact]
-    public void The_list_of_the_municipalities_says_what_a_portal_has_only_where_it_is_not_the_usual()
+    public void The_list_of_the_municipalities_carries_only_whether_the_data_are_there()
     {
         SitePages.Inputs New() => Inputs(Dataset("A03", "missing"), Dataset("C19", "to_verify", "other"));
-        var html = MunicipalitiesPage.Page(New());
-        Assert.Contains("\"portals\":[[\"0\"],[\"1\"]],\"everywhere\":\"10\"", html, StringComparison.Ordinal);
-        Assert.Contains(",0,\"\"]]", html, StringComparison.Ordinal);
-        Assert.Contains(",0,\"11\"]]", MunicipalitiesPage.Page(New() with { PortalFigures = Read(new PortalFigure("A03", null, "2026"), new PortalFigure("C19", 1, null)) }), StringComparison.Ordinal);
+        Assert.Contains("\"o-\"", MunicipalitiesPage.Page(New()), StringComparison.Ordinal); // a hospital: we do not know yet
+        Assert.Contains("\"oo\"", MunicipalitiesPage.Page(New() with { PortalFigures = Read(new PortalFigure("A03", null, "2026"), new PortalFigure("C19", 1, null)) }), StringComparison.Ordinal);
+        Assert.Contains("\"n-\"", MunicipalitiesPage.Page(New() with { Portals = null }), StringComparison.Ordinal);
     }
 
     private const string Town = """{"place":{"code":"071020"},"payments":{"year":2026},"incomes":{"y":1},"health":{"beds":{"hospitals":2},"days":["2022","30/09/2023"]},"names":["Mario Rossi"]}""";
