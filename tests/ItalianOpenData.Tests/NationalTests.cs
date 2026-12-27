@@ -704,6 +704,20 @@ public class NationalTests
         Assert.Contains("AGCOM, data of 2026-09-30", html, StringComparison.Ordinal);
     }
 
+    [Theory]
+    [InlineData("<html>Busy</html>", "(a page of 17 bytes came instead)")]
+    [InlineData("{\"error\":1}", "(a message of 11 bytes came instead)")]
+    public async Task An_error_in_place_of_the_file_is_tried_again_the_day_after(string sent, string says)
+    {
+        var state = await ReadAsync(new Web(new Dictionary<string, string> { ["/list"] = "/f_20261224.csv", ["/f_20261224.csv"] = sent }), null);
+        Assert.Equal("unreadable", state.Reason);
+        Assert.EndsWith(says, state.Problem, StringComparison.Ordinal);
+
+        var file = new NationalFile { Sources = [state with { Address = "https://health.example/f_20261224.csv" }] };
+        Assert.Empty(NationalIndexer.Due(Catalog, file, TimeSpan.FromDays(7), Now.AddHours(20)));
+        Assert.Single(NationalIndexer.Due(Catalog, file, TimeSpan.FromDays(7), Now.AddHours(25)));
+    }
+
     [Fact]
     public void The_earthquake_zones_keep_only_their_number()
     {

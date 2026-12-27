@@ -26,12 +26,21 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         return Rotation.Select(
             catalog.Sources,
             s => states.GetValueOrDefault(s.Id) is { } state && state.ReaderVersion == NationalReaders.Version && Edition(s, state.Address) is not null
-                ? new Attempt(state.AttemptedAt, Reasons.Parse(state.Reason), state.Failures)
+                ? new Attempt(state.AttemptedAt, Reasons.Parse(state.Reason) is Reason.Unreadable ? Reason.NotFound : Reasons.Parse(state.Reason), state.Failures) // a server can send an error in place of the file: a day later, not a week
                 : null,
             s => s.Id,
             maxAge,
             now);
     }
+
+    /// <summary>For a file that cannot be read: whether it is a web page or a message, sent in its place.</summary>
+    private static string Instead(byte[] content) => content.AsSpan(content.AsSpan().StartsWith("\uFEFF"u8) ? 3 : 0).TrimStart(" \t\r\n"u8) switch
+    {
+        [(byte)'<', ..] => $" (a page of {content.Length} bytes came instead)",
+        [(byte)'{', ..] => $" (a message of {content.Length} bytes came instead)",
+        [] => " (it is empty)",
+        _ => string.Empty,
+    };
 
     /// <summary>The new readings in place of the old ones; what left the catalog leaves the index too.</summary>
     public static NationalFile Merge(NationalCatalog catalog, NationalFile known, IEnumerable<NationalSourceState> read)
@@ -194,7 +203,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 }
                 catch (InvalidDataException ex)
                 {
-                    return Failed(Reason.Unreadable, $"{(files.Count > 1 ? name + ": " : "")}{ex.Message}");
+                    return Failed(Reason.Unreadable, $"{(files.Count > 1 ? name + ": " : "")}{ex.Message}{Instead(file.Content!)}");
                 }
             }
 
