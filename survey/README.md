@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-26 23:41 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-27 01:23 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5171 | 66 % |
+| Known transparency platform | 5172 | 66 % |
 | Unknown platform: to study | 66 | 1 % |
 | No 'Amministrazione trasparente' link found | 6 | 0 % |
 | robots.txt forbids automated access | 1591 | 20 % |
-| Website unreachable | 1060 | 13 % |
+| Website unreachable | 1059 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2177 | available |
-| *not recognised* | 1497 | – |
+| *not recognised* | 1496 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 790 | available |
 | Siscom (`siscom`) | 737 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -40,8 +40,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Italsoft Nuvola PA (`italsoft-nuvolapa`) | 43 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
 | ComuneWeb (comuneweb.it) (`comuneweb`) | 40 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 38 | none |
 | Consorzio Servizi Comuni (CKube) (`csc-ckube`) | 37 | available |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 37 | none |
 | Comune Facile (`comune-facile`) | 35 | available |
 | ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 30 | available |
 | MEM Informatica (`mem-informatica`) | 30 | available |
@@ -70,11 +70,11 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3923 | – |
+| *not recognised* | 3922 | – |
 | Halley Informatica (hosted website) (`halley`) | 1057 | planned |
 | Municipium (Maggioli) (`municipium`) | 1042 | planned |
 | WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 782 | planned |
-| WordPress (other theme) (`wordpress`) | 427 | none |
+| WordPress (other theme) (`wordpress`) | 428 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
 | Siscom (`siscom`) | 89 | planned |
