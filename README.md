@@ -22,14 +22,14 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the update run of 2026-12-26*
+*Updated automatically by the update run of 2026-12-27*
 
 | | |
 |---|---:|
 | Municipalities indexed | **7894** |
-| Datasets researched | **232366** of 505216 (46 %) |
-| Published · Missing · Not applicable · Closed to robots | 71139 · 24190 · 2 · 137035 |
-| Links checked | 274589, working **78.2 %** |
+| Datasets researched | **233033** of 505216 (46.1 %) |
+| Published · Missing · Not applicable · Closed to robots | 71673 · 24323 · 2 · 137035 |
+| Links checked | 276627, working **78.4 %** |
 | Machine-readable files | **1.5 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3245** of 7894: their website or Amministrazione trasparente cannot be read by a program |
 

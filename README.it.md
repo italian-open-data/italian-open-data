@@ -22,14 +22,14 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-26*
+*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-27*
 
 | | |
 |---|---:|
 | Comuni indicizzati | **7894** |
-| Dataset censiti | **232366** su 505216 (46 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 71139 · 24190 · 2 · 137035 |
-| Link controllati | 274589, funzionanti **78,2 %** |
+| Dataset censiti | **233033** su 505216 (46,1 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 71673 · 24323 · 2 · 137035 |
+| Link controllati | 276627, funzionanti **78,4 %** |
 | File leggibili da una macchina | **1,5 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **3245** su 7894: il sito o l'Amministrazione trasparente non è leggibile da un programma |
 
