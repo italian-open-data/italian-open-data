@@ -386,6 +386,8 @@ periodicamente e, per gli autobus, in tempo reale.
   Toscana, Roma, Bari), i posti liberi dei parcheggi in 17 comuni della provincia di Bolzano, le prese libere di 866 stazioni di ricarica, e ogni giorno i prezzi dei carburanti di tutta Italia. **L'indice dà
   l'indirizzo, il gioco chiede alla fonte.**
 - Non possono venire dalle GitHub Actions (al massimo ogni ora). Quelli dell'Alto Adige il gioco può leggerli da sé, nel browser; per gli altri serve un piccolo server che chiede e passa i dati (vedi sotto).
+- **Traguardi** (idea del 28 dicembre 2026): accanto alle classifiche, obiettivi che ogni comune sblocca con ciò che pubblica («Porte aperte», «Parla con le macchine»,
+  «Sempre fresco»…). Solo positivi, ognuno con il dato che lo dimostra; non serve un punteggio. [Primo elenco e regole](VISIONE.md#i-traguardi-dei-comuni).
 - **Extra, da valutare per ultimo:** il meteo, mostrato nello stesso stile di gioco (pioggia, sole, neve sulla
   città). Verrebbe da una fonte meteo aperta, ancora da scegliere, letta dal gioco in diretta e non salvata
   nell'indice.

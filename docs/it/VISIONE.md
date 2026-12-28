@@ -262,7 +262,7 @@ L'Italia è la mappa di un mondo da esplorare. Ogni comune è un paese, e ogni d
   - "chiedi al comune di costruire la fermata", che apre l'accesso civico già scritto (idea 8);
   - "mappa un defibrillatore", che porta agli strumenti di OpenStreetMap (OpenAEDMap, EveryDoor).
 - **Traguardi per i comuni**: "primo CSV", "tutto aggiornato", "porte aperte ai robot". Solo rinforzi
-  positivi, da mostrare anche nella pagella e nel badge (idea 2).
+  positivi, da mostrare anche nella pagella e nel badge (idea 2). Le regole e un primo elenco sono [più sotto](#i-traguardi-dei-comuni).
 - **Viaggio nel tempo**: con la storia dell'indice si vede il paese crescere.
 - **Un mondo vivo**: gli autobus si muovono e i parcheggi si riempiono dove il tempo reale è pubblicato ([quali dati, e come recuperarli](TEMPO-REALE.md#nel-gioco)).
 - **Classifiche** solo tra comuni della stessa dimensione.
@@ -288,6 +288,41 @@ L'Italia è la mappa di un mondo da esplorare. Ogni comune è un paese, e ogni d
 - vista mappa del paese: per ciò che ha un posto preciso (defibrillatori, Wi-Fi, fermate).
 
 **Dipende da**: idea 1 (API), 3 (il mio comune), 6 (mappa). Come idea 18 nell'elenco: fatica G.
+
+### I traguardi dei comuni
+
+*Aggiunti il 2026-12-28.* Accanto alle classifiche, che confrontano i comuni fra loro, i traguardi (*achievement*) che un comune sblocca con ciò che
+pubblica. Una classifica ha un solo primo posto; un traguardo lo può raggiungere chiunque, anche un comune di 200 abitanti, e dice
+qual è il prossimo passo. Un primo elenco, da rivedere quando si costruisce il gioco:
+
+| Traguardo | Si sblocca quando |
+|---|---|
+| Prima pietra | il primo dato obbligatorio è pubblicato e si apre |
+| Porte aperte | il sito lascia entrare i programmi |
+| Parla con le macchine | il primo dato è in un formato aperto (CSV, JSON, XML) |
+| Fatto per essere riusato | il primo dato ha una licenza aperta dichiarata |
+| Nessun ponte crollato | all'ultimo controllo tutti i link del comune si aprono |
+| Sempre fresco | tutti i dati annuali sono all'ultima edizione attesa |
+| Buona memoria | uno stesso dato c'è per cinque anni di fila |
+| Pronti per l'anno nuovo | il calendario dei rifiuti dell'anno dopo è sul sito prima del 1° gennaio |
+| In diretta | almeno un servizio del territorio ha dati in tempo reale |
+| Casa di vetro | ci sono tutti i dati obbligatori che cerchiamo |
+| Provincia illuminata | di gruppo: tutti i comuni di una provincia hanno «Porte aperte» |
+
+**Regole**:
+
+- **Conta ciò che pubblica il comune.** Un dato che troviamo solo da un ente nazionale o attraverso Cruscotto Italia è utile al cittadino, ma non sblocca un
+  traguardo del comune. Fanno eccezione i servizi del territorio, come gli autobus, che spesso pubblica il gestore: lì lo si dice.
+- **Mai un traguardo negativo**, e nessun elenco di chi non ce l'ha. Quello che non siamo riusciti a leggere è «non ancora esplorato», non «mancato».
+- **Ognuno si può verificare**: mostra il dato che lo ha sbloccato, con il link e la data in cui lo abbiamo visto, che può essere successiva al giorno in cui il
+  comune lo ha pubblicato.
+- **I «primi» restano per sempre**; quelli che descrivono uno stato («Sempre fresco», «Nessun ponte crollato») valgono finché è vero, e si vede in che periodo lo sono
+  stati. Un nostro errore di lettura non ne toglie nessuno: prima si ricontrolla.
+- **Ciò che non può esserci non pesa**: una sezione vuota per un dato che esiste solo se il caso si presenta non impedisce «Casa di vetro».
+- **Niente punteggio**: si calcolano da ciò che l'indice sa già, quindi non aspettano il nuovo metodo dei punteggi, come invece fanno le classifiche.
+
+**Da decidere**: nomi e soglie; se alcuni hanno gradi (bronzo, argento, oro); se li calcola il gioco o se l'indice li pubblica in un file, così
+che li usino anche la pagina del comune e il badge.
 
 ### Variante da esplorare: il paese come città da gestire
 

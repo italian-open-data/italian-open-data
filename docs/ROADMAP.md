@@ -388,6 +388,8 @@ for buses, in real time.
   Rome, Bari), the free places of the car parks in 17 municipalities of the province of Bolzano, the free sockets of 866 charging stations, and every day the fuel prices of all Italy. **The index gives the
   address, the game asks the source.**
 - They cannot come from GitHub Actions (every hour at best). South Tyrol's can be read by the game itself, in the browser; the others need a small server that asks and passes them on (see below).
+- **Achievements** (idea of 28 December 2026): beside the leaderboards, goals each municipality unlocks with what it publishes ("Open doors", "Speaks to machines",
+  "Always fresh"…). Positive only, each with the data that prove it; they need no score. [First list and rules](VISION.md#achievements-for-municipalities).
 - **Extra, to weigh last:** the weather, shown in the same game style (rain, sun, snow over the city). It would come
   from an open weather source, still to choose, read live by the game and not stored in the index.
 

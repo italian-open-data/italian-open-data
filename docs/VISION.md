@@ -262,7 +262,7 @@ index already computes:
   - "ask the municipality to build the stop", which opens the ready civic access request (idea 8);
   - "map a defibrillator", which leads to OpenStreetMap's tools (OpenAEDMap, EveryDoor).
 - **Achievements for municipalities**: "first CSV", "all up to date", "doors open to robots". Positive
-  reinforcement only, also shown in the report card and badge (idea 2).
+  reinforcement only, also shown in the report card and badge (idea 2). The rules and a first list are [below](#achievements-for-municipalities).
 - **Time travel**: with the index's history the town is seen growing.
 - **A living world**: buses move and car parks fill up where real time is published ([which data, and how to get them](REAL-TIME.md#in-the-game)).
 - **Leaderboards** only among municipalities of the same size.
@@ -288,6 +288,41 @@ index already computes:
 - town map view: for what has a precise place (defibrillators, Wi-Fi, stops).
 
 **Depends on**: ideas 1 (API), 3 (my municipality), 6 (map). As idea 18 in the list: effort L.
+
+### Achievements for municipalities
+
+*Added on 2026-12-28.* Beside the leaderboards, which compare municipalities with each other, the achievements a municipality unlocks with what it
+publishes. A leaderboard has one first place; an achievement is within anybody's reach, a municipality of 200 residents included, and it
+says what the next step is. A first list, to review when the game is built:
+
+| Achievement | Unlocked when |
+|---|---|
+| First stone | the first mandatory dataset is published and opens |
+| Open doors | the site lets programs in |
+| Speaks to machines | the first dataset is in an open format (CSV, JSON, XML) |
+| Made to be reused | the first dataset declares an open licence |
+| No fallen bridge | at the last check every link of the municipality opens |
+| Always fresh | every yearly dataset is at the last edition expected |
+| Good memory | the same dataset is there for five years in a row |
+| Ready for the new year | next year's waste calendar is on the site before 1 January |
+| Live | at least one service of the area has real-time data |
+| Glass house | all the mandatory data we look for are there |
+| Province lit up | as a group: every municipality of a province has "Open doors" |
+
+**Rules**:
+
+- **What counts is what the municipality publishes.** Data we find only at a national body, or through Cruscotto Italia, are useful to citizens but unlock
+  no achievement of the municipality. The exception is the services of the area, such as buses, often published by the operator: there we say so.
+- **Never a negative achievement**, and no list of who lacks one. What we could not read is "not explored yet", not "missed".
+- **Each can be verified**: it shows the data that unlocked it, with the link and the day we saw them, which can be later than the day the
+  municipality published them.
+- **The "firsts" stay for good**; those that describe a state ("Always fresh", "No fallen bridge") hold while it is true, and the period they were held
+  shows. A reading error of ours takes none away: first we check again.
+- **What cannot be there does not weigh**: an empty section for data that exist only if the case does is no obstacle to "Glass house".
+- **No score**: they come from what the index already knows, so they do not wait for the new scoring method, as the leaderboards do.
+
+**To decide**: names and thresholds; whether some have grades (bronze, silver, gold); whether the game computes them, or the index publishes them in a
+file, so that the municipality's page and the badge can use them too.
 
 ### Variant to explore: the town as a city to run
 
