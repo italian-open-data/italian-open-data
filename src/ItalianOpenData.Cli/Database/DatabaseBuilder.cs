@@ -467,10 +467,10 @@ public static class DatabaseBuilder
 
     private static void WriteServices(TableFactory table, ServiceFile services, HashSet<string> known, List<string> leftOut)
     {
-        var page = table("service_page", "istat_code", "dataset_id", "url", "outcome", "item_count", "is_total", "read_at", "attempted_at", "reason", "problem", "failures", "reader_version");
+        var page = table("service_page", "istat_code", "dataset_id", "url", "outcome", "item_count", "is_total", "read_at", "attempted_at", "reason", "problem", "failures", "reader_version", "year");
         foreach (var p in services.Pages.Where(p => known.Contains(p.IstatCode)))
         {
-            page.Add(p.IstatCode, p.Dataset, p.Url, p.Outcome, p.Items, p.IsTotal, p.ReadAt, p.AttemptedAt, p.Reason, p.Problem, p.Failures, p.ReaderVersion);
+            page.Add(p.IstatCode, p.Dataset, p.Url, p.Outcome, p.Items, p.IsTotal, p.ReadAt, p.AttemptedAt, p.Reason, p.Problem, p.Failures, p.ReaderVersion, p.Year);
         }
 
         Note(leftOut, services.Pages.Count(p => !known.Contains(p.IstatCode)), "pages of services of municipalities that are not in the index");

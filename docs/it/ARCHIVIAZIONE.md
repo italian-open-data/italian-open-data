@@ -279,6 +279,12 @@ giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comu
 - **Solo il sito del comune**, e solo se all'ultimo censimento la pagina iniziale si apriva; robots.txt è rispettato. La pagina iniziale si apre per trovare i
   link, e poi solo quando uno manca o non funziona più.
 - Dopo un errore resta l'ultima lettura buona, con il suo `read_at`. Non hanno punteggio, e `change` non le segue.
+- **Il calendario dei rifiuti** (B03) sta nella stessa tabella, ma non ha un posto fisso: può essere una pagina, un avviso o un file. La ricerca chiede al
+  sito gli indirizzi che elenca per i programmi (`sitemap.xml`, o la ricerca di WordPress), poi segue solo i link che parlano di rifiuti: una decina di
+  richieste per comune, due al massimo sul sito del gestore a cui il comune rimanda. Il file non si apre mai: `url` è il file, o la pagina quando ne ha
+  diversi; `year` è l'anno scritto nel titolo o nel link, vuoto quando non lo dicono; `item_count` quanti file di quell'anno ha la pagina. `no_link`
+  vuol dire cercato e non trovato, `empty` una pagina con il titolo e niente dentro. Un calendario di quest'anno si riapre soltanto, una richiesta, fino
+  a dicembre, quando esce il successivo. Un mese dopo la fine del suo anno conta come scaduto. Gli elenchi dei gestori («Calendari dei rifiuti», sopra) restano accanto.
 
 ### Portali nazionali
 

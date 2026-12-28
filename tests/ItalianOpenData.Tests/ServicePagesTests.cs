@@ -12,6 +12,7 @@ public class ServicePagesTests
 {
     private const string Site = "https://www.comune.esempio.bt.it/";
     private static readonly DateTimeOffset Now = new(2026, 12, 25, 12, 0, 0, TimeSpan.Zero);
+    private static readonly DateOnly Today = new(2026, 12, 25);
 
     private static string? Link(string html, string dataset) => ServicePageFinder.Link(HtmlLinks.Anchors(html, new Uri(Site)), new Uri(Site), dataset)?.AbsoluteUri;
 
@@ -81,7 +82,7 @@ public class ServicePagesTests
         using var client = new HttpClient(fake);
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
         var due = ServicePageReader.Due([Surveyed], known ?? new ServiceFile(), TimeSpan.FromDays(30), now ?? Now);
-        return (await new ServicePageReader(web, () => now ?? Now, TextWriter.Null).RunAsync(due, null, CancellationToken.None), fake.Asked);
+        return (await new ServicePageReader(web, () => now ?? Now, TextWriter.Null).RunAsync(due.Select(v => v with { Datasets = v.Datasets.Where(d => d != "B03").ToList() }).ToList(), null, CancellationToken.None), fake.Asked);
     }
 
     private static readonly Dictionary<string, string> Pages = new()
@@ -154,13 +155,13 @@ public class ServicePagesTests
     public void An_empty_calendar_is_no_fault_and_an_empty_page_of_places_is()
     {
         static ServicePage Page(string dataset, string? outcome, int? items = null, bool total = false) => new() { IstatCode = "110099", Dataset = dataset, Outcome = outcome, Items = items, IsTotal = total, Url = Site + "x", AttemptedAt = Now };
-        Assert.Equal(DatasetState.MayBeNone, ServiceLists.StateOf(Page("B07", "empty", 0)));
-        Assert.Equal(DatasetState.Missing, ServiceLists.StateOf(Page("B04", "empty", 0)));
-        Assert.Equal(DatasetState.Available, ServiceLists.StateOf(Page("B04", "found", 3)));
-        Assert.Equal(DatasetState.SectionNotFound, ServiceLists.StateOf(Page("B04", "no_link")));
-        Assert.Equal(DatasetState.NotRecognised, ServiceLists.StateOf(Page("B04", "unclear")));
-        Assert.Equal(DatasetState.SectionUnreadable, ServiceLists.StateOf(Page("B04", null)));
-        Assert.Null(ServiceLists.StateOf(null));
+        Assert.Equal(DatasetState.MayBeNone, ServiceLists.StateOf(Page("B07", "empty", 0), Today));
+        Assert.Equal(DatasetState.Missing, ServiceLists.StateOf(Page("B04", "empty", 0), Today));
+        Assert.Equal(DatasetState.Available, ServiceLists.StateOf(Page("B04", "found", 3), Today));
+        Assert.Equal(DatasetState.SectionNotFound, ServiceLists.StateOf(Page("B04", "no_link"), Today));
+        Assert.Equal(DatasetState.NotRecognised, ServiceLists.StateOf(Page("B04", "unclear"), Today));
+        Assert.Equal(DatasetState.SectionUnreadable, ServiceLists.StateOf(Page("B04", null), Today));
+        Assert.Null(ServiceLists.StateOf(null, Today));
         Assert.Null(ServiceLists.Says(Page("B04", "found")));
         Assert.EndsWith("12", ServiceLists.Says(Page("B04", "found", 12)));
         Assert.Equal("12", ServiceLists.Says(Page("B04", "found", 12, total: true)));

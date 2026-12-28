@@ -71,9 +71,9 @@ public static class Sources
                 }, [new SourceLink("file", own.Url)]) with { Period = own.Period, Format = own.Format, License = record!.License });
             }
         }
-        else if (ServiceLists.StateOf(service) == DatasetState.Available && ServiceLists.Link(service) is { } page)
+        else if (ServiceLists.StateOf(service, today) is DatasetState.Available or DatasetState.Expired && ServiceLists.Link(service) is { } page)
         {
-            sources.Add(Municipality(reading, "ok", L.T("a page of its site", "una pagina del suo sito"), [new SourceLink("page", page.Url)]) with { Word = ServiceLists.Says(service) });
+            sources.Add(Municipality(reading, ServiceLists.StateOf(service, today) == DatasetState.Available ? "ok" : "expired", L.T("a page of its site", "una pagina del suo sito"), [new SourceLink("page", page.Url)]) with { Word = ServiceLists.Says(service), Period = page.Period });
         }
 
         foreach (var other in (record?.OtherSources ?? []).Where(o => DirectLink.IsWeb(o.Url)))

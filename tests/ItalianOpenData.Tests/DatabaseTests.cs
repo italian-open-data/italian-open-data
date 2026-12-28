@@ -299,7 +299,7 @@ public sealed class DatabaseTests : IDisposable
     public void Pages_of_services_are_read_back_and_a_database_without_them_still_opens()
     {
         var places = new ServicePage { IstatCode = "071020", Dataset = "A01", Url = "https://example.it/luoghi", Outcome = "found", Items = 16, IsTotal = true, ReadAt = Now.AddDays(-7), AttemptedAt = Now, Reason = "unreachable", Problem = "no answer", Failures = 1, ReaderVersion = 1 };
-        var events = new ServicePage { IstatCode = "071020", Dataset = "C01", Outcome = "no_link", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1 };
+        var events = new ServicePage { IstatCode = "071020", Dataset = "C01", Outcome = "no_link", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1, Year = 2027 };
 
         var result = Build(Sources([], services: new ServiceFile { Pages = [places, events, places with { IstatCode = "071999" }] })); // it compares what it reads back
 
@@ -307,6 +307,9 @@ public sealed class DatabaseTests : IDisposable
         using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
         {
             Assert.Equal([places, events], DatabaseReader.Services(connection).Pages);
+            using var column = new SqliteCommand("ALTER TABLE service_page DROP COLUMN year", connection);
+            column.ExecuteNonQuery();
+            Assert.All(DatabaseReader.Services(connection).Pages, p => Assert.Null(p.Year));
             using var drop = new SqliteCommand("DROP TABLE service_page", connection);
             drop.ExecuteNonQuery();
         }

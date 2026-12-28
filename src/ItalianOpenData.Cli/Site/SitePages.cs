@@ -245,7 +245,7 @@ public static class SitePages
                 }
 
                 // What the site of the municipality says of it, when it is not among the sources.
-                var own = d.Holder != "municipality" || sources.Any(s => s.Kind == "municipality") ? "" : $" data-own=\"{E(Themes.IsFound(state) ? L.T("not looked for on its site", "non cercato sul suo sito") : why)}\"";
+                var own = d.Holder != "municipality" || sources.Any(s => s.Kind == "municipality") ? "" : $" data-own=\"{E(!Themes.IsFound(state) ? why : reading.Service(d.Id)?.ReadAt is null ? L.T("not looked for on its site", "non cercato sul suo sito") : L.T("not found on its site", "non trovato sul suo sito"))}\"";
                 b.Append($"<li><button type=\"button\" class=\"n\" data-d=\"{E(d.Id)}\"{own} data-tip=\"{E(Title(d))}\" aria-expanded=\"false\">{E(DatasetNames.Short(d))}</button>");
                 Sources.Labels(b, sources);
                 b.Append("</li>");

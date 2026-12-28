@@ -57,7 +57,7 @@ OGNI ORA, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio, 
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
   iod transit    ogni orario ufficiale degli autobus almeno ogni 7 giorni: quali comuni copre; gli indirizzi in tempo reale a ogni giro: se rispondono
   iod national   ogni elenco nazionale almeno ogni 7 giorni: abitanti, farmacie, scuole, dipendenti, rifiuti, voti, multe, progetti digitali, distributori, colonnine, grandi appalti, ZTL, mercati, Wi-Fi, defibrillatori, parcheggi, contribuenti, zona sismica, ospedali e banda larga di ogni comune, calendari dei rifiuti dei gestori
-  iod services   le pagine di luoghi ed eventi di ogni comune almeno ogni 30 giorni: dove sono, quanto elencano
+  iod services   le pagine di luoghi ed eventi e il calendario dei rifiuti di ogni comune almeno ogni 30 giorni: dove sono, quanto elencano
         │
         ▼
 il database                           una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince

@@ -112,7 +112,7 @@ plus the local services.
 | Territory and works | Public works (A09), town planning (A10), environment (A11), emergency measures (A34) | Time and cost of works |
 | Checks | Anti-corruption report (A18), auditors' reports (A20), Court of Auditors (A21), transparency check (A22), access requests (A23), accessibility and catalogue of data (A24) | – |
 | Residents and vote | Population (C01), elections (C08) | – |
-| Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
+| Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The others of category B; see the study for who holds them |
 
 Apart from these: public contracts (national database).
 
@@ -235,7 +235,7 @@ Each step is measured before the next one starts.
         municipality's site and from the operator it points to; one link for each municipality, with its year. *Ready on 25 December 2026* ([sample and
         program](../studies/waste-calendar/README.md)): done on 28 December 2026: 37 municipalities of 100 have a calendar on
         their side, 46 with the operators, some of which list all their municipalities in one page. **The operators are built:** 17 of them give the link
-        for 728 municipalities with one page each, read every week with the national lists. To build: the municipality's site; more operators. No national list helps: ARERA's register of who runs the
+        for 728 municipalities with one page each, read every week with the national lists. **The municipalities' sites are built too** (28 December 2026, `iod services`): the search of the study, about six requests for each site, every 30 days. To build: more operators. No national list helps: ARERA's register of who runs the
         service in each municipality is open only to the operators.
       - **Places and events.** Optional. *Built on 25 December 2026* (`iod services`): the pages the municipality's own site has for them, every 30 days; only where they are
         and how much they list ([study](DATA-STUDY.md#facilities-and-events-the-home-page-already-says-where-they-are)).

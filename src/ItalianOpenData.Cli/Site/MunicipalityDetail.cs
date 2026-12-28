@@ -8,6 +8,7 @@ using ItalianOpenData.Checks;
 using ItalianOpenData.Database;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Services;
 using ItalianOpenData.Yaml;
@@ -50,7 +51,7 @@ public static class MunicipalityDetail
         var discovery = input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
         var reading = input.Readings[m.IstatCode];
         var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
-        var nationalOnly = (input.National?.Sources ?? []).Select(s => s.Dataset).ToHashSet(StringComparer.Ordinal); // nobody looks for them on the site of the municipality
+        var nationalOnly = (input.National?.Sources ?? []).Select(s => s.Dataset).Where(d => d != WasteCalendars.Dataset).ToHashSet(StringComparer.Ordinal); // nobody looks for them on the site of the municipality
         using var stream = new MemoryStream();
         using (var w = new Utf8JsonWriter(stream, Options))
         {
@@ -183,6 +184,11 @@ public static class MunicipalityDetail
         {
             w.WriteNumber("items", items);
             w.WriteBoolean("is_total", page.IsTotal);
+        }
+
+        if (page.Year is { } year)
+        {
+            w.WriteNumber("year", year);
         }
 
         Text(w, "read", page.ReadAt?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
@@ -448,6 +454,8 @@ public static class MunicipalityDetail
                 ("license", L.T("License", "Licenza")),
                 ("at_least", L.T("at least", "almeno")),
                 ("s_found", L.T("The municipality's site has a page for this", "Il sito del comune ha una pagina apposita")),
+                ("s_found_waste", L.T("The municipality's site links the calendar", "Il sito del comune porta al calendario")),
+                ("s_no_link_waste", L.T("We looked for the calendar on the municipality's site and did not find it", "Abbiamo cercato il calendario sul sito del comune e non l'abbiamo trovato")),
                 ("s_empty", L.T("The municipality's site has a page for this, now empty", "Il sito del comune ha una pagina apposita, ora vuota")),
                 ("s_unclear", L.T("The municipality's site has a page for this: a program cannot read what it lists", "Il sito del comune ha una pagina apposita: un programma non riesce a leggere che cosa contiene")),
                 ("s_no_link", L.T("The home page of the municipality's site has no link to a page for this", "La pagina iniziale del sito del comune non ha un collegamento a una pagina apposita")),
@@ -513,7 +521,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const t=s.outcome?W['s_'+s.outcome]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.outcome==='found'&&s.items!==undefined?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}const q=d.portal;if(q)b.append(el('p','',el('span','e',q.name),': ',link(q.url,q.holds),small(' '+W.data+': '+q.source)));if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s&&!q)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const k='s_'+s.outcome,t=s.outcome?d.id==='B03'&&W[k+'_waste']||W[k]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.year?' '+s.year:'',s.outcome==='found'&&s.items!==undefined&&d.id!=='B03'?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}const q=d.portal;if(q)b.append(el('p','',el('span','e',q.name),': ',link(q.url,q.holds),small(' '+W.data+': '+q.source)));if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s&&!q)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

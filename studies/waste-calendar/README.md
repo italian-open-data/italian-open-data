@@ -73,3 +73,8 @@ the operator's page of the municipality. Another 51 operators were tried to find
 | Aprica, Hera | They ask for the street |
 | Ambiente SpA, COSIR, Ambiente Servizi | No calendar in the pages of the municipalities we opened |
 | Covar 14, Marche Multiservizi, Casalasca Servizi, ACSEL, AMNU, Cosmari, Tekneko, Idealservice, Enval | They refuse programs, or their certificate is not valid |
+
+**Built on 28 December 2026: the municipalities' own sites.** `iod services` does the search of this study (`Services/WasteCalendarSearch.cs`), with six
+requests for each site instead of seven. On the pages saved here it finds 39 calendars: 36 of the 37, and three that the study had missed, in the page
+that Municipium has on every site (`/it/garbage-calendars`, with a calendar for each zone; without any, the service is switched off). On 60 other municipalities it finds
+27: together 66 of 160, 28 of them for 2026 or 2027 and 34 that do not say the year. The one it misses names only the operator ("Calendario Ecolan 2025").

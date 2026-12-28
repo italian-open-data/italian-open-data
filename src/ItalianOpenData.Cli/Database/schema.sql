@@ -370,11 +370,11 @@ CREATE TABLE portal_figure (
 
 -- ---- Pages of services on the municipality's site: where they are and how much they list, never what ----
 
--- Places (B04) and events (B07), read by `iod services`. After a failure, what is read_at and before is still of the last good reading.
+-- Places (B04), events (B07) and the waste calendar (B03), read by `iod services`. After a failure, what is read_at and before is still of the last good reading.
 CREATE TABLE service_page (
   istat_code      TEXT NOT NULL REFERENCES municipality,
   dataset_id      TEXT NOT NULL REFERENCES dataset,
-  url             TEXT,                         -- null when the home page has no link to it
+  url             TEXT,                         -- null when the site has no link to it; for the waste calendar, it can be a file or a page of the operator
   outcome         TEXT,                         -- found, empty, unclear, no_link; null: never read
   item_count      INTEGER,                      -- null, with "found": it lists some, and we cannot count them
   is_total        INTEGER NOT NULL,             -- 1: the page says how many; 0: the ones on its first screen, there can be more
@@ -384,6 +384,7 @@ CREATE TABLE service_page (
   problem         TEXT,
   failures        INTEGER NOT NULL DEFAULT 0,
   reader_version  INTEGER NOT NULL,
+  year            INTEGER,                      -- of the waste calendar; null when the site does not say
   PRIMARY KEY (istat_code, dataset_id)
 ) WITHOUT ROWID;
 

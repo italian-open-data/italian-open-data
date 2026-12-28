@@ -70,7 +70,9 @@ public static partial class WasteCalendars
         years.Distinct().OrderBy(y => y == today ? 0 : 1).ThenBy(y => y > today ? 0 : 1).ThenBy(y => Math.Abs(y - today)).Select(y => (int?)y).FirstOrDefault();
 
     /// <summary>Whether the year of the calendar is over; a calendar without a year is taken as good.</summary>
-    public static bool IsOver(NationalCount calendar, DateOnly today) => calendar.Edition?.AddDays(DaysOfGrace) < today;
+    public static bool IsOver(NationalCount calendar, DateOnly today) => IsOver(calendar.Edition?.Year, today);
+
+    public static bool IsOver(int? year, DateOnly today) => year is { } of && new DateOnly(of, 12, 31).AddDays(DaysOfGrace) < today;
 
     /// <summary>Every link as "address text"; so are the choices of a list, "value text".</summary>
     private static IEnumerable<string> Lines(string html) =>

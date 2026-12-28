@@ -14,7 +14,7 @@ public enum ServiceOutcome
     /// <summary>The page is there, but nothing on it was recognised: often it is filled by JavaScript.</summary>
     Unclear,
 
-    /// <summary>The home page has no link to it.</summary>
+    /// <summary>The home page has no link to it; for the waste calendar, it was looked for in vain on the site.</summary>
     NoLink,
 }
 
@@ -24,14 +24,14 @@ public sealed class ServiceFile
     public List<ServicePage> Pages { get; init; } = [];
 }
 
-/// <summary>One page of a municipality: its places (B04) or its events (B07). A failure keeps what was known, with the day it was read.</summary>
+/// <summary>One page of a municipality: its places (B04), its events (B07) or its waste calendar (B03, which can be a file). A failure keeps what was known, with the day it was read.</summary>
 public sealed record ServicePage
 {
     public required string IstatCode { get; init; }
 
     public required string Dataset { get; init; }
 
-    /// <summary>Null when the home page has no link to it, or could not be read yet.</summary>
+    /// <summary>Null when the site has no link to it, or could not be read yet.</summary>
     public string? Url { get; init; }
 
     /// <summary><see cref="ServiceOutcome"/> in snake_case; null: never read.</summary>
@@ -42,6 +42,9 @@ public sealed record ServicePage
 
     /// <summary>Whether the page itself says how many there are; otherwise they are the ones on its first screen, and there can be more.</summary>
     public bool IsTotal { get; init; }
+
+    /// <summary>For the waste calendar, the year it is of; null when the site does not say.</summary>
+    public int? Year { get; init; }
 
     public DateTimeOffset? ReadAt { get; init; }
 

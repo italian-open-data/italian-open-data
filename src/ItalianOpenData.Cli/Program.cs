@@ -906,7 +906,7 @@ async Task<int> RunNational(IndexData index)
     static (string, string, string, string?, string, string?, string, string?) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage, s.MunicipalityPage);
 }
 
-// The places and the events on the municipalities' own sites: where the page is, and how much it lists.
+// The places, the events and the waste calendar on the municipalities' own sites: where the page is, and how much it lists.
 async Task<int> RunServices(IndexData index)
 {
     var istat = options.GetValueOrDefault("istat");
@@ -928,7 +928,7 @@ async Task<int> RunServices(IndexData index)
     var known = index.Repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
     var surveys = index.Survey.Municipalities.Where(e => known.Contains(e.IstatCode) && (istat is null || e.IstatCode == istat)).ToList();
     var due = ServicePageReader.Due(surveys, index.Services, istat is null ? MaxAge() : null, now);
-    Console.WriteLine($"services: {due.Count} municipalities with a page of places or events due, out of {surveys.Count}");
+    Console.WriteLine($"services: {due.Count} municipalities with a page of places, events or waste calendar due, out of {surveys.Count}");
     if (due.Count == 0)
     {
         return 0;

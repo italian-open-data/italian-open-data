@@ -57,7 +57,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod apply      new editions into the records; a reading that finds less is held for a person
   iod transit    each official bus timetable at least every 7 days: which municipalities it covers; the addresses of live data at every run: whether they answer
   iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes, traffic fines, digital projects, fuel and charging stations, large contracts, traffic zones, markets, Wi-Fi hotspots, defibrillators, car parks, taxpayers, earthquake zone, hospitals and broadband of each municipality
-  iod services   the pages of places and events of each municipality at least every 30 days: where they are, how much they list
+  iod services   the pages of places and events and the waste calendar of each municipality at least every 30 days: where they are, how much they list
         │
         ▼
 the database                          one record per dataset, found by the program; what people check is in corrections/ and wins
@@ -117,7 +117,7 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; what people wrote in `corrections/` is never touched, and a reading that finds less than the record lists is held |
 | `iod transit [<feed>]` | read the official bus timetables of [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml): stops and lines in each municipality; whether their live data answer; no timetable and no position is kept |
 | `iod national [<source>]` | read the national lists of [`catalog/national-sources.yaml`](catalog/national-sources.yaml): how many residents, pharmacies, schools, employees, digital projects, fuel and charging stations, large contracts, markets, Wi-Fi hotspots and defibrillators each municipality has, whether it watches a traffic zone with cameras, where its waste figures are when it last voted, and where its waste calendar is, for the companies we read; no list is kept |
-| `iod services` | find the pages of places and events on the municipalities' own sites and count what they list; the lists are not kept |
+| `iod services` | find the pages of places and events on the municipalities' own sites and count what they list, and the address and year of the waste calendar; the lists and the files are not kept |
 | `iod portals` | check that the national portals of [`catalog/portals.yaml`](catalog/portals.yaml), which the site leads to, still have those pages and files; an update reads once a month how much they have for each municipality |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |
 

@@ -196,11 +196,12 @@ public sealed class Reading
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
         var lists = national?.Of(m.IstatCode) ?? [];
-        var states = m.Datasets.Select(d => lists.Any(s => s.List.Dataset == d.Id) ? lists.All(s => s.List.Dataset != d.Id || NationalLists.IsOver(s, today)) ? DatasetState.Expired : DatasetState.Available
+        var states = m.Datasets.Select(d => lists.Any(s => s.List.Dataset == d.Id && !NationalLists.IsOver(s, today)) ? DatasetState.Available
             : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
-            : !d.AvailableAnywhere && ServiceLists.StateOf(services?.FirstOrDefault(p => p.Dataset == d.Id)) is { } page ? page
+            : !d.AvailableAnywhere && ServiceLists.StateOf(services?.FirstOrDefault(p => p.Dataset == d.Id), today) is { } page && (page == DatasetState.Available || !lists.Any(s => s.List.Dataset == d.Id)) ? page
+            : lists.Any(s => s.List.Dataset == d.Id) ? DatasetState.Expired
             : d.Id == LiveBuses.Dataset && live && !d.AvailableAnywhere ? LiveBuses.StateOf(buses ?? [])
             : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && ((d.Id == BusTimetables.Dataset && buses is not null) || national?.LeavesOpen(d.Id) == true) ? DatasetState.NotInTimetables
             : state).ToList();

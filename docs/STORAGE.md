@@ -279,6 +279,12 @@ pages every 30 days and counts what they list. Table `service_page`, a row for e
 - **Only the municipality's own site**, and only if its home page opened at the last survey; robots.txt is respected. The home page is opened to find
   the links, and after that only when one is missing or no longer works.
 - After a failure the last good reading stays, with its `read_at`. They have no score, and `change` does not follow them.
+- **The waste calendar** (B03) is in the same table, but it has no fixed place: it can be a page, a news item or a file. The search asks the site for the
+  addresses it lists for programs (`sitemap.xml`, or the search of WordPress), then follows only the links that speak of waste: ten requests or so for each
+  municipality, two of them at most on the site of the operator the municipality links. The file is never opened: `url` is the file, or the page when it has
+  several; `year` is the year in the title or in the link, null when they do not say; `item_count` how many files of that year the page has. `no_link`
+  means searched in vain, `empty` a page with the title and nothing in it. A calendar of this year is only opened again, one request, until
+  December, when the next one comes out. A month after its year it counts as expired. The operators' lists ("Waste calendars" above) stay beside it.
 
 ### National portals
 

@@ -370,7 +370,7 @@ public static class DatabaseReader
     public static ServiceFile Services(SqliteConnection connection) => new()
     {
         Pages = !HasTable(connection, "service_page") ? [] :
-            Rows(connection, "SELECT istat_code, dataset_id, url, outcome, item_count, is_total, read_at, attempted_at, reason, problem, failures, reader_version FROM service_page ORDER BY istat_code, dataset_id")
+            Rows(connection, $"SELECT istat_code, dataset_id, url, outcome, item_count, is_total, read_at, attempted_at, reason, problem, failures, reader_version, {(HasColumn(connection, "service_page", "year") ? "year" : "NULL")} FROM service_page ORDER BY istat_code, dataset_id")
                 .Select(r => new ServicePage
                 {
                     IstatCode = r.Text(0),
@@ -385,6 +385,7 @@ public static class DatabaseReader
                     Problem = r.TextOrNull(9),
                     Failures = r.Int(10),
                     ReaderVersion = r.Int(11),
+                    Year = r.IntOrNull(12),
                 })
                 .ToList(),
     };
