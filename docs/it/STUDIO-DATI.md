@@ -300,6 +300,8 @@ Milano, Genova, Palermo e Trento; Cagliari rifiuta i programmi. L'Alto Adige ha 
    tutti i 7.893 comuni.
 4. **Bandi di concorso e proventi delle multe:** utili, ma chiedono regole per tenere fuori nomi e graduatorie.
 5. **Calendario dei rifiuti (B03):** il più utile ai cittadini e il più difficile, perché non c'è un posto unico.
+   *Studiato il 28 dicembre 2026* ([risultati](../../studies/waste-calendar/README.md), in inglese): 37 comuni su 100 ne hanno uno sul loro sito, 46 con i
+   gestori; è un PDF o un'immagine, mai una tabella, quindi il sito può solo dare il link, con l'anno.
 
 Ogni passo entra nell'aggiornamento che gira già. Il costo da tenere d'occhio è il tempo: più sezioni vuol dire più pagine
 per ogni comune, quindi i passi 1 e 2 vanno aggiunti a gruppi, misurando il giro.

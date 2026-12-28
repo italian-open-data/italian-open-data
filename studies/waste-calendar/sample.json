@@ -9,13 +9,13 @@
   "platform": null
  },
  {
-  "istat": "006037",
-  "name": "Casal Cermelli",
+  "istat": "006040",
+  "name": "Casalnoceto",
   "size": "small",
-  "population": 1189,
+  "population": 945,
   "region": "Piemonte",
-  "website": "https://www.comune.casalcermelli.al.it/",
-  "platform": null
+  "website": "https://comune.casalnoceto.al.it/",
+  "platform": "wordpress-agid"
  },
  {
   "istat": "001212",
@@ -27,39 +27,39 @@
   "platform": "ComWeb - www.epublic.it"
  },
  {
-  "istat": "004109",
-  "name": "Levice",
+  "istat": "004111",
+  "name": "Lisio",
   "size": "small",
-  "population": 174,
+  "population": 181,
   "region": "Piemonte",
-  "website": "https://www.comune.levice.cn.it/",
+  "website": "https://www.comune.lisio.cn.it/",
+  "platform": "siscom"
+ },
+ {
+  "istat": "003001",
+  "name": "Agrate Conturbia",
+  "size": "small",
+  "population": 1579,
+  "region": "Piemonte",
+  "website": "https://www.comune.agrateconturbia.no.it/it-it/home",
+  "platform": "ComWeb - www.epublic.it"
+ },
+ {
+  "istat": "004212",
+  "name": "Santa Vittoria d' Alba",
+  "size": "small",
+  "population": 2928,
+  "region": "Piemonte",
+  "website": "https://www.comune.santavittoriadalba.cn.it/",
   "platform": null
  },
  {
-  "istat": "002171",
-  "name": "Cellioconbreia",
+  "istat": "002166",
+  "name": "Vocca",
   "size": "small",
-  "population": 957,
+  "population": 156,
   "region": "Piemonte",
-  "website": "https://www.comune.cellioconbreia.vc.it/",
-  "platform": null
- },
- {
-  "istat": "004210",
-  "name": "San Michele Mondovi'",
-  "size": "small",
-  "population": 1896,
-  "region": "Piemonte",
-  "website": "https://www.comune.sanmichelemondovi.cn.it/",
-  "platform": null
- },
- {
-  "istat": "002164",
-  "name": "Villata",
-  "size": "small",
-  "population": 1518,
-  "region": "Piemonte",
-  "website": "https://www.comune.villata.vc.it/",
+  "website": "https://www.comune.vocca.vc.it/",
   "platform": null
  },
  {
@@ -72,21 +72,21 @@
   "platform": "ComWeb - www.epublic.it"
  },
  {
-  "istat": "005057",
-  "name": "Grazzano Badoglio",
+  "istat": "005059",
+  "name": "Isola D'Asti",
   "size": "small",
-  "population": 511,
+  "population": 1897,
   "region": "Piemonte",
-  "website": "https://www.comune.grazzanobadoglio.at.it/",
+  "website": "https://www.comune.isoladasti.at.it/",
   "platform": null
  },
  {
-  "istat": "004101",
-  "name": "Guarene",
+  "istat": "004103",
+  "name": "Isasca",
   "size": "small",
-  "population": 3548,
+  "population": 63,
   "region": "Piemonte",
-  "website": "https://www.guarene.it/",
+  "website": "https://www.comune.isasca.cn.it/",
   "platform": null
  },
  {
@@ -99,30 +99,30 @@
   "platform": null
  },
  {
-  "istat": "006101",
-  "name": "Monleale",
+  "istat": "006103",
+  "name": "Montaldeo",
   "size": "small",
-  "population": 552,
+  "population": 206,
   "region": "Piemonte",
-  "website": "https://comune.monleale.al.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "006172",
-  "name": "Terzo",
-  "size": "small",
-  "population": 817,
-  "region": "Piemonte",
-  "website": "https://www.comune.terzo.al.it/",
+  "website": "https://www.comune.montaldeo.al.it/",
   "platform": null
  },
  {
-  "istat": "006071",
-  "name": "Frascaro",
+  "istat": "006175",
+  "name": "Treville",
   "size": "small",
-  "population": 425,
+  "population": 263,
   "region": "Piemonte",
-  "website": "https://www.comune.frascaro.al.it/",
+  "website": "https://www.comune.treville.al.it/",
+  "platform": null
+ },
+ {
+  "istat": "006073",
+  "name": "Frassineto Po",
+  "size": "small",
+  "population": 1349,
+  "region": "Piemonte",
+  "website": "https://www.comune.frassinetopo.al.it/",
   "platform": null
  },
  {
@@ -162,157 +162,157 @@
   "platform": "wordpress"
  },
  {
-  "istat": "018084",
-  "name": "Lungavilla",
+  "istat": "018168",
+  "name": "Valle Lomellina",
   "size": "small",
-  "population": 2407,
+  "population": 2229,
   "region": "Lombardia",
-  "website": "https://www.comune.lungavilla.pv.it/it-it/home",
+  "website": "https://www.comune.vallelomellina.pv.it/it-it/home",
   "platform": "ComWeb - www.epublic.it"
  },
  {
-  "istat": "015183",
-  "name": "Robecchetto con Induno",
+  "istat": "016026",
+  "name": "Bianzano",
   "size": "small",
-  "population": 4797,
+  "population": 642,
   "region": "Lombardia",
-  "website": "https://comune.robecchetto-con-induno.mi.it/",
+  "website": "https://www.comune.bianzano.bg.it/",
   "platform": null
  },
  {
-  "istat": "016076",
-  "name": "Cividate al Piano",
+  "istat": "016142",
+  "name": "Mozzanica",
   "size": "small",
-  "population": 5099,
+  "population": 4434,
   "region": "Lombardia",
-  "website": "https://www.comune.cividatealpiano.bg.it/",
+  "website": "https://www.comune.mozzanica.bg.it/",
   "platform": "drupal"
  },
  {
-  "istat": "016250",
-  "name": "Medolago",
+  "istat": "017064",
+  "name": "Corzano",
   "size": "small",
-  "population": 2381,
+  "population": 1540,
   "region": "Lombardia",
-  "website": "https://www.comune.medolago.bg.it/home/index.html",
-  "platform": null
+  "website": "https://www.comune.corzano.bs.it/",
+  "platform": "wordpress-agid"
  },
  {
-  "istat": "019020",
-  "name": "Casaletto Vaprio",
+  "istat": "019100",
+  "name": "Spinadesco",
   "size": "small",
-  "population": 1778,
+  "population": 1485,
   "region": "Lombardia",
-  "website": "https://comune.casalettovaprio.cr.it/",
-  "platform": null
- },
- {
-  "istat": "016173",
-  "name": "Pradalunga",
-  "size": "small",
-  "population": 4494,
-  "region": "Lombardia",
-  "website": "https://www.comune.pradalunga.bg.it/",
-  "platform": null
- },
- {
-  "istat": "017057",
-  "name": "Collebeato",
-  "size": "small",
-  "population": 4469,
-  "region": "Lombardia",
-  "website": "https://comune.collebeato.bs.it/",
-  "platform": null
- },
- {
-  "istat": "015158",
-  "name": "Noviglio",
-  "size": "small",
-  "population": 4534,
-  "region": "Lombardia",
-  "website": "https://www.comune.noviglio.mi.it/it",
+  "website": "https://www.comune.spinadesco.cr.it/it",
   "platform": "municipium"
  },
  {
-  "istat": "017080",
-  "name": "Gottolengo",
+  "istat": "016248",
+  "name": "Algua",
   "size": "small",
-  "population": 5051,
+  "population": 698,
   "region": "Lombardia",
-  "website": "https://www.comune.gottolengo.bs.it/it",
+  "website": "https://www.comune.algua.bg.it/home/index.html",
+  "platform": null
+ },
+ {
+  "istat": "017124",
+  "name": "Ono San Pietro",
+  "size": "small",
+  "population": 973,
+  "region": "Lombardia",
+  "website": "https://www.comune.ono-san-pietro.bs.it/",
+  "platform": null
+ },
+ {
+  "istat": "016010",
+  "name": "Antegnate",
+  "size": "small",
+  "population": 3456,
+  "region": "Lombardia",
+  "website": "https://www.comune.antegnate.bg.it/it",
   "platform": "municipium"
  },
  {
-  "istat": "019099",
-  "name": "Sospiro",
+  "istat": "017147",
+  "name": "Poncarale",
   "size": "small",
-  "population": 3041,
+  "population": 5192,
   "region": "Lombardia",
-  "website": "https://www.comune.sospiro.cr.it/",
-  "platform": "wordpress-agid"
+  "website": "https://www.comune.poncarale.brescia.it/",
+  "platform": "opencity"
  },
  {
-  "istat": "098033",
-  "name": "Maccastorna",
+  "istat": "097040",
+  "name": "Introbio",
   "size": "small",
-  "population": 67,
+  "population": 1948,
   "region": "Lombardia",
-  "website": "https://www.comune.maccastorna.lo.it/hh/index.php",
+  "website": "https://www.comune.introbio.lc.it/",
+  "platform": "drupal"
+ },
+ {
+  "istat": "012020",
+  "name": "Brezzo di Bedero",
+  "size": "small",
+  "population": 1214,
+  "region": "Lombardia",
+  "website": "https://comune.brezzo-di-bedero.va.it/",
   "platform": null
  },
  {
-  "istat": "012016",
-  "name": "Bodio Lomnago",
+  "istat": "018141",
+  "name": "Sant' Alessio con Vialone",
   "size": "small",
-  "population": 2255,
+  "population": 1058,
   "region": "Lombardia",
-  "website": "https://comune.bodiolomnago.va.it/",
+  "website": "https://www.comune.santalessioconvialone.pv.it/it-it/home",
+  "platform": "ComWeb - www.epublic.it"
+ },
+ {
+  "istat": "015248",
+  "name": "Villa Cortese",
+  "size": "small",
+  "population": 6333,
+  "region": "Lombardia",
+  "website": "https://comune.villacortese.mi.it/",
   "platform": null
  },
  {
-  "istat": "018061",
-  "name": "Dorno",
+  "istat": "097086",
+  "name": "Vercurago",
   "size": "small",
-  "population": 4608,
+  "population": 2671,
   "region": "Lombardia",
-  "website": "https://www.comune.dorno.pv.it/",
-  "platform": null
+  "website": "https://www.comune.vercurago.lc.it/",
+  "platform": "opencity"
  },
  {
-  "istat": "015113",
-  "name": "Inveruno",
+  "istat": "017144",
+  "name": "Polaveno",
   "size": "small",
-  "population": 8568,
+  "population": 2531,
   "region": "Lombardia",
-  "website": "https://www.comune.inveruno.mi.it/",
-  "platform": "wordpress-agid"
+  "website": "https://www.comune.polaveno.bs.it/",
+  "platform": "opencity"
  },
  {
-  "istat": "020008",
-  "name": "Canneto sull'Oglio",
+  "istat": "016089",
+  "name": "Curno",
   "size": "small",
-  "population": 4445,
+  "population": 7574,
   "region": "Lombardia",
-  "website": "https://comune.canneto.mn.it/",
-  "platform": "wordpress-agid"
+  "website": "https://www.comune.curno.bg.it/",
+  "platform": "drupal"
  },
  {
-  "istat": "017076",
-  "name": "Gargnano",
+  "istat": "018119",
+  "name": "Rea",
   "size": "small",
-  "population": 2615,
+  "population": 395,
   "region": "Lombardia",
-  "website": "https://comune.gargnano.bs.it/",
-  "platform": null
- },
- {
-  "istat": "016027",
-  "name": "Blello",
-  "size": "small",
-  "population": 71,
-  "region": "Lombardia",
-  "website": "https://www.comune.blello.bg.it/home/index.html",
-  "platform": null
+  "website": "https://www.comune.rea.pv.it/it-it/home",
+  "platform": "ComWeb - www.epublic.it"
  },
  {
   "istat": "022062",
@@ -432,30 +432,30 @@
   "platform": null
  },
  {
-  "istat": "010062",
-  "name": "Torriglia",
+  "istat": "011006",
+  "name": "Borghetto di Vara",
   "size": "small",
-  "population": 2236,
+  "population": 928,
   "region": "Liguria",
-  "website": "https://www.comune.torriglia.ge.it/hh/index.php",
+  "website": "https://www.comune.borghettodivara.sp.it/it",
+  "platform": "municipium"
+ },
+ {
+  "istat": "008034",
+  "name": "Mendatica",
+  "size": "small",
+  "population": 161,
+  "region": "Liguria",
+  "website": "https://comune.mendatica.im.it/",
   "platform": null
  },
  {
-  "istat": "008037",
-  "name": "Montegrosso Pian Latte",
+  "istat": "009039",
+  "name": "Mioglia",
   "size": "small",
-  "population": 109,
+  "population": 502,
   "region": "Liguria",
-  "website": "https://comune.montegrossopianlatte.im.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "009042",
-  "name": "Noli",
-  "size": "small",
-  "population": 2373,
-  "region": "Liguria",
-  "website": "https://www.comune.noli.sv.it/it",
+  "website": "https://www.comune.mioglia.sv.it/",
   "platform": null
  },
  {
@@ -468,93 +468,93 @@
   "platform": "wordpress"
  },
  {
-  "istat": "034012",
-  "name": "Corniglio",
+  "istat": "034017",
+  "name": "Fornovo di Taro",
   "size": "small",
-  "population": 1779,
+  "population": 6039,
   "region": "Emilia-Romagna",
-  "website": "https://www.comune.corniglio.pr.it/",
+  "website": "https://www.comune.fornovo-di-taro.pr.it/",
   "platform": null
  },
  {
-  "istat": "036018",
-  "name": "Lama Mocogno",
+  "istat": "036026",
+  "name": "Montese",
   "size": "small",
-  "population": 2679,
+  "population": 3374,
   "region": "Emilia-Romagna",
-  "website": "https://www.comune.lamamocogno.mo.it/",
-  "platform": "wordpress"
- },
- {
-  "istat": "037056",
-  "name": "Sant'Agata Bolognese",
-  "size": "small",
-  "population": 7345,
-  "region": "Emilia-Romagna",
-  "website": "https://www.comune.santagatabolognese.bo.it/",
+  "website": "https://www.comune.montese.mo.it/",
   "platform": null
  },
  {
-  "istat": "048043",
-  "name": "Sesto Fiorentino",
-  "size": "medium",
-  "population": 49237,
-  "region": "Toscana",
-  "website": "https://www.comune.sesto-fiorentino.fi.it/",
-  "platform": "drupal"
- },
- {
-  "istat": "050012",
-  "name": "Chianni",
+  "istat": "038023",
+  "name": "Voghiera",
   "size": "small",
-  "population": 1276,
-  "region": "Toscana",
-  "website": "https://www.comune.chianni.pi.it/",
-  "platform": "drupal"
- },
- {
-  "istat": "048025",
-  "name": "Londa",
-  "size": "small",
-  "population": 1848,
-  "region": "Toscana",
-  "website": "https://www.comune.londa.fi.it/",
-  "platform": "drupal"
- },
- {
-  "istat": "054014",
-  "name": "Collazzone",
-  "size": "small",
-  "population": 3284,
-  "region": "Umbria",
-  "website": "https://comune.collazzone.pg.it/",
+  "population": 3594,
+  "region": "Emilia-Romagna",
+  "website": "https://www.comune.voghiera.fe.it/",
   "platform": "wordpress-agid"
  },
  {
-  "istat": "041025",
-  "name": "Mercatello sul Metauro",
+  "istat": "048044",
+  "name": "Signa",
+  "size": "medium",
+  "population": 18990,
+  "region": "Toscana",
+  "website": "https://www.comune.signa.fi.it/it",
+  "platform": "municipium"
+ },
+ {
+  "istat": "050014",
+  "name": "Fauglia",
   "size": "small",
-  "population": 1320,
-  "region": "Marche",
-  "website": "https://comune.mercatellosulmetauro.pu.it/",
+  "population": 3655,
+  "region": "Toscana",
+  "website": "https://www.comune.fauglia.pi.it/",
+  "platform": "drupal"
+ },
+ {
+  "istat": "048031",
+  "name": "Palazzuolo sul Senio",
+  "size": "small",
+  "population": 1095,
+  "region": "Toscana",
+  "website": "https://www.comune.palazzuolo-sul-senio.fi.it/",
+  "platform": "drupal"
+ },
+ {
+  "istat": "054025",
+  "name": "Lisciano Niccone",
+  "size": "small",
+  "population": 602,
+  "region": "Umbria",
+  "website": "https://www.lisciano.org/",
   "platform": null
  },
  {
-  "istat": "109024",
-  "name": "Monte Urano",
+  "istat": "041026",
+  "name": "Mercatino Conca",
   "size": "small",
-  "population": 7777,
+  "population": 1078,
   "region": "Marche",
-  "website": "https://comune.monteurano.fm.it/",
+  "website": "https://www.comune.mercatinoconca.pu.it/",
+  "platform": "TYPO3 CMS"
+ },
+ {
+  "istat": "109038",
+  "name": "Servigliano",
+  "size": "small",
+  "population": 2205,
+  "region": "Marche",
+  "website": "https://comune.servigliano.fm.it/",
   "platform": null
  },
  {
-  "istat": "043020",
-  "name": "Gagliole",
+  "istat": "043027",
+  "name": "Monte Cavallo",
   "size": "small",
-  "population": 513,
+  "population": 100,
   "region": "Marche",
-  "website": "https://www.comune.gagliole.mc.it/",
+  "website": "https://www.comune.montecavallo.mc.it/",
   "platform": "wordpress-agid"
  },
  {
@@ -576,327 +576,327 @@
   "platform": null
  },
  {
-  "istat": "057048",
-  "name": "Paganico Sabino",
+  "istat": "057051",
+  "name": "Poggio Bustone",
   "size": "small",
-  "population": 155,
+  "population": 1957,
   "region": "Lazio",
-  "website": "https://www.comune.paganicosabino.ri.it/it",
-  "platform": "municipium"
- },
- {
-  "istat": "058093",
-  "name": "Sacrofano",
-  "size": "small",
-  "population": 7512,
-  "region": "Lazio",
-  "website": "https://www.comune.sacrofano.rm.it/",
+  "website": "https://www.comune.poggiobustone.ri.it/",
   "platform": null
  },
  {
-  "istat": "060015",
-  "name": "Broccostella",
+  "istat": "058107",
+  "name": "Trevignano Romano",
   "size": "small",
-  "population": 2609,
+  "population": 5755,
   "region": "Lazio",
-  "website": "https://comune.broccostella.fr.it/",
+  "website": "https://www.comune.trevignanoromano.rm.it/",
+  "platform": "drupal"
+ },
+ {
+  "istat": "060032",
+  "name": "Falvaterra",
+  "size": "small",
+  "population": 503,
+  "region": "Lazio",
+  "website": "https://comune.falvaterra.fr.it/",
   "platform": "wordpress"
  },
  {
-  "istat": "069004",
-  "name": "Arielli",
+  "istat": "069013",
+  "name": "Casacanditella",
   "size": "small",
-  "population": 1042,
+  "population": 1172,
   "region": "Abruzzo",
-  "website": "https://www.comune.arielli.ch.it/",
-  "platform": null
- },
- {
-  "istat": "069088",
-  "name": "Schiavi Di Abruzzo",
-  "size": "small",
-  "population": 616,
-  "region": "Abruzzo",
-  "website": "https://www.comune.schiavidiabruzzo.ch.it/it",
-  "platform": "municipium"
- },
- {
-  "istat": "069084",
-  "name": "Santa Maria Imbaro",
-  "size": "small",
-  "population": 2022,
-  "region": "Abruzzo",
-  "website": "https://comune.santamariaimbaro.ch.it/",
-  "platform": null
- },
- {
-  "istat": "069059",
-  "name": "Paglieta",
-  "size": "small",
-  "population": 4100,
-  "region": "Abruzzo",
-  "website": "https://comune.paglieta.ch.it/",
-  "platform": null
- },
- {
-  "istat": "094011",
-  "name": "Castelpizzuto",
-  "size": "small",
-  "population": 135,
-  "region": "Molise",
-  "website": "https://comune.castelpizzuto.is.it/",
+  "website": "https://comune.casacanditella.ch.it/",
   "platform": "wordpress-agid"
  },
  {
-  "istat": "070051",
-  "name": "Petacciato",
+  "istat": "069103",
+  "name": "Pietraferrazzana",
   "size": "small",
-  "population": 3553,
-  "region": "Molise",
-  "website": "https://www.comune.petacciato.cb.it/it",
+  "population": 126,
+  "region": "Abruzzo",
+  "website": "https://www.comune.pietraferrazzana.ch.it/it",
   "platform": "municipium"
  },
  {
-  "istat": "063060",
-  "name": "Pozzuoli",
-  "size": "medium",
-  "population": 74665,
-  "region": "Campania",
-  "website": "https://www.comune.pozzuoli.na.it/",
-  "platform": null
- },
- {
-  "istat": "063023",
-  "name": "Casoria",
-  "size": "medium",
-  "population": 73257,
-  "region": "Campania",
-  "website": "https://comune.casoria.na.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "064009",
-  "name": "Bagnoli Irpino",
+  "istat": "069097",
+  "name": "Tufillo",
   "size": "small",
-  "population": 2990,
-  "region": "Campania",
-  "website": "https://www.comune.bagnoliirpino.av.it/it",
+  "population": 307,
+  "region": "Abruzzo",
+  "website": "https://www.comune.tufillo.ch.it/it",
   "platform": "municipium"
  },
  {
-  "istat": "063007",
-  "name": "Barano D'Ischia",
+  "istat": "069070",
+  "name": "Quadri",
   "size": "small",
-  "population": 9953,
-  "region": "Campania",
-  "website": "https://www.comune.barano.na.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "061028",
-  "name": "Cervino",
-  "size": "small",
-  "population": 4719,
-  "region": "Campania",
-  "website": "http://www.comune.cervino.ce.it/",
-  "platform": null
- },
- {
-  "istat": "065086",
-  "name": "Ottati",
-  "size": "small",
-  "population": 564,
-  "region": "Campania",
-  "website": "https://www.comune.ottati.sa.it/",
+  "population": 672,
+  "region": "Abruzzo",
+  "website": "https://www.comune.quadri.ch.it/",
   "platform": "opencity"
  },
  {
-  "istat": "064042",
-  "name": "Lapio",
+  "istat": "094042",
+  "name": "Rocchetta a Volturno",
   "size": "small",
-  "population": 1421,
+  "population": 1066,
+  "region": "Molise",
+  "website": "https://www.comune.rocchettaavolturno.is.it/",
+  "platform": null
+ },
+ {
+  "istat": "094032",
+  "name": "Pescolanciano",
+  "size": "small",
+  "population": 780,
+  "region": "Molise",
+  "website": "https://www.comune.pescolanciano.is.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "063053",
+  "name": "Piano di Sorrento",
+  "size": "medium",
+  "population": 12136,
   "region": "Campania",
-  "website": "https://www.comune.lapio.av.it/it",
+  "website": "https://www.comune.pianodisorrento.na.it/it",
   "platform": "municipium"
  },
  {
-  "istat": "072020",
-  "name": "Corato",
+  "istat": "063012",
+  "name": "Calvizzano",
   "size": "medium",
-  "population": 46845,
-  "region": "Puglia",
-  "website": "https://www.comune.corato.ba.it/",
-  "platform": "drupal"
+  "population": 12869,
+  "region": "Campania",
+  "website": "https://comune.calvizzano.na.it/",
+  "platform": "wordpress-agid"
  },
  {
-  "istat": "075065",
-  "name": "Salice Salentino",
+  "istat": "064020",
+  "name": "Casalbore",
   "size": "small",
-  "population": 7549,
+  "population": 1514,
+  "region": "Campania",
+  "website": "https://www.comune.casalbore.av.it/it",
+  "platform": "municipium"
+ },
+ {
+  "istat": "062055",
+  "name": "Puglianello",
+  "size": "small",
+  "population": 1262,
+  "region": "Campania",
+  "website": "https://comune.puglianello.bn.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "065046",
+  "name": "Contursi Terme",
+  "size": "small",
+  "population": 3158,
+  "region": "Campania",
+  "website": "https://www.comune.contursiterme.sa.it/",
+  "platform": null
+ },
+ {
+  "istat": "062030",
+  "name": "Foglianise",
+  "size": "small",
+  "population": 3101,
+  "region": "Campania",
+  "website": "https://comune.foglianise.bn.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "065097",
+  "name": "Polla",
+  "size": "small",
+  "population": 5084,
+  "region": "Campania",
+  "website": "https://comune.polla.sa.it/",
+  "platform": null
+ },
+ {
+  "istat": "110004",
+  "name": "Canosa di Puglia",
+  "size": "medium",
+  "population": 27275,
   "region": "Puglia",
-  "website": "https://www.comune.salicesalentino.le.it/",
+  "website": "https://www.comune.canosa.bt.it/it",
+  "platform": "municipium"
+ },
+ {
+  "istat": "071061",
+  "name": "Volturara Appula",
+  "size": "small",
+  "population": 340,
+  "region": "Puglia",
+  "website": "https://www.comune.volturaraappula.fg.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "075086",
+  "name": "Tiggiano",
+  "size": "small",
+  "population": 2825,
+  "region": "Puglia",
+  "website": "https://comune.tiggiano.le.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "077008",
+  "name": "Ferrandina",
+  "size": "small",
+  "population": 7813,
+  "region": "Basilicata",
+  "website": "https://comune.ferrandina.mt.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "077009",
+  "name": "Garaguso",
+  "size": "small",
+  "population": 887,
+  "region": "Basilicata",
+  "website": "https://www.comune.garaguso.mt.it/sito/",
+  "platform": null
+ },
+ {
+  "istat": "078017",
+  "name": "Bisignano",
+  "size": "small",
+  "population": 9428,
+  "region": "Calabria",
+  "website": "https://www.comune.bisignano.cs.it/it",
+  "platform": "municipium"
+ },
+ {
+  "istat": "080076",
+  "name": "San Procopio",
+  "size": "small",
+  "population": 469,
+  "region": "Calabria",
+  "website": "https://www.comune.sanprocopio.rc.it/",
+  "platform": null
+ },
+ {
+  "istat": "079024",
+  "name": "Cenadi",
+  "size": "small",
+  "population": 502,
+  "region": "Calabria",
+  "website": "https://comune.cenadi.cz.it/",
+  "platform": "wordpress"
+ },
+ {
+  "istat": "078078",
+  "name": "Marzi",
+  "size": "small",
+  "population": 939,
+  "region": "Calabria",
+  "website": "https://www.comune.marzi.cs.it/",
   "platform": "opencity"
  },
  {
-  "istat": "071053",
-  "name": "Serracapriola",
+  "istat": "078111",
+  "name": "San Basile",
   "size": "small",
-  "population": 3528,
-  "region": "Puglia",
-  "website": "https://www.comune.serracapriola.fg.it/hh/index.php",
-  "platform": null
- },
- {
-  "istat": "076098",
-  "name": "Viggiano",
-  "size": "small",
-  "population": 3212,
-  "region": "Basilicata",
-  "website": "https://www.comune.viggiano.pz.it/",
-  "platform": null
- },
- {
-  "istat": "076073",
-  "name": "San Chirico Nuovo",
-  "size": "small",
-  "population": 1076,
-  "region": "Basilicata",
-  "website": "https://www.comune.sanchiriconuovo.pz.it/",
-  "platform": null
- },
- {
-  "istat": "079088",
-  "name": "Olivadi",
-  "size": "small",
-  "population": 481,
+  "population": 882,
   "region": "Calabria",
-  "website": "https://comune.olivadi.cz.it/",
-  "platform": null
+  "website": "https://www.comune.sanbasile.cs.it/",
+  "platform": "wordpress-agid"
  },
  {
-  "istat": "079072",
-  "name": "Marcellinara",
+  "istat": "089001",
+  "name": "Augusta",
+  "size": "medium",
+  "population": 34697,
+  "region": "Sicilia",
+  "website": "https://www.comune.augusta.sr.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "083064",
+  "name": "Pace del Mela",
   "size": "small",
-  "population": 2148,
-  "region": "Calabria",
-  "website": "https://www.comune.marcellinara.cz.it/",
+  "population": 5938,
+  "region": "Sicilia",
+  "website": "https://comune.pacedelmela.me.it/",
+  "platform": "wordpress"
+ },
+ {
+  "istat": "083043",
+  "name": "Malfa",
+  "size": "small",
+  "population": 1003,
+  "region": "Sicilia",
+  "website": "https://www.comune.malfa.me.it/",
+  "platform": "Città Digitale CMS"
+ },
+ {
+  "istat": "083040",
+  "name": "Limina",
+  "size": "small",
+  "population": 703,
+  "region": "Sicilia",
+  "website": "https://comune.limina.me.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "087020",
+  "name": "Licodia Eubea",
+  "size": "small",
+  "population": 2762,
+  "region": "Sicilia",
+  "website": "https://comune.licodiaeubea.ct.it/",
+  "platform": "wordpress-agid"
+ },
+ {
+  "istat": "119016",
+  "name": "Portoscuso",
+  "size": "small",
+  "population": 4689,
+  "region": "Sardegna",
+  "website": "https://www.comune.portoscuso.ci.it/it",
   "platform": "drupal"
  },
  {
-  "istat": "101026",
-  "name": "Umbriatico",
+  "istat": "113007",
+  "name": "Bortigiadas",
   "size": "small",
-  "population": 685,
-  "region": "Calabria",
-  "website": "https://comune.umbriatico.kr.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "078070",
-  "name": "Luzzi",
-  "size": "small",
-  "population": 8680,
-  "region": "Calabria",
-  "website": "https://www.comunediluzzi.it/it",
-  "platform": "municipium"
- },
- {
-  "istat": "080037",
-  "name": "Giffone",
-  "size": "small",
-  "population": 1553,
-  "region": "Calabria",
-  "website": "https://www.comune.giffone.rc.it/",
+  "population": 692,
+  "region": "Sardegna",
+  "website": "https://www.comunebortigiadas.it/",
   "platform": null
  },
  {
-  "istat": "082079",
-  "name": "Villabate",
-  "size": "medium",
-  "population": 19380,
-  "region": "Sicilia",
-  "website": "https://comune.villabate.pa.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "082063",
-  "name": "San Cipirello",
+  "istat": "117023",
+  "name": "Turri",
   "size": "small",
-  "population": 4787,
-  "region": "Sicilia",
-  "website": "https://www.comune.sancipirello.pa.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "082019",
-  "name": "Camporeale",
-  "size": "small",
-  "population": 2842,
-  "region": "Sicilia",
-  "website": "https://www.comune.camporeale.pa.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "082045",
-  "name": "Lercara Friddi",
-  "size": "small",
-  "population": 6042,
-  "region": "Sicilia",
-  "website": "https://www.comune.lercarafriddi.pa.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "089018",
-  "name": "Solarino",
-  "size": "small",
-  "population": 7510,
-  "region": "Sicilia",
-  "website": "https://comune.solarino.sr.it/",
-  "platform": "wordpress-agid"
- },
- {
-  "istat": "113024",
-  "name": "Telti",
-  "size": "small",
-  "population": 2281,
+  "population": 375,
   "region": "Sardegna",
-  "website": "https://comune.telti.ss.it/",
+  "website": "https://www.comune.turri.su.it/it/",
+  "platform": "joomla"
+ },
+ {
+  "istat": "114022",
+  "name": "Lula",
+  "size": "small",
+  "population": 1198,
+  "region": "Sardegna",
+  "website": "https://www.comune.lula.nu.it/",
   "platform": null
  },
  {
-  "istat": "115061",
-  "name": "Senis",
+  "istat": "114011",
+  "name": "Dorgali",
   "size": "small",
-  "population": 369,
+  "population": 8238,
   "region": "Sardegna",
-  "website": "https://comune.senis.or.it/",
-  "platform": null
- },
- {
-  "istat": "112046",
-  "name": "Pozzomaggiore",
-  "size": "small",
-  "population": 2286,
-  "region": "Sardegna",
-  "website": "https://comune.pozzomaggiore.ss.it/",
-  "platform": null
- },
- {
-  "istat": "115021",
-  "name": "Curcuris",
-  "size": "small",
-  "population": 289,
-  "region": "Sardegna",
-  "website": "https://comune.curcuris.or.it/",
-  "platform": null
- },
- {
-  "istat": "118044",
-  "name": "San Sperate",
-  "size": "small",
-  "population": 8625,
-  "region": "Sardegna",
-  "website": "https://www.comune.sansperate.ca.it/",
+  "website": "https://www.comune.dorgali.nu.it/",
   "platform": null
  }
 ]

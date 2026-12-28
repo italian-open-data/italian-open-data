@@ -235,8 +235,8 @@ Ogni passo si misura prima di iniziare il successivo.
         si allunga. Una pagina che ha l'ultimo anno atteso non si richiede fino al luglio dopo. Delle prime 140 lette, 133 hanno la relazione sul 2025, 5 solo più
         vecchie, 2 nessuna: può averla mandata l'unione di comuni, quindi non conta come mancanza.
       - **Calendario dei rifiuti.** Facoltativo e senza un posto fisso: 1 comune su 119 lo ha in Amministrazione trasparente. Prima uno studio su 100 comuni, partendo dal sito del comune
-        e dal gestore a cui il comune rimanda; si tiene un solo link per comune, con l'anno. *Pronto il 25 dicembre 2026* ([campione e programma](../../studies/waste-calendar/README.md), in inglese): parte a rilettura
-        dei comuni finita. Nessun elenco nazionale aiuta: l'anagrafica ARERA, che dice chi gestisce il servizio in ogni comune, è aperta solo ai gestori.
+        e dal gestore a cui il comune rimanda; si tiene un solo link per comune, con l'anno. *Pronto il 25 dicembre 2026* ([campione e programma](../../studies/waste-calendar/README.md), in inglese): fatto il 28 dicembre
+        2026: 37 comuni su 100 hanno un calendario dal loro lato, 46 con i gestori, alcuni dei quali elencano tutti i loro comuni in una pagina. Da costruire: le due fonti. Nessun elenco nazionale aiuta: l'anagrafica ARERA, che dice chi gestisce il servizio in ogni comune, è aperta solo ai gestori.
       - **Luoghi ed eventi.** Facoltativi. *Costruito il 25 dicembre 2026* (`iod services`): le pagine che il sito del comune ha per loro, ogni 30 giorni; solo dove sono e quanto
         elencano ([studio](STUDIO-DATI.md#strutture-ed-eventi-la-pagina-iniziale-dice-già-dove-sono)).
       - **Sezione vuota.** Per i dati che esistono solo se c'è il caso (Corte dei conti, società, affitti, concorsi, personale a termine,

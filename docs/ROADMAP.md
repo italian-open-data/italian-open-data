@@ -233,7 +233,8 @@ Each step is measured before the next one starts.
         ones, 2 none: a union can have reported for them, so it does not count as missing.
       - **Waste calendar.** Optional and with no fixed place: 1 municipality of 119 has it among its transparency pages. First a study on 100 municipalities, starting from the
         municipality's site and from the operator it points to; one link for each municipality, with its year. *Ready on 25 December 2026* ([sample and
-        program](../studies/waste-calendar/README.md)): it starts when the municipalities have been read again. No national list helps: ARERA's register of who runs the
+        program](../studies/waste-calendar/README.md)): done on 28 December 2026: 37 municipalities of 100 have a calendar on
+        their side, 46 with the operators, some of which list all their municipalities in one page. To build: both sources. No national list helps: ARERA's register of who runs the
         service in each municipality is open only to the operators.
       - **Places and events.** Optional. *Built on 25 December 2026* (`iod services`): the pages the municipality's own site has for them, every 30 days; only where they are
         and how much they list ([study](DATA-STUDY.md#facilities-and-events-the-home-page-already-says-where-they-are)).

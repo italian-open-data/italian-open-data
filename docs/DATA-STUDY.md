@@ -301,6 +301,8 @@ Palermo and Trento; Cagliari refuses programs. South Tyrol also brought its time
    all 7,893 municipalities.
 4. **Job competitions and traffic fines:** useful, but they need rules to keep names and ranking lists out.
 5. **Waste calendar (B03):** the most useful to citizens and the hardest, because it has no single place.
+   *Studied on 28 December 2026* ([results](../studies/waste-calendar/README.md)): 37 municipalities of 100 have one on their site, 46 with the
+   operators; it is a PDF or an image, never a table, so the site can only link it, with its year.
 
 Each step joins the update that already runs. The cost to watch is time: more sections mean more pages per municipality, so
 steps 1 and 2 are to be added in groups, measuring the round.
