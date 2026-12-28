@@ -1,6 +1,8 @@
 using System.Globalization;
 using System.Net;
+using System.Text;
 using System.Text.RegularExpressions;
+using ItalianOpenData.Transit;
 using ItalianOpenData.Web;
 
 namespace ItalianOpenData.Discovery.Adapters;
@@ -18,6 +20,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// the menu's only completes a title without one ("I trimestre"), for a file listed under that year alone.</item>
 /// <item>Budgets are cards with tens of attachments ("All. b - fondo pluriennale 2027"): each card is one publication.</item>
 /// <item>Grants are a table that names the beneficiaries: the adapter counts its rows and reads nothing else.</item>
+/// <item>Job competitions are a table of a year, with a page for each call; the same list is a CSV file, <c>/it-it/csv/concorsi/2026</c>,
+/// with the dates and the files of every call: that is what the adapter reads.</item>
 /// <item>Sections link the applications Siscom hosts, read by <see cref="SiscomBilanci"/> and <see cref="SaturnWeb"/>,
 /// and the town plan's page elsewhere on the site.</item>
 /// </list>
@@ -33,13 +37,18 @@ public sealed partial class ComWebAdapter : ITransparencyAdapter
     /// <summary>Other pages of the site read at most, when a section links them.</summary>
     public const int MaxLinkedPages = 4;
 
+    /// <summary>Years of job competitions read: a call is of use for twelve months.</summary>
+    public const int CallYears = 2;
+
+    /// <summary>The list of a year has a few dozen calls.</summary>
+    private const int MaxCallsBytes = 5 * 1024 * 1024;
+
     public string PlatformId => "comweb";
 
-    /// <summary>2: the budgets in the portal Siscom hosts.</summary>
-    public int ReaderVersion => 2;
+    /// <summary>2: the budgets in the portal Siscom hosts. 3: the job competitions.</summary>
+    public int ReaderVersion => 3;
 
-    public bool ReadsMoreOf(DatasetDiscovery previous) =>
-        previous.Dataset is "A01" or "A02" && (previous.Outcome is "section_not_found" or "section_empty" or "no_matching_items");
+    public bool ReadsMoreOf(DatasetDiscovery previous) => previous.Dataset == "A32" && previous.Outcome == "section_empty";
 
     public Uri Root(Uri transparencyUrl) => transparencyUrl;
 
@@ -78,12 +87,66 @@ public sealed partial class ComWebAdapter : ITransparencyAdapter
             notes.Add($"only {MaxSubsections} of {page.Subsections.Count} subsections read");
         }
 
+        foreach (var list in CallLists(sectionUrl, html))
+        {
+            var file = await web.DownloadAsync(list, MaxCallsBytes, cancellationToken);
+            if (!file.Ok || Calls(file.Content!) is not { } calls)
+            {
+                return new SectionListing { Url = sectionUrl, Recognised = false, Note = $"the list of the job competitions was not read: {file.Problem ?? "it is not a table of them"}" };
+            }
+
+            items.AddRange(calls);
+        }
+
         await ReadLinksAsync(web, page, items, notes, cancellationToken);
         return new SectionListing { Url = sectionUrl, Recognised = true, Items = items, Note = notes.Count > 0 ? string.Join("; ", notes.Distinct(StringComparer.Ordinal)) : null };
     }
 
     public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) =>
         Task.CompletedTask; // files come with the listing
+
+    /// <summary>For the section of the job competitions, the CSV files of the latest years in its menu; none for the others.</summary>
+    internal static List<Uri> CallLists(Uri section, string html) =>
+        CallsPathRegex().Match(section.AbsolutePath) is { Success: true } path
+            ? CallsYearRegex().Matches(html).Select(m => int.Parse(m.Groups[1].ValueSpan, CultureInfo.InvariantCulture)).Where(y => y <= DateTime.UtcNow.Year).Distinct().OrderDescending().Take(CallYears)
+                .Select(y => new Uri(section, $"/{path.Groups[1].Value}/csv/concorsi/{y}")).ToList()
+            : [];
+
+    /// <summary>
+    /// The calls of a year with their files: which are of the call, and which are results or ranking lists that stay out, the names say
+    /// afterwards. The column with the results is not looked at. Null when it is not that list.
+    /// </summary>
+    internal static List<Publication>? Calls(byte[] csv)
+    {
+        using var text = new StreamReader(new MemoryStream(csv, writable: false), Encoding.UTF8);
+        var rows = new CsvRows(text, ';');
+        if (!rows.Read() || (rows.Column("Data di pubblicazione"), rows.Column("Oggetto"), rows.Column("Allegati")) is not (>= 0 and var date, >= 0 and var subject, >= 0 and var attached))
+        {
+            return null;
+        }
+
+        var items = new List<Publication>();
+        while (rows.Read())
+        {
+            var item = new Publication
+            {
+                Title = Text(rows[subject].ToString()),
+                PublishedOn = DateOnly.TryParseExact(rows[date], "dd/MM/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day) ? day : null,
+            };
+            foreach (var address in rows[attached].ToString().Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries))
+            {
+                if (Uri.TryCreate(address, UriKind.Absolute, out var url) && url.Scheme is "http" or "https" && url.AbsolutePath.Contains("/download/", StringComparison.OrdinalIgnoreCase))
+                {
+                    var name = FileIdsRegex().Replace(url.Segments[^1], string.Empty).Replace('-', ' ');
+                    item.Documents.Add(new DiscoveredDocument(url.AbsoluteUri, name, null)); // the list does not say the format
+                }
+            }
+
+            items.Add(item);
+        }
+
+        return items;
+    }
 
     /// <summary>The publications of a page and of the latest years of its menu.</summary>
     private static async Task<List<Publication>> ReadYearsAsync(PoliteFetcher web, Page page, string? subsection, List<string> notes, CancellationToken cancellationToken)
@@ -379,6 +442,16 @@ public sealed partial class ComWebAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"id=""(?:main-container|content)""", RegexOptions.IgnoreCase)]
     private static partial Regex ContentRegex();
+
+    [GeneratedRegex(@"^/([a-z]{2}-[a-z]{2})/(?:[^/]+/)*bandi-di-concorso(?:/\d{4})?/?$", RegexOptions.IgnoreCase)]
+    private static partial Regex CallsPathRegex();
+
+    [GeneratedRegex(@"href=""[^""]*/bandi-di-concorso/(20\d\d)/?#", RegexOptions.IgnoreCase)]
+    private static partial Regex CallsYearRegex();
+
+    // "bando-di-concorso-128878-2-896-f10f5fcd3f648648d8f8911bab93874a": the numbers are the site's own.
+    [GeneratedRegex(@"-\d+(?:-\d+)*-[0-9a-f]{32}$", RegexOptions.IgnoreCase)]
+    private static partial Regex FileIdsRegex();
 
     // The note on personal data, the menu of all sections (older theme), the opinion form, the footer.
     [GeneratedRegex(@"I dati personali pubblicati sono riutilizzabili|<h2 class=""nav-title""|Quanto sono chiare le informazioni|<footer\b", RegexOptions.IgnoreCase)]

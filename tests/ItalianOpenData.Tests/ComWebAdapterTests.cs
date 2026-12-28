@@ -1,7 +1,10 @@
 using System.Net;
 using System.Text;
+using ItalianOpenData.Discovery;
 using ItalianOpenData.Discovery.Adapters;
+using ItalianOpenData.Loading;
 using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Tests;
 
@@ -137,6 +140,35 @@ public class ComWebAdapterTests
         Assert.Equal(["ITP · III trimestre · Indicatore di tempestività · 2025", "ITP · IV trimestre · Indicatore di tempestività · 2024"], payments.Items.Select(i => i.Title));
         Assert.Equal(("Tavola 1 · Piano Regolatore (PRGC)", "ZIP"), (Assert.Single(plan.Items).Title, plan.Items[0].Documents[0].Format));
         Assert.Null(payments.Note);
+    }
+
+    [Theory]
+    [InlineData(Root, "#elencoDocumenti")]
+    [InlineData("/it-it/amministrazione/amministrazione-trasparente", "#2026")]
+    public async Task Job_competitions_are_read_from_the_list_of_each_year(string root, string mark)
+    {
+        const string Header = "Data di pubblicazione;Data di scadenza;Oggetto;Tipologia;Categoria;Stato;CIG;Link BDNCP;Note;Gara deserta;Esito;Allegati;Link\r\n", Ids = "-128878-2-896-f10f5fcd3f648648d8f8911bab93874a";
+        var calls = root + "/bandi-di-concorso";
+        var site = new FakeSite(new()
+        {
+            [calls] = New($"""<h2>Elenco bandi di concorso</h2>{string.Concat(new[] { 2026, 2025, 2021 }.Select(y => $"<a class=\"dropdown-item\" href=\"{calls}/{y}{mark}\"><span>{y}</span></a>"))}<p>Nessun bando di concorso in pubblicazione</p>"""),
+            ["/it-it/csv/concorsi/2026"] = Header,
+            ["/it-it/csv/concorsi/2025"] = Header + $"07/03/2025;22/03/2025 ore 12:00;\"Bando di concorso, per esami, per l&#39;assunzione\r\n\";Bandi di concorso;;Terminato;;;;NO;{Site}/it-it/download/esito{Ids};\"{Site}/it-it/download/bando-di-concorso{Ids}\r\n{Site}/it-it/download/graduatoria-finale{Ids}\r\n\";https://elsewhere.example/\r\n",
+        });
+        using var client = new HttpClient(site);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+
+        var listing = await new ComWebAdapter().ReadSectionAsync(web, new Uri(Site + calls), site.Pages[calls], CancellationToken.None);
+
+        var item = Assert.Single(listing.Items);
+        Assert.Equal(("Bando di concorso, per esami, per l'assunzione", new DateOnly(2025, 3, 7)), (item.Title, item.PublishedOn));
+        Assert.Equal(["bando di concorso", "graduatoria finale"], item.Documents.Select(d => d.Name));
+        var repository = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
+        var target = TransparencySections.Load(repository, RepositoryLoader.LoadCatalog(repository, new Diagnostics())!, new Diagnostics())!.Targets.Single(t => t.Dataset == "A32");
+        Assert.Equal([$"{Site}/it-it/download/bando-di-concorso{Ids}"], item.Documents.Where(d => target.AcceptsFile(item.Title, d, 2)).Select(d => d.Url)); // never the ranking list
+
+        site.Pages["/it-it/csv/concorsi/2025"] = "<html>errore</html>"; // unread is not empty
+        Assert.False((await new ComWebAdapter().ReadSectionAsync(web, new Uri(Site + calls), site.Pages[calls], CancellationToken.None)).Recognised);
     }
 
     private sealed class FakeSite(Dictionary<string, string> pages) : HttpMessageHandler
