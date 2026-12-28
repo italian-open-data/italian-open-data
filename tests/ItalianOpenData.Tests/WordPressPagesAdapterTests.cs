@@ -429,4 +429,44 @@ public class WordPressPagesAdapterTests
             return response;
         }
     }
+
+    [Fact]
+    public async Task A_list_that_asks_to_choose_a_category_is_read_through_its_menu()
+    {
+        const string Host = "https://www.comune.esempio.mc.it", Acts = "/amministrazione-trasparente/atti-generali-cms/", Papers = "/amministrazione-trasparente/documenti-cms/";
+        static string Page(string menu, string content) =>
+            $"""<html><body class="archive post-type-archive post-type-archive-atti-generali-cms"><nav>{menu}</nav><div class="it-page-sections-container">{content}</div><div data-element="feedback"></div></body></html>""";
+        const string Choose = "Per visualizzare i contenuti, selezionare dal <b>menu</b> la voce di interesse.";
+        var server = new FakeSite(new(StringComparer.Ordinal)
+        {
+            [Host + Acts + "?atti=Statuto&a=disposizioni-generali"] = Page("", $"""<div class="card-body"><div class="category-top"> 14 OTT 2026 </div><a href="{Host}{Acts}statuto/"> <h6 class="card-title">Statuto comunale</h6> </a></div>"""),
+        });
+        using var client = new HttpClient(server);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        Task<SectionListing> Read(string url, string html) => new WordPressPagesAdapter().ReadSectionAsync(web, new Uri(Host + url), html, CancellationToken.None);
+
+        var acts = await Read(Acts + "?a=disposizioni-generali", Page($"""<a href="{Acts}?atti=Statuto&amp;a=disposizioni-generali">Statuto</a>""", Choose));
+        var empty = await Read(Papers + "?cat-documenti=premi&a=performance", Page($"""<a href="{Papers}?cat-documenti=piano&amp;a=performance">Piano della Performance</a>""", Choose));
+        var other = await Read(Papers + "?cat-documenti=premi&a=performance", Page("", "<table></table>"));
+
+        Assert.Equal(("Statuto comunale", new DateOnly(2026, 10, 14)), (Assert.Single(acts.Items).Title, acts.Items[0].PublishedOn));
+        Assert.True(empty.Recognised); // the menu beside it leads to another section, not to this one's
+        Assert.Empty(empty.Items);
+        Assert.False(other.Recognised);
+    }
+
+    [Fact]
+    public async Task The_page_that_lists_the_offices_is_the_publication()
+    {
+        static string Page(string links) => $"""<html><body class="archive post-type-archive post-type-archive-org-uffici"><a href="/org-uffici/?a=organizzazione">Uffici</a>{links}</body></html>""";
+        using var client = new HttpClient(new FakeSite([]));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var url = new Uri("https://www.comune.esempio.mc.it/amministrazione-trasparente/org-uffici/?a=organizzazione");
+
+        var full = await new WordPressPagesAdapter().ReadSectionAsync(web, url, Page("""<a href="https://www.comune.esempio.mc.it/amministrazione-trasparente/org-uffici/anagrafe/?a=organizzazione">Anagrafe</a>"""), CancellationToken.None);
+        var none = await new WordPressPagesAdapter().ReadSectionAsync(web, url, Page(""), CancellationToken.None);
+
+        Assert.Equal((url.AbsoluteUri, "HTML"), (Assert.Single(Assert.Single(full.Items).Documents).Url, full.Items[0].Documents[0].Format));
+        Assert.False(none.Recognised);
+    }
 }

@@ -9,6 +9,9 @@
 #   sections:  "Section > Subsection" as named in Allegato 1. Matched against the link texts of the portal,
 #              ignoring case, accents, punctuation and a trailing "(Del. ANAC 495/2024)". The first is the main one.
 #   aliases:   other names some portals use for the same subsection
+#   or_else:   names tried only when none of the others is there (they hold a part of the subsection)
+#   in_parent: on portals where the main section is one list without subsections, what a title must also say to be
+#              looked for there
 #   include:   regular expression (case-insensitive) a publication's title or content must match
 #   exclude:   regular expression that rules a publication out
 #   personal_data: true when publications name people (e.g. beneficiaries): only counts, periods and formats
@@ -35,7 +38,7 @@ datasets:
 
   - dataset: A04
     sections: ["Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"]
-    aliases: ["Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti", "Indicatore annuale di tempestività dei pagamenti", "Indicatore trimestrale di tempestività dei pagamenti"]
+    aliases: ["Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti", "Indicatore annuale di tempestività dei pagamenti", "Indicatore trimestrale di tempestività dei pagamenti", "Indicazione di tempestività dei pagamenti"]
     exclude: 'debiti commerciali|ammontare complessivo'
 
   - dataset: A05
@@ -56,6 +59,7 @@ datasets:
   - dataset: A09
     sections: ["Opere pubbliche > Atti di programmazione delle opere pubbliche"]
     aliases: ["Programma triennale dei lavori pubblici", "Atti relativi alla programmazione di lavori, opere, servizi e forniture"]
+    in_parent: '\b(?:programm\w*|piano)\b.{0,60}(?:\blavori\b|\bopere\b|\boo\.? ?pp\b)|\bpiano triennale\b|\belenco annuale\b'
     exclude: 'servizi e forniture(?!.*lavori)|^(?!.*(?:lavori|opere)).*acquist\w* (?:di |dei )?beni e (?:di )?servizi|^(?!.*(?:lavori|opere)).*biennale.*acquist|^(?!.*(?:programm|triennal)).*(?:aggiudicazion|affidament|post-informazion|\besit[oi]\b|determina a contrarre|bandi? di gara|impegno di spesa|abilitazione al cloud)|\bpiao\b'
 
   - dataset: A10
@@ -71,6 +75,7 @@ datasets:
       - "Altri contenuti > Prevenzione della corruzione"
       - "Performance > Piano della performance"
     include: '\bpiao\b|p\.i\.a\.o|piano integrato'
+    in_parent: '\bpiao\b|p\.i\.a\.o|piano integrato'
     exclude: 'avviso|consultazione|stakeholder'
 
   - dataset: A13
@@ -81,7 +86,7 @@ datasets:
   # Titles that are only a year count too: inside these sections they say all there is to say.
   - dataset: A14
     sections: ["Servizi erogati > Costi contabilizzati"]
-    aliases: ["Costi contabilizzati"]
+    aliases: ["Costi contabilizzati", "Costi contabilizzabili"]
     include: '\bcost[io]\b|domanda individuale|copertur|contabilizzat|rendicont|serviz\w* erogat|spese per i servizi|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
     exclude: 'carta dei servizi|\bpiao\b|performance|impegno di spesa|partecipazion|liquidazion|straordinari|\bdetermina\b'
 
@@ -93,7 +98,7 @@ datasets:
 
   - dataset: A16
     sections: ["Beni immobili e gestione patrimonio > Canoni di locazione o affitto"]
-    aliases: ["Canoni di locazione o affitto"]
+    aliases: ["Canoni di locazione o affitto", "Canoni di locazione e affitto"]
     include: '\bcanon[ei]\b|\baffitt[io]\b|\blocazion[ei]\b|\bfitt[io]\b|\blocat[io]\b|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
     exclude: '\bcontratt[oi]\b|\bdetermina|\bbando\b|avviso|conduttor|inquilin|morosit|liquidazion|impegno (?:di )?spesa'   # single leases, which may name people
 
@@ -104,7 +109,8 @@ datasets:
 
   - dataset: A18
     sections: ["Altri contenuti > Prevenzione della corruzione"]
-    aliases: ["Relazione del responsabile della prevenzione della corruzione e della trasparenza"]
+    aliases: ["Relazione del responsabile della prevenzione della corruzione e della trasparenza", "Altri contenuti - Prevenzione della corruzione"]
+    in_parent: '\brelazion\w*\b.*(?:corruzion|anticorruz|responsabil|\brpct?\b)'
     include: 'relazion[ei]'
     exclude: 'performance|\bmandato\b|illustrativa|tecnico[- ]+finanziaria|revisor'
 
@@ -113,13 +119,14 @@ datasets:
     sections:
       - "Pagamenti dell'amministrazione > Ammontare complessivo dei debiti"
       - "Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"
-    aliases: ["Ammontare complessivo dei debiti", "Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
+    aliases: ["Ammontare complessivo dei debiti", "Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti", "Indicazione di tempestività dei pagamenti"]
     include: 'ammontare complessivo|\bstock\b|\bdebit|creditric'
     exclude: 'elenco (?:dei )?creditor|\bfattur|anticipazion|fuori bilancio|mutu[io]'
 
   - dataset: A20
     sections: ["Controlli e rilievi sull'amministrazione > Organi di revisione amministrativa e contabile"]
-    aliases: ["Organi di revisione amministrativa e contabile"]
+    aliases: ["Organi di revisione amministrativa e contabile", "Organismi di revisione amministrativa e contabile"]
+    in_parent: '\brevisor|\brevisione (?:economic|contabil|amministrativ)|\borgano di revisione'
     exclude: 'variazion|\bdup s?\b|\bdups?\b|documento unico|riaccertament|salvaguardia|assestament|equilibri|prelevament|fondo di riserva|fabbisogn|debit\w+ fuori|contrattazion|contratt\w+ (?:collettiv|integrativ|decentrat)|risorse decentrate|\bfondo\b.*(?:decentrat|accessori)|partecipat|razionalizzazion|controllo di gestione|successivo di regolarit|\bmutu[io]\b|\btari\b|regolament|transazion|verific\w+ (?:di )?cassa|compens|\bpiao\b|\bincaric|rinegoziazion|convenzion|anticorruzion|controll\w+ intern|segretario|\brevisor[ei]\s+(?!unic|de[il]|cont|legal|bil|su|al\b|per\b|riacc|rendicont|previs|consunt|relazion|parer|verbal|variaz|econom|anno|prot|approv|propost|nota|allegat|firmat|signed|pdf)(?-i:\p{Lu}\p{L}+\s+\p{Lu}\p{L}+)'   # the last one: who the auditor is
 
   - dataset: A21
@@ -129,25 +136,30 @@ datasets:
 
   - dataset: A22
     sections: ["Controlli e rilievi sull'amministrazione > Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe"]
-    aliases: ["Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe", "Attestazione dell'OIV o di altra struttura analoga nell'assolvimento degli obblighi di pubblicazione"]
+    aliases: ["Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe", "Attestazione dell'OIV o di altra struttura analoga nell'assolvimento degli obblighi di pubblicazione",
+              "Attestazione dell'OIV o di altra struttura analoga nellassolvimento degli obblighi di pubblicazione", "Attestazioni OIV o di struttura analoga",
+              "Organismi indipendenti di valutuazione, nuclei di valutazione o altri organismi con funzioni analoghe", "Organismi indipendenti di valutazione, nuclei di valutazione o altri oganismi con funzioni analoghe",
+              "Atti degli Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe"]
+    in_parent: '\battestazion|\bgrigli[ae]\b'
     include: 'attestazion|griglia|rilevazion|obblighi di pubblicazione|monitoraggio|scheda di (?:sintesi|monitoraggio)|\boiv\b|o\.i\.v|assolviment|^\W*(?:atti degli )?organismi indipendenti|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
     exclude: 'performance|validazion|controll\w+ (?:success|intern)|successivo|\bpnrr\b|\bsmvp\b|premi\w*lit|funzionamento complessivo|compens|\bincaric'
 
   - dataset: A23
     sections: ["Altri contenuti > Accesso civico"]
-    aliases: ["Registro degli accessi"]
+    aliases: ["Registro degli accessi", "Altri contenuti - Accesso civico"]
     include: 'registr'
     exclude: 'istituzion|trattament|regolament|protocollo|risch'
 
   - dataset: A24
     sections: ["Altri contenuti > Accessibilità e Catalogo dei dati, metadati e banche dati"]
-    aliases: ["Accessibilità e Catalogo dei dati, metadati e banche dati", "Accessibilità e Catalogo di dati, metadati e banche dati"]
+    aliases: ["Accessibilità e Catalogo dei dati, metadati e banche dati", "Accessibilità e Catalogo di dati, metadati e banche dati", "Altri contenuti - Accessibilità e Catalogo di dati, metadati e banche dati"]
     include: 'accessibilit|catalog(?:o|hi)\b|banc\w+ dati|bas\w+ dati|metadat|open ?data|dataset|riutilizz|\.csv\b'
     exclude: '\bpiao\b|piano integrato|regolament\w* .*access[oi] agli atti|avviso'
 
   - dataset: A25
     sections: ["Servizi erogati > Carta dei servizi e standard di qualità"]
     aliases: ["Carta dei servizi e standard di qualità"]
+    in_parent: '\bcart[ae]\b.{0,40}(?:serviz|qualit)|\bcarta (?:serviz|qualit)'
     include: '\bcart[ae]\b.{0,40}(?:serviz|qualit)|\bcarta (?:serviz|qualit)|standard|qualit\S* (?:de|contrattuale)'
     exclude: 'impegno di spesa|liquidazion|affidament|\bdetermina|offert'
 
@@ -166,6 +178,7 @@ datasets:
   - dataset: A28
     sections: ["Disposizioni generali > Atti generali"]
     aliases: ["Atti generali"]
+    or_else: ["Statuti e leggi regionali", "Statuti", "Statuto", "Statuto e regolamenti", "Regolamenti", "Regolamenti comunali"]
     include: '\bstatut|regolament'
     exclude: '\bpiao\b|piano integrato|\bdup\b|variazion\w+ (?:di|al) bilancio|general data|regolamento (?:\(?u\.?e|europeo)|statuto dei lavoratori|codice di comportamento|codice disciplinare|\bd\.?p\.?r\b|^\W*(?:l\. ?r\.|(?:statuti e )?legg[ei] regional|decreto assessor)|statuto (?:della )?regione|\bd\.? ?lgs\b.*recante'
 
@@ -177,7 +190,7 @@ datasets:
 
   - dataset: A30
     sections: ["Personale > Contrattazione integrativa"]
-    aliases: ["Contrattazione integrativa"]
+    aliases: ["Contrattazione integrativa", "Contrattazione intregativa"]
     include: 'contratt|accord|\bc\.?c\.?d?\.?i|\bfondo\b|risorse decentrate|tab(?:ella)?\.? ?1?5|relazion|intesa|cost[io]|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
     exclude: '\bprogression|\bliquidazion|\bincaric|lavoro agile|smart|rettifica|delegazione trattante|nazional'
 
@@ -191,7 +204,8 @@ datasets:
   # too): the title and the file itself must both say it is a call, and in doubt the file stays out.
   - dataset: A32
     sections: ["Bandi di concorso"]
-    aliases: ["Concorsi", "Bandi di concorso e selezioni", "Concorsi e selezioni"]
+    aliases: ["Concorsi", "Bandi di concorso e selezioni", "Concorsi e selezioni", "Bandi di concorsi attivi", "Bandi di concorsi scaduti"]
+    or_else: ["Bando di concorso"]
     include: '^(?=.*(?:concors|\bselezion|mobilit|\binterpell|reclutament|avviament|(?:bando|avviso).*(?:assunzion|copertura|posti?\b|incarico.*110)))(?=.*\b(?:bando|avviso|concorso|selezione|mobilit[aà]|interpello|procedura (?:selettiva|comparativa|concorsuale))\b)'
     exclude: 'graduator|^\W*prov[ae]\b|\besit[oi]\b|ammess|ammission|esclus|candidat|\belench?[oi]|commission|verbal|convocazion|calendari|diari\w* (?:dell|prov|esam)|\btracc[ei]|\bbust[ae]\b|punteggi|valutazion|\bcriteri|vincitor|idone[oi]\b|\bnomin|risultat|scorriment|rinunci|(?:prov[ae]|esam[ei]|colloqui\w*)\W+(?:scritt|oral|pratic|preselettiv|idoneit|d.idoneit|attitudin|del|della|unica)|preselezion|preselettiv|(?:data|dat[ae] e sede|sede|svolgimento|istruzion\w*|avviso) (?:dell[ae]|di|per l[ae]) prov|comunicazion|progression|differenzial|\bdomand[ae]\b|\bmodell[oi]\b|\bmodulo\b|\bistanz[ae]\b|\bdetermin(?:a|azione)\b|\bdelibera|\bdecreto\b|approvazion|revoca|manifestazion\w* (?:di|d)\W*interess|affidament|aggiudicazion|contribut|borse? di|curricul|dichiarazion|rilevator|stabilizzazion|informativa|ricevut|manuale|europe|\bidee\b|progettazion|fotograf|letterar|poesi|incaric\w*\W+(?:\w+\W+){0,3}(?:elevata|posizion)|nominativ|\bintern[aoi]\b|\bautori[sz]+a|\bgrad\w*tori'
     files: '\b(?:bando|avviso|concorso|selezione|mobilit[aà]|interpello|procedura (?:selettiva|comparativa|concorsuale))\b'

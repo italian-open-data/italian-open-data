@@ -29,18 +29,8 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
     /// linked as "Menu.aspx?" or in the section's text. 5: the budget portal ("Bilancio on line") and SaturnWeb when a
     /// section links them.
     /// </summary>
-    public int ReaderVersion => 5;
-
-    /// <summary>
-    /// Version 5 reads the budget portal and SaturnWeb that sections link: budgets (A01, A02) found empty or without a
-    /// matching file, and grants (A05) found empty, are worth reading again at once.
-    /// </summary>
-    public bool ReadsMoreOf(DatasetDiscovery previous) => previous.Dataset switch
-    {
-        "A01" or "A02" => previous.Outcome is "section_empty" or "no_matching_items",
-        "A05" => previous.Outcome is "section_empty",
-        _ => false,
-    };
+    /// <remarks>5: the budget portal and SaturnWeb that sections link. 6: the page of the offices.</remarks>
+    public int ReaderVersion => 6;
 
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
@@ -59,6 +49,14 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         if (SiscomBilanci.IsPortal(html))
         {
             return await SiscomBilanci.ReadAsync(web, sectionUrl, html, cancellationToken);
+        }
+
+        // "Articolazione degli uffici" is a page of its own, which lists the bodies and the offices: the page is what is published.
+        if (OfficesTitleRegex().Match(html) is { Success: true } offices && html.Contains("Uffici?IDUfficio=", StringComparison.OrdinalIgnoreCase))
+        {
+            var page = new Publication { Title = Text(offices.Groups[1].Value) };
+            page.Documents.Add(new DiscoveredDocument(sectionUrl.AbsoluteUri, page.Title, "HTML"));
+            return new SectionListing { Url = sectionUrl, Recognised = true, Items = [page] };
         }
 
         var listing = Read(sectionUrl, html);
@@ -304,6 +302,9 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
     }
 
     private static string Normalize(string text) => text.ToLowerInvariant();
+
+    [GeneratedRegex(@"_SiscomArticolazioneDegliUffici1_lblTitolo""[^>]*>(.*?)</span>", RegexOptions.Singleline)]
+    private static partial Regex OfficesTitleRegex();
 
     private static string Text(string html) =>
         WhitespaceRegex().Replace(WebUtility.HtmlDecode(TagRegex().Replace(html, " ")), " ").Trim();

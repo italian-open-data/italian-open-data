@@ -186,4 +186,22 @@ public class IswebAdapterTests
         Assert.Equal("the section only links elsewhere: dgegovpa.it",
             (await Read(First + "/pagina48_x.html", FirstPage("<a href=\"https://dgegovpa.it/X\">Atti</a><a href=\"https://www.normattiva.it/x\">Legge</a>"))).Listing.Note);
     }
+
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task Job_competitions_are_rows_with_their_files_in_the_page_of_each(bool first)
+    {
+        var (section, call) = first ? ("/pagina639_bandi-di-concorso.html", "/archivio22_bandi-di-concorso_0_17_639_1.html") : ("/page/5/bandi-di-concorso.html", "/page/5/details/17/bando.html");
+        string Page(string main) => first ? FirstPage(main) : SecondPage(main);
+        var table = $"""<table><tr><th>Stato</th><th><a href="/x">Oggetto</a></th><th>Data di pubblicazione</th><th><span>&#9660; </span>Data di scadenza</th></tr><tr><td>Scaduto</td><td><a href="{call}">Bando di concorso per un istruttore</a></td><td>04/06/2026</td><td>04/07/2026</td></tr></table>""";
+
+        var (listing, _) = await Read((first ? First : Second) + section, Page(table), new() { [call] = Page("""<a href="/download/68.html">Bando (pdf, 433.8 Kb)</a>""") }, files: true);
+        var (tenders, _) = await Read((first ? First : Second) + section.Replace("concorso", "gara", StringComparison.Ordinal), Page(table));
+
+        var item = Assert.Single(listing.Items);
+        Assert.Equal(("Bando di concorso per un istruttore", new DateOnly(2026, 6, 4)), (item.Title, item.PublishedOn));
+        Assert.Equal(("Bando", "PDF"), (Assert.Single(item.Documents).Name, item.Documents[0].Format));
+        Assert.Empty(tenders.Items);
+    }
 }

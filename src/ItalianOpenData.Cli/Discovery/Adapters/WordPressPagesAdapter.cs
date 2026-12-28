@@ -28,8 +28,8 @@ public sealed partial class WordPressPagesAdapter(string platformId = "wordpress
     public string PlatformId => platformId;
 
     /// <summary>2: sections that are categories of posts, and lists of cards. 3: lists loaded with JavaScript (admin-ajax).
-    /// 4: categories that the API does not publish, from the page.</summary>
-    public int ReaderVersion => 4;
+    /// 4: categories that the API does not publish, from the page. 5: lists that are only a menu of their categories, the page of the offices.</summary>
+    public int ReaderVersion => 5;
 
     /// <summary>Levels of pages read below a section (section → year → part).</summary>
     public const int MaxDepth = 3;
@@ -60,7 +60,16 @@ public sealed partial class WordPressPagesAdapter(string platformId = "wordpress
                 return await ReadCardsAsync(web, sectionUrl, html, cancellationToken);
             }
 
-            return new SectionListing { Url = sectionUrl, Recognised = false, Note = "not a WordPress page, a category of posts or a list of cards" };
+            if (OfficesRegex().IsMatch(html))
+            {
+                // The page that lists the offices, each with its own page, is the publication itself.
+                var offices = new Publication { Title = "Articolazione degli uffici" };
+                offices.Documents.Add(new DiscoveredDocument(sectionUrl.AbsoluteUri, offices.Title, "HTML"));
+                return new SectionListing { Url = sectionUrl, Recognised = true, Items = [offices] };
+            }
+
+            return await ReadMenuOfListsAsync(web, sectionUrl, html, cancellationToken)
+                ?? new SectionListing { Url = sectionUrl, Recognised = false, Note = "not a WordPress page, a category of posts or a list of cards" };
         }
 
         var (api, sectionId) = page.Value;
@@ -623,6 +632,50 @@ public sealed partial class WordPressPagesAdapter(string platformId = "wordpress
     private static bool IsCardArchive(string html) =>
         BodyClassRegex().Match(html) is { Success: true } body && body.Groups[1].Value.Contains("archive", StringComparison.Ordinal)
         && html.Contains("card-title", StringComparison.Ordinal);
+
+    /// <summary>Categories of a list read at most.</summary>
+    public const int MaxLists = 12;
+
+    /// <summary>
+    /// A theme of the Marche keeps the sections as lists of cards by category (<c>/atti-generali-cms/?atti=Regolamenti&amp;a=disposizioni-generali</c>).
+    /// Without a category the page only says to choose one from the menu; so does a category with nothing in it. Null for any other page.
+    /// </summary>
+    private async Task<SectionListing?> ReadMenuOfListsAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+    {
+        var content = Markup.Between(Markup.Clean(html), "it-page-sections-container", "data-element=\"feedback\"");
+        if (BodyClassRegex().Match(html) is not { Success: true } body || !CmsListRegex().IsMatch(body.Groups[1].Value) || content.Length == 0 || CmsContentRegex().IsMatch(content))
+        {
+            return null;
+        }
+
+        // The menu shows the lists beside this one: they are its own only when none is a section by itself.
+        var menu = Markup.Links(Markup.Clean(html), sectionUrl)
+            .Where(l => l.Url.Host == sectionUrl.Host && l.Url.AbsolutePath == sectionUrl.AbsolutePath && l.Url.Query != sectionUrl.Query && l.Url.Query.Contains('=', StringComparison.Ordinal))
+            .DistinctBy(l => l.Url.AbsoluteUri).ToList();
+        var whole = !sectionUrl.Query.Contains('&', StringComparison.Ordinal);
+        var items = new List<Publication>();
+        if (whole || menu.All(l => !SectionNames.IsOfTheLaw(SectionNames.Normalize(l.Text))))
+        {
+            foreach (var link in menu.Take(MaxLists))
+            {
+                if (await web.GetAsync(link.Url, cancellationToken) is { Ok: true } page && IsCardArchive(page.Html!))
+                {
+                    items.AddRange((await ReadCardsAsync(web, link.Url, page.Html!, cancellationToken)).Items);
+                }
+            }
+        }
+
+        return new SectionListing { Url = sectionUrl, Recognised = true, Items = items.DistinctBy(i => i.DocumentsKey).ToList() };
+    }
+
+    [GeneratedRegex(@"<body\b[^>]*\bpost-type-archive-org-uffici\b.*?href=""[^""]*/org-uffici/[^/?""#]+/", RegexOptions.Singleline)]
+    private static partial Regex OfficesRegex();
+
+    [GeneratedRegex(@"\bpost-type-archive-[\w-]+-cms\b")]
+    private static partial Regex CmsListRegex();
+
+    [GeneratedRegex(@"<(?:a|table)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex CmsContentRegex();
 
     private async Task<SectionListing> ReadCardsAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
     {

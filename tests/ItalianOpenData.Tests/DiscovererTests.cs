@@ -330,9 +330,60 @@ public class DiscovererTests
         noneRecognised.Problem = "transparency root: HTTP 404";
         Assert.True(discoverer.ReaderImproved(noneRecognised)); // the index may be at the other address
 
-        Assert.True(discoverer.ReaderImproved(Previous("siscom", "section_empty", 4)));   // a budget the budget portal may fill
-        Assert.False(discoverer.ReaderImproved(Previous("siscom", "section_empty", new SiscomAdapter().ReaderVersion)));
+        Assert.False(discoverer.ReaderImproved(Previous("siscom", "section_empty", 4)));
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_empty", 1))); // that adapter reads no more of empty sections
 
+    }
+
+    /// <summary>Everything is a list, and a publication for each word in brackets.</summary>
+    private sealed class Lists(bool withoutSubsections) : ITransparencyAdapter
+    {
+        public string PlatformId => "apkappa-hypersic";
+
+        public Uri Root(Uri transparencyUrl) => transparencyUrl;
+
+        public bool ListsWithoutSubsections(string html, Uri url) => withoutSubsections;
+
+        public Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+        {
+            var items = System.Text.RegularExpressions.Regex.Matches(html, @"\[(.*?)\]").Select(m => new Publication { Title = m.Groups[1].Value }).ToList();
+            items.ForEach(i => i.Documents.Add(new DiscoveredDocument(Base + Uri.EscapeDataString(i.Title), i.Title, "PDF")));
+            return Task.FromResult(new SectionListing { Url = sectionUrl, Recognised = true, Items = items });
+        }
+
+        public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) => Task.CompletedTask;
+    }
+
+    [Theory]
+    [InlineData(true, "Tassi di assenza", "found", 1)]     // the subsection, when there is one
+    [InlineData(true, "Altro", "found", 1)]                // else the list of the whole section, for the titles that name the dataset
+    [InlineData(false, "Altro", "section_not_found", 0)]   // on the other portals that page is not a list
+    [InlineData(true, "Presenze", "found", 1)]             // names that hold a part of it, before the whole section
+    public async Task A_dataset_without_its_subsection_is_looked_for_in_the_whole_section(bool lists, string subsection, string outcome, int periods)
+    {
+        var map = YamlMap.Parse(new StringReader("""
+            version: "1"
+            datasets:
+              - dataset: A07
+                sections: ["Personale > Tassi di assenza"]
+                or_else: ["Presenze"]
+                in_parent: 'assenz'
+            """), TransparencySections.FileName, new Diagnostics());
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Base + "trasparenzaamministrativa.aspx"] = """<a href="personale">Personale</a>""",
+            [Base + "personale"] = $"""<a href="sub">{subsection}</a> [Tassi di assenza I trimestre 2026] [Dotazione II trimestre 2026]""",
+            [Base + "sub"] = "[Dati I trimestre 2026]",
+        };
+        using var client = new HttpClient(new FakePortal(pages));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var discoverer = new Discoverer(web, [new Lists(lists)], TransparencySections.Parse(map!, Fixtures.Catalog())!, Fixtures.Catalog(), new DiscoveryOptions(),
+            () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+
+        var result = Assert.Single(await discoverer.RunAsync([new SurveyEntry { IstatCode = "071099", Name = "Esempio", Result = "known_platform", TransparencyPlatform = "apkappa-hypersic", TransparencyUrl = Base + "trasparenzaamministrativa.aspx" }], CancellationToken.None));
+
+        var found = Assert.Single(result.Datasets);
+        Assert.Equal((outcome, periods), (found.Outcome, found.Editions.Count));
+        Assert.Equal(outcome == "section_not_found" ? [] : [Base + (subsection == "Altro" ? "personale" : "sub")], found.SectionUrls);
     }
 }

@@ -247,7 +247,7 @@ public sealed partial class Discoverer
     private async Task<DatasetDiscovery> DiscoverDatasetAsync(Run run, WebPage rootPage, SectionTarget target, ExpectedDataset dataset, CancellationToken cancellationToken)
     {
         var discovery = new DatasetDiscovery { Dataset = target.Dataset, Outcome = EnumText.ToSnake(DiscoveryOutcome.SectionNotFound) };
-        var urls = await run.LocateAsync(rootPage, target, cancellationToken);
+        var (urls, inParent) = await run.LocateAsync(rootPage, target, cancellationToken);
         if (urls.Count == 0)
         {
             return discovery;
@@ -326,7 +326,7 @@ public sealed partial class Discoverer
         var today = DateOnly.FromDateTime(DateTime.UtcNow);
         foreach (var listing in listings)
         {
-            var accepted = listing.Items.Where(i => target.Accepts(i.Text) && !(Keys(i) is { Count: > 0 } keys && keys.All(elsewhere.Contains))).ToList();
+            var accepted = listing.Items.Where(i => target.Accepts(i.Text) && (!inParent || target.InParent!.IsMatch(i.Text)) && !(Keys(i) is { Count: > 0 } keys && keys.All(elsewhere.Contains))).ToList();
             elsewhere.UnionWith(accepted.SelectMany(Keys));
             foreach (var item in target.RecentMonths is null ? accepted : accepted.OrderByDescending(i => i.PublishedOn ?? DateOnly.MinValue).ToList())
             {
@@ -514,11 +514,13 @@ public sealed partial class Discoverer
 
         /// <summary>
         /// The pages of a target's sections: links named like the subsection on the root page; failing that,
-        /// on the page of the parent section (portals that show subsections only one level down).
+        /// on the page of the parent section (portals that show subsections only one level down). Failing that too, the page of
+        /// the parent section, where the portal lists everything in it.
         /// </summary>
-        public async Task<IReadOnlyList<Uri>> LocateAsync(WebPage rootPage, SectionTarget target, CancellationToken cancellationToken)
+        public async Task<(IReadOnlyList<Uri> Urls, bool InParent)> LocateAsync(WebPage rootPage, SectionTarget target, CancellationToken cancellationToken)
         {
             var found = new List<Uri>();
+            var parents = new List<WebPage>();
             var rootLinks = Links(rootPage);
             foreach (var path in target.Sections)
             {
@@ -533,6 +535,7 @@ public sealed partial class Discoverer
                         if (parentPage.Ok)
                         {
                             here.AddRange(Find(Links(parentPage), names));
+                            parents.Add(parentPage);
                         }
                     }
                 }
@@ -540,9 +543,19 @@ public sealed partial class Discoverer
                 found.AddRange(here);
             }
 
+            if (found.Count == 0 && target.OrElse.Count > 0)
+            {
+                found = [.. Find(rootLinks, target.OrElse), .. parents.SelectMany(p => Find(Links(p), target.OrElse))];
+            }
+
+            if (found.Count == 0 && target.InParent is not null && parents.FirstOrDefault(p => adapter.ListsWithoutSubsections(p.Html!, p.FinalUrl!)) is { } whole)
+            {
+                return ([Clean(whole.FinalUrl!)], true);
+            }
+
             // A link back to the index is not a section (portals repeat the index under every menu entry).
             var rootUrl = Clean(rootPage.FinalUrl!).AbsoluteUri;
-            return found.DistinctBy(u => u.AbsoluteUri).Where(u => u.AbsoluteUri != rootUrl).Take(4).ToList();
+            return (found.DistinctBy(u => u.AbsoluteUri).Where(u => u.AbsoluteUri != rootUrl).Take(4).ToList(), false);
         }
 
         private List<(string Text, Uri Url)> Links(WebPage page) =>

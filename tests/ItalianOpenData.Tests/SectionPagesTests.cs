@@ -298,4 +298,34 @@ public class SectionPagesTests
 
         Assert.Equal("Contributi 2026", Assert.Single(items).Title);
     }
+
+    [Fact]
+    public async Task Csc_job_competitions_come_from_the_lists_of_open_and_closed_ones()
+    {
+        const string Calls = "/Pages/Bandi/procedure/diconcorso/";
+        static string Page(string content) => $"<html><main><h1>Bandi di concorso</h1>{content}</main></html>";
+        var section = Page($"""<a href="{Calls}?pg=0">Dettagli sulle procedure</a><h3>Concorso</h3><a href="https://www.comune.esempio.bs.it{Calls}?scadute=True&id=9">Informazioni relative al bando in oggetto</a>""");
+
+        var listing = await Read(new SectionPagesAdapter(SectionPagesAdapter.Csc), "https://www.comune.esempio.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.50", section, new()
+        {
+            [Calls + "?pg=0"] = Page("""<p>Nessun concorso</p><a href="?scadute=true">Bandi di concorso scaduti</a>"""),
+            [Calls + "?scadute=true"] = Page("""<a href="?scadute=True&id=9"><span>Concorso per un istruttore</span><p>Data di pubblicazione all'Albo On Line: 13/01/2026</p><p>Termine di presentazione delle domande: 12/02/2026</p></a>"""),
+            [Calls + "?scadute=True&id=9"] = Page("""<h4>Pubblicazioni</h4><a href="https://dati.ckube.it/repository/get.aspx?file=A" title="Scarica il file: Bando.pdf (379 KB)">Bando di concorso</a>"""),
+        });
+
+        Assert.Equal([("Concorso per un istruttore", new DateOnly(2026, 1, 13), "https://dati.ckube.it/repository/get.aspx?file=A", "PDF")], Flat(listing));
+    }
+
+    [Fact]
+    public async Task Comune_Facile_job_competitions_have_a_page_each_and_a_date()
+    {
+        const string Calls = "/amministrazione-trasparente/bandi-di-concorso/";
+        static string Page(string content) => $"<html><main>{content}</main></html>";
+
+        var listing = await Read(new SectionPagesAdapter(SectionPagesAdapter.ComuneFacile), $"https://www.comune.esempio.bg.it{Calls}bandi-di-concorsi-scaduti/", Page($"""
+            <table><tr><th><a href="{Calls}dettaglio-bandi-di-concorso/Bando-1/">Bando di concorso per un funzionario</a></th><td>25/09/2026, 14:34</td><td>26/09/2026, 14:47</td></tr></table>
+            """), new() { [Calls + "dettaglio-bandi-di-concorso/Bando-1/"] = Page("""<a href="/export/sites/x/bando.pdf">Bando</a>""") });
+
+        Assert.Equal([("Bando di concorso per un funzionario", new DateOnly(2026, 9, 25), "https://www.comune.esempio.bg.it/export/sites/x/bando.pdf", "PDF")], Flat(listing));
+    }
 }

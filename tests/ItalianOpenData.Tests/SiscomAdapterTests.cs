@@ -81,6 +81,20 @@ public class SiscomAdapterTests
     }
 
     [Fact]
+    public async Task The_page_of_the_offices_is_what_is_published()
+    {
+        static string Page(string offices) => $"""<h1><span id="ctl00_SiscomArticolazioneDegliUffici1_lblTitolo">Articolazione degli Uffici</span></h1>{offices}""";
+        using var client = new HttpClient();
+        var web = new ItalianOpenData.Web.PoliteFetcher(client, new ItalianOpenData.Web.FetcherOptions { UserAgent = "test" });
+
+        var listing = await new SiscomAdapter().ReadSectionAsync(web, Section, Page("""<a href="Uffici?IDUfficio=1">Anagrafe</a>"""), CancellationToken.None);
+        var nothing = await new SiscomAdapter().ReadSectionAsync(web, Section, Page(""), CancellationToken.None);
+
+        Assert.Equal(new DiscoveredDocument(Section.AbsoluteUri, "Articolazione degli Uffici", "HTML"), Assert.Single(Assert.Single(listing.Items).Documents));
+        Assert.False(nothing.Recognised);
+    }
+
+    [Fact]
     public void Other_pages_are_not_listings()
     {
         Assert.False(SiscomAdapter.Read(Section, "<html><body>Home</body></html>").Recognised);

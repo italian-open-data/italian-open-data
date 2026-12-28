@@ -20,6 +20,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// <item>A publication's page lists its files with their MIME type. Each download address is written in the page
 /// base64-encoded and opened with JavaScript; it is an ordinary public address once decoded.</item>
 /// </list>
+/// Job competitions (<c>pas</c>) are a table for each call, with a row for each kind of paper: only the row "Bando" is read,
+/// never those of the results and of the ranking list.
 /// The <c>papca-ap</c> grids are the albo pretorio: never read.
 /// The grants grid (<c>pab</c>) names beneficiaries and officials: only the year and the date of each act are read.
 /// </summary>
@@ -27,8 +29,9 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
 {
     public string PlatformId => "maggioli-jcitygov";
 
-    /// <summary>2: newer menus that link the grids only through data-mainurl. 3: portals whose index is the page of the menu.</summary>
-    public int ReaderVersion => 3;
+    /// <summary>2: newer menus that link the grids only through data-mainurl. 3: portals whose index is the page of the menu.
+    /// 4: the job competitions.</summary>
+    public int ReaderVersion => 4;
 
     /// <summary>The survey may have found any page of the portal (even the albo pretorio): start from the index.</summary>
     public Uri Root(Uri transparencyUrl) => new($"https://{transparencyUrl.Authority}/web/trasparenza/trasparenza");
@@ -116,6 +119,12 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
     /// <summary>Reads a publication grid: the <c>papca</c> kind (subject and dates) or the grants kind (year and date of the act only).</summary>
     internal static SectionListing ReadGrid(Uri gridUrl, string html)
     {
+        if (gridUrl.AbsolutePath.Contains("/pas/", StringComparison.Ordinal))
+        {
+            var calls = Calls(gridUrl, html);
+            return new SectionListing { Url = gridUrl, Recognised = calls is not null, Items = calls ?? [] };
+        }
+
         var start = html.IndexOf("<table", StringComparison.Ordinal);
         var end = start < 0 ? -1 : html.IndexOf("</table>", start, StringComparison.Ordinal);
         if (start < 0 || end < 0 || !html.Contains("master-detail-list-line", StringComparison.Ordinal))
@@ -172,6 +181,53 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
             Note = pages.Success && pages.Groups[1].Value != "1" ? $"first page of {pages.Groups[1].Value} read (newest publications)" : null,
         };
     }
+
+    /// <summary>
+    /// The job competitions of a page: the subject, until when each is open and the files of its row "Bando". Null when the page
+    /// lists something else: consultants and managers have the same tables, and those are people.
+    /// </summary>
+    internal static List<Publication>? Calls(Uri page, string html)
+    {
+        var items = new List<Publication>();
+        var others = !html.Contains("bodyContainerSogg", StringComparison.Ordinal);
+        foreach (var call in html.Split("table-albi-soggetto table ", StringSplitOptions.None).Skip(1))
+        {
+            var rows = CallRowRegex().Matches(call).GroupBy(r => Text(r.Groups[1].Value), StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.First().Groups[2].Value, StringComparer.OrdinalIgnoreCase);
+            if (!rows.TryGetValue("Oggetto", out var subject) || !rows.TryGetValue("Bando", out var files))
+            {
+                others = true;
+                continue;
+            }
+
+            if (Text(subject) is not { Length: > 0 } title || title.StartsWith("Nessun", StringComparison.OrdinalIgnoreCase))
+            {
+                continue; // "Nessun concorso pubblicato in questo momento"
+            }
+
+            var item = new Publication { Title = title, ClosesOn = DateRegex().Match(call[..Math.Max(0, call.IndexOf("</thead>", StringComparison.Ordinal))]) is { Success: true } day ? Date(day.Value) : null };
+            foreach (Match file in CallFileRegex().Matches(files))
+            {
+                // Signed and not: the same paper, and the second opens everywhere.
+                if (CallLinkRegex().Matches(file.Value).LastOrDefault() is { } link && Uri.TryCreate(page, WebUtility.HtmlDecode(link.Groups[1].Value), out var url) && url.Host == page.Host)
+                {
+                    item.Documents.Add(new DiscoveredDocument(url.AbsoluteUri, Text(file.Groups[1].Value), null)); // the page does not say the format
+                }
+            }
+
+            items.Add(item);
+        }
+
+        return items.Count == 0 && others ? null : items;
+    }
+
+    [GeneratedRegex(@"<th\b[^>]*\brow-albi-soggetto-header\b[^>]*>(.*?)</th>(.*?)</tr>", RegexOptions.Singleline)]
+    private static partial Regex CallRowRegex();
+
+    [GeneratedRegex(@"<li>\s*<span>(.*?)</span>.*?</li>", RegexOptions.Singleline)]
+    private static partial Regex CallFileRegex();
+
+    [GeneratedRegex(@"<a\b[^>]*\bhref=""([^""]*downloadAllegato[^""]*)""")]
+    private static partial Regex CallLinkRegex();
 
     public async Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken)
     {

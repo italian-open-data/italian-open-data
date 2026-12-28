@@ -75,4 +75,14 @@ public class AsmenetAdapterTests
         Assert.Null(TitleParser.Exact("Determina n. 2099 contributo", PeriodKind.Year));
         Assert.Equal(new Period(PeriodKind.Year, 2025, 0), TitleParser.Exact("Determina n. 2081 del contributo 2025", PeriodKind.Year));
     }
+
+    [Fact]
+    public void A_main_section_may_be_one_list_without_subsections()
+    {
+        const string List = """<div id="col1"><h2>Opere Pubbliche</h2><table id="tabella_risultati"></table></div><div id="col3"><a href="index.php?action=index&amp;p=277">Disposizioni Generali</a></div>""";
+
+        Assert.True(new AsmenetAdapter().ListsWithoutSubsections(List, Section));
+        Assert.False(new AsmenetAdapter().ListsWithoutSubsections(Page, Section));
+        Assert.False(new AsmenetAdapter().ListsWithoutSubsections("""<div id="col1"><h2>Servizi Erogati</h2></div>""", Section));
+    }
 }

@@ -24,6 +24,11 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
 {
     public string PlatformId => "isweb";
 
+    /// <summary>2: the list of the job competitions.</summary>
+    public int ReaderVersion => 2;
+
+    public bool ReadsMoreOf(DatasetDiscovery previous) => previous is { Dataset: "A32", Outcome: "section_empty" };
+
     /// <summary>Subpages of a section read at most, the latest years first.</summary>
     public const int MaxSubpages = 12;
 
@@ -150,6 +155,7 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
             {
                 // Any other table is left alone: that of the staff lists people.
                 items.AddRange(table.Has("nome") && table.Has("indirizzo") ? RealEstate(html, main, page)
+                    : table.IsCalls && CallsPageRegex().IsMatch(page.AbsolutePath) ? Rows(table, page)
                     : table.IsActs ? Rows(table, page)
                     : []);
                 continue;
@@ -204,6 +210,7 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
         foreach (var row in table.Rows)
         {
             var link = Links(row.Html, page).FirstOrDefault(l => l.Url.Host == page.Host);
+            var published = row.Cell(table, table.IsCalls ? "data-di-pubblicazione" : "data");
             if (link is null)
             {
                 continue;
@@ -223,7 +230,7 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
             {
                 Title = title,
                 Content = kind.Length > 0 ? kind : null,
-                PublishedOn = DateOnly.TryParseExact(row.Cell(table, "data").Replace('-', '/'), "dd/MM/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date) ? date : null,
+                PublishedOn = DateOnly.TryParseExact(published.Replace('-', '/'), "dd/MM/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date) ? date : null,
                 DocumentsKey = IsFile(link.Url) ? null : link.Url.AbsoluteUri,
             };
             if (IsFile(link.Url))
@@ -315,6 +322,9 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
         /// <summary>Budgets (name, year, kind) or programmes (subject, date): each row leads to a page with files.</summary>
         public bool IsActs => (Has("nome") && Has("anno") && Has("tipologia")) || (_names is ["oggetto", "data"]);
 
+        /// <summary>Job competitions, or tenders: each row leads to the page of a call.</summary>
+        public bool IsCalls => Has("oggetto") && Has("data-di-pubblicazione") && Has("data-di-scadenza");
+
         public bool Has(string name) => _names.Contains(name);
 
         public int Index(string name) => _names.IndexOf(name);
@@ -392,6 +402,9 @@ public sealed partial class IswebAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"\bexplorePage\b[^>]*>(?<name>.*?)</span>(?<list>.*?)</ul>", RegexOptions.Singleline)]
     private static partial Regex SubsectionsRegex();
+
+    [GeneratedRegex(@"^/(?:pagina\d+_|page/\d+/)bandi-di-concorso(?:\.html)?$")]
+    private static partial Regex CallsPageRegex();
 
     [GeneratedRegex(@"^/pagina(\d+)_")]
     private static partial Regex SectionNumberRegex();

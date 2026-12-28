@@ -21,6 +21,14 @@ public sealed partial class AsmenetAdapter : ITransparencyAdapter
 {
     public string PlatformId => "asmenet-av2";
 
+    /// <summary>2: older portals, where "Opere pubbliche" is one list without subsections; names of sections written in another way.</summary>
+    public int ReaderVersion => 2;
+
+    public bool ReadsMoreOf(DatasetDiscovery previous) =>
+        previous is { Outcome: "section_not_found", Dataset: "A09" or "A12" or "A14" or "A18" or "A20" or "A22" or "A25" or "A30" };
+
+    public bool ListsWithoutSubsections(string html, Uri url) => TableRegex().IsMatch(Content(html)) && !Subsections(html, url).Any();
+
     /// <summary>Subsections read at most per section, over all levels.</summary>
     public const int MaxSubsections = 12;
 

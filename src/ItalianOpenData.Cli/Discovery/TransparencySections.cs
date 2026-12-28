@@ -16,6 +16,12 @@ public sealed class SectionTarget
     /// <summary>Other names of the subsection (normalised), used on any of the sections.</summary>
     public IReadOnlyList<string> Aliases { get; init; } = [];
 
+    /// <summary>Names (normalised) tried only when none of the others is on the portal: they hold a part of the subsection.</summary>
+    public IReadOnlyList<string> OrElse { get; init; } = [];
+
+    /// <summary>What a title must also say in the page of a whole section, on portals without the subsection.</summary>
+    public Regex? InParent { get; init; }
+
     public Regex? Include { get; init; }
 
     public Regex? Exclude { get; init; }
@@ -77,7 +83,7 @@ public sealed class SectionTarget
             return true;
         }
 
-        if (item.PublishedOn is { } date)
+        if ((item.PublishedOn ?? item.ClosesOn) is { } date)
         {
             return date >= today.AddMonths(-months);
         }
@@ -131,6 +137,8 @@ public sealed class TransparencySections
             var dataset = item.String("dataset", required: true);
             var sections = item.StringList("sections", required: true);
             var aliases = item.StringList("aliases");
+            var orElse = item.StringList("or_else");
+            var inParent = Pattern(item, "in_parent");
             var include = Pattern(item, "include");
             var exclude = Pattern(item, "exclude");
             var files = Pattern(item, "files");
@@ -162,6 +170,8 @@ public sealed class TransparencySections
                 Dataset = dataset,
                 Sections = sections.Select(SectionPath.Parse).ToList(),
                 Aliases = aliases.Select(SectionNames.Normalize).ToList(),
+                OrElse = orElse.Select(SectionNames.Normalize).ToList(),
+                InParent = inParent,
                 Include = include,
                 Exclude = exclude,
                 Files = files,

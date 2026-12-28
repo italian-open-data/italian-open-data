@@ -15,6 +15,9 @@ public sealed record SectionPages(string Platform, string Section, string Start,
     /// <summary>The addresses of publications with a page of their own, where the files are.</summary>
     public string? Item { get; init; }
 
+    /// <summary>Lists of such publications kept in a page of their own; each says the date of its publications.</summary>
+    public string? ItemLists { get; init; }
+
     /// <summary>Subsections are only the pages below the section's own address (their menu is inside the content).</summary>
     public bool Nested { get; init; }
 
@@ -57,6 +60,9 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
     public static readonly SectionPages ComuneFacile = new(
         "comune-facile", @"^/amministrazione-trasparente/.+/$", @"<main\b", @"</main>|<footer\b", @"/export/sites/|/\.galleries/|\.(?:pdf|p7m|xlsx?|xml|csv|ods|odt|docx?|rtf|zip)$")
     {
+        // Job competitions: a table of the open ones and one of those closed, each with a page.
+        Item = @"^/amministrazione-trasparente/bandi-di-concorso/dettaglio[^/]*/.+",
+        ItemLists = @"^/amministrazione-trasparente/bandi-di-concorso/bandi-di-concorsi-",
         Nested = true,
     };
 
@@ -68,6 +74,10 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
     public static readonly SectionPages Csc = new(
         "csc-ckube", @"^/pages/amministrazione_trasparente[^/?]*/?\?code=AT\.", @"<main\b", @"</main>|<footer\b", @"/repository/get\.aspx\?file=")
     {
+        // Job competitions: the open ones, and from there those closed.
+        Item = @"^/pages/bandi/procedure/diconcorso/\?(?:.*&)?id=\d+",
+        ItemLists = @"^/pages/bandi/procedure/diconcorso/(?:\?(?:pg=0|scadute=true))?$",
+
         // Subsections are code=AT.K0.10 below code=AT.K0. Grants and buildings are lists with a CSV of all their rows.
         Nested = true,
         PointsElsewhere = true,
@@ -93,17 +103,19 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
     private readonly Regex _end = Compile(vendor.End);
     private readonly Regex _file = Compile(vendor.File);
     private readonly Regex? _item = vendor.Item is null ? null : Compile(vendor.Item);
+    private readonly Regex? _itemLists = vendor.ItemLists is null ? null : Compile(vendor.ItemLists);
     private readonly Regex? _list = vendor.List is { } list ? Compile(list.Page) : null;
     private readonly Regex? _export = vendor.List is { } exported ? Compile(exported.Export) : null;
     private readonly Regex? _heading = vendor.Heading is null ? null : Compile(vendor.Heading);
 
     public string PlatformId => vendor.Platform;
 
-    /// <summary>2: the budgets in the portal Siscom hosts.</summary>
-    public int ReaderVersion => 2;
+    /// <summary>2: the budgets in the portal Siscom hosts. 3: the job competitions, and names of sections written in another way.</summary>
+    public int ReaderVersion => 3;
 
     public bool ReadsMoreOf(DatasetDiscovery previous) =>
-        previous.Dataset is "A01" or "A02" && (previous.Outcome is "section_not_found" or "section_empty" or "no_matching_items");
+        previous is { Outcome: "section_not_found", Dataset: "A04" or "A19" or "A20" or "A22" or "A32" }
+        || (_itemLists is not null && previous is { Outcome: "section_empty" or "no_matching_items", Dataset: "A32" });
 
     public Uri Root(Uri transparencyUrl) => transparencyUrl;
 
@@ -185,6 +197,18 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
                         if (await web.GetAsync(list.Url, cancellationToken) is { Ok: true } page)
                         {
                             items.AddRange(await ExportedAsync(web, list.Url, list.Text, page.Html!, cancellationToken));
+                        }
+                    }
+
+                    // The titles and the dates are those of the lists, whatever the section calls its own links.
+                    var lists = new Queue<Uri>(links.Where(l => IsItemList(l.Url)).Select(l => l.Url));
+                    while (lists.TryDequeue(out var next) && left > 0)
+                    {
+                        if (seen.Add(Key(next).ToLowerInvariant()) && --left >= 0 && await web.GetAsync(next, cancellationToken) is { Ok: true } page)
+                        {
+                            var listed = Content(page.Html!);
+                            items.InsertRange(0, Items(listed, next, string.Empty));
+                            Markup.Links(listed, next).Where(l => IsItemList(l.Url)).ToList().ForEach(l => lists.Enqueue(l.Url));
                         }
                     }
 
@@ -300,8 +324,16 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
         var items = new List<Publication>();
         if (_item is not null)
         {
-            items.AddRange(Markup.Links(content, page).Where(l => l.Text.Length > 0 && l.Url.Host == page.Host && _item.IsMatch(l.Url.PathAndQuery))
-                .Select(l => new Publication { Title = Titled(l.Text, part), DocumentsKey = l.Url.AbsoluteUri }));
+            var links = Markup.Links(content, page).Where(l => l.Text.Length > 0 && l.Url.Host == page.Host && _item.IsMatch(l.Url.PathAndQuery)).ToList();
+            for (var i = 0; i < links.Count; i++)
+            {
+                items.Add(new Publication
+                {
+                    Title = Titled(ItemDates.Replace(links[i].Text, string.Empty), part),
+                    DocumentsKey = links[i].Url.AbsoluteUri,
+                    PublishedOn = IsItemList(page) ? Markup.Date(Markup.Text(content[links[i].Index..(i + 1 < links.Count ? links[i + 1].Index : content.Length)])) : null,
+                });
+            }
         }
 
         foreach (var (document, title, date) in Files(content, page))
@@ -352,6 +384,11 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
     /// <summary>"Rendiconto · Anno 2025": the subsection completes a title that does not say its year (not "2", the list's second page).</summary>
     private static string Titled(string title, string part) =>
         part.Length == 0 || int.TryParse(part, out var number) && number < 10 || title.Contains(part, StringComparison.OrdinalIgnoreCase) || (Markup.Year(title) > 0 && Markup.Year(part) > 0) ? title : $"{title} · {part}";
+
+    private bool IsItemList(Uri url) => _itemLists?.IsMatch(url.PathAndQuery) == true;
+
+    /// <summary>Links that hold a whole row of a list: the title is what comes before its dates.</summary>
+    private static readonly Regex ItemDates = Compile(@"\s+(?:Data di pubblicazione all.Albo|Termine di presentazione delle domande)\b.*$");
 
     private bool IsSection(Uri url) => _section.IsMatch(url.PathAndQuery) && _item?.IsMatch(url.PathAndQuery) != true;
 

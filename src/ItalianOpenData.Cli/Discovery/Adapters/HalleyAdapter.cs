@@ -26,6 +26,12 @@ public sealed partial class HalleyAdapter : ITransparencyAdapter
 {
     public string PlatformId => "halley";
 
+    /// <summary>2: names of sections written in another way ("Altri contenuti - Accesso civico").</summary>
+    public int ReaderVersion => 2;
+
+    public bool ReadsMoreOf(DatasetDiscovery previous) =>
+        previous is { Outcome: "section_not_found", Dataset: "A16" or "A18" or "A22" or "A23" or "A24" or "A28" or "A32" };
+
     /// <summary>Pages of a section read one after the other; a longer section is read through its CSV list.</summary>
     public const int MaxPages = 3;
 

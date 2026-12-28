@@ -16,6 +16,9 @@ public sealed class Publication
 
     public DateOnly? ModifiedOn { get; init; }
 
+    /// <summary>For a call whose list says only until when it is open.</summary>
+    public DateOnly? ClosesOn { get; init; }
+
     public List<DiscoveredDocument> Documents { get; } = [];
 
     /// <summary>For the adapter only: what it needs to load the documents later (null if they came with the listing).</summary>
@@ -74,6 +77,12 @@ public interface ITransparencyAdapter
     /// the page, by its text).
     /// </summary>
     IReadOnlyList<(string Text, Uri Url)>? SectionLinks(string html, Uri url) => null;
+
+    /// <summary>
+    /// Whether a main section's page is itself the list of what the section holds, with no subsections: a dataset whose subsection
+    /// does not exist is then looked for there, among the titles that name it.
+    /// </summary>
+    bool ListsWithoutSubsections(string html, Uri url) => false;
 
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);

@@ -211,4 +211,28 @@ public class JCityGovDiscoveryTests
         Assert.Equal(grid, JCityGovAdapter.GridUrl(grid, "<html></html>"));
         Assert.Null(JCityGovAdapter.GridUrl(new Uri($"{Host}/web/trasparenza/papca-ap/-/papca/igrid/1"), "<html></html>")); // albo pretorio
     }
+
+    [Fact]
+    public void Of_a_job_competition_only_the_files_of_the_call_are_read()
+    {
+        static string Row(string kind, string files, string note = "") => $"""<tr> <th tabindex="0" role="cell" scope="row" class="row-albi-soggetto-header " >{kind}</th> <td class="row-albi-soggetto-column-allegati" ><ul>{files}</ul></td><td>{note}</td></tr>""";
+        static string File(string name, int id) => $"""<li> <span>{name}</span>&nbsp; <a title="download allegato firmato" href="{Host}/web/trasparenza/pas?p_p_resource_id=downloadAllegato&amp;s=true&amp;id={id}"><img/></a> <a title="download allegato" href="{Host}/web/trasparenza/pas?p_p_resource_id=downloadAllegato&amp;s=false&amp;id={id}"><img/></a> <hr> </li>""";
+        var grid = new Uri(Host + "/web/trasparenza/pas/-/pas/igrid/25219");
+
+        var listing = JCityGovAdapter.ReadGrid(grid, $"""
+            <table class="table-albi-soggetto table table-bordered" role="table"><thead><tr><th><div> SETTORE TECNICO - Bando chiuso il 18/11/2026 </div></th></tr></thead><tbody><tr><td>
+            <table class="table table-bordered table-soggetto"><tbody>{Row("Oggetto", "", "Bando di concorso per un istruttore")}{Row("Bando", File("Bando di concorso", 1))}{Row("Esiti ovvero la graduatoria", File("Persone", 2))}</tbody></table>
+            """);
+
+        var call = Assert.Single(listing.Items);
+        Assert.Equal(("Bando di concorso per un istruttore", (DateOnly?)null, new DateOnly(2026, 11, 18)), (call.Title, call.PublishedOn, call.ClosesOn));
+        Assert.Equal(new DiscoveredDocument(Host + "/web/trasparenza/pas?p_p_resource_id=downloadAllegato&s=false&id=1", "Bando di concorso", null), Assert.Single(call.Documents));
+        Assert.False(JCityGovAdapter.ReadGrid(grid, "<html></html>").Recognised);
+
+        static string Table(string rows) => $"""<div id="x_bodyContainerSogg"><table class="table-albi-soggetto table table-bordered"><thead></thead><tbody>{rows}</tbody></table></div>""";
+        var none = JCityGovAdapter.ReadGrid(grid, Table(Row("Oggetto", "", "Nessun concorso pubblicato in questo momento") + Row("Bando", "")));
+        Assert.True(none.Recognised);
+        Assert.Empty(none.Items);
+        Assert.False(JCityGovAdapter.ReadGrid(grid, Table(Row("Oggetto", "", "Incarico") + Row("Curriculum", File("Persona", 3)))).Recognised); // people, not calls
+    }
 }

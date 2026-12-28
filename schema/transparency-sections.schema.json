@@ -22,6 +22,10 @@
             "description": "\"Section > Subsection\" as named in D.Lgs. 33/2013, Allegato 1."
           },
           "aliases": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+          "or_else": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Names tried only when none of the others is on the portal." },
+          "in_parent": { "type": "string", "description": "Where the main section is one list without subsections: what a title must also match." },
+          "files": { "type": "string", "description": "What a file's name must match, where a publication gathers papers of every kind." },
+          "recent_months": { "type": "integer", "minimum": 1, "description": "Only what was published in the last months." },
           "include": { "type": "string", "description": "Case-insensitive regular expression a publication must match." },
           "exclude": { "type": "string", "description": "Case-insensitive regular expression that rules a publication out." },
           "personal_data": { "type": "boolean", "description": "Publications name people: keep counts, periods and formats only." }
