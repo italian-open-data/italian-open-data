@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-28 13:31 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-28 15:55 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -11,10 +11,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Result | Municipalities | Share |
 |---|---:|---:|
 | Known transparency platform | 5176 | 66 % |
-| Unknown platform: to study | 67 | 1 % |
+| Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 6 | 0 % |
 | robots.txt forbids automated access | 1591 | 20 % |
-| Website unreachable | 1054 | 13 % |
+| Website unreachable | 1053 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
@@ -70,10 +70,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3921 | – |
+| *not recognised* | 3920 | – |
 | Halley Informatica (hosted website) (`halley`) | 1057 | planned |
 | Municipium (Maggioli) (`municipium`) | 1042 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 783 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 784 | planned |
 | WordPress (other theme) (`wordpress`) | 428 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 155 | none |
