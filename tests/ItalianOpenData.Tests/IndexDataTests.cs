@@ -247,6 +247,20 @@ public sealed class IndexDataTests : IDisposable
     }
 
     [Fact]
+    public void A_dataset_read_alone_is_in_doubt_from_when_it_was_read()
+    {
+        var start = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2026", "https://e.org/26.pdf")));
+        var reading = Discovery("2025", Now.AddDays(-9));
+        reading.Datasets[0].ReadAt = Now;
+
+        var held = DiscoveryApplier.Apply(start, [reading], Sections()).Repository;
+
+        Assert.Equal(Now, held.Municipalities[0].Datasets["A01"].HeldSince); // the second reading comes on another day, not in the next update
+        Assert.False(DiscoveryApplier.AwaitsSecondReading(held.Municipalities[0], reading, Now.AddHours(2)));
+        Assert.True(DiscoveryApplier.AwaitsSecondReading(held.Municipalities[0], reading, Now.AddHours(21)));
+    }
+
+    [Fact]
     public void A_year_far_in_the_future_does_not_protect_a_record()
     {
         var start = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2094", "https://e.org/x.pdf")));

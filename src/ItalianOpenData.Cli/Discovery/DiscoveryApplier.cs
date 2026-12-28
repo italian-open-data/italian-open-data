@@ -72,7 +72,7 @@ public static partial class DiscoveryApplier
 
                 var name = $"{municipality.Info.IstatCode} {municipality.Info.Name}, {expected.Id}";
                 var current = records.GetValueOrDefault(found.Dataset);
-                var latestFound = LatestPeriod(expected, target, found, DateOnly.FromDateTime(discovery.DiscoveredAt.UtcDateTime));
+                var latestFound = LatestPeriod(expected, target, found, DateOnly.FromDateTime(ReadAt(discovery, found).UtcDateTime));
                 if (current is not null && !MayReplace(current))
                 {
                     kept++;
@@ -89,7 +89,7 @@ public static partial class DiscoveryApplier
                     held.Add($"{name}: {why}");
                     if (current.HeldSince is null && WasRead(found))
                     {
-                        records[found.Dataset] = current.With(current.Editions, discovery.DiscoveredAt);
+                        records[found.Dataset] = current.With(current.Editions, ReadAt(discovery, found));
                         doubts++;
                     }
 
@@ -242,12 +242,14 @@ public static partial class DiscoveryApplier
             : null;
     }
 
+    private static DateTimeOffset ReadAt(MunicipalityDiscovery discovery, DatasetDiscovery found) => found.ReadAt ?? discovery.DiscoveredAt;
+
     /// <summary>Two readings this far apart do not fail for the same moment.</summary>
     public static readonly TimeSpan BetweenReadings = TimeSpan.FromHours(20);
 
     /// <summary>A second reading, on another day, also found less: it is so, and the record follows it.</summary>
     private static bool IsConfirmed(DatasetRecord current, MunicipalityDiscovery discovery, DatasetDiscovery found) =>
-        current.HeldSince is { } since && discovery.DiscoveredAt >= since + BetweenReadings && WasRead(found);
+        current.HeldSince is { } since && ReadAt(discovery, found) >= since + BetweenReadings && WasRead(found);
 
     /// <summary>The section answered, whatever it lists. One that could not be read says nothing against the record, however many times.</summary>
     private static bool WasRead(DatasetDiscovery found) =>
@@ -272,7 +274,7 @@ public static partial class DiscoveryApplier
     internal static DatasetRecord Record(ExpectedDataset expected, SectionTarget target, Municipality municipality, MunicipalityDiscovery discovery, DatasetDiscovery found)
     {
         // The date of the discovery, not of this run: applying the same discoveries again changes nothing.
-        var today = DateOnly.FromDateTime(discovery.DiscoveredAt.UtcDateTime);
+        var today = DateOnly.FromDateTime(ReadAt(discovery, found).UtcDateTime);
         var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
         var editions = Editions(found, kind, target.PersonalData, today).ToList();
         var outcome = found.Outcome;

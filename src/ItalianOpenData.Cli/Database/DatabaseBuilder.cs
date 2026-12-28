@@ -295,7 +295,7 @@ public static class DatabaseBuilder
     private static void WriteDiscoveries(TableFactory table, DiscoveryFile file, Dictionary<string, string> names, HashSet<string> datasets, UrlTable urls, List<string> leftOut)
     {
         var discovery = table("discovery", "istat_code", "listed_name", "discovered_at", "platform", "transparency_url", "reason", "problem", "failures", "reader_version");
-        var finding = table("finding", "istat_code", "dataset_id", "outcome", "section_urls", "note", "without_period_withheld", "withheld_formats");
+        var finding = table("finding", "istat_code", "dataset_id", "outcome", "section_urls", "note", "without_period_withheld", "withheld_formats", "read_at");
         var edition = table("edition", "istat_code", "dataset_id", "period", "position", "whole_year", "withheld", "item_count", "files_not_loaded");
         var publication = table("publication", "id", "istat_code", "dataset_id", "period", "title", "published_on");
         var document = table("document", "publication_id", "position", "url_id", "name", "format");
@@ -311,7 +311,7 @@ public static class DatabaseBuilder
             discovery.Add(m.IstatCode, m.Name == names[m.IstatCode] ? null : m.Name, m.DiscoveredAt, m.Platform, m.TransparencyUrl, m.Reason, m.Problem, m.Failures, m.ReaderVersion);
             foreach (var d in m.Datasets.Where(d => datasets.Contains(d.Dataset)))
             {
-                finding.Add(m.IstatCode, d.Dataset, d.Outcome, JsonColumn.List(d.SectionUrls) ?? "[]", d.Note, d.WithoutPeriodWithheld, JsonColumn.List(d.WithheldFormats));
+                finding.Add(m.IstatCode, d.Dataset, d.Outcome, JsonColumn.List(d.SectionUrls) ?? "[]", d.Note, d.WithoutPeriodWithheld, JsonColumn.List(d.WithheldFormats), d.ReadAt);
                 foreach (var title in d.WithoutPeriod)
                 {
                     publication.Add(publication.Count + 1, m.IstatCode, d.Dataset, null, title, null);

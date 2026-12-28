@@ -147,7 +147,7 @@ comment on every table that needs one. The program builds the database from that
 | `region`, `province`, `municipality` | The places, with population, website and services |
 | `dataset` | A copy of the catalog of the 30 expected datasets |
 | `survey` | The last survey of each municipality: its platform, and whether a program may read it |
-| `discovery`, `finding` | The last discovery of each municipality, and how it went for each dataset |
+| `discovery`, `finding` | The last discovery of each municipality, and how it went for each dataset (`finding.read_at`: when a dataset was read alone, after the rest) |
 | `edition`, `publication`, `document` | The periods found, the publications and their files |
 | `url` | Every address, written once |
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check. `held_since`: a reading found less than the record lists; it stays until a second reading, a day later or more, says the same |

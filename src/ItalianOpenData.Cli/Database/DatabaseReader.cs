@@ -194,7 +194,7 @@ public static class DatabaseReader
         }
 
         var findings = new Dictionary<(string, string), DatasetDiscovery>();
-        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, outcome, section_urls, note, without_period_withheld, withheld_formats FROM finding ORDER BY istat_code, dataset_id"))
+        foreach (var r in Rows(connection, $"SELECT istat_code, dataset_id, outcome, section_urls, note, without_period_withheld, withheld_formats, {(HasColumn(connection, "finding", "read_at") ? "read_at" : "NULL")} FROM finding ORDER BY istat_code, dataset_id"))
         {
             var finding = new DatasetDiscovery
             {
@@ -204,6 +204,7 @@ public static class DatabaseReader
                 Note = r.TextOrNull(4),
                 WithoutPeriodWithheld = r.Int(5),
                 WithheldFormats = r.List(6) ?? [],
+                ReadAt = r.TimeOrNull(7),
             };
             findings[(r.Text(0), finding.Dataset)] = finding;
             municipalities[r.Text(0)].Datasets.Add(finding);

@@ -746,7 +746,21 @@ async Task<int> RunDiscover(IndexData index)
         }
     }
 
-    Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}");
+    // Due only because the program reads better, or looks for more, than the last time: 992 municipalities on 28 December 2026, for 1,665 sections of
+    // 34,720. Only those sections are read. One whose turn has come, or with a reading to confirm, is read whole.
+    var inPart = new Dictionary<string, MunicipalityDiscovery>(StringComparer.Ordinal);
+    if (MaxAge() is { } wholeAge && istat is null)
+    {
+        var entries = index.Repository.Municipalities.ToDictionary(m => m.Info.IstatCode, StringComparer.Ordinal);
+        inPart = selected
+            .Where(e => previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous
+                && discoverer.CanReadInPart(e, previous)
+                && Rotation.DueAt(previous.Attempt(), e.IstatCode, wholeAge) > now
+                && !(entries.TryGetValue(e.IstatCode, out var entry) && DiscoveryApplier.AwaitsSecondReading(entry, previous, now)))
+            .ToDictionary(e => e.IstatCode, e => previousDiscoveries[e.IstatCode], StringComparer.Ordinal);
+    }
+
+    Console.WriteLine($"discover: {selected.Count} municipalities on a platform with an adapter{Rotated(selected.Count, candidates.Count)}{(inPart.Count > 0 ? $"; {inPart.Count} of them only for the sections we now read better" : "")}");
     if (selected.Count == 0)
     {
         if (candidates.Count > 0)
@@ -762,7 +776,9 @@ async Task<int> RunDiscover(IndexData index)
         selected,
         CancellationToken.None,
         Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow),
-        Rotation.Stop(Deadline() - TimeSpan.FromMinutes(Number("budget", 0) / 3), () => DateTimeOffset.UtcNow));
+        Rotation.Stop(Deadline() - TimeSpan.FromMinutes(Number("budget", 0) / 3), () => DateTimeOffset.UtcNow),
+        e => inPart.GetValueOrDefault(e.IstatCode),
+        Deadline() is { } end ? () => end - DateTimeOffset.UtcNow : null);
     var done = results.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal);
     ReportStep("discover", "municipalities", new StepCount(selected.Count, results.Count, results.Count(r => Reasons.IsTemporary(r.Attempt().Reason)), selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsLeftAlone(new Uri(e.TransparencyUrl!)))));
     index.Discoveries = DiscoveryWriter.Merge(index.Discoveries, results, sections.Version, now);

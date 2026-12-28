@@ -386,4 +386,112 @@ public class DiscovererTests
         Assert.Equal((outcome, periods), (found.Outcome, found.Editions.Count));
         Assert.Equal(outcome == "section_not_found" ? [] : [Base + (subsection == "Altro" ? "personale" : "sub")], found.SectionUrls);
     }
+
+    private static readonly DateTimeOffset Today = new(2026, 12, 28, 0, 0, 0, TimeSpan.Zero);
+
+    /// <summary>Two sections, A07 and A01, on a portal of lists, and a last reading that found A01 and could not read A07.</summary>
+    private static (Discoverer Discoverer, FakePortal Server, SurveyEntry Entry, MunicipalityDiscovery Previous) TwoSections(string index)
+    {
+        var map = YamlMap.Parse(new StringReader("""
+            version: "1"
+            datasets:
+              - dataset: A07
+                sections: ["Personale > Tassi di assenza"]
+              - dataset: A01
+                sections: ["Bilanci > Bilancio preventivo"]
+            """), TransparencySections.FileName, new Diagnostics());
+        var server = new FakePortal(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Base + "trasparenzaamministrativa.aspx"] = index,
+            [Base + "absences"] = "[Tassi di assenza I trimestre 2026]",
+            [Base + "budgets"] = "[Bilancio preventivo 2026]",
+        });
+        var web = new PoliteFetcher(new HttpClient(server), new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var discoverer = new Discoverer(web, [new Lists(false)], TransparencySections.Parse(map!, Fixtures.Catalog())!, Fixtures.Catalog(), new DiscoveryOptions { MaxParallel = 1 }, () => Today, TextWriter.Null);
+        var entry = new SurveyEntry { IstatCode = "071099", Name = "Esempio", Result = "known_platform", TransparencyPlatform = "apkappa-hypersic", TransparencyUrl = Base + "trasparenzaamministrativa.aspx" };
+        var previous = new MunicipalityDiscovery
+        {
+            IstatCode = "071099",
+            Name = "Esempio",
+            Platform = "apkappa-hypersic",
+            TransparencyUrl = entry.TransparencyUrl,
+            DiscoveredAt = Today.AddDays(-9),
+            ReaderVersion = 0,
+            Datasets =
+            [
+                new DatasetDiscovery { Dataset = "A07", Outcome = "section_unreadable", SectionUrls = [Base + "absences"] },
+                new DatasetDiscovery { Dataset = "A01", Outcome = "found", SectionUrls = [Base + "budgets"], Editions = [new DiscoveredEdition { Period = "2026" }] },
+            ],
+        };
+        return (discoverer, server, entry, previous);
+    }
+
+    private const string BothSections = """<a href="absences">Tassi di assenza</a> <a href="budgets">Bilancio preventivo</a>""";
+
+    [Theory]
+    [InlineData(true)]  // the adapter reads more than it did
+    [InlineData(false)] // the dataset was added since
+    public async Task What_cannot_change_is_not_read_again(bool unreadable)
+    {
+        var (discoverer, server, entry, previous) = TwoSections(BothSections);
+        var kept = previous.Datasets[1];
+        if (!unreadable)
+        {
+            previous.Datasets.RemoveAt(0);
+        }
+
+        Assert.True(discoverer.CanReadInPart(entry, previous));
+        var result = Assert.Single(await discoverer.RunAsync([entry], CancellationToken.None, inPart: _ => previous));
+
+        Assert.Null(result.Problem);
+        Assert.Contains(Base + "absences", server.Requested);
+        Assert.DoesNotContain(Base + "budgets", server.Requested);
+        Assert.Equal(("found", Today), (result.Datasets[0].Outcome, result.Datasets[0].ReadAt));
+        Assert.Same(kept, result.Datasets[1]);
+        Assert.Equal((previous.DiscoveredAt, 1), (result.DiscoveredAt, result.ReaderVersion)); // it is read whole when its turn comes, not later
+        Assert.False(discoverer.ReaderImproved(result));
+        Assert.False(discoverer.MissesDatasets(result));
+    }
+
+    [Fact]
+    public async Task A_section_that_left_the_index_makes_the_municipality_due_whole()
+    {
+        var (discoverer, _, entry, previous) = TwoSections("""<a href="budgets">Bilancio preventivo</a>""");
+
+        var result = Assert.Single(await discoverer.RunAsync([entry], CancellationToken.None, inPart: _ => previous));
+
+        Assert.Contains("none of the sections was recognised", result.Problem);
+        Assert.Equal(Today, result.DiscoveredAt);
+    }
+
+    [Fact]
+    public void Only_a_reading_that_went_well_on_the_same_portal_is_completed_in_part()
+    {
+        var (discoverer, _, entry, previous) = TwoSections(BothSections);
+
+        entry.TransparencyUrl = "https://new.example.it/trasparenza";
+        Assert.False(discoverer.CanReadInPart(entry, previous));
+
+        entry.TransparencyUrl = previous.TransparencyUrl;
+        entry.TransparencyPlatform = "siscom";
+        Assert.False(discoverer.CanReadInPart(entry, previous));
+
+        entry.TransparencyPlatform = previous.Platform;
+        previous.Problem = "transparency root: HTTP 503";
+        Assert.False(discoverer.CanReadInPart(entry, previous));
+    }
+
+    [Theory]
+    [InlineData(-1, 3)] // less time than a reading takes: after the three that say how long, no other whole one starts
+    [InlineData(60, 5)]
+    public async Task A_long_reading_does_not_start_when_the_time_is_almost_over(int minutesLeft, int whole)
+    {
+        var (discoverer, _, entry, previous) = TwoSections(BothSections);
+        var entries = Enumerable.Range(1, 6).Select(i => new SurveyEntry { IstatCode = $"07109{i}", Name = "Esempio", Result = "known_platform", TransparencyPlatform = entry.TransparencyPlatform, TransparencyUrl = entry.TransparencyUrl }).ToList();
+
+        var results = await discoverer.RunAsync(entries, CancellationToken.None, inPart: e => e.IstatCode == "071096" ? previous : null, left: () => TimeSpan.FromMinutes(minutesLeft));
+
+        Assert.Equal(whole + 1, results.Count); // the one read in part is short: it always starts
+        Assert.Contains(results, r => r.IstatCode == "071096");
+    }
 }

@@ -124,6 +124,7 @@ CREATE TABLE finding (
   note                    TEXT,
   without_period_withheld INTEGER NOT NULL DEFAULT 0,
   withheld_formats        TEXT,                 -- JSON list
+  read_at                 TEXT,                 -- when it was read alone, after the rest of the municipality (NULL: with the rest)
   PRIMARY KEY (istat_code, dataset_id)
 ) WITHOUT ROWID;
 

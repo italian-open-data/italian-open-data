@@ -332,6 +332,15 @@ figures to watch and a list of things to try, one at a time.
    showed a waste: of a check of links that lasted 36 minutes, the last 28 went on for 8 sites. Now a check ends 5 minutes after only 8 sites are left, and
    what they still have comes first the next time.
 
+   *Fifth part done on 28 December 2026.* When a reader learnt to read more, or a dataset was added, the whole municipality was read again: all the 35 datasets,
+   for the one or two that could change. On 28 December 992 municipalities were waiting for that, for 1,665 sections of 34,720. Now only
+   those sections are read; the rest stays as it was found, with its date, and is read again when its turn comes. Tried on four municipalities, one per supplier: 4 to 8
+   seconds instead of 5 to 7 minutes for Siscom, ComWeb and jCityGov, 53 seconds instead of 15 minutes for MyCity. The effect on a whole update is still to be measured.
+   And a municipality whose supplier takes longer than the time left, by those read so far, waits for the next update: in the update of 15:54 UTC the last
+   four had kept everything else waiting for 9 minutes.
+
+   Left: the waste calendars that dozens of municipalities keep on one slow host of Halley's made the step of the services last 21 minutes instead of 10.
+
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.

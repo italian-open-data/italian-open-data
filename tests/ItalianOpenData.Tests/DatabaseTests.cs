@@ -296,6 +296,21 @@ public sealed class DatabaseTests : IDisposable
     }
 
     [Fact]
+    public void When_a_dataset_was_read_alone_is_read_back_and_a_database_without_it_still_opens()
+    {
+        var discovery = Discovery();
+        discovery.Datasets[0].ReadAt = Now.AddDays(3);
+
+        Build(Sources([], [discovery])); // it compares what it reads back
+
+        using var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite);
+        Assert.Equal(Now.AddDays(3), DatabaseReader.Discoveries(connection).Municipalities[0].Datasets[0].ReadAt);
+        using var column = new SqliteCommand("ALTER TABLE finding DROP COLUMN read_at", connection);
+        column.ExecuteNonQuery();
+        Assert.Null(DatabaseReader.Discoveries(connection).Municipalities[0].Datasets[0].ReadAt);
+    }
+
+    [Fact]
     public void Pages_of_services_are_read_back_and_a_database_without_them_still_opens()
     {
         var places = new ServicePage { IstatCode = "071020", Dataset = "A01", Url = "https://example.it/luoghi", Outcome = "found", Items = 16, IsTotal = true, ReadAt = Now.AddDays(-7), AttemptedAt = Now, Reason = "unreachable", Problem = "no answer", Failures = 1, ReaderVersion = 1 };

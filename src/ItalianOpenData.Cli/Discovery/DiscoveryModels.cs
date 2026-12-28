@@ -207,6 +207,9 @@ public sealed class DatasetDiscovery
     public List<string> WithheldFormats { get; set; } = [];
 
     public string? Note { get; set; }
+
+    /// <summary>When this dataset was read, if after the rest of the municipality (<see cref="Discoverer.CanReadInPart"/>); null: with the rest.</summary>
+    public DateTimeOffset? ReadAt { get; set; }
 }
 
 public sealed class DiscoveredEdition

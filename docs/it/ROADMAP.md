@@ -332,6 +332,15 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    uno spreco: in un controllo dei link durato 36 minuti, gli ultimi 28 sono serviti per 8 siti. Ora un controllo finisce 5 minuti dopo che restano solo 8 siti, e
    quello che manca passa per primo la volta dopo.
 
+   *Quinta parte fatta il 28 dicembre 2026.* Quando un lettore imparava a leggere di più, o si aggiungeva un dato, si rileggeva il comune intero: tutti i 35 dati,
+   per l'uno o i due che potevano cambiare. Il 28 dicembre lo aspettavano 992 comuni, per 1.665 sezioni su 34.720. Ora si leggono solo
+   quelle sezioni; il resto rimane come è stato trovato, con la sua data, e si rilegge quando arriva il suo turno. Provato su quattro comuni, uno per fornitore: da 4 a 8
+   secondi invece di 5-7 minuti per Siscom, ComWeb e jCityGov, 53 secondi invece di 15 minuti per MyCity. L'effetto su un giro intero è ancora da misurare.
+   E un comune il cui fornitore richiede più del tempo rimasto, a giudicare da quelli già letti, aspetta il giro dopo: nel giro delle 15:54 UTC gli ultimi
+   quattro avevano fatto aspettare tutto il resto per 9 minuti.
+
+   Resta: i calendari dei rifiuti che decine di comuni tengono su un solo host lento di Halley hanno fatto durare il passo dei servizi 21 minuti invece di 10.
+
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.

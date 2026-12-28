@@ -146,7 +146,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `region`, `province`, `municipality` | I luoghi, con popolazione, sito e servizi |
 | `dataset` | Una copia del catalogo dei 30 dati attesi |
 | `survey` | L'ultimo censimento di ogni comune: piattaforma, e se un programma può leggerla |
-| `discovery`, `finding` | L'ultima scoperta di ogni comune, e com'è andata per ogni dato |
+| `discovery`, `finding` | L'ultima scoperta di ogni comune, e com'è andata per ogni dato (`finding.read_at`: quando un dato è stato letto da solo, dopo il resto) |
 | `edition`, `publication`, `document` | I periodi trovati, le pubblicazioni e i loro file |
 | `url` | Ogni indirizzo, scritto una volta sola |
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare. `held_since`: una lettura ha trovato meno di quanto la scheda elenca; la scheda resta finché una seconda lettura, almeno un giorno dopo, dice lo stesso |

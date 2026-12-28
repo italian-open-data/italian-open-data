@@ -1,3 +1,5 @@
+using System.Diagnostics;
+using System.Collections.Concurrent;
 using System.Text.RegularExpressions;
 using ItalianOpenData.Discovery.Adapters;
 using ItalianOpenData.Model;
@@ -89,6 +91,21 @@ public sealed partial class Discoverer
         previous.Problem is null
         && _sections.Targets.Any(t => _catalog.Dataset(t.Dataset) is not null && previous.Datasets.All(d => d.Dataset != t.Dataset));
 
+    /// <summary>
+    /// Whether a municipality that is due only because we read better, or look for more, than the last time can be read in part: the
+    /// datasets that can change, on the index that worked, while the others stay as they were found.
+    /// </summary>
+    public bool CanReadInPart(SurveyEntry entry, MunicipalityDiscovery previous) =>
+        previous.Problem is null
+        && previous.Platform == entry.TransparencyPlatform
+        && _adapters.TryGetValue(previous.Platform, out var adapter)
+        && Address(entry) is { } transparency
+        && Uri.TryCreate(previous.TransparencyUrl, UriKind.Absolute, out var read) && (read == adapter.Root(transparency) || read == adapter.OtherRoot(transparency));
+
+    /// <summary>A dataset nobody looked for the last time, or that this version of the adapter may read better.</summary>
+    private static bool CanChange(ITransparencyAdapter adapter, MunicipalityDiscovery previous, DatasetDiscovery? found) =>
+        found is null || (previous.ReaderVersion < adapter.ReaderVersion && (found.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable) || adapter.ReadsMoreOf(found)));
+
     private const string NoneRecognised = "none of the sections was recognised";
 
     private const string NotFound = "HTTP 404";
@@ -96,29 +113,49 @@ public sealed partial class Discoverer
     /// <summary>Reads many municipalities at once, few of each provider. Those of a provider that keeps asking to slow down are left for the next run.</summary>
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     /// <param name="stopSlow">The same for those of slow providers, which take up to 25 minutes each: earlier, to end near the time budget.</param>
-    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null, Func<bool>? stopSlow = null)
+    /// <param name="inPart">The last discovery of a municipality to read only in part (<see cref="CanReadInPart"/>); null for one to read whole.</param>
+    /// <param name="left">What is left of the time budget: a municipality whose platform takes longer, by those read so far, waits for the next run.</param>
+    public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null, Func<bool>? stopSlow = null,
+        Func<SurveyEntry, MunicipalityDiscovery?>? inPart = null, Func<TimeSpan>? left = null)
     {
+        var pace = new ConcurrentDictionary<string, (int Count, TimeSpan Total)>(StringComparer.Ordinal);
         var results = await LaneQueue.RunAsync(
             entries,
             entry => Address(entry) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
             _options.MaxParallel,
-            entry => DiscoverAndLogAsync(entry, cancellationToken),
-            skip: entry => Address(entry) is { } url && _web.Providers.IsLeftAlone(url),
+            ReadAndTimeAsync,
+            skip: entry => (Address(entry) is { } url && _web.Providers.IsLeftAlone(url)) || EndsTooLate(entry),
             stop,
             _options.SlowPatience is { } patience
                 ? new SlowTail<SurveyEntry>(entry => Address(entry) is { } url && _web.Providers.IsSlow(url), patience, () => DateTimeOffset.UtcNow, stopSlow)
                 : null);
         return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
+
+        async Task<MunicipalityDiscovery> ReadAndTimeAsync(SurveyEntry entry)
+        {
+            var (previous, watch) = (inPart?.Invoke(entry), Stopwatch.StartNew());
+            var result = await DiscoverAndLogAsync(entry, previous, cancellationToken);
+            if (previous is null && result.Problem is null)
+            {
+                pace.AddOrUpdate(result.Platform, (1, watch.Elapsed), (_, before) => (before.Count + 1, before.Total + watch.Elapsed));
+            }
+
+            return result;
+        }
+
+        // On 28 December 2026 one site of 28 minutes, started just before the end, kept a whole update waiting. Three readings say how long a platform takes.
+        bool EndsTooLate(SurveyEntry entry) =>
+            left is not null && pace.TryGetValue(entry.TransparencyPlatform ?? "", out var platform) && platform.Count >= 3 && platform.Total / platform.Count > left() && inPart?.Invoke(entry) is null;
     }
 
     private static Uri? Address(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) ? url : null;
 
-    private async Task<MunicipalityDiscovery> DiscoverAndLogAsync(SurveyEntry entry, CancellationToken cancellationToken)
+    private async Task<MunicipalityDiscovery> DiscoverAndLogAsync(SurveyEntry entry, MunicipalityDiscovery? previous, CancellationToken cancellationToken)
     {
         MunicipalityDiscovery result;
         try
         {
-            result = await DiscoverAsync(entry, cancellationToken);
+            result = await DiscoverAsync(entry, cancellationToken, previous);
         }
         catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
         {
@@ -137,13 +174,14 @@ public sealed partial class Discoverer
         lock (_logLock)
         {
             var found = result.Datasets.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
-            _log.WriteLine($"  {result.IstatCode} {result.Name,-30} {found,2}/{result.Datasets.Count} datasets found {result.Problem}");
+            _log.WriteLine($"  {result.IstatCode} {result.Name,-30} {found,2}/{result.Datasets.Count} datasets found {(previous is null ? "" : "(read again in part) ")}{result.Problem}");
         }
 
         return result;
     }
 
-    public async Task<MunicipalityDiscovery> DiscoverAsync(SurveyEntry entry, CancellationToken cancellationToken)
+    /// <param name="previous">The last discovery, to read only what can change in it; null to read everything.</param>
+    public async Task<MunicipalityDiscovery> DiscoverAsync(SurveyEntry entry, CancellationToken cancellationToken, MunicipalityDiscovery? previous = null)
     {
         var result = new MunicipalityDiscovery
         {
@@ -167,13 +205,24 @@ public sealed partial class Discoverer
         }
 
         result.ReaderVersion = adapter.ReaderVersion;
+        if (previous is not null)
+        {
+            await ReadAsync(result, adapter, new Uri(previous.TransparencyUrl!), previous, cancellationToken);
+            if (result.Problem is null)
+            {
+                result.DiscoveredAt = previous.DiscoveredAt; // its turn to be read whole comes when it would have come
+            }
+
+            return result;
+        }
+
         var root = adapter.Root(transparency);
-        await ReadAsync(result, adapter, root, cancellationToken);
+        await ReadAsync(result, adapter, root, null, cancellationToken);
         if ((result.Problem?.Contains(NotFound, StringComparison.Ordinal) == true || result.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true)
             && adapter.OtherRoot(transparency) is { } other && other != root)
         {
             var second = new MunicipalityDiscovery { IstatCode = result.IstatCode, Name = result.Name, Platform = result.Platform, DiscoveredAt = result.DiscoveredAt, ReaderVersion = result.ReaderVersion };
-            await ReadAsync(second, adapter, other, cancellationToken);
+            await ReadAsync(second, adapter, other, null, cancellationToken);
             return second.Problem is null ? second : result;
         }
 
@@ -181,7 +230,7 @@ public sealed partial class Discoverer
     }
 
     /// <summary>Reads the sections from an index into a discovery, or says why it could not.</summary>
-    private async Task ReadAsync(MunicipalityDiscovery result, ITransparencyAdapter adapter, Uri root, CancellationToken cancellationToken)
+    private async Task ReadAsync(MunicipalityDiscovery result, ITransparencyAdapter adapter, Uri root, MunicipalityDiscovery? previous, CancellationToken cancellationToken)
     {
         var run = new Run(this, adapter);
         result.TransparencyUrl = root.AbsoluteUri;
@@ -198,6 +247,7 @@ public sealed partial class Discoverer
         }
 
         run.Index = rootPage;
+        var lost = false; // in part: a section that was there the last time is not on the index
         foreach (var target in _sections.Targets)
         {
             var dataset = _catalog.Dataset(target.Dataset);
@@ -206,7 +256,21 @@ public sealed partial class Discoverer
                 continue;
             }
 
-            result.Datasets.Add(await DiscoverDatasetAsync(run, rootPage, target, dataset, cancellationToken));
+            var before = previous?.Datasets.Find(d => d.Dataset == target.Dataset);
+            if (previous is not null && !CanChange(adapter, previous, before))
+            {
+                result.Datasets.Add(before!);
+                continue;
+            }
+
+            var found = await DiscoverDatasetAsync(run, rootPage, target, dataset, cancellationToken);
+            if (previous is not null)
+            {
+                found.ReadAt = _clock();
+            }
+
+            result.Datasets.Add(found);
+            lost |= found.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionNotFound) && before is { SectionUrls.Count: > 0 };
         }
 
         // The provider stopped answering halfway: what was not read would look like something missing.
@@ -227,7 +291,7 @@ public sealed partial class Discoverer
         // A portal always has some of these sections: when not one is recognised, the page was most
         // likely served incomplete (a server hiccup, a maintenance page). Reporting it as a problem
         // keeps `iod apply` from turning a bad night into a dozen "missing" records.
-        if (result.Datasets.Count > 0 && result.Datasets.All(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionNotFound)))
+        if (lost || (result.Datasets.Count > 0 && result.Datasets.All(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionNotFound))))
         {
             result.Problem = $"transparency root: {NoneRecognised} on the page (it may have been served incomplete); try again later";
         }

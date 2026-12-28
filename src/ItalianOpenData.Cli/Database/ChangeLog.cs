@@ -90,9 +90,9 @@ public static class ChangeLog
                     continue; // a dataset the program did not look for
                 }
 
-                var has = Periods(d);
-                changes.AddRange(has.Except(had, StringComparer.Ordinal).Select(p => new ChangeRow(run, m.DiscoveredAt, "edition", m.IstatCode, d.Dataset, null, "period", null, p)));
-                changes.AddRange(had.Except(has, StringComparer.Ordinal).Select(p => new ChangeRow(run, m.DiscoveredAt, "edition", m.IstatCode, d.Dataset, null, "period", p, null)));
+                var (has, at) = (Periods(d), d.ReadAt ?? m.DiscoveredAt);
+                changes.AddRange(has.Except(had, StringComparer.Ordinal).Select(p => new ChangeRow(run, at, "edition", m.IstatCode, d.Dataset, null, "period", null, p)));
+                changes.AddRange(had.Except(has, StringComparer.Ordinal).Select(p => new ChangeRow(run, at, "edition", m.IstatCode, d.Dataset, null, "period", p, null)));
             }
         }
 
