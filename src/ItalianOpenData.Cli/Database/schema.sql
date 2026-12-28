@@ -325,11 +325,14 @@ CREATE TABLE national_count (
                                                 -- defibrillator_always (reached at any hour), defibrillator (not said);
                                                 -- traffic_cameras: allowed to watch its limited traffic zone with them;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);
-                                                -- vote: the municipality voted; report: years with a report, on its own page
+                                                -- vote: the municipality voted; report: years with a report, on its own page;
+                                                -- calendar: of the waste collection, one for each zone: no row is no answer
   item_count      INTEGER NOT NULL,
   edition         TEXT,                         -- vote: the last day the municipality is in; its file has this day in place
-                                                -- of data_date in national_source.address; report: 31 December of the last year
-  code            TEXT,                         -- the publisher's code of the municipality, {code} in national_source.municipality_page
+                                                -- of data_date in national_source.address; report: 31 December of the last year;
+                                                -- calendar: 31 December of its year, null when the page does not say
+  code            TEXT,                         -- the publisher's code of the municipality, {code} in national_source.municipality_page;
+                                                -- calendar: what leads to it there, null when there are several
   read_at         TEXT,                         -- of a report, when that page was read; null: not yet, and the count says nothing
   PRIMARY KEY (istat_code, source_id, kind)
 ) WITHOUT ROWID;

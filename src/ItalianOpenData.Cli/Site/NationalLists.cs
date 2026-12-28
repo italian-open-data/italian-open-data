@@ -32,7 +32,7 @@ public static class NationalLists
                 .ToLookup(s => s.Istat, s => s.Source, StringComparer.Ordinal);
             _electric = lists.Exists(s => s is { Dataset: Electric, ReadAt: not null });
             _none = lists.SelectMany(s => s.Municipalities.Where(c => c is { Code: not null, ReadAt: not null, Count: 0 }).Select(c => (c.IstatCode, s.Dataset))).ToHashSet();
-            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.Key is not (Traffic or Electric) && g.All(s => s is { ReadAt: not null, Region: null })).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
+            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.Key is not (Traffic or Electric or WasteCalendars.Dataset) && g.All(s => s is { ReadAt: not null, Region: null })).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
         }
 
         /// <summary>Whether a municipality that is in no list about this dataset has none of it: when they were all read, or its own page says so.</summary>
@@ -105,14 +105,14 @@ public static class NationalLists
             return new DirectLink(votes.LandingPage, Date(source)[..4], null);
         }
 
-        return source is null ? null : new DirectLink(OwnPage(source, reading.Score) ?? source.List.LandingPage, IsPerMunicipality(source) ? Date(source) : null, null);
+        return source is null ? null : new DirectLink(OwnPage(source, reading.Score) ?? source.List.LandingPage, IsPerMunicipality(source) && !HasNoYear(source) ? Date(source) : null, null);
     }
 
     /// <summary>The publisher's page of this municipality; null when there is none, or when the publisher still knows it as the ones it was born from.</summary>
     public static string? OwnPage(Source source, MunicipalityScore m)
     {
         var region = Array.FindIndex(NationalPlaces.Regions, r => m.Region.StartsWith(r, StringComparison.OrdinalIgnoreCase)) + 1;
-        return region == 0 || source.List.MunicipalityPage is not { } page || source.Counts.All(c => c.Kind == Former)
+        return region == 0 || source.List.MunicipalityPage is not { } page || source.Counts.All(c => c.Kind == Former) || (source.Counts[0].Code is null && page.Contains(NationalPages.CodeMark, StringComparison.Ordinal))
             ? null
             : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal)
                 .Replace("{istat_number}", m.IstatCode.TrimStart('0'), StringComparison.Ordinal).Replace(NationalPages.CodeMark, source.Counts[0].Code, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
@@ -124,19 +124,27 @@ public static class NationalLists
 
     private static bool IsVote(Source source) => source.Counts[0].Kind == Vote;
 
+    private static bool IsCalendar(Source source) => source.Counts[0].Kind == WasteCalendars.Kind;
+
+    /// <summary>Whether what the list has here was good for a year that is over.</summary>
+    public static bool IsOver(Source source, DateOnly today) => IsCalendar(source) && WasteCalendars.IsOver(source.Counts[0], today);
+
     /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
     public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
 
-    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras or NationalReaders.Coverage || Zone(source) is not null;
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or WasteCalendars.Kind or NationalReaders.TrafficCameras or NationalReaders.Coverage || Zone(source) is not null;
 
     /// <summary>"zone 2", or "zone 2-3" for a municipality in two; null when the list is not of the earthquake zones.</summary>
     private static string? Zone(Source source) => source.Counts[0].Kind.StartsWith(NationalReaders.SeismicZone, StringComparison.Ordinal) ? $"{L.T("zone", "zona")} {string.Join('-', source.Counts.Select(c => c.Kind[^1]))}" : null;
+
+    /// <summary>A calendar whose page does not say the year: the day we read it is not the one it is of.</summary>
+    private static bool HasNoYear(Source source) => IsCalendar(source) && source.Counts[0].Edition is null;
 
     /// <summary>Read page by page: a municipality can be still to read.</summary>
     private static bool IsByPage(NationalSourceState list) => HasNoFile(list) && list.Municipalities.Exists(c => c.Kind == Report);
 
     /// <summary>There are only pages, or a search: the address is not a file for a person.</summary>
-    private static bool HasNoFile(NationalSourceState list) => list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false;
+    private static bool HasNoFile(NationalSourceState list) => list.Dataset == WasteCalendars.Dataset || (list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false);
 
     /// <summary>Whether a list of one region, or of one autonomous province, is about this municipality.</summary>
     private static bool IsAbout(NationalSourceState list, MunicipalityScore m) => list.Region is { } area && (m.Region.StartsWith(area, StringComparison.OrdinalIgnoreCase) || (OfProvince(list) && m.Province.StartsWith(area, StringComparison.OrdinalIgnoreCase)));
@@ -144,7 +152,7 @@ public static class NationalLists
     private static bool OfProvince(NationalSourceState list) => NationalPlaces.AutonomousProvinces.Contains(list.Region);
 
     /// <summary>The day of the data, or the year when they are of a whole one; the day we read them, when the publisher gives none.</summary>
-    private static string Date(Source source) => source.Counts[0] is { Kind: Report, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
+    private static string Date(Source source) => source.Counts[0] is { Kind: Report or WasteCalendars.Kind, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
         : source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
         : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind is Employees or NationalReaders.Taxpayer)
         ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate ?? (source.List.ReadAt is { } read ? DateOnly.FromDateTime(read.UtcDateTime) : null):yyyy-MM-dd}");
@@ -167,7 +175,7 @@ public static class NationalLists
         reading.National.Where(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage)).OrderByDescending(s => IsVote(s) ? s.Counts[0].Edition : null).ThenBy(IsPerMunicipality);
 
     /// <summary>One list, among the sources of a municipality.</summary>
-    public static DataSource AsSource(Source source, MunicipalityScore m)
+    public static DataSource AsSource(Source source, MunicipalityScore m, DateOnly today)
     {
         var (list, vote) = (source.List, IsVote(source));
         var links = new List<SourceLink>();
@@ -184,11 +192,11 @@ public static class NationalLists
 
         var counted = !vote && !IsPerMunicipality(source);
         var title = L.It ? list.TitleIt ?? list.Title : list.Title;
-        return new DataSource(ShortName(list.Id, list.Publisher), "list", list.Publisher, "ok",
+        return new DataSource(ShortName(list.Id, list.Publisher), "list", list.Publisher, IsOver(source, today) ? "expired" : "ok",
             counted ? $"{title}: {string.Join(" · ", source.Counts.Select(c => $"{Num(c.Count)} {Kind(c.Kind, c.Count)}"))}" : source.Counts.Any(c => c.Kind == Group) ? $"{title}, {L.T("figures of several municipalities together", "dati di più comuni insieme")}" : Zone(source) is { } zone ? $"{title}: {zone}" : title, links)
         {
             Count = counted ? source.Counts.Where(c => c.Kind is not ("hotspot_faulty" or "hotspot_unknown")).Sum(c => c.Count) : null,
-            Period = Date(source),
+            Period = HasNoYear(source) ? null : Date(source),
             Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote || source.Counts[0].Kind is NationalReaders.Taxpayer or NationalReaders.Coverage ? Date(source)[..4] : Zone(source),
             License = list.License,
         };
@@ -213,11 +221,11 @@ public static class NationalLists
         }
 
         b.Append($"<section class=\"card\" id=\"national\"><h2>{L.T("From the national and regional lists", "Dagli elenchi nazionali e regionali")}</h2>");
-        b.Append($"<p class=\"note\">{L.T("What ministries, national bodies and regions publish about this municipality. We lead to the official data.", "Che cosa pubblicano i ministeri, gli enti nazionali e le Regioni su questo comune. Noi portiamo ai dati ufficiali.")}</p>");
+        b.Append($"<p class=\"note\">{L.T("What ministries, national bodies, regions and the companies that collect the waste publish about this municipality. We lead to the official data.", "Che cosa pubblicano i ministeri, gli enti nazionali, le Regioni e i gestori dei rifiuti su questo comune. Noi portiamo ai dati ufficiali.")}</p>");
         foreach (var (place, d) in reading.Score.Datasets.Index())
         {
             var own = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
-            if (own.Count == 0 && !input.National!.Sources.Exists(s => s.Dataset == d.Id && s.ReadAt is not null))
+            if (own.Count == 0 && (d.Id == WasteCalendars.Dataset || !input.National!.Sources.Exists(s => s.Dataset == d.Id && s.ReadAt is not null)))
             {
                 continue;
             }
@@ -289,7 +297,8 @@ public static class NationalLists
         {
             var own = OwnPage(source, m);
             b.Append(own is null ? $"<b>{title}</b>" : $"<a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>{title}</b></a>");
-            b.Append(source.Counts.Any(c => c.Kind is Own or NationalReaders.TrafficCameras) ? ""
+            b.Append(source.Counts.Any(c => c.Kind is Own or NationalReaders.TrafficCameras) || source.Counts[0] is { Kind: WasteCalendars.Kind, Count: 1 } ? ""
+                : IsCalendar(source) ? $" <small class=\"sub\">{L.T($"{Num(source.Counts[0].Count)}, by zone or by user", $"{Num(source.Counts[0].Count)}, per zona o per utenza")}</small>"
                 : Zone(source) is { } zone ? $": {zone}"
                 : source.Counts[0] is { Kind: Report } reports ? $" <small class=\"sub\">{(reports.Count == 1 ? L.T("one year", "un anno") : L.T($"{Num(reports.Count)} years", $"{Num(reports.Count)} anni"))}</small>"
                 : source.Counts.Any(c => c.Kind == Group) ? $" <small class=\"sub\">{L.T("figures of several municipalities together", "dati di più comuni insieme")}</small>"
@@ -302,7 +311,7 @@ public static class NationalLists
             b.Append(OwnPage(source, m) is { } own ? $" · <a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("see them", "vedi quali")}</a>" : "");
         }
 
-        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(list.DataDate is null ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
+        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(IsCalendar(source) && !HasNoYear(source) ? L.T("for", "per il") : list.DataDate is null || IsCalendar(source) ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{(IsCalendar(source) ? L.T("The page of the company", "La pagina del gestore") : L.T("The official list", "L'elenco ufficiale"))}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
             var format = source.Counts[0].Kind is NationalReaders.Parking or NationalReaders.Charging ? "JSON" : Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";

@@ -389,3 +389,174 @@ pages:
     due: 06-30
     publisher: Ministero dell'Interno
     landing_page: https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38
+
+# The calendars of the waste collection (dataset B03), from the companies that collect it: one page of theirs leads to the calendar of
+# tens of municipalities. Kept for each municipality: the link, its year when the page says it, and how many calendars there are (a town
+# can have one for each zone: then the site leads to the page with all of them). Never the calendar itself.
+#
+#   address:         the page; {version}, version_page, version_pattern, edition_page and file_pattern are as above: a page for each year.
+#                    With the calendars of two years, the one good today is taken
+#   link_pattern:    regular expression, tried on every link of the page written as "address text", and on every choice of a list, "value
+#                    text". Its groups: name, of the municipality; code, what goes in place of {code}; year, if it is there
+#   municipality_page:  where the calendar is: the file, or the company's page of the municipality. {code} is what link_pattern finds
+#   provinces:       the first three digits of the ISTAT codes of the municipalities it serves: a name is looked for only there. It can also
+#                    have the name of a zone after it, or be only the first words, when no other municipality there begins with them
+#   names:           what the company calls some municipalities, when it is neither; and, with a dot in it, a short form it uses in any name
+#
+# The calendars of the others are still to be looked for on the municipalities' own sites (studies/waste-calendar).
+calendars:
+  - id: calendar-savno
+    address: https://www.savnoservizi.it/it/avvisi-e-download/download/calendari
+    link_pattern: '/admin/downloadcalendari/download/(?<code>\d+\?f=open) Calendario Savno (?<year>\d{4}) per il comune di (?<name>.+)$'
+    municipality_page: https://www.savnoservizi.it/admin/downloadcalendari/download/{code}
+    provinces: ['026']
+    publisher: Savno
+    landing_page: https://www.savnoservizi.it/it/avvisi-e-download/download/calendari
+  - id: calendar-contarina
+    address: https://contarina.it/cittadino/raccolta-differenziata/eco-calendario
+    link_pattern: '^/files/ecocalendari/(?<code>\d+_allegato_alta_(?<name>[^/]+?)(?:_F?CS|_CU|_FM)?_(?<year>\d{4})\.pdf)'
+    municipality_page: https://contarina.it/files/ecocalendari/{code}
+    provinces: ['026']
+    names:
+      Godego: Castello di Godego
+      Pieve: Pieve del Grappa
+      SanBiagio: San Biagio di Callalta
+      SanZenone: San Zenone degli Ezzelini
+      Castelfranco: Castelfranco Veneto
+    publisher: Contarina
+    landing_page: https://contarina.it/cittadino/raccolta-differenziata/eco-calendario
+  - id: calendar-etra
+    address: https://www.etraspa.it/calendari-la-raccolta-differenziata-{version}
+    version_page: https://www.etraspa.it/
+    version_pattern: '/calendari-la-raccolta-differenziata-(\d{4})'
+    link_pattern: '/sites/etraspa\.it/files/(?<code>[^/]+\.pdf) (?<name>.+)$'
+    municipality_page: https://www.etraspa.it/sites/etraspa.it/files/{code}
+    provinces: ['024', '028', '026']
+    publisher: Etra
+    landing_page: https://www.etraspa.it/
+  - id: calendar-ecoambiente-rovigo
+    address: https://www.ecoambienterovigo.it/calendari-di-raccolta-rifiuti/calendari-di-raccolta-rifiuti-{version}
+    version_page: https://www.ecoambienterovigo.it/
+    version_pattern: '/calendari-di-raccolta-rifiuti/calendari-di-raccolta-rifiuti-(\d{4})"'
+    edition_page: https://www.ecoambienterovigo.it/calendari-di-raccolta-rifiuti/calendari-di-raccolta-rifiuti-{version}
+    file_pattern: '/calendari-di-raccolta-rifiuti/calendari-di-raccolta-rifiuti-(\d{4}/[^/"]+/\d+-calendari-e-servizi-nel-tuo-comune-per-utenze-domestiche[^/"]*)"'
+    link_pattern: '^/images/allegati/calendari_raccolta/(?<code>(?<year>\d{4})/UD/[^/]+\.pdf) (?<name>.+)$'
+    municipality_page: https://www.ecoambienterovigo.it/images/allegati/calendari_raccolta/{code}
+    provinces: ['029']
+    names:
+      Ariano Polesine: Ariano nel Polesine
+    publisher: Ecoambiente
+    landing_page: https://www.ecoambienterovigo.it/
+  - id: calendar-esacom
+    address: https://www.esacom.it/raccolta-differenziata/calendari
+    link_pattern: '^/raccolta-differenziata/calendari/(?<code>\S+) Comune di (?<name>.+?)(?: -)? Calendario (?<year>\d{4})'
+    municipality_page: https://www.esacom.it/raccolta-differenziata/calendari/{code}
+    provinces: ['023']
+    names:
+      'S.': San
+    publisher: Esa-Com
+    landing_page: https://www.esacom.it/raccolta-differenziata/calendari
+  - id: calendar-gea
+    address: https://gea-pn.it/download/ecocalendari/
+    link_pattern: '/wp-content/uploads/(?<code>\d{4}/\d{2}/Calendario-(?!Ecocentro)(?<name>[^/]+?)-(?<year>\d{4})[^/]*\.pdf)'
+    municipality_page: https://gea-pn.it/wp-content/uploads/{code}
+    provinces: ['093']
+    names:
+      Vito-DAsio: Vito d'Asio
+    publisher: GEA
+    landing_page: https://gea-pn.it/download/ecocalendari/
+  - id: calendar-net
+    address: https://www.netaziendapulita.it/
+    link_pattern: '^/comuni/(?<code>[^/]+)/ (?<name>.+)$'
+    municipality_page: https://www.netaziendapulita.it/comuni/{code}/
+    provinces: ['030', '032']
+    publisher: NET
+    landing_page: https://www.netaziendapulita.it/
+  - id: calendar-conservco
+    address: https://www.conservco.it/it/calendari-raccolta-{version}/
+    version_page: https://www.conservco.it/
+    version_pattern: '/it/calendari-raccolta-(\d{4})/'
+    link_pattern: '^/media/(?<code>\d+/(?<name>[^/]+?)-(?<year>\d{4})\.pdf)'
+    municipality_page: https://www.conservco.it/media/{code}
+    provinces: ['103', '003']
+    names:
+      vanzone-san-carlo: Vanzone con San Carlo
+    publisher: ConSer VCO
+    landing_page: https://www.conservco.it/
+  - id: calendar-scs
+    address: https://scsivrea.it/calendario-2-0/
+    link_pattern: '/calendario-2-0/(?<code>[^/]+)/ (?<name>.+)$'
+    municipality_page: https://scsivrea.it/calendario-2-0/{code}/
+    provinces: ['001']
+    names:
+      C.se: Canavese
+      Perosa: Perosa Canavese
+    publisher: SCS Ivrea
+    landing_page: https://scsivrea.it/calendario-2-0/
+  - id: calendar-sea
+    address: https://www.consorziosea.it/comuni/
+    link_pattern: '/comuni/(?!comunilista)(?<code>[^/]+)/ (?<name>.+)$'
+    municipality_page: https://www.consorziosea.it/comuni/{code}/
+    provinces: ['004']
+    publisher: Consorzio SEA
+    landing_page: https://www.consorziosea.it/comuni/
+  - id: calendar-sat
+    address: https://www.satservizi.org/
+    link_pattern: '/comune/(?<code>[^/]+)/ (?<name>.+)$'
+    municipality_page: https://www.satservizi.org/comune/{code}/
+    provinces: ['009']
+    names:
+      Castelvecchio Rocca Barbena: Castelvecchio di Rocca Barbena
+    publisher: SAT
+    landing_page: https://www.satservizi.org/
+  - id: calendar-garda-uno
+    address: https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-{version}
+    version_page: https://www.gardauno.it/
+    version_pattern: '/eco-calendari-(\d{4})'
+    link_pattern: '^/media/(?<code>\d+/(?:calendario-)?(?<name>[a-z-]+?)(?:-a3|-web)?-?(?<year>\d{4})[^/ ]*\.pdf)'
+    municipality_page: https://www.gardauno.it/media/{code}
+    provinces: ['017']
+    names:
+      gardone: Gardone Riviera
+    publisher: Garda Uno
+    landing_page: https://www.gardauno.it/it/servizi/igiene-urbana
+  # Its page of a municipality says which waste is collected next, and on which day.
+  - id: calendar-servizi-comunali
+    address: https://www.servizicomunali.it/area-cittadini/
+    link_pattern: '^comune-di-\S+ Comune di (?<code>(?<name>.+))$'
+    municipality_page: https://www.rumentologo.it/prossima_raccolta.php?comune={code}
+    provinces: ['016', '017', '097', '015', '108', '019']
+    publisher: Servizi Comunali
+    landing_page: https://www.rumentologo.it/
+  - id: calendar-aspm
+    address: https://www.aspmambientale.it/raccolta-porta-a-porta/
+    link_pattern: '^/raccolta-porta-a-porta/(?!umido|plastica|vetr|carta|secco)(?<code>[^/]+)/ (?<name>.+)$'
+    municipality_page: https://www.aspmambientale.it/raccolta-porta-a-porta/{code}/
+    provinces: ['019']
+    publisher: ASPM Soresina
+    landing_page: https://www.aspmambientale.it/raccolta-porta-a-porta/
+  - id: calendar-aimag
+    address: https://www.aimag.it/rifiuti/calendari-pap/
+    link_pattern: '//www\.aimag\.it/(?<code>rifiuti/[^/]+/[^/]*?(?:nel-comune-di-|nel-territorio-di-|porta-a-porta-a-|comune-)(?<name>[^/]+?)(?:-con-sperimentazione[^/]*|-raccolta-porta[^/]*)?/) Calendari$'
+    municipality_page: https://www.aimag.it/{code}
+    provinces: ['036']
+    publisher: AIMAG
+    landing_page: https://www.aimag.it/rifiuti/calendari-pap/
+  - id: calendar-geofor
+    address: https://www.geofor.it/
+    link_pattern: '^(?<code>[a-z-]+) (?<name>\S.*)$'
+    municipality_page: https://www.geofor.it/{code}/
+    provinces: ['050']
+    names:
+      'S.': San
+    publisher: Geofor
+    landing_page: https://www.geofor.it/
+  - id: calendar-picenambiente
+    address: https://www.picenambiente.it/ecocalendari-{version}/
+    version_page: https://www.picenambiente.it/
+    version_pattern: '/ecocalendari-(\d{4})/'
+    link_pattern: '/download/(?<code>ecocalendario-(?<year>\d{4})-(?<name>[^/]+))/ '
+    municipality_page: https://www.picenambiente.it/download/{code}/
+    provinces: ['044', '109']
+    publisher: Picenambiente
+    landing_page: https://www.picenambiente.it/

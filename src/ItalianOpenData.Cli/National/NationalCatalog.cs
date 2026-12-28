@@ -28,6 +28,9 @@ public enum NationalReader
     SeismicZones,
     Hospitals,
     Broadband,
+
+    /// <summary>The pages of the section "calendars" of the catalog: <see cref="WasteCalendars"/>.</summary>
+    Calendars,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -38,9 +41,10 @@ public enum NationalReader
 /// </param>
 /// <param name="Region">For the list of one region only, or of one autonomous province: the others have no answer from it. Null: all of Italy.</param>
 /// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
+/// <param name="Calendars">For the page of a company that collects the waste: how to read it.</param>
 /// <param name="EditionPage">For a publisher with a page for each edition: its address, with the name of the edition in place of <see cref="VersionMark"/>. The file is then the first <paramref name="FilePattern"/> finds in it; its groups "year" and "quarter", if any, say of when the data are.</param>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null, string? EditionPage = null, Regex? FilePattern = null)
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231", string? Region = null, string? EditionPage = null, Regex? FilePattern = null, CalendarRules? Calendars = null)
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -66,13 +70,13 @@ public sealed class NationalCatalog
     {
         map.String("version", required: true);
         var sources = new List<NationalSource>();
-        foreach (var item in map.MapList("sources", required: true))
+        foreach (var (item, calendars) in map.MapList("sources", required: true).Select(i => (i, false)).Concat(map.MapList("calendars").Select(i => (i, true))))
         {
             var id = item.String("id", required: true);
-            var dataset = item.String("dataset", required: true);
-            var reader = item.Enum<NationalReader>("reader", required: true);
-            var title = item.String("title", required: true);
-            var titleIt = item.String("title_it");
+            var dataset = calendars ? WasteCalendars.Dataset : item.String("dataset", required: true);
+            var reader = calendars ? NationalReader.Calendars : item.Enum<NationalReader>("reader", required: true);
+            var title = calendars ? "Waste collection calendar" : item.String("title", required: true);
+            var titleIt = calendars ? "Calendario della raccolta dei rifiuti" : item.String("title_it");
             var address = item.String("address", required: true);
             var page = item.String("version_page");
             var pattern = Pattern(item, item.String("version_pattern"));
@@ -98,6 +102,12 @@ public sealed class NationalCatalog
             if (!DateOnly.TryParseExact("2025-" + yearDay, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _))
             {
                 item.Error(item.MarkOf("year_day"), $"'{yearDay}' is not a month and a day, as in 01-01");
+            }
+
+            var rules = calendars ? Rules(item) : null;
+            if (!calendars && reader == NationalReader.Calendars)
+            {
+                item.Error(item.MarkOf("reader"), "the calendars of the waste collection have a section of their own, 'calendars'");
             }
 
             item.ReportUnknownKeys();
@@ -139,13 +149,43 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, page is null ? null : new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal), region, editionPage, filePattern));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, page is null ? null : new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal), region, editionPage, filePattern, rules));
             }
         }
 
         var pages = map.MapList("pages").Select(item => ParsePages(item, catalog, sources)).OfType<NationalPages>().ToList();
         map.ReportUnknownKeys();
         return map.Diagnostics.HasErrors ? null : new NationalCatalog { Sources = sources, Pages = pages };
+    }
+
+    /// <summary>What only a page of calendars has.</summary>
+    private static CalendarRules? Rules(YamlMap item)
+    {
+        var link = Pattern(item, item.String("link_pattern", required: true), "link_pattern");
+        var provinces = item.StringList("provinces", required: true);
+        var names = item.Map("names") is { } own ? own.Keys().ToDictionary(k => k, k => own.String(k) ?? k, StringComparer.Ordinal) : [];
+        if (link is null)
+        {
+            return null;
+        }
+
+        var groups = link.GetGroupNames();
+        if (!groups.Contains("name"))
+        {
+            item.Error(item.MarkOf("link_pattern"), "the pattern needs a group named 'name': the municipality");
+        }
+
+        if (groups.Contains("code") != (item.String("municipality_page")?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false))
+        {
+            item.Error(item.MarkOf("municipality_page"), $"{NationalPages.CodeMark} in municipality_page and a group named 'code' in link_pattern go together");
+        }
+
+        if (provinces.FirstOrDefault(p => p.Length != 3 || !p.All(char.IsAsciiDigit)) is { } wrong)
+        {
+            item.Error(item.MarkOf("provinces"), $"'{wrong}' is not the three digits of a province");
+        }
+
+        return new CalendarRules(link, provinces, names);
     }
 
     private static NationalPages? ParsePages(YamlMap item, Catalog catalog, List<NationalSource> sources)

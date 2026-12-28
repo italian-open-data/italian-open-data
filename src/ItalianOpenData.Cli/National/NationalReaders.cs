@@ -434,12 +434,12 @@ public static partial class NationalReaders
     private const string ProjectState = "stato_candidatura";
 
     /// <summary>Whether the reader finds the day of the data by itself, or knows that there is none, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators or NationalReader.Parking or NationalReader.Charging;
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets or NationalReader.WifiHotspots or NationalReader.Defibrillators or NationalReader.Parking or NationalReader.Charging or NationalReader.Calendars;
 
     /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it. Null: the publisher gives none.</summary>
     internal static DateOnly? LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
     {
-        if (reader == NationalReader.Defibrillators)
+        if (reader is NationalReader.Defibrillators or NationalReader.Calendars)
         {
             return null;
         }

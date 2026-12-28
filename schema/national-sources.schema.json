@@ -34,6 +34,30 @@
         }
       }
     },
+    "calendars": {
+      "type": "array",
+      "description": "The calendars of the waste collection (dataset B03): the page where a company leads to the ones of all its municipalities.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "address", "link_pattern", "provinces", "publisher", "landing_page"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^calendar-[a-z0-9]+(-[a-z0-9]+)*$" },
+          "address": { "type": "string", "pattern": "^https://", "description": "The page. {version} stands for the year, when there is a page for each." },
+          "version_page": { "type": "string", "format": "uri", "description": "The page that names the years." },
+          "version_pattern": { "type": "string", "description": "Regular expression: its first group is a year." },
+          "edition_page": { "type": "string", "pattern": "^https://.*\\{version\\}", "description": "The page of a year, when it only leads to the one with the calendars. With file_pattern." },
+          "file_pattern": { "type": "string", "description": "Regular expression: its first group is what goes in place of {version} in the address." },
+          "link_pattern": { "type": "string", "description": "Regular expression, tried on every link written as 'address text' and on every choice of a list, 'value text'. Its groups: name, of the municipality; code, for municipality_page; year." },
+          "municipality_page": { "type": "string", "pattern": "^https://.*\\{code\\}", "description": "The calendar of one municipality, or the page with it: {code} is what link_pattern finds." },
+          "provinces": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[0-9]{3}$" }, "description": "The first three digits of the ISTAT codes of the municipalities it serves." },
+          "names": { "type": "object", "additionalProperties": { "type": "string" }, "description": "What the company calls some municipalities, and their name." },
+          "publisher": { "type": "string" },
+          "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
+          "landing_page": { "type": "string", "format": "uri" }
+        }
+      }
+    },
     "pages": {
       "type": "array",
       "description": "What has no file for every municipality, only a page for each on the site of a national body.",

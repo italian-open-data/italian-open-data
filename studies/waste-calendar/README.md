@@ -60,3 +60,16 @@ municipalities of the sample, so **46 of 100** in all.
 **What to build.** Two sources, as for the other data: the municipality's site (sitemap, search, links; about 2,000 municipalities expected,
 between 1,600 and 2,600) and a list of operators, each with the rule to reach the page of a municipality, starting from those that have
 all the calendars in one page. The operators are also the only way for the 2,060 municipalities whose site is closed.
+
+**Built on 28 December 2026: the operators.** Seventeen are in `catalog/national-sources.yaml` (section `calendars`): Servizi Comunali, Conser
+VCO, SAT, NET, SCS Ivrea, Etra, Consorzio SEA, Ecoambiente Rovigo, Contarina, Savno, Esa-Com, Picenambiente, GEA, Garda Uno, Geofor, AIMAG and
+ASPM: 728 municipalities, one page each time. Nine give the calendar itself with its year (364 municipalities); the others lead to
+the operator's page of the municipality. Another 51 operators were tried to find them. Left out:
+
+| Operator | Why |
+|---|---|
+| Veritas | The address of the page of a municipality changes from one to the other (Chioggia's is another) |
+| Silea, CLARA, Geovest, Ecolan | The list is built by JavaScript |
+| Aprica, Hera | They ask for the street |
+| Ambiente SpA, COSIR, Ambiente Servizi | No calendar in the pages of the municipalities we opened |
+| Covar 14, Marche Multiservizi, Casalasca Servizi, ACSEL, AMNU, Cosmari, Tekneko, Idealservice, Enval | They refuse programs, or their certificate is not valid |

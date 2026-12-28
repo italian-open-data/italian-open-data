@@ -542,7 +542,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((28, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((28, 17, "traffic-fines"), (national.Sources.Count(s => s.Calendars is null), national.Sources.Count(s => s.Calendars is not null), Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -763,7 +763,7 @@ public class NationalTests
     {
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var lists = NationalCatalog.Load(root, RepositoryLoader.LoadCatalog(root, new Diagnostics())!, new Diagnostics())!;
-        Assert.All(lists.Sources, s => Assert.InRange(NationalLists.ShortName(s.Id, "").Length, 1, 17));
+        Assert.All(lists.Sources, s => Assert.InRange(NationalLists.ShortName(s.Id, s.Calendars is null ? "" : s.Publisher).Length, 1, 17));
     }
 
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);

@@ -196,7 +196,7 @@ public sealed class Reading
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
         var lists = national?.Of(m.IstatCode) ?? [];
-        var states = m.Datasets.Select(d => lists.Any(s => s.List.Dataset == d.Id) ? DatasetState.Available
+        var states = m.Datasets.Select(d => lists.Any(s => s.List.Dataset == d.Id) ? lists.All(s => s.List.Dataset != d.Id || NationalLists.IsOver(s, today)) ? DatasetState.Expired : DatasetState.Available
             : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired

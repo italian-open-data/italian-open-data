@@ -87,7 +87,7 @@ public static class Sources
             sources.AddRange(reading.Buses.SelectMany(LiveBuses.AsSources));
         }
 
-        sources.AddRange(NationalLists.Of(reading, d.Id).Select(s => NationalLists.AsSource(s, reading.Score)));
+        sources.AddRange(NationalLists.Of(reading, d.Id).Select(s => NationalLists.AsSource(s, reading.Score, today)));
         if (Themes.IsFound(state) && sources.Count == 0 && DirectLink.Of(input, reading, place, record, section) is { } found)
         {
             sources.Add(Municipality(reading, state == DatasetState.Closed ? "closed" : state == DatasetState.Available ? "ok" : "unchecked", Reading.Label(state), [new SourceLink("page", found.Url)]) with

@@ -50,6 +50,24 @@ public sealed class NationalPlaces
         ?? (item is { Place: { } only, Province: not null } ? OfName(only, null) : null) // typed by hand, "BIELLA (BL)": a name that no other has says enough
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);
 
+    /// <summary>
+    /// The municipality a company of these provinces calls with this name. It can add the zone ("Rosolina Mare"), or write only the
+    /// first words ("Breda" for Breda di Piave): they are enough when no other municipality there begins with them.
+    /// </summary>
+    /// <param name="provinces">The first three digits of the ISTAT codes.</param>
+    public string? InProvinces(string name, IReadOnlyList<string> provinces)
+    {
+        var slug = Slug(name);
+        return slug.Length == 0 ? null
+            : Only(_names.Where(n => n.Key == slug)) ?? Only(_otherNames.Where(n => n.Key == slug))
+            ?? Only(_names.Where(n => slug.StartsWith(n.Key + "-", StringComparison.Ordinal) && Here(n).Any()).OrderByDescending(n => n.Key.Length).Take(1))
+            ?? Only(_names.Where(n => n.Key.StartsWith(slug + "-", StringComparison.Ordinal)));
+
+        IEnumerable<string> Here(IEnumerable<(string IstatCode, string? Region)> found) => found.Select(m => m.IstatCode).Where(code => provinces.Contains(code[..3]));
+
+        string? Only(IEnumerable<IEnumerable<(string IstatCode, string? Region)>> found) => found.SelectMany(Here).Distinct(StringComparer.Ordinal).Take(2).ToList() is [var one] ? one : null;
+    }
+
     /// <summary>Whether this is the name of the municipality: with another code, it only changed its province.</summary>
     public bool IsNamed(string istatCode, string? name) => name is not null && _names[Slug(name)].Any(m => m.IstatCode == istatCode);
 

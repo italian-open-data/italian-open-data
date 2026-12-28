@@ -118,7 +118,10 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         }
 
         // The pages list the past editions too, in an order of their own.
-        editions = source.Since is { } since
+        // A company can publish the calendars of the next year long before it begins.
+        var thisYear = clock().Year;
+        editions = source.Calendars is not null ? editions.Where(e => e.Day.Year == WasteCalendars.Best(editions.Select(o => o.Day.Year), thisYear)).Take(1).ToList()
+            : source.Since is { } since
             ? editions.Where(e => e.Day >= since).OrderBy(e => e.Day).ToList()
             : editions.OrderBy(e => e.Day).ThenBy(e => e.Name, StringComparer.OrdinalIgnoreCase).TakeLast(1).ToList();
         if (editions.Count == 0)
@@ -154,7 +157,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         }
 
         var usable = before is { ReadAt: not null, DataDate: not null } && before.ReaderVersion == NationalReaders.Version && Edition(source, before.Address) is not null ? before : null;
-        var due = editions.Where(e => usable is null || (source.Since is null ? usable.Address != Address(e.Name) || usable.DataDate != e.Day : e.Day > usable.DataDate)).Select(e => (e.Name, (DateOnly?)e.Day)).ToList();
+        var due = editions.Where(e => usable is null || source.Calendars is not null || (source.Since is null ? usable.Address != Address(e.Name) || usable.DataDate != e.Day : e.Day > usable.DataDate)).Select(e => (e.Name, (DateOnly?)e.Day)).ToList();
         return due.Count == 0 ? Described(before! with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source) : await ReadFilesAsync(due, usable);
 
         // Without a day, the last one the file names.
@@ -178,7 +181,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 {
                     var today = DateOnly.FromDateTime(clock().UtcDateTime);
                     var day = named ?? NationalReaders.LastDay(source.Reader, file.Content!, today, file.LastModified);
-                    var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
+                    var (counts, items, elsewhere) = source.Calendars is { } rules ? Calendars(rules, file.Content!, day, where) : Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
                     if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                     {
                         return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
@@ -208,6 +211,17 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             }
 
             return before;
+        }
+
+        (List<NationalCount>, int, int) Calendars(CalendarRules rules, byte[] page, DateOnly? edition, NationalPlaces where)
+        {
+            var (counts, elsewhere) = WasteCalendars.Read(rules, page, edition, DateOnly.FromDateTime(clock().UtcDateTime), where);
+            if (elsewhere.Count > 0)
+            {
+                log.WriteLine($"national: {source.Id}: no municipality for {string.Join(", ", elsewhere.Take(20).Select(n => $"'{n}'"))}"); // for who keeps the catalog
+            }
+
+            return (counts, counts.Count + elsewhere.Count, elsewhere.Count);
         }
 
         // The notices of the last year, by a public search: there is no file.
@@ -307,7 +321,8 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         TitleIt = source.TitleIt,
         Publisher = source.Publisher,
         License = source.License,
-        LandingPage = source.EditionPage?.Split(NationalSource.VersionMark)[0] is { } page && state.LandingPage.StartsWith(page, StringComparison.Ordinal) ? state.LandingPage : source.LandingPage, // the page of the edition we read
+        LandingPage = source.Calendars is not null ? state.ReadAt is null ? source.LandingPage : state.Address // the page of the year we read
+            : source.EditionPage?.Split(NationalSource.VersionMark)[0] is { } page && state.LandingPage.StartsWith(page, StringComparison.Ordinal) ? state.LandingPage : source.LandingPage, // the page of the edition we read
         MunicipalityPage = source.MunicipalityPage,
         Region = source.Region,
     };
