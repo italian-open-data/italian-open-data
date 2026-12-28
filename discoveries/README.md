@@ -2,11 +2,11 @@
 
 # Discoveries
 
-Updated 2026-12-27 22:09 UTC · 4886 municipalities · sections map v0.2
+Updated 2026-12-27 23:41 UTC · 4886 municipalities · sections map v0.2
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3612** of 4886 tried. Found: **83601** of 124917 dataset searches.
+Municipalities read: **3612** of 4886 tried. Found: **83684** of 125055 dataset searches.
 
 ## By dataset
 
@@ -24,29 +24,29 @@ Municipalities read: **3612** of 4886 tried. Found: **83601** of 124917 dataset 
 | A10 Pianificazione e governo del territorio | 2831 | 671 | 9 | 68 | 33 |
 | A11 Informazioni ambientali | 2140 | 1365 | 1 | 74 | 32 |
 | A12 Piano integrato di attività e organizzazione (PIAO) | 2691 | 125 | 733 | 12 | 51 |
-| A13 Piano degli indicatori e dei risultati attesi di bilancio | 2985 | 485 | 12 | 32 | 57 |
-| A14 Costi contabilizzati dei servizi | 1744 | 1444 | 270 | 42 | 71 |
-| A15 Ammontare complessivo dei premi al personale | 1951 | 1011 | 533 | 37 | 39 |
-| A16 Canoni di locazione o affitto versati e percepiti | 2022 | 1017 | 255 | 41 | 236 |
-| A17 Società partecipate | 2940 | 319 | 7 | 249 | 56 |
-| A18 Relazione annuale del responsabile della prevenzione della corruzione | 2962 | 125 | 241 | 54 | 189 |
-| A19 Ammontare complessivo dei debiti verso i fornitori | 2168 | 242 | 1074 | 22 | 65 |
-| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 2582 | 526 | 156 | 30 | 242 |
-| A21 Rilievi della Corte dei conti | 2517 | 847 | 12 | 36 | 124 |
-| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 2806 | 192 | 70 | 26 | 442 |
-| A23 Registro degli accessi | 1713 | 786 | 886 | 30 | 121 |
-| A24 Obiettivi di accessibilità e catalogo dei dati | 1869 | 678 | 733 | 39 | 217 |
-| A25 Carta dei servizi e standard di qualità | 1784 | 1274 | 209 | 53 | 216 |
-| A26 Tipologie di procedimento | 1791 | 1145 | 438 | 100 | 62 |
-| A27 Criteri e modalità per i contributi | 1974 | 622 | 835 | 34 | 71 |
-| A28 Statuto e regolamenti | 2418 | 138 | 776 | 50 | 154 |
-| A29 Organigramma e articolazione degli uffici | 2060 | 655 | 214 | 554 | 53 |
-| A30 Contrattazione integrativa e suoi costi | 2590 | 659 | 98 | 42 | 147 |
-| A31 Relazione sulla performance | 2308 | 967 | 165 | 27 | 69 |
-| A32 Bandi di concorso | 974 | 1642 | 286 | 452 | 182 |
-| A33 Personale non a tempo indeterminato e suo costo | 1422 | 1437 | 590 | 50 | 37 |
-| A34 Interventi straordinari e di emergenza | 2104 | 1238 | 108 | 44 | 42 |
-| A35 Altri enti controllati | 1328 | 1717 | 210 | 245 | 36 |
+| A13 Piano degli indicatori e dei risultati attesi di bilancio | 2990 | 486 | 12 | 32 | 57 |
+| A14 Costi contabilizzati dei servizi | 1746 | 1447 | 271 | 42 | 71 |
+| A15 Ammontare complessivo dei premi al personale | 1954 | 1013 | 534 | 37 | 39 |
+| A16 Canoni di locazione o affitto versati e percepiti | 2026 | 1019 | 255 | 41 | 236 |
+| A17 Società partecipate | 2945 | 320 | 7 | 249 | 56 |
+| A18 Relazione annuale del responsabile della prevenzione della corruzione | 2966 | 126 | 241 | 54 | 190 |
+| A19 Ammontare complessivo dei debiti verso i fornitori | 2173 | 243 | 1074 | 22 | 65 |
+| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 2585 | 527 | 158 | 30 | 242 |
+| A21 Rilievi della Corte dei conti | 2523 | 847 | 12 | 36 | 124 |
+| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 2811 | 193 | 70 | 26 | 442 |
+| A23 Registro degli accessi | 1715 | 788 | 888 | 30 | 121 |
+| A24 Obiettivi di accessibilità e catalogo dei dati | 1872 | 680 | 734 | 39 | 217 |
+| A25 Carta dei servizi e standard di qualità | 1787 | 1276 | 210 | 53 | 216 |
+| A26 Tipologie di procedimento | 1793 | 1149 | 438 | 100 | 62 |
+| A27 Criteri e modalità per i contributi | 1976 | 625 | 836 | 34 | 71 |
+| A28 Statuto e regolamenti | 2423 | 138 | 777 | 50 | 154 |
+| A29 Organigramma e articolazione degli uffici | 2063 | 658 | 214 | 554 | 53 |
+| A30 Contrattazione integrativa e suoi costi | 2595 | 660 | 98 | 42 | 147 |
+| A31 Relazione sulla performance | 2312 | 968 | 166 | 27 | 69 |
+| A32 Bandi di concorso | 978 | 1643 | 287 | 452 | 182 |
+| A33 Personale non a tempo indeterminato e suo costo | 1425 | 1439 | 591 | 50 | 37 |
+| A34 Interventi straordinari e di emergenza | 2106 | 1240 | 110 | 44 | 42 |
+| A35 Altri enti controllati | 1331 | 1720 | 210 | 245 | 36 |
 
 ## By platform
 
