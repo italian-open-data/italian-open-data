@@ -41,6 +41,7 @@ l'esito.
 | 10 | **Guida per contribuire con l'AI** | Concordata come passo successivo: AGENTS.md / CLAUDE.md, una casella nel modello di pull request, un modulo di issue "Segnala un dataset". | Scriverla. |
 | 11 | **Chi ha verificato una scheda** | `verified_by` dovrebbe riportare l'handle GitHub di chi l'ha controllata. | Concordare l'handle da usare. |
 | 12 | **Revisione del catalogo v0.1** | Le voci A, B e C sono state scritte prima del censimento; il censimento ha mostrato dove i comuni le pubblicano. | Rivedere le voci alla luce del censimento. |
+| 28 | **Chi calcola i traguardi dei comuni** (dicembre 2026) | Può ricavarli il gioco da solo; oppure li può pubblicare l'indice in un file, così che li usino anche la pagina del comune e il badge. Sono aperti anche nomi, soglie e gradi ([primo elenco e regole](VISIONE.md#i-traguardi-dei-comuni)). | Si decide quando si realizzano. |
 
 ## Chiusi
 

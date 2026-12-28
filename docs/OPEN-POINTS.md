@@ -41,6 +41,7 @@ and the outcome.
 | 10 | **Guide for contributing with AI** | Agreed as a later step: AGENTS.md / CLAUDE.md, a checkbox in the pull request template, an issue form "Report a dataset". | Write it. |
 | 11 | **Who verified a record** | `verified_by` should carry the GitHub handle of the person who checked it. | Agree on the handle to use. |
 | 12 | **Catalog v0.1 review** | Entries A, B and C were written before the census; the census showed where municipalities publish them. | Review the entries with what the census found. |
+| 28 | **Who computes the achievements of the municipalities** (December 2026) | The game could work them out by itself; or the index could publish them in a file, so that the municipality's page and the badge can use them too. Names, thresholds and grades are open as well ([first list and rules](VISION.md#achievements-for-municipalities)). | To be decided when they are built. |
 
 ## Closed
 
