@@ -27,9 +27,9 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7894** |
-| Datasets researched | **242435** of 505216 (48 %) |
-| Published · Missing · Not applicable · Closed to robots | 79218 · 26280 · 2 · 136935 |
-| Links checked | 304208, working **79.9 %** |
+| Datasets researched | **242434** of 505216 (48 %) |
+| Published · Missing · Not applicable · Closed to robots | 79218 · 26279 · 2 · 136935 |
+| Links checked | 304224, working **80 %** |
 | Machine-readable files | **1.4 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3243** of 7894: their website or Amministrazione trasparente cannot be read by a program |
 
