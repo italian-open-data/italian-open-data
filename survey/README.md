@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-29 17:59 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-29 21:02 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,25 +10,25 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5175 | 66 % |
+| Known transparency platform | 5178 | 66 % |
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 6 | 0 % |
 | robots.txt forbids automated access | 1591 | 20 % |
-| Website unreachable | 1054 | 13 % |
+| Website unreachable | 1051 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2175 | available |
-| *not recognised* | 1493 | – |
+| *not recognised* | 1490 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 790 | available |
 | Siscom (`siscom`) | 737 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
 | The municipality's own site (sections of the law, no known vendor) (`section-index`) | 282 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 205 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 186 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 189 | available |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
 | MyCity (`mycity`) | 121 | available |
 | Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 111 | available |
