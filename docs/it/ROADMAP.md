@@ -335,7 +335,7 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    *Quinta parte fatta il 28 dicembre 2026.* Quando un lettore imparava a leggere di più, o si aggiungeva un dato, si rileggeva il comune intero: tutti i 35 dati,
    per l'uno o i due che potevano cambiare. Il 28 dicembre lo aspettavano 992 comuni, per 1.665 sezioni su 34.720. Ora si leggono solo
    quelle sezioni; il resto rimane come è stato trovato, con la sua data, e si rilegge quando arriva il suo turno. Provato su quattro comuni, uno per fornitore: da 4 a 8
-   secondi invece di 5-7 minuti per Siscom, ComWeb e jCityGov, 53 secondi invece di 15 minuti per MyCity. L'effetto su un giro intero è ancora da misurare.
+   secondi invece di 5-7 minuti per Siscom, ComWeb e jCityGov, 53 secondi invece di 15 minuti per MyCity. Nel primo giro con questa modifica, la sera stessa, 801 comuni letti o provati in 32 minuti, contro i 165 in 76 minuti di poche ore prima, e il giro intero è durato 62 minuti invece di 2 ore e mezza. I due successivi 23 e 8.
    E un comune il cui fornitore richiede più del tempo rimasto, a giudicare da quelli già letti, aspetta il giro dopo: nel giro delle 15:54 UTC gli ultimi
    quattro avevano fatto aspettare tutto il resto per 9 minuti.
 
