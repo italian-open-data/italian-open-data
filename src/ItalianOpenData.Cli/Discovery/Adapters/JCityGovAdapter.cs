@@ -21,7 +21,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// base64-encoded and opened with JavaScript; it is an ordinary public address once decoded.</item>
 /// </list>
 /// Job competitions (<c>pas</c>) are a table for each call, with a row for each kind of paper: only the row "Bando" is read,
-/// never those of the results and of the ranking list.
+/// never those of the results and of the ranking list. The same kind holds a card for each company or body, and one for each
+/// office: their titles can be the name of a person, so only how many they are is kept, and the last year of their accounts.
 /// The <c>papca-ap</c> grids are the albo pretorio: never read.
 /// The grants grid (<c>pab</c>) names beneficiaries and officials: only the year and the date of each act are read.
 /// </summary>
@@ -30,8 +31,8 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
     public string PlatformId => "maggioli-jcitygov";
 
     /// <summary>2: newer menus that link the grids only through data-mainurl. 3: portals whose index is the page of the menu.
-    /// 4: the job competitions.</summary>
-    public int ReaderVersion => 4;
+    /// 4: the job competitions. 5: empty <c>pas</c> pages, and the cards of bodies, offices and documents.</summary>
+    public int ReaderVersion => 5;
 
     /// <summary>The survey may have found any page of the portal (even the albo pretorio): start from the index.</summary>
     public Uri Root(Uri transparencyUrl) => new($"https://{transparencyUrl.Authority}/web/trasparenza/trasparenza");
@@ -44,7 +45,8 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
         var grid = GridUrl(sectionUrl, html);
         if (grid is null)
         {
-            return new SectionListing { Url = sectionUrl, Recognised = false };
+            var note = CurrentPageRegex().Match(sectionUrl.Query) is { Success: true } item && HasNoAddress(item.Groups[1].Value, html) ? "the menu of the portal gives no address for this section" : null;
+            return new SectionListing { Url = sectionUrl, Recognised = false, Note = note };
         }
 
         // Newer menus link the grid itself: the page in hand is the grid.
@@ -110,6 +112,14 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
             : new Uri(sectionUrl, main);
     }
 
+    /// <summary>The menu has the section, and leads nowhere.</summary>
+    private static bool HasNoAddress(string id, string html)
+    {
+        var urls = MenuAnchorRegex().Matches(html).Select(a => a.Value).Where(tag => AttributeRegex("data-idmenuitem").Match(tag).Groups[1].Value == id)
+            .Select(tag => AttributeRegex("data-mainurl").Match(tag).Groups[1].Value).ToList();
+        return urls.Count > 0 && urls.All(u => u is "" or "#");
+    }
+
     private static Regex AttributeRegex(string name) => name switch
     {
         "data-idmenuitem" => IdMenuItemAttributeRegex(),
@@ -121,8 +131,8 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
     {
         if (gridUrl.AbsolutePath.Contains("/pas/", StringComparison.Ordinal))
         {
-            var calls = Calls(gridUrl, html);
-            return new SectionListing { Url = gridUrl, Recognised = calls is not null, Items = calls ?? [] };
+            var cards = Calls(gridUrl, html) ?? Cards(gridUrl, html);
+            return new SectionListing { Url = gridUrl, Recognised = cards is not null || NoCardRegex().IsMatch(html), Items = cards ?? [] };
         }
 
         var start = html.IndexOf("<table", StringComparison.Ordinal);
@@ -205,20 +215,85 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
             }
 
             var item = new Publication { Title = title, ClosesOn = DateRegex().Match(call[..Math.Max(0, call.IndexOf("</thead>", StringComparison.Ordinal))]) is { Success: true } day ? Date(day.Value) : null };
-            foreach (Match file in CallFileRegex().Matches(files))
-            {
-                // Signed and not: the same paper, and the second opens everywhere.
-                if (CallLinkRegex().Matches(file.Value).LastOrDefault() is { } link && Uri.TryCreate(page, WebUtility.HtmlDecode(link.Groups[1].Value), out var url) && url.Host == page.Host)
-                {
-                    item.Documents.Add(new DiscoveredDocument(url.AbsoluteUri, Text(file.Groups[1].Value), null)); // the page does not say the format
-                }
-            }
-
+            item.Documents.AddRange(Files(page, files));
             items.Add(item);
         }
 
         return items.Count == 0 && others ? null : items;
     }
+
+    /// <summary>
+    /// The cards of a page that are not competitions: the companies and bodies of the municipality, its offices, or the documents of an
+    /// evaluation body. Null for any other card (consultants, managers). A card's title can name a person: it is never kept, and the
+    /// table itself, with its address, is the publication.
+    /// </summary>
+    internal static List<Publication>? Cards(Uri page, string html)
+    {
+        var (bodies, offices, year) = (0, 0, 0);
+        var documents = new List<Publication>();
+        foreach (var card in html.Split("table-albi-soggetto table ", StringSplitOptions.None).Skip(1))
+        {
+            var rows = CallRowRegex().Matches(card).Select(r => (Label: Text(r.Groups[1].Value), Cell: r.Groups[2].Value)).ToList();
+            bool Has(string label) => rows.Exists(r => r.Label.StartsWith(label, StringComparison.OrdinalIgnoreCase));
+            if (Has("Ragione sociale"))
+            {
+                bodies++;
+                var accounts = rows.Where(r => r.Label.StartsWith("Risultati di bilancio", StringComparison.OrdinalIgnoreCase)).SelectMany(r => YearRegex().Matches(Text(r.Cell)));
+                year = accounts.Select(y => int.Parse(y.Value, CultureInfo.InvariantCulture)).Where(y => y <= DateTime.UtcNow.Year).Append(year).Max();
+            }
+            else if (Has("Denominazione Ufficio"))
+            {
+                offices++;
+            }
+            else if (rows.Count == 2 && Has("Data di pubblicazione") && Has("Documento"))
+            {
+                var published = Date(DateRegex().Match(rows.Find(r => r.Label.StartsWith("Data", StringComparison.OrdinalIgnoreCase)).Cell).Value);
+                foreach (var file in Files(page, rows.Find(r => r.Label.StartsWith("Documento", StringComparison.OrdinalIgnoreCase)).Cell))
+                {
+                    documents.Add(new Publication { Title = file.Name, PublishedOn = published, Documents = { file } });
+                }
+            }
+            else
+            {
+                return null;
+            }
+        }
+
+        if (bodies > 0)
+        {
+            var title = $"Schede degli enti controllati e delle società partecipate: {bodies}{(year > 0 ? $", bilanci fino al {year}" : "")}";
+            documents.Add(new Publication { Title = title, Documents = { new DiscoveredDocument(page.AbsoluteUri, title, "HTML") } });
+        }
+
+        if (offices > 0)
+        {
+            var title = $"Articolazione degli uffici, schede: {offices}";
+            documents.Add(new Publication { Title = title, Documents = { new DiscoveredDocument(page.AbsoluteUri, title, "HTML") } });
+        }
+
+        return documents.Count > 0 ? documents : null;
+    }
+
+    /// <summary>The files a row of a card links.</summary>
+    private static IEnumerable<DiscoveredDocument> Files(Uri page, string cell)
+    {
+        foreach (Match file in CallFileRegex().Matches(cell))
+        {
+            // Signed and not: the same paper, and the second opens everywhere.
+            if (CallLinkRegex().Matches(file.Value).LastOrDefault() is { } link && Uri.TryCreate(page, WebUtility.HtmlDecode(link.Groups[1].Value), out var url) && url.Host == page.Host)
+            {
+                yield return new DiscoveredDocument(url.AbsoluteUri, Text(file.Groups[1].Value), null); // the page does not say the format
+            }
+        }
+    }
+
+    /// <summary>What a page of cards says when it has none.</summary>
+    [GeneratedRegex(@"alert-info""[^>]*>\s*Nessun (?:soggetto|bando) presente\s*<")]
+    private static partial Regex NoCardRegex();
+
+    /// <summary>A year, never a part of an amount ("2024,50").</summary>
+    [GeneratedRegex(@"(?<!\d)20[12]\d(?!\d|[.,]\d)")]
+    private static partial Regex YearRegex();
 
     [GeneratedRegex(@"<th\b[^>]*\brow-albi-soggetto-header\b[^>]*>(.*?)</th>(.*?)</tr>", RegexOptions.Singleline)]
     private static partial Regex CallRowRegex();

@@ -235,4 +235,75 @@ public class JCityGovDiscoveryTests
         Assert.Empty(none.Items);
         Assert.False(JCityGovAdapter.ReadGrid(grid, Table(Row("Oggetto", "", "Incarico") + Row("Curriculum", File("Persona", 3)))).Recognised); // people, not calls
     }
+
+    private static string Card(string title, params (string Label, string Cell)[] rows) => $"""
+        <table class="table-albi-soggetto table table-bordered" role="table"><thead><tr><th class="table-albi-soggetto-header"><div>{title}</div></th></tr></thead><tbody><tr><td><table><tbody>
+        {string.Concat(rows.Select(r => $"""<tr><th scope="row" class="row-albi-soggetto-header " >{r.Label}</th><td>{r.Cell}</td></tr>"""))}
+        </tbody></table></td></tr></tbody></table>
+        """;
+
+    private static SectionListing ReadCards(params string[] cards) =>
+        JCityGovAdapter.ReadGrid(new Uri(Host + "/web/trasparenza/pas/-/pas/igrid/10248"), $"""<div id="x_bodyContainerSogg">{string.Concat(cards)}</div>""");
+
+    [Theory]
+    [InlineData("Nessun soggetto presente", true)]
+    [InlineData("Nessun bando presente", true)]
+    [InlineData("Servizio non disponibile", false)]
+    public void A_page_of_cards_without_any_is_an_empty_section(string says, bool recognised)
+    {
+        var listing = JCityGovAdapter.ReadGrid(new Uri(Host + "/web/trasparenza/pas/-/pas/igrid/10248"), $"""<div class="alert alert-info" style="text-align: center;">{says}</div>""");
+
+        Assert.Equal(recognised, listing.Recognised);
+        Assert.Empty(listing.Items);
+    }
+
+    [Fact]
+    public void The_cards_of_companies_are_counted_and_never_named()
+    {
+        var listing = ReadCards(
+            Card("Acqua S.r.l.", ("Ragione sociale (ragione sociale)", "Acqua"), ("Risultati di bilancio degli ultimi tre esercizi", "ANNO 2024: 10.187.210€; ANNO 2023: 2029,50"), ("Incarichi di amministratore della società", "Rossi Mario")),
+            Card("ROSSI MARIO", ("Ragione sociale (ragione sociale)", ""), ("Risultati di bilancio degli ultimi tre esercizi", "")));
+
+        var item = Assert.Single(listing.Items);
+        Assert.Equal("Schede degli enti controllati e delle società partecipate: 2, bilanci fino al 2024", item.Title);
+        Assert.Equal(new DiscoveredDocument(Host + "/web/trasparenza/pas/-/pas/igrid/10248", item.Title, "HTML"), Assert.Single(item.Documents));
+        Assert.Equal("2024", TitleParser.Period(item.Title, ItalianOpenData.Model.PeriodKind.Year, out _).ToString());
+        Assert.Equal("Schede degli enti controllati e delle società partecipate: 1", ReadCards(Card("Acqua S.r.l.", ("Ragione sociale", "Acqua"))).Items[0].Title);
+    }
+
+    [Fact]
+    public void The_offices_are_counted_and_the_cards_of_people_are_not_read()
+    {
+        Assert.Equal("Articolazione degli uffici, schede: 1", Assert.Single(ReadCards(Card("Anagrafe", ("Denominazione Ufficio livello dirigenziale", "Anagrafe"), ("Nominativo", "Rossi Mario"))).Items).Title);
+
+        var consultants = ReadCards(Card("ROSSI MARIO", ("Curriculum", ""), ("Compenso", "1.000")));
+        Assert.False(consultants.Recognised);
+        Assert.Empty(consultants.Items);
+    }
+
+    [Fact]
+    public void The_documents_of_a_card_are_publications_without_its_title()
+    {
+        var file = $"""<ul><li> <span>Attestazione OIV 2025</span>&nbsp; <a href="{Host}/web/trasparenza/pas?p_p_resource_id=downloadAllegato&amp;id=7">x</a></li></ul>""";
+
+        var item = Assert.Single(ReadCards(Card("ROSSI MARIO", ("Data di pubblicazione", "16/12/2026"), ("Documento", file))).Items);
+
+        Assert.Equal(("Attestazione OIV 2025", new DateOnly(2026, 12, 16)), (item.Title, item.PublishedOn));
+        Assert.Equal(Host + "/web/trasparenza/pas?p_p_resource_id=downloadAllegato&id=7", Assert.Single(item.Documents).Url);
+    }
+
+    [Theory]
+    [InlineData("", "the menu of the portal gives no address for this section")]
+    [InlineData("#", "the menu of the portal gives no address for this section")]
+    [InlineData("/web/trasparenza/papca-ap/-/papca/igrid/9", null)] // the albo pretorio: an address, that we never read
+    public async Task A_section_the_menu_does_not_link_says_so(string address, string? note)
+    {
+        using var client = new HttpClient();
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var html = $"""<a class="x" data-mainurl="{address}" data-idmenuitem="22606" tabindex="0">Organigramma</a>""";
+
+        var listing = await new JCityGovAdapter().ReadSectionAsync(web, new Uri(Host + "/web/trasparenza/dettaglio-trasparenza?x_current-page=22606"), html, CancellationToken.None);
+
+        Assert.Equal((false, note), (listing.Recognised, listing.Note));
+    }
 }
