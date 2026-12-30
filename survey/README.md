@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-30 02:23 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-30 04:10 UTC · 7894 municipalities · platforms catalog v0.14 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5178 | 66 % |
+| Known transparency platform | 5177 | 66 % |
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 6 | 0 % |
 | robots.txt forbids automated access | 1591 | 20 % |
-| Website unreachable | 1051 | 13 % |
+| Website unreachable | 1052 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2175 | available |
-| *not recognised* | 1490 | – |
+| *not recognised* | 1491 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 790 | available |
 | Siscom (`siscom`) | 737 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -45,7 +45,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Comune Facile (`comune-facile`) | 35 | available |
 | ISWEB (PAT, Portale Amministrazione Trasparente) (`isweb`) | 30 | available |
 | MEM Informatica (`mem-informatica`) | 30 | available |
-| e-pal (L190) (`epal-l190`) | 27 | none |
+| e-pal (L190) (`epal-l190`) | 26 | none |
 | trasparenzaPA.it (A Software Factory) (`trasparenzapa`) | 26 | available |
 | APKAPPA, portal before Hypersic (`apkappa-trasparenza`) | 25 | none |
 | Diaphanum (diaphanum.it) (`diaphanum`) | 19 | none |
