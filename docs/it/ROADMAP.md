@@ -341,6 +341,16 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 
    Resta: i calendari dei rifiuti che decine di comuni tengono su un solo host lento di Halley hanno fatto durare il passo dei servizi 21 minuti invece di 10.
 
+   *Sesta parte fatta il 30 dicembre 2026.* Halley richiede circa 16 minuti per comune, tre alla volta: quando risponde, un giro durava fino a 2 ore e 50 minuti,
+   e tutto il resto aspettava. Ora le piattaforme segnate `slow` in `catalog/platforms.yaml` si leggono in sottofondo, dalla ricerca dei documenti alla fine del
+   giro, per almeno un'ora. I limiti restano gli stessi: sono del fornitore, e tutti i passi li condividono. Una versione si salva e si pubblica mentre la lettura va avanti,
+   quindi ciò che hanno imparato gli altri passi non aspetta più; una lettura ancora in corso 20 minuti dopo la fine si lascia, e viene per prima la volta dopo.
+   Da misurare nei prossimi giri.
+
+   **Come sono distribuite le letture.** Ogni cosa scade in base alla sua ultima lettura, 30 giorni ± 15%, e lo spostamento è fisso per ogni comune. Così ciò che è stato letto in un giorno non scade tutto in un
+   giorno. Previsione del 30 dicembre per gennaio: la ricerca dei documenti al massimo 417 comuni al giorno, invece di 1.352; il censimento 410 invece di
+   1.255; i calendari dei rifiuti circa 660 invece di 5.270. L'ultima settimana di gennaio resta la più piena; ogni nuovo ciclo li distribuisce di più.
+
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.

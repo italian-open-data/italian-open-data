@@ -49,7 +49,7 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 
 Due aggiornamenti non girano mai insieme: lo impedisce già il gruppo `concurrency` del workflow.
 
-**Un giro può durare più di 4 ore**, quindi pubblica anche ogni 20 minuti, quando finisce un passo (i link sono tre passi). Un giro che si ferma perde solo ciò che è venuto dopo; uno che finisce cancella le sue
+**Un giro può durare più di 4 ore**, quindi pubblica anche ogni 20 minuti, quando finisce un passo e mentre lavorano i successivi (i link sono tre passi). Un giro che si ferma perde solo ciò che è venuto dopo; uno che finisce cancella le sue
 versioni parziali. Una versione rifiutata da un controllo resta tra i file del giro per 7 giorni.
 
 ### Controlli prima di pubblicare
@@ -174,7 +174,7 @@ Una riga appartiene a un aggiornamento, in `run`; quelle di prima del passaggio 
 
 `run_step` dice dove va il tempo di un aggiornamento, dal 24 dicembre 2026: per ogni passo che ha imparato qualcosa, quando è
 iniziato e finito, quanto era dovuto, quanto è stato fatto, quanto di questo non ha avuto risposta, e quanto è stato lasciato
-stare perché il fornitore rifiuta o non risponde. Un passo che non trova niente da fare non lascia righe.
+stare perché il fornitore rifiuta o non risponde. Un passo che non trova niente da fare non lascia righe. `discover_slow` è la lettura delle piattaforme lente, che va avanti durante gli altri passi.
 
 ### Orari degli autobus
 

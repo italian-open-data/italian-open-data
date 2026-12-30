@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Reads what is due, step after step, in one command: the database is read once and saved once, and with little to do that is
-# most of the time. Every 20 minutes, once a step ends, it is saved and published: an update that stops loses only what came after.
+# most of the time. Every 20 minutes, once a step ends, it is saved and published while the work goes on: an update that stops loses
+# only what came after.
 # Run from the root of the repository, with out/iod built and the database downloaded, by one job at a time.
 #
 #   update-index.sh <steps to skip>   1 when the survey was already done
@@ -13,15 +14,14 @@
 set -euo pipefail
 
 skip=${1:-0}
-part=$(mktemp)
-trap 'rm -f "$part"' EXIT
 
 # --pages: meanwhile it reads the pages that a ministry has for each municipality, and the files of the national portals,
 # one every two seconds on each site, as long as the steps last.
+# --slow: the platforms that take 20 seconds for an answer (Halley) are read while the other steps work, for an hour at least.
 # The links take as long as the publications, so they are three steps: each goes on from the links the one before did not reach.
 steps=(
   survey --max-age 30 --budget 45 --pages yes
-  then discover --max-age 30 --budget 60
+  then discover --max-age 30 --budget 60 --slow 60
   then apply
   then transit --max-age 7 --budget 10
   then national --max-age 7 --budget 10
@@ -38,16 +38,22 @@ publish() {
   fi
 }
 
-while :; do
-  # shellcheck disable=SC2086 # RUN is several words
-  if ! env -u GH_TOKEN ./out/iod "${steps[@]}" ${RUN:-} --pause-after 20 --skip "$skip" 2>&1 | tee "$part"; then
-    cat "$part" >> work.log
-    publish # what the steps before the failure learned is in the database
-    exit 1
-  fi
+# The program goes on while a version is published, one at a time: publish-database.sh works on the version it finds.
+follow() {
+  local publishing=
+  while IFS= read -r line; do
+    printf '%s\n' "$line"
+    if [ "$line" = "iod: saved, and going on" ]; then
+      [ -z "$publishing" ] || wait "$publishing"
+      publish &
+      publishing=$!
+    fi
+  done
+  [ -z "$publishing" ] || wait "$publishing"
+}
 
-  cat "$part" >> work.log
-  skip=$(sed -n 's/^iod: paused with \([0-9]*\) steps done$/\1/p' "$part")
-  [ -n "$skip" ] || break
-  publish
-done
+# shellcheck disable=SC2086 # RUN is several words
+if ! env -u GH_TOKEN ./out/iod "${steps[@]}" ${RUN:-} --save-after 20 --skip "$skip" 2>&1 | follow | tee -a work.log; then
+  publish # what the steps before the failure learned is in the database
+  exit 1
+fi

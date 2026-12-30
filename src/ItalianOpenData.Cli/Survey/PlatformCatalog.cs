@@ -26,6 +26,9 @@ public sealed class Platform
 
     public required AdapterStatus Adapter { get; init; }
 
+    /// <summary>Its servers take long for every answer: an update reads its municipalities while it does the rest (<see cref="Discovery.BackgroundReading"/>).</summary>
+    public bool Slow { get; init; }
+
     public required IReadOnlyList<Regex> MatchHost { get; init; }
 
     public required IReadOnlyList<string> MatchHtml { get; init; }
@@ -145,6 +148,7 @@ public sealed class PlatformCatalog
             var sections = item.Bool("match_sections") ?? false;
             var volto = item.Bool("match_volto") ?? false;
             var drupal = item.Bool("match_drupal_entity") ?? false;
+            var slow = item.Bool("slow") ?? false;
             item.String("seen_in");
             item.ReportUnknownKeys();
 
@@ -170,6 +174,7 @@ public sealed class PlatformCatalog
                 Name = name,
                 Kind = kind.Value,
                 Adapter = adapter.Value,
+                Slow = slow,
                 MatchHost = hosts,
                 MatchHtml = html,
                 MatchServer = servers,

@@ -48,7 +48,7 @@ no limit on total size or traffic, and old versions can be deleted.
 
 Two updates never run together: the workflow's `concurrency` group already prevents it.
 
-**A run can last more than 4 hours**, so it also publishes every 20 minutes, once a step ends (the links are three steps). A run that
+**A run can last more than 4 hours**, so it also publishes every 20 minutes, once a step ends and while the next ones work (the links are three steps). A run that
 stops loses only what came after; one that ends deletes its partial
 versions. A version that a check refused stays among the files of the run for 7 days.
 
@@ -174,7 +174,7 @@ halfway: what it had published stays.
 
 `run_step` says where the time of an update goes, since 24 December 2026: for each step that learned something, when it began and
 ended, how much was due, how much was done, how much of it had no answer, and how much was left alone because its provider refuses
-or does not answer. A step that finds nothing to do leaves no row.
+or does not answer. A step that finds nothing to do leaves no row. `discover_slow` is the reading of the slow platforms, which goes on during the other steps.
 
 ### Bus timetables
 

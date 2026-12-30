@@ -13,6 +13,7 @@
 #
 #   survey    the platform of each municipality, and whether a program may read the site
 #   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
+#             (Halley, slow, is read in the background until the other steps end, for an hour at least)
 #   apply     the findings into records; records reviewed by a person are never rewritten, and a reading that
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
 #   transit   the official bus timetables of catalog/transit-feeds.yaml, every 7 days: what each covers, never a copy

@@ -80,8 +80,10 @@ const string Usage = """
                          'iod run' closes (default: every command is an update of its own)
       --pages yes        On the first of several commands: meanwhile, read what national bodies publish with a page for each
                          municipality (pages of catalog/national-sources.yaml, files of catalog/portals.yaml), until the others end
-      --pause-after <minutes>  With several commands: after so long, once a step ends, save and stop
-      --skip <number>    With several commands: the first ones, already done before a pause
+      --slow <minutes>   discover, with other commands after it: read the slow platforms (catalog/platforms.yaml) while those work,
+                         and for so long at least
+      --save-after <minutes>  With several commands: every so long, once a step ends, save and go on
+      --skip <number>    With several commands: the first ones, already done
       --allow-drops yes  compare: only say what went missing
     """;
 
@@ -111,6 +113,8 @@ var now = DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSec
 var today = DateOnly.FromDateTime(now.UtcDateTime);
 var started = now;
 StepCount? counted = null; // what the command had to read, for the table run_step
+BackgroundReading? slowReading = null; // the slow platforms, read while the steps go on
+(DateTimeOffset StartedAt, TimeSpan AtLeast, List<SurveyEntry> Due) slowWork = (default, default, []);
 var last = true; // whether no other step does the same work after this one
 Providers? providers = null;
 if (options.TryGetValue("today", out var todayOption))
@@ -271,7 +275,7 @@ async Task<int> Update()
         run = id;
     }
 
-    var (skip, pauseAfter) = ((int)Number("skip", 0), options.ContainsKey("pause-after") ? TimeSpan.FromMinutes(Number("pause-after", 0)) : (TimeSpan?)null);
+    var (skip, saveAfter) = ((int)Number("skip", 0), options.ContainsKey("save-after") ? TimeSpan.FromMinutes(Number("save-after", 0)) : (TimeSpan?)null);
     if (skip >= steps.Count)
     {
         return UsageError($"--skip {skip} leaves nothing to do");
@@ -287,23 +291,8 @@ async Task<int> Update()
     var stopPages = false;
     Task<List<NationalSourceState>>? pagesRead = null;
     Task<List<PortalState>>? portalsRead = null;
-    if (steps[0].Options.ContainsKey("pages"))
-    {
-        var diagnostics = new Diagnostics();
-        if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { Pages.Count: > 0 } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
-        {
-            pagesRead = ReadPages(index, pagesOf.Pages, former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
-        }
-
-        if (File.Exists(Path.Combine(root, PortalCatalog.FileName)) && PortalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { } portals)
-        {
-            portalsRead = ReadPortals(index, portals, null, () => Volatile.Read(ref stopPages));
-        }
-
-        Print(diagnostics);
-    }
-
-    var learned = new List<StepRow>();
+    StartPages();
+    var (learned, lastSaved, slowRead, slowFailed) = (new List<StepRow>(), started, new HashSet<string>(StringComparer.Ordinal), 0);
     for (var i = skip; i < steps.Count; i++)
     {
         (command, positional, options) = steps[i];
@@ -311,6 +300,11 @@ async Task<int> Update()
         last = !steps.Skip(i + 1).Any(s => s.Work == steps[i].Work);
         if (i > skip)
         {
+            if (!TakeSlow(i))
+            {
+                return 1;
+            }
+
             now = Clock();
             now = learned.Exists(s => s.StartedAt >= now) ? learned.Max(s => s.StartedAt).AddSeconds(1) : now; // two steps never begin together in run_step
             today = options.ContainsKey("today") ? today : DateOnly.FromDateTime(now.UtcDateTime);
@@ -348,7 +342,8 @@ async Task<int> Update()
                 continue;
             }
 
-            if (i > skip)
+            var kept = await EndSlow(i, wait: false);
+            if (kept && (i > skip || index.Changed))
             {
                 await Save(ended: false);
             }
@@ -362,11 +357,32 @@ async Task<int> Update()
         }
 
         index.Changed |= changed;
-        if (i < steps.Count - 1 && Clock() - started >= pauseAfter)
+        if (i < steps.Count - 1 && Clock() - lastSaved >= saveAfter)
         {
-            await Save(ended: false);
-            Console.WriteLine($"iod: paused with {i + 1} steps done");
-            return 0;
+            if (!TakeSlow(i + 1))
+            {
+                return 1;
+            }
+
+            await SaveAndGoOn();
+        }
+    }
+
+    if (slowReading is not null)
+    {
+        if (saveAfter is not null && !slowReading.IsOver)
+        {
+            if (!TakeSlow(steps.Count))
+            {
+                return 1;
+            }
+
+            await SaveAndGoOn(); // what the others learned does not wait for the slow ones
+        }
+
+        if (!await EndSlow(steps.Count, wait: true))
+        {
+            return 1;
         }
     }
 
@@ -374,7 +390,99 @@ async Task<int> Update()
     await Save(ended: command == "run" || run is null);
     return command == "run" ? Site(index) : 0;
 
-    async Task Save(bool ended)
+    void StartPages()
+    {
+        if (!steps[0].Options.ContainsKey("pages"))
+        {
+            return;
+        }
+
+        Volatile.Write(ref stopPages, false);
+        var diagnostics = new Diagnostics();
+        if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { Pages.Count: > 0 } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
+        {
+            pagesRead = ReadPages(index, pagesOf.Pages, former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
+        }
+
+        if (File.Exists(Path.Combine(root, PortalCatalog.FileName)) && PortalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { } portals)
+        {
+            portalsRead = ReadPortals(index, portals, null, () => Volatile.Read(ref stopPages));
+        }
+
+        Print(diagnostics);
+    }
+
+    async Task SaveAndGoOn()
+    {
+        if (await Save(ended: false))
+        {
+            Console.WriteLine("iod: saved, and going on"); // update-index.sh publishes it
+        }
+
+        lastSaved = Clock();
+        StartPages();
+    }
+
+    // Between two steps nobody else works on the index: what was read of the slow platforms goes in, and among the records too
+    // when `apply` was already done. False when the corrections have errors.
+    bool TakeSlow(int done)
+    {
+        if (slowReading?.Take() is not { Count: > 0 } read)
+        {
+            return true;
+        }
+
+        slowRead.UnionWith(read.Select(r => r.IstatCode));
+        slowFailed += read.Count(r => Reasons.IsTemporary(r.Attempt().Reason));
+        index.Discoveries = DiscoveryWriter.Merge(index.Discoveries, read, index.Discoveries.SectionsVersion ?? "", Clock());
+        index.Changed = true;
+        var diagnostics = new Diagnostics();
+        var settled = index.Settle(root, diagnostics);
+        if (settled && steps.Take(done).Any(s => s.Command == "apply"))
+        {
+            settled = RunApply(index, read.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal)) == 0 && index.Settle(root, diagnostics);
+        }
+
+        if (!index.Excerpt)
+        {
+            DiscoveryWriter.WriteReport(root, index.Discoveries, index.Repository.Catalog);
+        }
+
+        Print(diagnostics);
+        return settled;
+    }
+
+    // Like TakeSlow, once nothing more is read.
+    async Task<bool> EndSlow(int done, bool wait)
+    {
+        if (slowReading is null)
+        {
+            return true;
+        }
+
+        // A municipality takes up to half an hour: those at work are worth waiting for, a little.
+        var (more, patience) = wait ? (slowWork.StartedAt + slowWork.AtLeast - Clock(), TimeSpan.FromMinutes(20)) : (TimeSpan.Zero, TimeSpan.Zero);
+        if (await slowReading.EndAsync(more, patience) is { } problem)
+        {
+            Console.Error.WriteLine($"discover: the slow platforms were not all read: {problem.Message}");
+        }
+
+        var settled = TakeSlow(done);
+        slowReading = null;
+        var providers = WebProviders();
+        var count = new StepCount(slowWork.Due.Count, slowRead.Count, slowFailed, slowWork.Due.Count(e => !slowRead.Contains(e.IstatCode) && providers.IsLeftAlone(new Uri(e.TransparencyUrl!))));
+        if (slowRead.Count > 0)
+        {
+            learned.Add(new StepRow(0, "discover_slow", slowWork.StartedAt, Clock(), count.Due, count.Done, count.Failed, count.LeftAlone));
+        }
+
+        last = true; // no other step reads them
+        ReportStep("discover, slow platforms", "municipalities", count);
+        return settled;
+    }
+
+    // Whether there was something to save.
+    async Task<bool> Save(bool ended)
     {
         if (pagesRead is not null)
         {
@@ -412,11 +520,12 @@ async Task<int> Update()
         if (index.Save(path, today, started, Clock(), options.GetValueOrDefault("commit"), run, ended, learned) is { } saved)
         {
             PrintSaved(path, saved);
+            learned.Clear(); // they are written
+            return true;
         }
-        else
-        {
-            Console.WriteLine($"{command}: nothing changed, the database stays as it was");
-        }
+
+        Console.WriteLine($"{command}: nothing changed, the database stays as it was");
+        return false;
     }
 }
 
@@ -687,7 +796,8 @@ async Task<int> RunDiscover(IndexData index)
         return 3;
     }
 
-    using var handler = new SocketsHttpHandler
+    // Not disposed: with --slow they are still at work when the step ends.
+    var handler = new SocketsHttpHandler
     {
         AllowAutoRedirect = true,
         MaxAutomaticRedirections = 8,
@@ -695,7 +805,7 @@ async Task<int> RunDiscover(IndexData index)
         ConnectTimeout = TimeSpan.FromSeconds(15),
         PooledConnectionLifetime = TimeSpan.FromMinutes(2),
     };
-    using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+    var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
     var userAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})";
     var web = new PoliteFetcher(client, new FetcherOptions
     {
@@ -770,6 +880,18 @@ async Task<int> RunDiscover(IndexData index)
         }
 
         return 2;
+    }
+
+    if (steps.Count > 1 && options.ContainsKey("slow") && PlatformCatalog.Load(root, diagnostics) is { } platforms)
+    {
+        var slow = platforms.Platforms.Where(p => p.Kind == PlatformKind.Transparency && p.Slow).Select(p => p.Id).ToHashSet(StringComparer.Ordinal);
+        if (selected.Where(e => slow.Contains(e.TransparencyPlatform!)).ToList() is { Count: > 0 } apart)
+        {
+            Console.WriteLine($"discover: {apart.Count} of them on a slow platform, read while the next steps work");
+            selected = selected.Where(e => !slow.Contains(e.TransparencyPlatform!)).ToList();
+            slowWork = (Clock(), TimeSpan.FromMinutes(Number("slow", 0)), apart);
+            slowReading = new BackgroundReading((read, stop, cancel) => discoverer.RunAsync(apart, cancel, stop, inPart: e => inPart.GetValueOrDefault(e.IstatCode), read: read, background: true));
+        }
     }
 
     var results = await discoverer.RunAsync(
@@ -1028,7 +1150,8 @@ PoliteFetcher FileFetcher(HttpClient client) => new(client, new FetcherOptions
     Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
 }, WebProviders());
 
-int RunApply(IndexData index)
+// `only`: those read after the others were done.
+int RunApply(IndexData index, IReadOnlySet<string>? only = null)
 {
     var province = options.GetValueOrDefault("province");
     var istat = options.GetValueOrDefault("istat");
@@ -1044,7 +1167,7 @@ int RunApply(IndexData index)
     // Only platforms whose adapter the catalog marks 'available' become records; others stay proposals to look at.
     var available = platforms.Platforms.Where(p => p.Kind == PlatformKind.Transparency && p.Adapter == AdapterStatus.Available).Select(p => p.Id).ToHashSet(StringComparer.Ordinal);
     var discoveries = index.Discoveries.Municipalities
-        .Where(m => istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal))
+        .Where(m => only?.Contains(m.IstatCode) ?? (istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal)))
         .ToLookup(m => available.Contains(m.Platform));
     foreach (var m in discoveries[false])
     {

@@ -341,6 +341,16 @@ figures to watch and a list of things to try, one at a time.
 
    Left: the waste calendars that dozens of municipalities keep on one slow host of Halley's made the step of the services last 21 minutes instead of 10.
 
+   *Sixth part done on 30 December 2026.* Halley takes about 16 minutes for each municipality, three at once: when it answers, an update lasted up to 2 hours and 50 minutes,
+   and everything else waited. Now the platforms marked `slow` in `catalog/platforms.yaml` are read in the background, from the search for documents to the end of
+   the update, for an hour at least. The limits stay the same: they belong to the supplier, and all the steps share them. A version is saved and published while the reading goes on,
+   so what the other steps learned no longer waits; a reading still at work 20 minutes after the end is dropped, and comes first next time.
+   To be measured on the next updates.
+
+   **How the readings are spread.** Each item is due by its own last reading, 30 days ± 15%, and the shift is fixed for each municipality. So what was read on one day does not fall due on one
+   day. Forecast on 30 December for January: the search for documents at most 417 municipalities a day, instead of 1,352; the survey 410 instead of
+   1,255; the waste calendars about 660 instead of 5,270. The last week of January stays the busiest; every further round spreads them more.
+
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.

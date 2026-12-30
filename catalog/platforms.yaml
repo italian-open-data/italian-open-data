@@ -51,6 +51,7 @@ platforms:
     name: Halley Informatica
     kind: transparency
     adapter: available   # only where robots.txt allows it and the server answers
+    slow: true           # about 20 seconds for each answer: an update reads it in the background
     # Open where robots.txt allows it and the server answers GitHub's (805 of 2,120 in December 2026); closed elsewhere.
     # halleyegov.it and hseweb.it are Halley too (same /zf/index.php/trasparenza paths, same Server header); so are
     # the farms of Halley Sud (portaleN.halleysud.it) and of its Sicilian partner Immedia (webN.immediaspa.com), and

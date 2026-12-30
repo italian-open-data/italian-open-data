@@ -17,7 +17,12 @@ file=italian-open-data.sqlite
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
-if cmp -s database/published.sqlite "database/$file"; then
+# The update may save again meanwhile, putting a new file in the place of this one: this name stays on the version found now.
+now=$(mktemp -u database/publishing.XXXXXX)
+ln "database/$file" "$now"
+trap 'rm -rf "$work" "$now"' EXIT
+
+if cmp -s database/published.sqlite "$now"; then
   echo "The database did not change: nothing to publish."
   publish=false
 else
@@ -47,7 +52,7 @@ if [ "$publish" = true ]; then
   if [ "${ALLOW_DROPS:-false}" = true ]; then
     options+=(--allow-drops yes)
   fi
-  ./out/iod compare database/published.sqlite "database/$file" "${options[@]}"
+  ./out/iod compare database/published.sqlite "$now" "${options[@]}"
 
   # The name has the minute: a version published in this same minute has it already.
   tag="data-$(date -u +%Y%m%d-%H%M)"
@@ -62,7 +67,7 @@ if [ "$publish" = true ]; then
   fi
   commit=$(git rev-parse HEAD)
   mkdir "$work/new"
-  gzip -n -c "database/$file" > "$work/new/$file.gz"
+  gzip -n -c "$now" > "$work/new/$file.gz"
   (cd "$work/new" && sha256sum "$file.gz" > SHA256SUMS)
   cat > "$work/notes.md" <<NOTES
 The index as an SQLite database, written by the program at commit $commit.
@@ -75,7 +80,7 @@ NOTES
     --notes-file "$work/notes.md" "$work/new/$file.gz" "$work/new/SHA256SUMS"
   gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest
   echo "Published $tag"
-  cp "database/$file" database/published.sqlite
+  cp "$now" database/published.sqlite
   echo "$tag" > database/published.tag
   echo "$tag" >> database/tags
   echo "$tag" >> "$work/tags"

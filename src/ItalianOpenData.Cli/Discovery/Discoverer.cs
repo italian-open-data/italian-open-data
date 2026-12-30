@@ -115,8 +115,10 @@ public sealed partial class Discoverer
     /// <param name="stopSlow">The same for those of slow providers, which take up to 25 minutes each: earlier, to end near the time budget.</param>
     /// <param name="inPart">The last discovery of a municipality to read only in part (<see cref="CanReadInPart"/>); null for one to read whole.</param>
     /// <param name="left">What is left of the time budget: a municipality whose platform takes longer, by those read so far, waits for the next run.</param>
+    /// <param name="read">Told each municipality as soon as it is read, from any thread.</param>
+    /// <param name="background">Nobody waits for them: slow providers are read as long as the others.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null, Func<bool>? stopSlow = null,
-        Func<SurveyEntry, MunicipalityDiscovery?>? inPart = null, Func<TimeSpan>? left = null)
+        Func<SurveyEntry, MunicipalityDiscovery?>? inPart = null, Func<TimeSpan>? left = null, Action<MunicipalityDiscovery>? read = null, bool background = false)
     {
         var pace = new ConcurrentDictionary<string, (int Count, TimeSpan Total)>(StringComparer.Ordinal);
         var results = await LaneQueue.RunAsync(
@@ -126,7 +128,7 @@ public sealed partial class Discoverer
             ReadAndTimeAsync,
             skip: entry => (Address(entry) is { } url && _web.Providers.IsLeftAlone(url)) || EndsTooLate(entry),
             stop,
-            _options.SlowPatience is { } patience
+            !background && _options.SlowPatience is { } patience
                 ? new SlowTail<SurveyEntry>(entry => Address(entry) is { } url && _web.Providers.IsSlow(url), patience, () => DateTimeOffset.UtcNow, stopSlow)
                 : null);
         return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
@@ -135,6 +137,8 @@ public sealed partial class Discoverer
         {
             var (previous, watch) = (inPart?.Invoke(entry), Stopwatch.StartNew());
             var result = await DiscoverAndLogAsync(entry, previous, cancellationToken);
+            cancellationToken.ThrowIfCancellationRequested(); // halfway: it would look like a site that does not answer
+            read?.Invoke(result);
             if (previous is null && result.Problem is null)
             {
                 pace.AddOrUpdate(result.Platform, (1, watch.Elapsed), (_, before) => (before.Count + 1, before.Total + watch.Elapsed));
