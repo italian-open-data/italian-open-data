@@ -148,8 +148,9 @@ public static class SitePages
             Kpi(b, L.T("Coverage index", "Indice di copertura"), Pct(m.CoverageIndex), L.T("researched datasets findable somewhere", "dati censiti reperibili da qualche parte"));
         }
 
-        Kpi(b, L.T("Census", "Censimento"), Pct(m.CensusProgress), L.T($"{m.DatasetsTotal - m.ToVerify} of {m.DatasetsTotal} datasets researched", $"{m.DatasetsTotal - m.ToVerify} dati su {m.DatasetsTotal} censiti"));
-        Kpi(b, L.T("Working links", "Link funzionanti"), $"{m.LinksWorking} / {m.LinksTotal}", L.T("at the last check", "all'ultimo controllo"));
+        Kpi(b, L.T("Files that open", "File che si aprono"), m.LinksTotal == 0 ? "–" : L.T($"{Count(m.LinksWorking)} of {Count(m.LinksTotal)}", $"{Count(m.LinksWorking)} su {Count(m.LinksTotal)}"), L.T("of those we found and checked: it says nothing of the data that are missing", "tra quelli trovati e controllati: non dice quanti dati mancano"));
+
+        static string Count(int value) => L.N(value, "#,0");
         b.Append("</div>");
 
         var machine = MachineProposals(input.Repository, m.IstatCode);
@@ -234,7 +235,7 @@ public static class SitePages
                 var (d, state, record) = (m.Datasets[place], reading.States[place], records?.GetValueOrDefault(m.Datasets[place].Id));
                 var sources = Sources.Of(input, reading, place, record, sections.GetValueOrDefault(d.Id));
                 var looked = DirectLink.Of(input, reading, place, record, sections.GetValueOrDefault(d.Id))?.Url;
-                var why = state == DatasetState.NotSearched && d.Holder == "municipality" && reading.Obstacle is { } obstacle ? obstacle.Label : Reading.Label(state);
+                var why = reading.LabelOf(place);
                 if (sources.Count == 0)
                 {
                     // Nothing to open: said once for all those with the same reason, each with the page where we looked.

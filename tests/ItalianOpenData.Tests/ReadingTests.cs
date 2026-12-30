@@ -343,6 +343,27 @@ public class ReadingTests
         Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
     }
 
+    [Theory]
+    [InlineData("A05", "to_verify", "to look for at the next reading")] // the next reading will tell
+    [InlineData("B04", "to_verify", "to look for at the next reading")]
+    [InlineData("B08", "to_verify", "no source for this area so far")] // no reading looks for the Wi-Fi: it takes a list
+    [InlineData("B08", Scorer.Unreadable, "no source for this area so far")] // and a closed site has nothing to do with it
+    [InlineData("A05", Scorer.Unreadable, "not readable: the site is closed")]
+    public void What_the_next_reading_will_find_is_not_said_like_what_has_no_source(string id, string status, string expected) =>
+        Assert.Equal(expected, Read(Town(Dataset(id, status))).LabelOf(0));
+
+    [Fact]
+    public void The_list_of_the_municipalities_does_not_count_files()
+    {
+        var m = Town(Dataset("A01", "published", 2, 2), Dataset("A02", "missing"));
+        m.LinksTotal = m.LinksWorking = 2;
+        var input = Inputs(null, m);
+        Assert.DoesNotContain("Files that open", MunicipalitiesPage.Page(input), StringComparison.Ordinal);
+        var html = SitePages.Municipality(input, m);
+        Assert.Contains("2 of 2", html, StringComparison.Ordinal);
+        Assert.Contains("it says nothing of the data that are missing", html, StringComparison.Ordinal); // 2 of 2, and one dataset is not there
+    }
+
     [Fact]
     public void A_region_needs_enough_municipalities()
     {

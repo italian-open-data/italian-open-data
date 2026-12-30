@@ -99,9 +99,10 @@ public static class Overview
                 var count = readings.Count(r => r.Seen[place] == DatasetState.Available);
                 var missing = region is null ? 0 : readings.Count(r => r.Seen[place] == DatasetState.Missing);
                 b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\">{E(DatasetNames.Short(d))}</a>");
-                if (readings.All(r => r.Seen[place] is DatasetState.NotSearched or DatasetState.Unreadable))
+                var noSource = !Reading.IsLookedForOnSites(d) && count == 0 && readings.Exists(r => r.Seen[place] == DatasetState.NotSearched);
+                if (noSource || readings.All(r => r.Seen[place] is DatasetState.NotSearched or DatasetState.Unreadable))
                 {
-                    b.Append($"<span>{L.T("still to look for", "ancora da cercare")}</span></li>"); // new in the catalog: a zero would accuse
+                    b.Append($"<span>{E(Reading.IsLookedForOnSites(d) ? L.T("still to look for", "ancora da cercare") : Reading.NoSource)}</span></li>"); // new in the catalog: a zero would accuse
                     continue;
                 }
 

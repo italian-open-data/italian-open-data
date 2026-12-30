@@ -204,6 +204,7 @@ public sealed class Reading
             : lists.Any(s => s.List.Dataset == d.Id) ? DatasetState.Expired
             : d.Id == LiveBuses.Dataset && live && !d.AvailableAnywhere ? LiveBuses.StateOf(buses ?? [])
             : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && ((d.Id == BusTimetables.Dataset && buses is not null) || national?.LeavesOpen(d.Id) == true) ? DatasetState.NotInTimetables
+            : state == DatasetState.Unreadable && !IsLookedForOnSites(d) ? DatasetState.NotSearched // a closed site has nothing to do with it
             : state).ToList();
         var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
@@ -293,6 +294,25 @@ public sealed class Reading
     /// </summary>
     public string? WhyNotSearched(int place) =>
         Score.Datasets[place].Category == Category && States[place] is DatasetState.NotSearched or DatasetState.Unreadable ? Obstacle?.Key ?? Queue : null;
+
+    /// <summary>
+    /// Whether the program looks for the dataset on the sites of the municipalities, so that waiting for the next reading helps.
+    /// The others come from lists we have to find first, each for a part of Italy: Wi-Fi, defibrillators, markets, car parks.
+    /// </summary>
+    public static bool IsLookedForOnSites(DatasetScore d) =>
+        d.Category == Category || d.Id is WasteCalendars.Dataset or ServicePageFinder.Places or ServicePageFinder.Events;
+
+    /// <summary>Why there is nothing to open for a dataset of this municipality, in words.</summary>
+    public string LabelOf(int place)
+    {
+        var (d, state) = (Score.Datasets[place], States[place]);
+        return state != DatasetState.NotSearched ? Label(state)
+            : !IsLookedForOnSites(d) ? NoSource
+            : Obstacle?.Label ?? L.T("to look for at the next reading", "da cercare alla prossima lettura");
+    }
+
+    /// <summary>For what no reading will find, until we have a list that covers the place.</summary>
+    public static string NoSource => L.T("no source for this area so far", "nessuna fonte per questa zona, finora");
 
     private static ReadingGroup GroupOf(Reason reason) => reason switch
     {

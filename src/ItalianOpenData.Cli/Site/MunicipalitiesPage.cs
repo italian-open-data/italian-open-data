@@ -49,7 +49,7 @@ public static class MunicipalitiesPage
 
         Legend(b, themes);
         b.Append("<p class=\"count\" id=\"count\" aria-live=\"polite\"></p>");
-        b.Append($"<table class=\"list\" id=\"list\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Data available", "Dati disponibili")}</th><th>{L.T("Outcome and reason", "Esito e motivo")}</th><th class=\"num\">{L.T("Files that open", "File che si aprono")}</th>{(ScoreDisplay.Shown ? $"<th class=\"num\">{L.T("Score", "Punteggio")}</th>" : "")}</tr></thead><tbody></tbody></table>");
+        b.Append($"<table class=\"list\" id=\"list\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Data available", "Dati disponibili")}</th><th>{L.T("Outcome and reason", "Esito e motivo")}</th>{(ScoreDisplay.Shown ? $"<th class=\"num\">{L.T("Score", "Punteggio")}</th>" : "")}</tr></thead><tbody></tbody></table>");
         b.Append($"<p><button type=\"button\" id=\"more\" hidden>{L.T("Show more", "Mostra altri")}</button></p>");
         b.Append($"<noscript><p class=\"empty\">{L.T("This list needs JavaScript. The same data are in the database", "Questo elenco ha bisogno di JavaScript. Gli stessi dati sono nel database")}: {SiteGenerator.DatabaseLink(input.RepositoryUrl)}.</p></noscript>");
         b.Append("<p class=\"note\">");
@@ -152,8 +152,6 @@ public static class MunicipalitiesPage
                 w.WriteNumberValue(Array.IndexOf(sizes, r.Score.SizeClass));
                 w.WriteNumberValue((int)r.Group);
                 w.WriteStringValue(string.Concat(r.Seen.Select(s => (char)s)));
-                w.WriteNumberValue(r.Score.LinksWorking);
-                w.WriteNumberValue(r.Score.LinksTotal);
                 w.WriteStartArray();
                 foreach (var reason in r.Reasons)
                 {
@@ -203,7 +201,7 @@ public static class MunicipalitiesPage
         const form=document.getElementById('filters'),body=document.querySelector('#list tbody'),more=document.getElementById('more'),count=document.getElementById('count');
         const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
         const number=new Intl.NumberFormat(W.locale,{useGrouping:'always'}),score=new Intl.NumberFormat(W.locale,{minimumFractionDigits:1,maximumFractionDigits:1});
-        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],working:r[6],links:r[7],why:r[8].map(i=>D.reasons[i]),at:r[9],score:r[10],read:D.groups[r[4]][2]==='1'}));
+        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],why:r[6].map(i=>D.reasons[i]),at:r[7],score:r[8],read:D.groups[r[4]][2]==='1'}));
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
@@ -219,7 +217,7 @@ public static class MunicipalitiesPage
         b.setAttribute('aria-label',r.name+', '+b.dataset.tip);b.setAttribute('aria-expanded','false');return b};
         // The box of the theme is the one of the page of the municipality.
         const pages=new Map(),page=istat=>{if(!pages.has(istat))pages.set(istat,fetch(istat+'.html').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>new DOMParser().parseFromString(t,'text/html')));return pages.get(istat)};
-        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div','box',W.loading),td=el('td');td.colSpan=D.scores?5:4;td.append(box);tr.append(td);
+        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div','box',W.loading),td=el('td');td.colSpan=D.scores?4:3;td.append(box);tr.append(td);
         page(r.istat).then(d=>{const b=[...d.querySelectorAll('.box[data-theme]')].find(b=>b.dataset.theme===t.id);box.replaceChildren(...document.importNode(b,true).children);box.dataset.file=b.dataset.file}).catch(()=>{pages.delete(r.istat);box.textContent=W.failed});return tr};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';const tiles=el('div','tiles');let open=null;
         for(const t of themes){const b=tile(r,t);b.addEventListener('click',()=>{const was=open;if(open){open.b.setAttribute('aria-expanded','false');open.p.remove();open=null}
@@ -227,9 +225,8 @@ public static class MunicipalitiesPage
         const data=cell('data',tiles);data.append(el('small','',r.mandatory.open+' '+W.of+' '+r.mandatory.total+' '+W.mandatory+(r.read&&r.mandatory.waiting?', '+r.mandatory.waiting+' '+W.waiting:'')));
         const badge=el('span','badge g-'+r.group[0],r.group[1]);if(r.at)badge.dataset.tip=W.tried+': '+r.at;
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
-        const files=cell('num files',!r.links||!r.working&&r.why.some(w=>w[0]==='unchecked')?'–':number.format(r.working)+' / '+number.format(r.links));
         const points=cell('num points',r.score===null?'–':score.format(r.score));
-        tr.append(cell('name',a,el('small','',r.place[1]+' · '+r.size[1])),data,outcome,files);if(D.scores)tr.append(points);return tr};
+        tr.append(cell('name',a,el('small','',r.place[1]+' · '+r.size[1])),data,outcome);if(D.scores)tr.append(points);return tr};
         let found=[],shown=0;
         const show=()=>{body.append(...found.slice(shown,shown+STEP).map(line));shown=Math.min(shown+STEP,found.length);more.hidden=shown>=found.length};
         const sorts={found:(a,b)=>b.mandatory.open-a.mandatory.open||b.open-a.open,score:(a,b)=>(b.score??-1)-(a.score??-1)};

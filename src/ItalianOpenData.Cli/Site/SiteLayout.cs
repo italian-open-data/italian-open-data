@@ -193,7 +193,7 @@ public static class SiteLayout
         table.list td small{display:block;font-size:13px}
         table.list .data small{margin-top:4px}
         table.list .num{white-space:nowrap}
-        @media (max-width:820px){table.list thead{display:none}table.list tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--grid)}table.list td{border:0;padding:0}table.list .data,table.list .outcome{grid-column:1/-1}table.list .points{grid-column:2;grid-row:1;font-weight:600}table.list .files{display:none}table.list tr.open{border-bottom:0}table.list tr.panel{display:block;padding:0}table.list tr.panel td{display:block;padding:0 0 14px;border-bottom:0}.tile{flex:0 1 44px;min-width:0}}
+        @media (max-width:820px){table.list thead{display:none}table.list tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--grid)}table.list td{border:0;padding:0}table.list .data,table.list .outcome{grid-column:1/-1}table.list .points{grid-column:2;grid-row:1;font-weight:600}table.list tr.open{border-bottom:0}table.list tr.panel{display:block;padding:0}table.list tr.panel td{display:block;padding:0 0 14px;border-bottom:0}.tile{flex:0 1 44px;min-width:0}}
         section.card>p:first-child{margin-top:0}
         section.card>p:last-child{margin-bottom:0}
         """;
