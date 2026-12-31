@@ -349,6 +349,29 @@ The [achievements](#achievements-for-municipalities) say what the municipality h
 
 **To be decided**: which traits to keep, how many to show together, and whether to pick some of them to look for similar municipalities.
 
+### The municipality's page: a single sheet, in pixel art
+
+*Added on 2026-12-31, from the user's notes.* **The players are the municipalities**: by making data available they unlock elements and grow. The reference is no longer so much the
+city builder, where towns would all end up looking alike, as the management game with a map and character sheets (the genre of Crusader Kings 3). As always, we take
+the genre, not names or art.
+
+Whoever opens a municipality sees **a single page**, all in pixel art, understood at a glance:
+
+- **At the top, the sheet**: inhabitants, area, [traits](#traits-of-municipalities) (the earthquake zone, for example), score, [achievements](#achievements-for-municipalities).
+- **In the middle, the game frame**: every piece of information that exists unlocks something to see. Defibrillators appear in their place; with public timetables (GTFS) buses drive around.
+- **Where there is no data, a nebula.**
+- **Everything can be consulted**: every element opens the data, with the source, the date and the link. It is a game, but also a site to consult.
+
+**Proposals to weigh** (not decided yet):
+
+- **The frame is the real territory**, stylised: the shape of the municipality from the ISTAT boundaries. Every municipality then differs from the others, and positions make sense. What has
+  no position, such as the budget, sits in a symbolic building, declared as such.
+- **The nebula always says why**: missing, the site is closed to programs, it does not answer, not searched yet. Only the first is a shortcoming of the municipality.
+- **Buses**: the real position where there is real time; where there is only the timetable they drive with the words "according to the timetable".
+- **Who unlocks what**: elements that come from a national body are shown, but are not to the municipality's credit.
+- **The score** stays set aside until milestone 6 of the [roadmap](ROADMAP.md). Until then, achievements take its place in the sheet.
+- **Readable**: pixel art for the drawings, ordinary type for long texts, and a list view with the same data.
+
 ### Variant to explore: the town as a city to run
 
 *Added on 2026-12-20.* Inspiration: the city-building game genre (the one of SimCity). We take the

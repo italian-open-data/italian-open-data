@@ -349,6 +349,29 @@ I [traguardi](#i-traguardi-dei-comuni) dicono che cosa il comune ha fatto; le ca
 
 **Da decidere**: quali caratteristiche tenere, quante mostrarne insieme, e se sceglierne alcune per cercare comuni simili.
 
+### La pagina del comune: una scheda sola, in pixel art
+
+*Aggiunta il 2026-12-31, da appunti dell'utente.* **I giocatori sono i comuni**: mettendo a disposizione i dati sbloccano elementi e crescono. Il riferimento non è più tanto
+il costruttore di città, dove i paesi finirebbero per somigliarsi tutti, quanto il gestionale con mappa e schede dei personaggi (il genere di Crusader Kings 3). Come sempre
+si prende il genere, non i nomi né la grafica.
+
+Chi apre un comune vede **una pagina sola**, tutta in pixel art, che si capisce a colpo d'occhio:
+
+- **In alto, la scheda**: abitanti, estensione, [caratteristiche](#le-caratteristiche-dei-comuni) (per esempio la zona sismica), punteggio, [traguardi](#i-traguardi-dei-comuni).
+- **Al centro, il riquadro di gioco**: ogni informazione che c'è sblocca qualcosa che si vede. I defibrillatori compaiono al loro posto; con gli orari pubblici (GTFS) girano gli autobus.
+- **Dove il dato non c'è, una nebulosa.**
+- **Tutto si consulta**: ogni elemento si apre sul dato, con la fonte, la data e il link. È un gioco, ma anche un sito da consultare.
+
+**Proposte da valutare** (non ancora decise):
+
+- **Il riquadro è il territorio vero**, stilizzato: la forma del comune dai confini ISTAT. Così ogni comune è diverso dagli altri, e le posizioni hanno un senso. Ciò che non ha una
+  posizione, come il bilancio, sta in un edificio simbolico, dichiarato tale.
+- **La nebulosa dice sempre perché**: manca, il sito è chiuso ai programmi, non risponde, non ancora cercato. Solo il primo caso è una mancanza del comune.
+- **Autobus**: posizione vera dove c'è il tempo reale; dove c'è solo l'orario girano con la scritta «secondo l'orario».
+- **Chi sblocca che cosa**: gli elementi che vengono da un ente nazionale si vedono, ma non sono merito del comune.
+- **Il punteggio** resta messo da parte fino al traguardo 6 della [roadmap](ROADMAP.md). Fino ad allora il suo posto nella scheda lo tengono i traguardi.
+- **Leggibile**: pixel art per i disegni, caratteri normali per i testi lunghi, e una vista a elenco con gli stessi dati.
+
 ### Variante da esplorare: il paese come città da gestire
 
 *Aggiunta il 2026-12-20.* Ispirazione: il genere dei giochi di costruzione di città (quello di SimCity).
