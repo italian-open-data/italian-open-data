@@ -32,6 +32,7 @@ Ideas are collected here as they come, with no commitment. **Being in the basket
 | 5 | I have just moved: what to know about the new municipality | "I don't know the services" | In part | M | New |
 | 6 | Benefits and job competitions of my municipality, with deadlines | "I miss them" | Few municipalities, no deadlines | L | New |
 | 7 | Alerts on what is new in a municipality (RSS feed), without signing up | "I don't know when something comes out" | Yes, usually once a month | S | New |
+| 23 | **The page of a municipality**: you search only for the municipality, and one page sums up questions and answers, including what cannot be found. It is the form proposed for 1 and includes 4 | "I want to understand my municipality at a glance" | In part: in half of the municipalities at least 26 datasets out of 64 have a source; many figures can be read live from Cruscotto Italia | M | New |
 | 8 | Map of the municipality: defibrillators, Wi-Fi, parking, markets | "Where is the nearest?" | Only in a few areas | L | Set aside: the data is missing |
 
 ## For those who build free software

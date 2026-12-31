@@ -32,6 +32,7 @@ Qui si raccolgono le idee man mano che vengono, senza impegno. **Entrare nel ces
 | 5 | Mi sono appena trasferito: che cosa sapere del nuovo comune | «Non conosco i servizi» | In parte | M | Nuova |
 | 6 | Aiuti e concorsi del mio comune, con le scadenze | «Me li perdo» | Pochi comuni, senza scadenze | G | Nuova |
 | 7 | Avvisi sulle novità di un comune (feed RSS), senza iscrizione | «Non so quando esce qualcosa» | Sì, di solito una volta al mese | P | Nuova |
+| 23 | **La pagina del comune**: si cerca solo il comune, e una pagina riassume domande e risposte, compreso ciò che non si trova. È la forma proposta per la 1 e comprende la 4 | «Voglio capire il mio comune a colpo d'occhio» | In parte: in metà dei comuni almeno 26 dati su 64 hanno una fonte; molti numeri si possono leggere in diretta da Cruscotto Italia | M | Nuova |
 | 8 | Mappa del comune: defibrillatori, Wi-Fi, parcheggi, mercati | «Dov'è il più vicino?» | Solo in poche zone | G | Da parte: mancano i dati |
 
 ## Per chi costruisce software gratuito
