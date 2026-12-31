@@ -79,6 +79,22 @@ this subject, in 480 municipalities.
 - **The limit:** a title does not say whether the text is still in force, or whether it is any good. The year is shown when there is one, and no model is recommended.
 - **Who does it already:** a first search found collections of statutes and models on single subjects, not a national collection of by-laws. To be checked.
 
+**The trial of 31 December 2026.** We opened one document for each of 24 municipalities, drawn at random among those with "regolamento" and "videosorveglianza" in the title (without Halley and the links already closed to
+programs, at most 2 for each site):
+
+| What it was | Out of 24 |
+|---|---|
+| A by-law that cites the European privacy regulation (GDPR) | **15**, of which 11 approved or amended since 2022 and 9 from municipalities under 5,000 inhabitants |
+| A by-law from before the GDPR | 2 |
+| Another document or an annex: privacy notice, sign, opinion, internal procedure, map | 5 |
+| Not opened: connection closed, robots.txt | 2 |
+
+- **Useful by-laws are there**, even from villages of a few hundred inhabitants. Citing the GDPR does not mean complying with it, though: that is for the municipality to judge.
+- **The title is not enough.** To tell the year, the laws cited and whether it is really a by-law, a program has to open the file, read these signs and throw it away, as we already do for formats.
+- **They already copy each other:** two municipalities in Trentino have texts that are 96% the same. The need exists, the tool is missing.
+- **Mind the names:** some files are signed resolutions. Show the title, municipality, year and link, never the text.
+- It is a small sample: it gives an idea, not a percentage for all of Italy, and it covers a single subject.
+
 ### 3. The services that are missing
 
 A map of the municipalities with no pharmacy, school or filling station, with the inhabitants affected. The 463 with none of the three are mostly in Piedmont (237) and Lombardy (96); we have a bus timetable for only 92.
@@ -132,6 +148,6 @@ For now making money **is not a goal**, and it does not decide the order of the 
 
 ## Next steps
 
-1. Try "how others did it" on one subject: how many results are really useful by-laws, and from what year.
+1. Decide whether "how others did it" becomes a project, starting from a few subjects. The trial on video surveillance worked.
 2. Design "find a dataset" on a single municipality, with ten real questions from a citizen, and see how many it answers.
 3. Decide where it lives: applications have their own repository and only read the index.

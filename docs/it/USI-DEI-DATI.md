@@ -79,6 +79,22 @@ questo argomento, in 480 comuni.
 - **Il limite:** un titolo non dice se il testo è ancora in vigore, né se è fatto bene. Si mostra l'anno, quando c'è, e non si consiglia nessun modello.
 - **Chi lo fa già:** in una prima ricerca abbiamo trovato raccolte di statuti e modelli su singoli temi, non una raccolta nazionale dei regolamenti. Da verificare.
 
+**La prova del 31 dicembre 2026.** Abbiamo aperto un documento per ciascuno di 24 comuni, presi a caso tra quelli con «regolamento» e «videosorveglianza» nel titolo (senza Halley e i link già chiusi ai
+programmi, al massimo 2 per sito):
+
+| Che cosa c'era | Su 24 |
+|---|---|
+| Un regolamento che cita il regolamento europeo sulla privacy (GDPR) | **15**, di cui 11 approvati o modificati dal 2022 e 9 di comuni sotto i 5.000 abitanti |
+| Un regolamento di prima del GDPR | 2 |
+| Un altro documento o un allegato: informativa, cartello, parere, procedura interna, mappa | 5 |
+| Non aperto: connessione chiusa, robots.txt | 2 |
+
+- **I regolamenti utili ci sono**, anche di paesi con poche centinaia di abitanti. Citare il GDPR non vuol dire però essere in regola: lo valuta il comune.
+- **Il titolo non basta.** Per dire l'anno, le leggi citate e se è davvero un regolamento, un programma deve aprire il file, leggere questi segni e buttarlo, come facciamo già per i formati.
+- **Lo copiano già:** due comuni del Trentino hanno testi uguali al 96%. Il bisogno esiste, manca lo strumento.
+- **Attenzione ai nomi:** alcuni file sono delibere firmate. Si mostrano titolo, comune, anno e link, mai il testo.
+- È un campione piccolo: dà un'idea, non una percentuale per tutta l'Italia, e vale per un solo argomento.
+
 ### 3. I servizi che mancano
 
 Una mappa dei comuni senza farmacia, scuola o distributore, con gli abitanti coinvolti. I 463 comuni senza nessuno dei tre sono soprattutto in Piemonte (237) e Lombardia (96); solo per 92 abbiamo un orario degli autobus.
@@ -132,6 +148,6 @@ Per ora guadagnare **non è un obiettivo**, e non decide l'ordine degli usi. Da 
 
 ## Prossimi passi
 
-1. Provare «come hanno fatto gli altri» su un argomento: quanti risultati sono davvero regolamenti utili, e di che anno.
+1. Decidere se «come hanno fatto gli altri» diventa un progetto, partendo da pochi argomenti. La prova sulla videosorveglianza è riuscita.
 2. Disegnare «trova un dato» su un solo comune, con dieci domande vere di un cittadino, e vedere a quante risponde.
 3. Decidere dove vive: le applicazioni stanno in un repository a parte e leggono soltanto l'indice.
