@@ -1,6 +1,6 @@
 # A che cosa servono i dati che raccogliamo?
 
-*Studio del 26 dicembre 2026: aggiorna le idee di [VISIONE.md](VISIONE.md). Niente è da costruire finché non viene scelto. [English](../DATA-USES.md)*
+*Studio del 26 dicembre 2026, aggiornato il 31: riprende le idee di [VISIONE.md](VISIONE.md). Niente è da costruire finché non viene scelto. [English](../DATA-USES.md)*
 
 ## L'obiettivo
 
@@ -11,7 +11,7 @@
 - **Lo trovi:** chi cerca «bilancio Cerignola» arriva all'indirizzo giusto senza sapere quale ente lo tiene.
 - **Qui:** diamo l'indirizzo, non una copia. Se il dato è chiuso o non si trova, lo diciamo e spieghiamo perché.
 
-È l'obiettivo a cui tendere, non una promessa già mantenuta: 4.250 comuni su 7.894 non sono ancora letti.
+È l'obiettivo a cui tendere, non una promessa già mantenuta: 4.186 comuni su 7.894 non sono ancora letti.
 
 ## Che cosa è cambiato: Cruscotto Italia
 
@@ -21,26 +21,45 @@ senza registrazione. Ha pagine, un file JSON per comune e un accesso per gli ass
 | Dati | Cruscotto Italia | Il nostro indice |
 |---|---|---|
 | Popolazione, rifiuti prodotti, scuole, farmacie, carburanti | Sì | Sì |
-| Contratti ANAC, incassi e pagamenti, opere pubbliche, consumo di suolo | Sì | No, o solo in piccola parte |
+| Contratti ANAC, incassi e pagamenti, opere pubbliche, consumo di suolo | Sì | Il link a Cruscotto Italia |
 | Documenti obbligatori sui siti dei comuni | Non trovati | Sì, nei comuni letti |
 | Che cosa è chiuso, vecchio o illeggibile, e perché | Non trovato | Sì |
 | Autobus, elezioni, multe | Non trovati | Sì |
 
-Il confronto si basa sulle sue pagine, sul suo indice dei contenuti e su un solo file, quello di Cerignola.
+Per dire che cosa non ha ci basiamo sulle sue pagine, sul suo indice dei contenuti e su un solo file, quello di Cerignola.
 
-**Deciso il 26 dicembre 2026:** teniamo anche i dati che abbiamo in comune, quando riusciamo a recuperarli, e usiamo Cruscotto Italia come le altre fonti. Come leggerlo
-si decide insieme alla raccolta dei dati, non in questo studio.
+**Deciso il 26 dicembre 2026:** teniamo anche i dati che abbiamo in comune, quando riusciamo a recuperarli, e usiamo Cruscotto Italia come le altre fonti.
+La raccolta dei dati lo legge già dallo stesso giorno.
 
 **Conseguenza:** non serve rifare una scheda con i numeri di ogni comune, né un assistente AI generale. Serve far trovare ciò che è sparso e aiutare ad aprire ciò che manca.
+
+## Quali problemi possono risolvere
+
+Contati sul database `data-20261231-0902`. «Oggi» dice che cosa abbiamo davvero, non che cosa vorremmo.
+
+| Problema | Chi lo vive | Che cosa abbiamo oggi | Che cosa manca |
+|---|---|---|---|
+| **«Non so dove cercare.»** Ogni ente ha il suo sito e i suoi nomi | Tutti | Indirizzi e motivi per 7.894 comuni; documenti in circa 3.700 | Una ricerca con le parole delle persone |
+| **«Ripartiamo da zero.»** Un piccolo comune scrive da solo un regolamento che altri hanno già | Dipendenti e amministratori comunali | Circa 31.900 titoli con la parola «regolamento», in 2.109 comuni | Una ricerca per argomento tra comuni simili |
+| **«Il paese perde servizi.»** Se ne parla caso per caso, senza un quadro | Abitanti, sindaci, giornalisti | 463 comuni, con 124.896 abitanti, senza farmacia, scuola e distributore | Le distanze: il servizio può essere a due passi, nel comune accanto |
+| **«Che cosa mi serve ogni giorno?»** Rifiuti, autobus, farmacie sono in posti diversi | Residenti, chi si è appena trasferito | Calendario dei rifiuti in 3.101 comuni (19,5 milioni di abitanti), autobus in 2.342, farmacie in 7.148 | Il contenuto del calendario: quasi sempre un PDF o un'immagine |
+| **«Mi perdo un aiuto o un concorso.»** | Famiglie, chi cerca lavoro | Criteri dei contributi in 1.453 comuni, concorsi in 752 | Le scadenze, e una lettura più frequente di una volta al mese |
+| **«Come spende il mio comune?»** | Cittadini, giornalisti | Bilanci e rendiconti, quasi sempre in PDF | I numeri: quelli di cassa sono su Cruscotto Italia |
+
+I primi tre sono quelli in cui l'indice aggiunge di più: servono molti comuni insieme, e nessun singolo comune può risolverli da solo.
 
 ## Gli usi proposti, in ordine
 
 | # | Uso | A chi serve | I dati ci sono? | Fatica |
 |---|---|---|---|---|
 | 1 | **Trova un dato** | Tutti | In gran parte | Media |
-| 2 | **Scheda per i comuni** | Comuni e fornitori | Sì, per 3.644 comuni; per gli altri, il motivo per cui non si leggono | Media |
-| 3 | **Chiedi al comune** | Cittadini, giornalisti | In parte | Piccola, dopo la 2 |
-| 4 | **Calendario dei rifiuti aperto** | Cittadini, piccoli comuni | Quasi per nessuno | Media o grande |
+| 2 | **Come hanno fatto gli altri** | Piccoli comuni | Sì, nei comuni letti | Media |
+| 3 | **I servizi che mancano** | Abitanti, sindaci, giornalisti | Sì, quasi tutta Italia | Piccola o media |
+| 4 | **Scheda per i comuni** | Comuni e fornitori | Sì, per circa 3.700 comuni; per gli altri, il motivo per cui non si leggono | Media |
+| 5 | **Chiedi al comune** | Cittadini, giornalisti | In parte | Piccola, dopo la 4 |
+| 6 | **Calendario dei rifiuti aperto** | Cittadini, piccoli comuni | Solo i link, in 3.101 comuni | Media o grande |
+
+I numeri 2 e 3 sono stati aggiunti il 31 dicembre 2026; l'ordine è una proposta.
 
 ### 1. Trova un dato
 
@@ -50,34 +69,60 @@ Una ricerca per comune e per bisogno, con parole comuni: «bilancio», «autobus
 - **Senza server:** una pagina statica. Una pagina web può leggere direttamente anche il file di Cruscotto Italia (provato su Cerignola).
 - **Da studiare:** quali parole usano le persone per ciascun dato del catalogo.
 
-### 2. Scheda per i comuni
+### 2. Come hanno fatto gli altri
+
+Chi lavora in un comune cerca «videosorveglianza» e trova i regolamenti già pubblicati da comuni della stessa dimensione o della stessa regione, con il link all'originale. Oggi ci sono 584 titoli su
+questo argomento, in 480 comuni.
+
+- **Perché conta:** è informatizzazione concreta. Fa risparmiare lavoro a chi ha meno personale, senza chiedere al comune di cambiare programma.
+- **Da dove:** i titoli dei documenti in «Statuto e regolamenti», già nell'indice. Lo stesso vale per carte dei servizi, criteri dei contributi e procedimenti.
+- **Il limite:** un titolo non dice se il testo è ancora in vigore, né se è fatto bene. Si mostra l'anno, quando c'è, e non si consiglia nessun modello.
+- **Chi lo fa già:** in una prima ricerca abbiamo trovato raccolte di statuti e modelli su singoli temi, non una raccolta nazionale dei regolamenti. Da verificare.
+
+### 3. I servizi che mancano
+
+Una mappa dei comuni senza farmacia, scuola o distributore, con gli abitanti coinvolti. I 463 comuni senza nessuno dei tre sono soprattutto in Piemonte (237) e Lombardia (96); solo per 92 abbiamo un orario degli autobus.
+
+- **Perché conta:** dà un quadro nazionale a chi deve decidere dove portare un servizio, e una base verificabile a chi lo chiede.
+- **Da dove:** elenchi ufficiali dei ministeri, che coprono anche i comuni con il sito chiuso.
+- **Il limite:** contare per comune non basta. Prima di pubblicare servono le distanze, e per gli autobus «non l'abbiamo» non vuol dire «non c'è».
+
+### 4. Scheda per i comuni
 
 Una pagina che dice che cosa sistemare e come, senza punteggio: un dato vecchio, un file chiuso ai programmi, un bilancio solo in PDF. Vale anche per fornitore: una correzione può aprire molti comuni insieme.
 
-- **Quanto serve:** in 2.394 comuni almeno uno tra bilancio di previsione e rendiconto si trova solo come documento o scansione, non come tabella. Sei fornitori tengono 3.077 dei 4.250 comuni non letti.
+- **Quanto serve:** in 2.440 comuni almeno uno tra bilancio di previsione e rendiconto si trova solo come documento o scansione, non come tabella. Pochi fornitori tengono la maggior parte dei comuni non letti: sei ne avevano 3.077 su 4.250 il 26 dicembre.
 - **Chi lo fa già:** l'ANAC controlla gli obblighi con TrasparenzAI; non abbiamo trovato i risultati come dati aperti.
 - **Quando:** si può preparare prima; nessun contatto con comuni o fornitori prima del 10 gennaio 2027.
 
-### 3. Chiedi al comune
+### 5. Chiedi al comune
 
 Per un dato obbligatorio che non si trova, il testo della richiesta già pronto. La invia il cittadino e noi non conserviamo niente. La
 [legge](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33~art5) (d.lgs. 33/2013, art. 5) dà questo diritto a chiunque, senza motivazione, con risposta entro 30 giorni.
 
 - **Il rischio:** un nostro errore di lettura diventerebbe un'accusa ingiusta. Si propone solo per i dati segnati `missing`, dopo aver controllato a mano un campione.
 
-### 4. Calendario dei rifiuti aperto
+### 6. Calendario dei rifiuti aperto
 
-Il comune compila una tabella e ottiene una pagina, un calendario per il telefono e dati aperti. Oggi l'indice ha il calendario di un solo comune.
+Il comune compila una tabella e ottiene una pagina, un calendario per il telefono e dati aperti. Oggi l'indice dà il link al calendario di 3.101 comuni, ma quasi sempre è un PDF o un'immagine: un programma non può dire «stasera esce la plastica».
 
 - **Chi lo fa già:** app come Junker, a cui i comuni si abbonano. Non abbiamo trovato un formato aperto comune.
-- **Prima:** aspettare i risultati dello [studio sui rifiuti](../../studies/waste-calendar/README.md).
+- **Da dove partire:** lo [studio sui rifiuti](../../studies/waste-calendar/README.md), concluso il 28 dicembre 2026.
 
 ## Come questo aiuta a informatizzare l'Italia
 
-- **L'indice** mostra dove sono i dati e che cosa non va (uso 1). Da solo non cambia il lavoro di un comune.
-- **Gli strumenti gratuiti** lo cambiano (usi 2 e 4). Il prossimo potrebbe essere per gli orari degli autobus.
-- **Le persone** possono chiedere ciò che spetta loro (uso 3).
+- **L'indice** mostra dove sono i dati e che cosa non va (usi 1 e 3). Da solo non cambia il lavoro di un comune.
+- **Gli strumenti gratuiti** lo cambiano (usi 2, 4 e 6). Il prossimo potrebbe essere per gli orari degli autobus.
+- **Le persone** possono chiedere ciò che spetta loro (uso 5).
 - **Gli accordi** servono per i siti chiusi: nessun programma può sostituirli.
+
+## Chi paga
+
+**Deciso il 31 dicembre 2026:** tutto ciò che serve ai cittadini è gratis, per sempre. Se un giorno ci sarà una parte a pagamento, sarà per le aziende: avvisi e accesso garantito, mai i dati in sé, che
+restano aperti (CC BY 4.0).
+
+Per ora guadagnare **non è un obiettivo**, e non decide l'ordine degli usi. Da sistemare prima, se se ne riparla: un altro sito, perché GitHub Pages
+[non ammette attività commerciali](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits); le licenze delle fonti, che per 20 orari degli autobus su 33 non abbiamo trovato; la parte fiscale.
 
 ## Che cosa lasciamo da parte
 
@@ -87,6 +132,6 @@ Il comune compila una tabella e ottiene una pagina, un calendario per il telefon
 
 ## Prossimi passi
 
-1. Rifare i conti dopo la rilettura attesa per il 28 dicembre: i numeri di questa pagina vengono dal database `data-20261226-1036`.
+1. Provare «come hanno fatto gli altri» su un argomento: quanti risultati sono davvero regolamenti utili, e di che anno.
 2. Disegnare «trova un dato» su un solo comune, con dieci domande vere di un cittadino, e vedere a quante risponde.
 3. Decidere dove vive: le applicazioni stanno in un repository a parte e leggono soltanto l'indice.
