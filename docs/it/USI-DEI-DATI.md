@@ -1,13 +1,14 @@
 # A che cosa servono i dati che raccogliamo?
 
-*Studio del 26 dicembre 2026, aggiornato il 31: riprende le idee di [VISIONE.md](VISIONE.md). Niente è da costruire finché non viene scelto. [English](../DATA-USES.md)*
+*Studio del 26 dicembre 2026, aggiornato il 31: riprende le idee di [VISIONE.md](VISIONE.md). Niente è da costruire finché non viene scelto. Tutte le idee sono nel [cesto](IDEE.md). [English](../DATA-USES.md)*
 
 ## L'obiettivo
 
-> Se un dato è pubblico e informativo, lo trovi qui.
+> Se un dato è pubblico, lo trovi qui.
+
+Senza scopo di lucro: per i cittadini, e per chi vuole costruire software gratuito.
 
 - **Pubblico:** viene da una fonte ufficiale e non contiene dati personali.
-- **Informativo:** risponde a una domanda concreta, per esempio «quanto spende il mio comune?».
 - **Lo trovi:** chi cerca «bilancio Cerignola» arriva all'indirizzo giusto senza sapere quale ente lo tiene.
 - **Qui:** diamo l'indirizzo, non una copia. Se il dato è chiuso o non si trova, lo diciamo e spieghiamo perché.
 

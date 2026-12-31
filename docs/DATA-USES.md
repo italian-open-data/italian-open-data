@@ -1,13 +1,14 @@
 # What is the data we collect for?
 
-*Study of 26 December 2026, updated on the 31st: it takes up the ideas in [VISION.md](VISION.md). Nothing is to be built until it is chosen. [Italiano](it/USI-DEI-DATI.md)*
+*Study of 26 December 2026, updated on the 31st: it takes up the ideas in [VISION.md](VISION.md). Nothing is to be built until it is chosen. All the ideas are in the [basket](IDEAS.md). [Italiano](it/USI-DEI-DATI.md)*
 
 ## The goal
 
-> If a piece of data is public and informative, you find it here.
+> If a piece of data is public, you find it here.
+
+Not for profit: for citizens, and for whoever wants to build free software.
 
 - **Public:** it comes from an official source and holds no personal data.
-- **Informative:** it answers a concrete question, such as "how much does my municipality spend?".
 - **You find it:** whoever searches "budget Cerignola" gets to the right address without knowing which body holds it.
 - **Here:** we give the address, not a copy. If the data is closed or cannot be found, we say so and explain why.
 
