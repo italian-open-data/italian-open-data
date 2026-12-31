@@ -324,6 +324,31 @@ says what the next step is. A first list, to review when the game is built:
 **To decide**: names and thresholds; whether some have grades (bronze, silver, gold); whether the game computes them, or the index publishes them in a
 file, so that the municipality's page and the badge can use them too.
 
+### Traits of municipalities
+
+*Added on 2026-12-31, from an idea of the user.* Every municipality has a sheet like those of the characters in Japanese role-playing games (JRPGs), with its
+traits shown as icons: municipalities take the place of the characters. We take the genre from those games, not names or art.
+
+The [achievements](#achievements-for-municipalities) say what the municipality has done; the traits say **what its territory is like**. A first list, to be reviewed:
+
+| Trait | From which data |
+|---|---|
+| Shaking ground: earthquake zone from 1 (the most dangerous) to 4 | C18, Civil Protection: already in the index for every municipality. Cerignola is in zone 2 |
+| Size: village, town, city | C01, ISTAT population: already in the index |
+| What is there: hospital, schools, pharmacies, charging stations | C19, C11, C10, C14: already in the index, where the national list has them |
+| How much waste it sorts | C04, ISPRA: the percentage is in the source file, to be extracted |
+| Landslides and floods | C18, ISPRA: robots.txt forbids the data, so no icon for now |
+| Sea, mountain, plain, island | Not in the catalog: an official source is to be found, ISTAT for example |
+
+**Rules**:
+
+- **A trait is neither a merit nor a fault**: no points, and no ranking of territories. Being in earthquake zone 1 is not a weakness of the municipality.
+- **No jokes about risks**: a sober icon and text, with the official explanation. The earthquake zone says how dangerous the territory is, not how safe the buildings are.
+- **Every icon opens** the data, with the source, the date and the link. It always has a written name too: never colour or drawing alone.
+- **No data, no icon**, and the sheet says that we do not know: a missing icon must not look like "no risk".
+
+**To be decided**: which traits to keep, how many to show together, and whether to pick some of them to look for similar municipalities.
+
 ### Variant to explore: the town as a city to run
 
 *Added on 2026-12-20.* Inspiration: the city-building game genre (the one of SimCity). We take the

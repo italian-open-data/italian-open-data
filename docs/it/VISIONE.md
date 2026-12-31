@@ -324,6 +324,31 @@ qual è il prossimo passo. Un primo elenco, da rivedere quando si costruisce il 
 **Da decidere**: nomi e soglie; se alcuni hanno gradi (bronzo, argento, oro); se li calcola il gioco o se l'indice li pubblica in un file, così
 che li usino anche la pagina del comune e il badge.
 
+### Le caratteristiche dei comuni
+
+*Aggiunte il 2026-12-31, da un'idea dell'utente.* Ogni comune ha una scheda come quella dei personaggi nei giochi di ruolo giapponesi (JRPG), con le sue
+caratteristiche mostrate da icone: al posto dei personaggi ci sono i comuni. Dai giochi si prende il genere, non i nomi né la grafica.
+
+I [traguardi](#i-traguardi-dei-comuni) dicono che cosa il comune ha fatto; le caratteristiche dicono **com'è il suo territorio**. Un primo elenco, da rivedere:
+
+| Caratteristica | Da quale dato |
+|---|---|
+| Terra che trema: zona sismica da 1 (la più pericolosa) a 4 | C18, Protezione Civile: già nell'indice per tutti i comuni. Cerignola è in zona 2 |
+| Grandezza: borgo, paese, città | C01, popolazione ISTAT: già nell'indice |
+| Che cosa c'è: ospedale, scuole, farmacie, colonnine | C19, C11, C10, C14: già nell'indice, dove l'elenco nazionale li ha |
+| Quanto differenzia i rifiuti | C04, ISPRA: la percentuale è nel file di origine, da estrarre |
+| Frane e alluvioni | C18, ISPRA: il robots.txt vieta i dati, quindi per ora niente icona |
+| Mare, montagna, pianura, isola | Non nel catalogo: da cercare una fonte ufficiale, per esempio ISTAT |
+
+**Regole**:
+
+- **Una caratteristica non è un merito né una colpa**: niente punti, e nessuna classifica dei territori. Stare in zona sismica 1 non è una debolezza del comune.
+- **Sui rischi non si scherza**: icona e testo sobri, con la spiegazione ufficiale. La zona sismica dice quanto è pericoloso il territorio, non quanto sono sicuri gli edifici.
+- **Ogni icona si apre** sul dato, con la fonte, la data e il link. Ha sempre anche un nome scritto: mai solo il colore o il disegno.
+- **Se il dato non c'è, l'icona non c'è**, e la scheda dice che non lo sappiamo: l'assenza dell'icona non deve sembrare «nessun rischio».
+
+**Da decidere**: quali caratteristiche tenere, quante mostrarne insieme, e se sceglierne alcune per cercare comuni simili.
+
 ### Variante da esplorare: il paese come città da gestire
 
 *Aggiunta il 2026-12-20.* Ispirazione: il genere dei giochi di costruzione di città (quello di SimCity).
