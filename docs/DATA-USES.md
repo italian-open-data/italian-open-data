@@ -95,6 +95,12 @@ On average a municipality has a direct answer to **4.7 questions out of 11**. A 
 **How it is built.** A static page, with no server and no record of who searches: the file of a municipality weighs between 5 and 13 KB in the three we looked at. The only new piece is a **small dictionary** that takes people's words to the 60 or so datasets of the
 catalogue: "rubbish", "trash", "plastic" → waste calendar. It is a text file anyone can improve, and it is useful to those who build other software too.
 
+**The proposed form: the page of a municipality** (idea 23 in the [basket](IDEAS.md)). You search only for the municipality, and one page shows questions and answers, what is missing, what we don't know and a score from 0 to 100.
+
+- **The score** is the share of the data we look for that we find, from any official body; every dataset weighs the same. C02 and C07, which we don't look for anywhere yet, and the data for which there may be nothing to publish do not count. Cerignola: 25 out of 62, that is 40. Stenico: 46 out of 58, that is 79.
+- **What it really measures:** mostly whether the site lets itself be read. On 300 municipalities at random, counting C02 and C07 too, the median is 74 where we read the site at least in part, and about 32 where it is closed or does not answer. So the page says "how much we find", never "how good the municipality is", and makes no rankings.
+- **It is not the score that was set aside** ([roadmap](ROADMAP.md), milestone 6), which judges the quality of what the municipality publishes.
+
 **Who does it already.** Cruscotto Italia has an index of 546 entries for national data; dati.gov.it searches the catalogues that public bodies publish; each municipality has the search of its own site. We have not found anyone who puts the municipalities' sites and
 the national sources together, nor who says what is closed and why.
 

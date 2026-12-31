@@ -95,6 +95,12 @@ In media un comune ha una risposta diretta a **4,7 domande su 11**. Un link per 
 **Come si costruisce.** Una pagina statica, senza server e senza registrare chi cerca: il file di un comune pesa tra 5 e 13 KB nei tre che abbiamo guardato. L'unico pezzo nuovo è un **piccolo dizionario** che porta le parole delle persone ai circa 60 dati del
 catalogo: «spazzatura», «immondizia», «plastica» → calendario dei rifiuti. È un file di testo che chiunque può migliorare, e serve anche a chi costruisce altro software.
 
+**La forma proposta: la pagina del comune** (idea 23 del [cesto](IDEE.md)). Si cerca solo il comune, e una pagina mostra domande e risposte, che cosa manca, che cosa non sappiamo e un punteggio da 0 a 100.
+
+- **Il punteggio** è la parte dei dati cercati che troviamo, da qualunque ente ufficiale; ogni dato pesa uguale. Non contano C02 e C07, che non cerchiamo ancora per nessuno, e i dati per cui forse non c'è nulla da pubblicare. Cerignola: 25 su 62, cioè 40. Stenico: 46 su 58, cioè 79.
+- **Che cosa misura davvero:** soprattutto se il sito si lascia leggere. Su 300 comuni a caso, contando anche C02 e C07, la mediana è 74 dove leggiamo il sito almeno in parte, e circa 32 dove è chiuso o non risponde. Per questo la pagina dice «quanto troviamo», mai «quanto è bravo il comune», e non fa classifiche.
+- **È diverso dal punteggio messo da parte** ([roadmap](ROADMAP.md), traguardo 6), che giudica la qualità di ciò che il comune pubblica.
+
 **Chi lo fa già.** Cruscotto Italia ha un indice di 546 voci per i dati nazionali; dati.gov.it cerca tra i cataloghi pubblicati dagli enti; ogni comune ha la ricerca del suo sito. Non abbiamo trovato chi mette insieme siti dei
 comuni e fonti nazionali, né chi dice che cosa è chiuso e perché.
 
