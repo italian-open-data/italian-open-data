@@ -25,7 +25,7 @@ Qui si raccolgono le idee man mano che vengono, senza impegno. **Entrare nel ces
 
 | N. | Idea | Quale problema risolve | I dati ci sono? | Fatica | Stato |
 |---|---|---|---|---|---|
-| 1 | [Trova un dato](USI-DEI-DATI.md#1-trova-un-dato): una ricerca con parole di tutti i giorni | «Non so dove cercare» | In gran parte | M | Studiata |
+| 1 | [Trova un dato](USI-DEI-DATI.md#1-trova-un-dato): una ricerca con parole di tutti i giorni | «Non so dove cercare» | In parte: risposta diretta a 4,7 domande su 11 | M | **Provata** |
 | 2 | [I servizi che mancano](USI-DEI-DATI.md#3-i-servizi-che-mancano): i comuni senza farmacia, scuola o distributore | «Il paese perde servizi» | Sì; mancano le distanze | P–M | Studiata |
 | 3 | [Chiedi al comune](USI-DEI-DATI.md#5-chiedi-al-comune): la richiesta di accesso civico già scritta | «Il dato non c'è, e ora?» | In parte | P | Studiata |
 | 4 | Che cosa mi serve ogni giorno: rifiuti, autobus, farmacie in una pagina | «Sono in posti diversi» | Link sì, contenuto del calendario no | M | Nuova |

@@ -25,7 +25,7 @@ Ideas are collected here as they come, with no commitment. **Being in the basket
 
 | No. | Idea | Which problem it solves | Do we have the data? | Effort | State |
 |---|---|---|---|---|---|
-| 1 | [Find a dataset](DATA-USES.md#1-find-a-dataset): a search in everyday words | "I don't know where to look" | Mostly | M | Studied |
+| 1 | [Find a dataset](DATA-USES.md#1-find-a-dataset): a search in everyday words | "I don't know where to look" | In part: a direct answer to 4.7 questions out of 11 | M | **Tried** |
 | 2 | [The services that are missing](DATA-USES.md#3-the-services-that-are-missing): municipalities with no pharmacy, school or filling station | "The village is losing its services" | Yes; distances are missing | S–M | Studied |
 | 3 | [Ask the municipality](DATA-USES.md#5-ask-the-municipality): the access request already written | "The data is not there, now what?" | In part | S | Studied |
 | 4 | What I need every day: waste, buses, pharmacies on one page | "They are in different places" | Links yes, what the calendar says no | M | New |

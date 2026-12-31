@@ -53,7 +53,7 @@ I primi tre sono quelli in cui l'indice aggiunge di più: servono molti comuni i
 
 | # | Uso | A chi serve | I dati ci sono? | Fatica |
 |---|---|---|---|---|
-| 1 | **Trova un dato** | Tutti | In gran parte | Media |
+| 1 | **Trova un dato** | Tutti | In parte | Media |
 | 2 | **Come hanno fatto gli altri** | Piccoli comuni | Sì, nei comuni letti | Media |
 | 3 | **I servizi che mancano** | Abitanti, sindaci, giornalisti | Sì, quasi tutta Italia | Piccola o media |
 | 4 | **Scheda per i comuni** | Comuni e fornitori | Sì, per circa 3.700 comuni; per gli altri, il motivo per cui non si leggono | Media |
@@ -64,11 +64,41 @@ I numeri 2 e 3 sono stati aggiunti il 31 dicembre 2026; l'ordine è una proposta
 
 ### 1. Trova un dato
 
-Una ricerca per comune e per bisogno, con parole comuni: «bilancio», «autobus», «farmacie». Ogni risposta dice dove sta il dato, di chi è, di quando è e in che formato; oppure perché non c'è.
+*Studiata il 31 dicembre 2026.* Una ricerca per comune e per bisogno, con parole comuni: «plastica», «autobus», «farmacie».
 
-- **Da dove:** il [file di ogni comune](FILE-DEL-COMUNE.md), che distingue già tra chiuso, mancante e non ancora letto, e gli indirizzi di Cruscotto Italia.
-- **Senza server:** una pagina statica. Una pagina web può leggere direttamente anche il file di Cruscotto Italia (provato su Cerignola).
-- **Da studiare:** quali parole usano le persone per ciascun dato del catalogo.
+**La prova.** Undici domande da cittadino, sui file di 300 comuni presi a caso (margine: circa 6 punti). «Risposta diretta» vuol dire una pagina o un file che parla di quel comune; «solo file tecnico» un file di tutta
+Italia, o un orario che solo un programma sa leggere.
+
+| Domanda | Risposta diretta | Solo file tecnico | Nessun link |
+|---|---|---|---|
+| Come spende il comune? | 100% | – | – |
+| È zona sismica o a rischio? | 100% | – | – |
+| Quanto incassa di multe? | 99% | – | 1% |
+| Dove ricarico l'auto elettrica? | 70% | 0% | 30% |
+| Posso avere un aiuto? (criteri e contributi) | 44% | – | 56% |
+| Quando passa la plastica? | 41% | 0% | 59% |
+| Ci sono concorsi? | 19% | – | 81% |
+| Che farmacie ci sono? | 0% | 91% | 9% |
+| Che scuole ci sono? | 0% | 84% | 16% |
+| Dove faccio benzina? | 0% | 67% | 33% |
+| Quando passa l'autobus? | 0% | 26% | 74% |
+
+In media un comune ha una risposta diretta a **4,7 domande su 11**. Un link per i concorsi non vuol dire che ce ne sia uno aperto.
+
+- **Avere il dato non vuol dire avere una risposta.** Chi cerca le farmacie di Cerignola oggi riceve un file con quelle di tutta Italia: va bene per un programma, non per una persona.
+- **Il rimedio più facile:** Cruscotto Italia ha già una pagina per comune con farmacie, scuole e distributori. Con quei tre link si passerebbe a circa **7 su 11**, senza raccogliere niente di nuovo.
+- **Restano scoperti** gli autobus, a cui serve la pagina dell'azienda, e ciò che sta solo sui siti dei comuni: rifiuti, aiuti, concorsi.
+
+**Come risponde.** Sempre in uno di tre modi: *apri qui*, con chi pubblica il dato e di quando è; *c'è, ma è un file tecnico*; *non lo sappiamo* o *non c'è*, con il motivo e che cosa fare. Non trovare un dato non vuol dire che manchi: il
+[file del comune](FILE-DEL-COMUNE.md) tiene già distinti i casi.
+
+**Come si costruisce.** Una pagina statica, senza server e senza registrare chi cerca: il file di un comune pesa tra 5 e 13 KB nei tre che abbiamo guardato. L'unico pezzo nuovo è un **piccolo dizionario** che porta le parole delle persone ai circa 60 dati del
+catalogo: «spazzatura», «immondizia», «plastica» → calendario dei rifiuti. È un file di testo che chiunque può migliorare, e serve anche a chi costruisce altro software.
+
+**Chi lo fa già.** Cruscotto Italia ha un indice di 546 voci per i dati nazionali; dati.gov.it cerca tra i cataloghi pubblicati dagli enti; ogni comune ha la ricerca del suo sito. Non abbiamo trovato chi mette insieme siti dei
+comuni e fonti nazionali, né chi dice che cosa è chiuso e perché.
+
+**Che cosa può andare storto.** Una persona cerca un servizio («rinnovare la carta d'identità») e trova dati: la pagina deve dire subito che cosa cerca. E i link invecchiano: va mostrata la data dell'ultimo controllo.
 
 ### 2. Come hanno fatto gli altri
 
@@ -150,5 +180,5 @@ Per ora guadagnare **non è un obiettivo**, e non decide l'ordine degli usi. Da 
 ## Prossimi passi
 
 1. Decidere se «come hanno fatto gli altri» diventa un progetto, partendo da pochi argomenti. La prova sulla videosorveglianza è riuscita.
-2. Disegnare «trova un dato» su un solo comune, con dieci domande vere di un cittadino, e vedere a quante risponde.
+2. Per «trova un dato»: aggiungere i tre link a Cruscotto Italia, scrivere il dizionario, poi disegnare la pagina.
 3. Decidere dove vive: le applicazioni stanno in un repository a parte e leggono soltanto l'indice.

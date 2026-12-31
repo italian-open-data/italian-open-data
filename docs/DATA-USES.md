@@ -53,7 +53,7 @@ The first three are where the index adds most: they need many municipalities tog
 
 | # | Use | Who it helps | Do we have the data? | Effort |
 |---|---|---|---|---|
-| 1 | **Find a dataset** | Everyone | Mostly | Medium |
+| 1 | **Find a dataset** | Everyone | In part | Medium |
 | 2 | **How others did it** | Small municipalities | Yes, in the municipalities we read | Medium |
 | 3 | **The services that are missing** | Residents, mayors, journalists | Yes, almost all of Italy | Small or medium |
 | 4 | **A page for municipalities** | Municipalities and suppliers | Yes, for about 3,700 municipalities; for the others, the reason they cannot be read | Medium |
@@ -64,11 +64,41 @@ Numbers 2 and 3 were added on 31 December 2026; the order is a proposal.
 
 ### 1. Find a dataset
 
-A search by municipality and by need, in everyday words: "budget", "bus", "pharmacies". Each answer says where the data is, whose it is, how recent and in what format; or why it is not there.
+*Studied on 31 December 2026.* A search by municipality and by need, in everyday words: "plastic", "bus", "pharmacies".
 
-- **From where:** the [file of each municipality](MUNICIPALITY-FILE.md), which already tells closed, missing and not yet read apart, and the addresses of Cruscotto Italia.
-- **Without a server:** a static page. A web page can also read the Cruscotto Italia file directly (tried on Cerignola).
-- **To study:** which words people use for each dataset of the catalogue.
+**The trial.** Eleven questions a citizen may ask, on the files of 300 municipalities drawn at random (margin: about 6 points). "Direct answer" means a page or a file about that municipality; "technical file only" a file for the whole
+of Italy, or a timetable that only a program can read.
+
+| Question | Direct answer | Technical file only | No link |
+|---|---|---|---|
+| How does the municipality spend? | 100% | – | – |
+| Is it at risk of earthquakes or floods? | 100% | – | – |
+| How much does it collect in traffic fines? | 99% | – | 1% |
+| Where can I charge an electric car? | 70% | 0% | 30% |
+| Can I get a benefit? (criteria and grants) | 44% | – | 56% |
+| When is plastic collected? | 41% | 0% | 59% |
+| Are there job competitions? | 19% | – | 81% |
+| Which pharmacies are there? | 0% | 91% | 9% |
+| Which schools are there? | 0% | 84% | 16% |
+| Where can I get fuel? | 0% | 67% | 33% |
+| When does the bus come? | 0% | 26% | 74% |
+
+On average a municipality has a direct answer to **4.7 questions out of 11**. A link for competitions does not mean that one is open.
+
+- **Having the data does not mean having an answer.** Whoever looks for the pharmacies of Cerignola today gets a file with those of all Italy: fine for a program, not for a person.
+- **The easiest remedy:** Cruscotto Italia already has a page for each municipality with pharmacies, schools and filling stations. Those three links would take us to about **7 out of 11**, collecting nothing new.
+- **Still uncovered:** buses, which need the operator's page, and what is only on the municipalities' sites: waste, benefits, competitions.
+
+**How it answers.** Always in one of three ways: *open it here*, with who publishes the data and how recent it is; *it is there, but as a technical file*; *we don't know* or *it is not there*, with the reason and what to do. Not finding data does not mean it is missing: the
+[file of the municipality](MUNICIPALITY-FILE.md) already keeps the cases apart.
+
+**How it is built.** A static page, with no server and no record of who searches: the file of a municipality weighs between 5 and 13 KB in the three we looked at. The only new piece is a **small dictionary** that takes people's words to the 60 or so datasets of the
+catalogue: "rubbish", "trash", "plastic" → waste calendar. It is a text file anyone can improve, and it is useful to those who build other software too.
+
+**Who does it already.** Cruscotto Italia has an index of 546 entries for national data; dati.gov.it searches the catalogues that public bodies publish; each municipality has the search of its own site. We have not found anyone who puts the municipalities' sites and
+the national sources together, nor who says what is closed and why.
+
+**What can go wrong.** A person looks for a service ("renew my identity card") and finds data: the page must say at once what it searches. And links grow old: the date of the last check must be shown.
 
 ### 2. How others did it
 
@@ -150,5 +180,5 @@ For now making money **is not a goal**, and it does not decide the order of the 
 ## Next steps
 
 1. Decide whether "how others did it" becomes a project, starting from a few subjects. The trial on video surveillance worked.
-2. Design "find a dataset" on a single municipality, with ten real questions from a citizen, and see how many it answers.
+2. For "find a dataset": add the three links to Cruscotto Italia, write the dictionary, then design the page.
 3. Decide where it lives: applications have their own repository and only read the index.
