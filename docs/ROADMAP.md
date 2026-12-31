@@ -241,7 +241,7 @@ Each step is measured before the next one starts.
         and how much they list ([study](DATA-STUDY.md#facilities-and-events-the-home-page-already-says-where-they-are)).
       - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
         emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026*; the scores (milestone 6) will have to follow the same rule.
-      - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files.
+      - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files; *since 31 December* the filter also knows the titles that are only a name and a surname, alone or with words of offices.
 
 - **Done when:** the 37 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.

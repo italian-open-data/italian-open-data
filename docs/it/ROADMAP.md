@@ -241,7 +241,7 @@ Ogni passo si misura prima di iniziare il successivo.
         elencano ([studio](STUDIO-DATI.md#strutture-ed-eventi-la-pagina-iniziale-dice-già-dove-sono)).
       - **Sezione vuota.** Per i dati che esistono solo se c'è il caso (Corte dei conti, società, affitti, concorsi, personale a termine,
         emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze. *Costruito il 24 dicembre 2026*; i punteggi (tappa 6) dovranno seguire la stessa regola.
-      - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori. *Dal 24 dicembre 2026* vale anche per i nomi dei file.
+      - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori. *Dal 24 dicembre 2026* vale anche per i nomi dei file; *dal 31 dicembre* il filtro riconosce anche i titoli che sono solo un nome e cognome, da soli o con parole d'ufficio.
 
 - **Fatto quando:** i 37 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.

@@ -138,6 +138,11 @@ public sealed class IndexData
             PersonalPapers.RemoveFrom(municipality);
         }
 
+        foreach (var link in Links.Urls.Values.Where(l => l.FinalUrl is { } final && PersonalPapers.IsAddress(final)))
+        {
+            link.FinalUrl = null; // where a link led to
+        }
+
         if (Repository.Municipalities.Select(PersonalPapers.RemoveFrom).ToList() is var clean && !clean.SequenceEqual(Repository.Municipalities))
         {
             Repository = new Repository { Root = Repository.Root, Catalog = Repository.Catalog, Municipalities = clean };

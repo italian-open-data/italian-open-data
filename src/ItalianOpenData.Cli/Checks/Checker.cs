@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Net;
 using System.Net.Http.Headers;
 using System.Security.Cryptography;
+using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Util;
 using ItalianOpenData.Web;
@@ -555,7 +556,7 @@ public sealed class Checker
                 Outcome = EnumText.ToSnake(fetch.Outcome),
                 Problem = fetch.Outcome == Outcome.Corrupted ? inspection?.Problem : null,
                 HttpStatus = fetch.HttpStatus,
-                FinalUrl = fetch.FinalUrl == url ? null : fetch.FinalUrl,
+                FinalUrl = fetch.FinalUrl == url || (fetch.FinalUrl is { } final && PersonalPapers.IsAddress(final)) ? null : fetch.FinalUrl,
                 ContentType = fetch.ContentType ?? prior?.ContentType,
                 Detail = fetch.Detail,
             };

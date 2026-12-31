@@ -14,7 +14,7 @@ public static partial class PersonalPapers
     public static bool Is(string title)
     {
         var clean = title.Replace('_', ' ');
-        return PaperRegex().IsMatch(clean) || PersonRegex().IsMatch(clean) || ProfessionalRegex().IsMatch(clean) || TaxCodeRegex().IsMatch(clean) || PartyRegex().IsMatch(clean);
+        return PaperRegex().IsMatch(clean) || PersonRegex().IsMatch(clean) || ProfessionalRegex().IsMatch(clean) || TaxCodeRegex().IsMatch(clean) || PartyRegex().IsMatch(clean) || PersonNames.Is(title);
     }
 
     /// <summary>The same for a file of which only the address is known: the name at its end.</summary>
