@@ -295,6 +295,9 @@ jobs:
     needs: update
     if: needs.update.outputs.changed == 'true' || (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.chain == '0')
     runs-on: ubuntu-latest
+    concurrency: # one deployment at a time, with site.yml: on 30 December 2026 GitHub refused one that began during the other
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

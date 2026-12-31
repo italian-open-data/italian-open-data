@@ -341,10 +341,16 @@ figures to watch and a list of things to try, one at a time.
 
    Left: the waste calendars that dozens of municipalities keep on one slow host of Halley's made the step of the services last 21 minutes instead of 10.
 
-   *Sixth part done on 30 December 2026.* Halley takes about 16 minutes for each municipality, three at once: when it answers, an update lasted up to 2 hours and 50 minutes,
+   *Sixth part done on 30 December 2026.* Halley takes about 16 minutes for each municipality, because its sites want 20 seconds between two requests: when it answers, an update lasted up to 2 hours and 50 minutes,
    and everything else waited. Now the platforms marked `slow` in `catalog/platforms.yaml` are read in the background, from the search for documents to the end of
-   the update, for an hour at least. The limits stay the same: they belong to the supplier, and all the steps share them. A version is saved and published while the reading goes on,
+   the update, for an hour at least. A version is saved and published while the reading goes on,
    so what the other steps learned no longer waits; a reading still at work 20 minutes after the end is dropped, and comes first next time.
+   In the first update, the same afternoon, the other steps ended in 45 minutes and the database came out twice before the end.
+
+   *Seventh part done on 31 December 2026.* In the night an update lasted almost 3 hours again: the three checks of the links used all their 40 minutes, waiting for the files of Halley, one
+   every 20 seconds on each site. Now those links are read in the background too, one at a time for each supplier, so that the other places stay with the municipalities still to read.
+   This also mends a mistake of the day before: the check of the links counted its waits by itself, so a site read by two steps at once could get twice the requests it wants. Now every request, whoever
+   makes it, takes its turn in the same queues.
    To be measured on the next updates.
 
    **How the readings are spread.** Each item is due by its own last reading, 30 days ± 15%, and the shift is fixed for each municipality. So what was read on one day does not fall due on one

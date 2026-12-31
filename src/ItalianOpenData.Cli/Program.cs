@@ -80,8 +80,8 @@ const string Usage = """
                          'iod run' closes (default: every command is an update of its own)
       --pages yes        On the first of several commands: meanwhile, read what national bodies publish with a page for each
                          municipality (pages of catalog/national-sources.yaml, files of catalog/portals.yaml), until the others end
-      --slow <minutes>   discover, with other commands after it: read the slow platforms (catalog/platforms.yaml) while those work,
-                         and for so long at least
+      --slow <minutes>   discover, check, with other commands: read the slow platforms (catalog/platforms.yaml), or their links,
+                         while those work, and for so long at least
       --save-after <minutes>  With several commands: every so long, once a step ends, save and go on
       --skip <number>    With several commands: the first ones, already done
       --allow-drops yes  compare: only say what went missing
@@ -113,8 +113,10 @@ var now = DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSec
 var today = DateOnly.FromDateTime(now.UtcDateTime);
 var started = now;
 StepCount? counted = null; // what the command had to read, for the table run_step
-BackgroundReading? slowReading = null; // the slow platforms, read while the steps go on
+BackgroundReading<MunicipalityDiscovery>? slowReading = null; // the slow platforms, read while the steps go on
 (DateTimeOffset StartedAt, TimeSpan AtLeast, List<SurveyEntry> Due) slowWork = (default, default, []);
+BackgroundReading<CheckedLink>? slowLinks = null; // the same for their links
+(DateTimeOffset StartedAt, TimeSpan AtLeast, IReadOnlyList<string> Due) slowLinkWork = (default, default, []);
 var last = true; // whether no other step does the same work after this one
 Providers? providers = null;
 if (options.TryGetValue("today", out var todayOption))
@@ -293,6 +295,7 @@ async Task<int> Update()
     Task<List<PortalState>>? portalsRead = null;
     StartPages();
     var (learned, lastSaved, slowRead, slowFailed) = (new List<StepRow>(), started, new HashSet<string>(StringComparer.Ordinal), 0);
+    var (slowLinksRead, slowLinksFailed) = (new HashSet<string>(StringComparer.Ordinal), 0);
     for (var i = skip; i < steps.Count; i++)
     {
         (command, positional, options) = steps[i];
@@ -368,9 +371,9 @@ async Task<int> Update()
         }
     }
 
-    if (slowReading is not null)
+    if (slowReading is not null || slowLinks is not null)
     {
-        if (saveAfter is not null && !slowReading.IsOver)
+        if (saveAfter is not null && (slowReading?.IsOver == false || slowLinks?.IsOver == false))
         {
             if (!TakeSlow(steps.Count))
             {
@@ -427,6 +430,14 @@ async Task<int> Update()
     // when `apply` was already done. False when the corrections have errors.
     bool TakeSlow(int done)
     {
+        if (slowLinks?.Take() is { Count: > 0 } links)
+        {
+            slowLinksRead.UnionWith(links.Select(l => l.Url));
+            slowLinksFailed += links.Count(l => l.Fetch.Outcome is Outcome.NetworkError or Outcome.Timeout or Outcome.ServerError);
+            index.Links = Checker.Keep(index.Links, links, slowLinkWork.StartedAt);
+            index.Changed = true;
+        }
+
         if (slowReading?.Take() is not { Count: > 0 } read)
         {
             return true;
@@ -455,30 +466,48 @@ async Task<int> Update()
     // Like TakeSlow, once nothing more is read.
     async Task<bool> EndSlow(int done, bool wait)
     {
-        if (slowReading is null)
+        // A municipality takes up to half an hour: those at work are worth waiting for, a little. The links go on meanwhile.
+        var problems = new List<Exception?>
         {
-            return true;
-        }
-
-        // A municipality takes up to half an hour: those at work are worth waiting for, a little.
-        var (more, patience) = wait ? (slowWork.StartedAt + slowWork.AtLeast - Clock(), TimeSpan.FromMinutes(20)) : (TimeSpan.Zero, TimeSpan.Zero);
-        if (await slowReading.EndAsync(more, patience) is { } problem)
+            slowReading is null ? null : await slowReading.EndAsync(More(slowWork.StartedAt + slowWork.AtLeast), wait ? TimeSpan.FromMinutes(20) : TimeSpan.Zero),
+            slowLinks is null ? null : await slowLinks.EndAsync(More(slowLinkWork.StartedAt + slowLinkWork.AtLeast), wait ? TimeSpan.FromMinutes(2) : TimeSpan.Zero),
+        };
+        foreach (var problem in problems.OfType<Exception>())
         {
-            Console.Error.WriteLine($"discover: the slow platforms were not all read: {problem.Message}");
+            Console.Error.WriteLine($"the slow platforms were not all read: {problem.Message}");
         }
 
         var settled = TakeSlow(done);
-        slowReading = null;
         var providers = WebProviders();
-        var count = new StepCount(slowWork.Due.Count, slowRead.Count, slowFailed, slowWork.Due.Count(e => !slowRead.Contains(e.IstatCode) && providers.IsLeftAlone(new Uri(e.TransparencyUrl!))));
-        if (slowRead.Count > 0)
+        last = true; // no other step reads them
+        if (slowReading is not null)
         {
-            learned.Add(new StepRow(0, "discover_slow", slowWork.StartedAt, Clock(), count.Due, count.Done, count.Failed, count.LeftAlone));
+            slowReading = null;
+            Report("discover_slow", "discover, slow platforms", "municipalities", slowWork.StartedAt, new StepCount(slowWork.Due.Count, slowRead.Count, slowFailed,
+                slowWork.Due.Count(e => !slowRead.Contains(e.IstatCode) && providers.IsLeftAlone(new Uri(e.TransparencyUrl!)))));
         }
 
-        last = true; // no other step reads them
-        ReportStep("discover, slow platforms", "municipalities", count);
+        if (slowLinks is not null)
+        {
+            slowLinks = null;
+            Report("check_slow", "check, slow platforms", "links", slowLinkWork.StartedAt, new StepCount(slowLinkWork.Due.Count, slowLinksRead.Count, slowLinksFailed,
+                slowLinkWork.Due.Count(url => !slowLinksRead.Contains(url) && providers.IsLeftAlone(new Uri(url)))));
+        }
+
         return settled;
+
+        TimeSpan More(DateTimeOffset until) => wait ? until - Clock() : TimeSpan.Zero;
+
+        void Report(string step, string name, string what, DateTimeOffset since, StepCount count)
+        {
+            if (count.Done > 0)
+            {
+                learned.Add(new StepRow(0, step, since, Clock(), count.Due, count.Done, count.Failed, count.LeftAlone));
+            }
+
+            Console.WriteLine($"{name}: {count.Done} of {count.Due} {what} read, {count.Failed} without an answer");
+            ReportStep(name, what, count);
+        }
     }
 
     // Whether there was something to save.
@@ -557,15 +586,12 @@ async Task<int> Check(IndexData index)
         SlowPatience = SlowPatience(5),
         UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
     };
-
-    using var handler = new SocketsHttpHandler
+    if (SlowSites(checkOptions) is { } slow)
     {
-        AllowAutoRedirect = true,
-        MaxAutomaticRedirections = 5,
-        AutomaticDecompression = DecompressionMethods.All,
-        ConnectTimeout = TimeSpan.FromSeconds(15),
-        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
-    };
+        checkOptions = checkOptions with { Where = uri => !slow(uri) };
+    }
+
+    using var handler = Handler();
 
     var targets = Checker.CollectTargets(index.Repository, checkOptions.OnlyIstatCode);
     Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references"
@@ -585,6 +611,49 @@ async Task<int> Check(IndexData index)
     var failed = result.OutcomeCounts.Where(c => c.Key is Outcome.NetworkError or Outcome.Timeout or Outcome.ServerError).Sum(c => c.Value);
     ReportStep("check", "links", new StepCount(result.UrlsDue, result.UrlsChecked, failed, result.UrlsRefused));
     return 0;
+
+    static SocketsHttpHandler Handler() => new()
+    {
+        AllowAutoRedirect = true,
+        MaxAutomaticRedirections = 5,
+        AutomaticDecompression = DecompressionMethods.All,
+        ConnectTimeout = TimeSpan.FromSeconds(15),
+        PooledConnectionLifetime = TimeSpan.FromMinutes(2),
+    };
+
+    // With --slow, whether a site belongs to a slow platform: this check leaves it to the reading in the background, which the first one starts.
+    Func<Uri, bool>? SlowSites(CheckOptions common)
+    {
+        if (steps.Count < 2 || !options.ContainsKey("slow") || PlatformCatalog.Load(root, new Diagnostics()) is not { } catalog)
+        {
+            return null;
+        }
+
+        var platforms = catalog.Platforms.Where(p => p.Kind == PlatformKind.Transparency && p.Slow).ToList();
+        var ids = platforms.Select(p => p.Id).ToHashSet(StringComparer.Ordinal);
+        var portals = index.Discoveries.Municipalities // many are on the municipality's own address
+            .Where(m => ids.Contains(m.Platform) && m.TransparencyUrl is not null)
+            .Select(m => new Uri(m.TransparencyUrl!).Host)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+        bool IsSlow(Uri uri) => portals.Contains(uri.Host) || platforms.Exists(p => p.MatchesHost(uri));
+        if (slowLinkWork.StartedAt != default)
+        {
+            return IsSlow;
+        }
+
+        // One link at a time for each provider: the other places are for the municipalities still to read. Not disposed: it goes on when the step ends.
+        Checker Links(Func<bool>? stop) => new(
+            Handler(), common with { Where = IsSlow, Stop = stop, PerProvider = 1, Deadline = null, SlowPatience = null }, Clock, Console.Out, WebProviders());
+        var (repository, links) = (index.Repository, index.Links);
+        slowLinkWork = (Clock(), TimeSpan.FromMinutes(Number("slow", 0)), Links(null).Due(repository, links));
+        if (slowLinkWork.Due.Count > 0)
+        {
+            Console.WriteLine($"check: {slowLinkWork.Due.Count} links due on slow platforms, read while the next steps work");
+            slowLinks = new BackgroundReading<CheckedLink>((read, stop, cancel) => Links(stop).RunAsync(repository, links, cancel, read));
+        }
+
+        return IsSlow;
+    }
 }
 
 async Task<int> RunSurvey(IndexData index)
@@ -890,7 +959,7 @@ async Task<int> RunDiscover(IndexData index)
             Console.WriteLine($"discover: {apart.Count} of them on a slow platform, read while the next steps work");
             selected = selected.Where(e => !slow.Contains(e.TransparencyPlatform!)).ToList();
             slowWork = (Clock(), TimeSpan.FromMinutes(Number("slow", 0)), apart);
-            slowReading = new BackgroundReading((read, stop, cancel) => discoverer.RunAsync(apart, cancel, stop, inPart: e => inPart.GetValueOrDefault(e.IstatCode), read: read, background: true));
+            slowReading = new BackgroundReading<MunicipalityDiscovery>((read, stop, cancel) => discoverer.RunAsync(apart, cancel, stop, inPart: e => inPart.GetValueOrDefault(e.IstatCode), read: read, background: true));
         }
     }
 

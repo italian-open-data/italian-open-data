@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using System.Net;
 using System.Net.Http.Headers;
 using ItalianOpenData.Checks;
+using ItalianOpenData.Model;
 using ItalianOpenData.Web;
 
 namespace ItalianOpenData.Tests;
@@ -266,6 +267,83 @@ public class ProvidersTests
         Assert.Equal("rate_limited", result.State.Urls["https://a.vendor.it/1.csv"].Reason);
         Assert.Equal((4, 2, 2), (result.UrlsDue, result.UrlsChecked, result.UrlsRefused));
         Assert.Equal(3, server.Requested.Count(u => u.Contains("vendor", StringComparison.Ordinal)));
+    }
+
+    /// <summary>It writes down when each request came, and how many there were at once. Its robots.txt asks for a wait.</summary>
+    private sealed class Watched(string robots) : HttpMessageHandler
+    {
+        private int _now;
+
+        public ConcurrentQueue<(string Url, long At)> Requested { get; } = [];
+
+        public int AtOnce { get; private set; }
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            AtOnce = Math.Max(AtOnce, Interlocked.Increment(ref _now));
+            Requested.Enqueue((request.RequestUri!.AbsoluteUri, System.Diagnostics.Stopwatch.GetTimestamp()));
+            await Task.Delay(10, cancellationToken);
+            Interlocked.Decrement(ref _now);
+            return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(request.RequestUri.AbsolutePath == "/robots.txt" ? robots : "<html></html>"), RequestMessage = request };
+        }
+    }
+
+    private static ItalianOpenData.Loading.Repository Links(params string[] urls) =>
+        Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Fixtures.Published("A02", null, false, urls.Select(u => ("2025", u, "HTML")).ToArray())));
+
+    [Fact]
+    public async Task Two_readings_of_one_site_at_the_same_time_keep_the_wait_it_asks_for()
+    {
+        // The search for documents in the background, and the check of the links: on 30 December 2026 each counted its own waits.
+        var server = new Watched("User-agent: *\nCrawl-delay: 0.3\n");
+        var providers = new Providers();
+        var web = new PoliteFetcher(new HttpClient(server), new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }, providers);
+        await web.GetAsync(new Uri("https://a.vendor.it/0"), CancellationToken.None); // both know robots.txt from here on
+        var checker = new Checker(server, new CheckOptions { DelayPerHost = TimeSpan.Zero, RespectRobots = true }, () => DateTimeOffset.UtcNow, TextWriter.Null, providers);
+
+        await Task.WhenAll(
+            checker.RunAsync(Links("https://a.vendor.it/1", "https://a.vendor.it/2"), new StateFile(), CancellationToken.None),
+            web.GetAsync(new Uri("https://a.vendor.it/3"), CancellationToken.None),
+            web.GetAsync(new Uri("https://a.vendor.it/4"), CancellationToken.None));
+
+        var times = server.Requested.Where(r => !r.Url.EndsWith("robots.txt", StringComparison.Ordinal)).Select(r => r.At).ToList();
+        Assert.Equal(5, times.Count);
+        Assert.Equal(1, server.AtOnce);
+        Assert.All(times.Zip(times.Skip(1)), pair => Assert.True(System.Diagnostics.Stopwatch.GetElapsedTime(pair.First, pair.Second) >= TimeSpan.FromMilliseconds(280)));
+    }
+
+    [Fact]
+    public async Task The_links_of_some_sites_are_read_apart_a_few_at_once_and_kept()
+    {
+        var server = new Watched("");
+        var now = new DateTimeOffset(2026, 12, 31, 0, 0, 0, TimeSpan.Zero);
+        var repository = Links("https://a.vendor.it/1", "https://b.vendor.it/2", "https://c.vendor.it/3", "https://www.comune.a.to.it/4");
+        var read = new ConcurrentQueue<CheckedLink>();
+        bool Slow(Uri uri) => uri.Host.EndsWith("vendor.it", StringComparison.Ordinal);
+        var options = new CheckOptions { DelayPerHost = TimeSpan.Zero, Where = Slow, PerProvider = 1 };
+        var checker = new Checker(server, options, () => now, TextWriter.Null);
+
+        Assert.Equal(3, checker.Due(repository, new StateFile()).Count);
+        var apart = await checker.RunAsync(repository, new StateFile(), CancellationToken.None, read.Enqueue);
+        var others = await new Checker(server, options with { Where = uri => !Slow(uri) }, () => now, TextWriter.Null).RunAsync(repository, new StateFile(), CancellationToken.None);
+
+        Assert.Equal((3, 3, 1), (apart.UrlsDue, apart.UrlsChecked, server.AtOnce));
+        Assert.Equal((1, 1), (others.UrlsDue, others.UrlsChecked));
+        var kept = Checker.Keep(others.State, read, now);
+        Assert.Equal(4, kept.Urls.Count);
+        Assert.All(kept.Urls.Values, u => Assert.Equal("ok", u.Outcome));
+    }
+
+    [Fact]
+    public async Task A_check_that_is_told_to_stop_starts_no_other_link()
+    {
+        var read = new ConcurrentQueue<CheckedLink>();
+        var checker = new Checker(
+            new Watched(""), new CheckOptions { DelayPerHost = TimeSpan.Zero, Stop = () => !read.IsEmpty }, () => DateTimeOffset.UtcNow, TextWriter.Null);
+
+        await checker.RunAsync(Links("https://a.vendor.it/1", "https://a.vendor.it/2", "https://a.vendor.it/3"), new StateFile(), CancellationToken.None, read.Enqueue);
+
+        Assert.Single(read);
     }
 
     /// <summary>A server where no site of "down.it" answers, and all the others do; it counts the requests.</summary>

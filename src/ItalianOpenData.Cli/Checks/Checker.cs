@@ -9,7 +9,7 @@ using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Checks;
 
-public sealed class CheckOptions
+public sealed record CheckOptions
 {
     public const string ProductToken = "ItalianOpenDataBot";
 
@@ -41,6 +41,15 @@ public sealed class CheckOptions
 
     /// <summary>How long to go on once only slow providers are left (<see cref="Web.SlowTail{T}"/>); null: until the end.</summary>
     public TimeSpan? SlowPatience { get; init; }
+
+    /// <summary>Only the links of these sites; null: all.</summary>
+    public Func<Uri, bool>? Where { get; init; }
+
+    /// <summary>Asked before each link: true, and no other starts.</summary>
+    public Func<bool>? Stop { get; init; }
+
+    /// <summary>Sites of one provider at once, if fewer than <see cref="Web.ProviderOptions.PerProvider"/>.</summary>
+    public int? PerProvider { get; init; }
 
     public string UserAgent { get; init; } = $"{ProductToken}/0.1";
 }
@@ -74,6 +83,9 @@ public sealed record FetchResult(
 
     public TimeSpan? RetryAfter { get; init; }
 }
+
+/// <summary>A link that was checked, and what was found.</summary>
+public sealed record CheckedLink(string Url, FetchResult Fetch, Inspection? Inspection);
 
 public sealed class CheckResult
 {
@@ -178,7 +190,25 @@ public sealed class Checker
     /// <summary>With so many sites left the check is about to end: what they still have comes first the next time.</summary>
     private const int FewHosts = 8;
 
-    public async Task<CheckResult> RunAsync(Repository repository, StateFile previous, CancellationToken cancellationToken)
+    /// <summary>The links to check now, those checked longest ago first, within each host too.</summary>
+    public IReadOnlyList<string> Due(Repository repository, StateFile previous) =>
+        Due(CollectTargets(repository, _options.OnlyIstatCode).Select(t => t.Url).ToHashSet(StringComparer.Ordinal), previous, _clock());
+
+    private IReadOnlyList<string> Due(IReadOnlyCollection<string> links, StateFile previous, DateTimeOffset now)
+    {
+        var mine = _options.Where is { } where ? links.Where(url => where(new Uri(url))).ToList() : links;
+        return _options.MaxAge is { } maxAge
+            ? Rotation.Select(
+                mine,
+                url => previous.Urls.GetValueOrDefault(url)?.Attempt(),
+                url => url,
+                url => Interval(previous.Urls.GetValueOrDefault(url), maxAge, _options.MaxAgeStable),
+                now)
+            : mine.Order(StringComparer.Ordinal).ToList();
+    }
+
+    /// <param name="read">Told each link as soon as it is checked, from any thread.</param>
+    public async Task<CheckResult> RunAsync(Repository repository, StateFile previous, CancellationToken cancellationToken, Action<CheckedLink>? read = null)
     {
         var startedAt = _clock();
         var targets = CollectTargets(repository, _options.OnlyIstatCode);
@@ -186,15 +216,7 @@ public sealed class Checker
             .GroupBy(t => t.Url, StringComparer.Ordinal)
             .ToDictionary(g => g.Key, g => g.Select(t => t.DeclaredFormat).FirstOrDefault(f => f is not null), StringComparer.Ordinal);
 
-        // Rotation: the links checked longest ago first, within each host too.
-        var selected = _options.MaxAge is { } maxAge
-            ? Rotation.Select(
-                declared.Keys,
-                url => previous.Urls.GetValueOrDefault(url)?.Attempt(),
-                url => url,
-                url => Interval(previous.Urls.GetValueOrDefault(url), maxAge, _options.MaxAgeStable),
-                startedAt)
-            : declared.Keys.Order(StringComparer.Ordinal).ToList();
+        var selected = Due(declared.Keys, previous, startedAt);
         var byHost = selected
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)
             .ToList();
@@ -204,15 +226,15 @@ public sealed class Checker
             : null;
         var checkedHosts = await LaneQueue.RunAsync(
             byHost,
-            host => _providers.LanesAsync(new Uri(host.Key)),
+            LanesAsync,
             Math.Max(1, _options.MaxParallelHosts),
-            host => CheckHostAsync(host.Key, host.ToList(), declared, previous, () => tail?.IsOver == true, cancellationToken),
+            host => CheckHostAsync(host.Key, host.ToList(), declared, previous, () => tail?.IsOver == true, read ?? (_ => { }), cancellationToken),
             skip: host => _providers.IsLeftAlone(new Uri(host.Key)),
-            stop: Rotation.Stop(_options.Deadline, _clock),
+            Stop(),
             tail).ConfigureAwait(false);
-        var results = checkedHosts.SelectMany(r => r).ToDictionary(r => r.Url, r => r.Result, StringComparer.Ordinal);
+        var results = checkedHosts.SelectMany(r => r).ToDictionary(r => r.Url, StringComparer.Ordinal);
 
-        var state = BuildState(previous, results, declared.Keys.ToHashSet(StringComparer.Ordinal), startedAt, out var changed);
+        var state = BuildState(previous, results.Values, _options.OnlyIstatCode is null ? declared.Keys.ToHashSet(StringComparer.Ordinal) : null, startedAt, out var changed);
         var counts = results.Values
             .GroupBy(r => r.Fetch.Outcome)
             .ToDictionary(g => g.Key, g => g.Count());
@@ -228,40 +250,50 @@ public sealed class Checker
             UrlsChanged = changed,
             OutcomeCounts = counts,
         };
+
+        async Task<IReadOnlyList<Lane>> LanesAsync(IGrouping<string, string> host)
+        {
+            var lanes = await _providers.LanesAsync(new Uri(host.Key)).ConfigureAwait(false);
+            return _options.PerProvider is { } few ? lanes.Select(l => l with { Capacity = Math.Min(l.Capacity, few) }).ToList() : lanes;
+        }
     }
 
-    private async Task<List<(string Url, (FetchResult Fetch, Inspection? Inspection) Result)>> CheckHostAsync(
+    /// <summary>Adds to what is known the links checked in the background, when the update takes them.</summary>
+    public static StateFile Keep(StateFile known, IReadOnlyCollection<CheckedLink> read, DateTimeOffset checkedAt) => BuildState(known, read, null, checkedAt, out _);
+
+    private Func<bool> Stop()
+    {
+        var late = Rotation.Stop(_options.Deadline, _clock);
+        return () => late() || _options.Stop?.Invoke() == true;
+    }
+
+    private async Task<List<CheckedLink>> CheckHostAsync(
         string authority,
         List<string> urls,
         IReadOnlyDictionary<string, string?> declared,
         StateFile previous,
         Func<bool> onlySlowLeft,
+        Action<CheckedLink> read,
         CancellationToken cancellationToken)
     {
-        var results = new List<(string, (FetchResult, Inspection?))>();
+        var results = new List<CheckedLink>();
         var robots = RobotsTxt.AllowAll;
-        var first = true;
 
         if (_options.RespectRobots)
         {
-            var answer = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
-            if (answer is null)
-            {
-                await Task.Delay(_options.DelayPerHost, cancellationToken).ConfigureAwait(false);
-                answer = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
-            }
-
+            var answer = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false)
+                ?? await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
             if (answer is null)
             {
                 // The site may forbid what we cannot know it forbids: nothing is asked for, and the links are tried again later.
-                return urls.Select(url => (url, (new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, "the site does not answer (nor does it say what programs may open)"), (Inspection?)null))).ToList();
+                urls.ForEach(url => Add(url, new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, "the site does not answer (nor does it say what programs may open)"), null));
+                return results;
             }
 
             robots = answer;
-            first = false;
         }
 
-        var stop = Rotation.Stop(_options.Deadline, _clock);
+        var stop = Stop();
         foreach (var url in urls)
         {
             var uri = new Uri(url);
@@ -273,22 +305,16 @@ public sealed class Checker
             if (!robots.IsAllowed(uri))
             {
                 _log.WriteLine($"  robots.txt disallows {url}");
-                results.Add((url, (new FetchResult(Outcome.BlockedByRobots, null, null, null, null, null, null, "disallowed by robots.txt"), null)));
+                Add(url, new FetchResult(Outcome.BlockedByRobots, null, null, null, null, null, null, "disallowed by robots.txt"), null);
                 continue;
             }
 
-            if (!first)
-            {
-                await Task.Delay(robots.DelayAtLeast(_options.DelayPerHost), cancellationToken).ConfigureAwait(false);
-            }
-
-            first = false;
             previous.Urls.TryGetValue(url, out var prior);
             FetchResult fetch;
             Inspection? inspection = null;
             try
             {
-                fetch = await FetchWithRetriesAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+                fetch = await FetchWithRetriesAsync(uri, prior, robots, cancellationToken).ConfigureAwait(false);
                 if (fetch.Outcome == Outcome.Ok && fetch.Content is not null)
                 {
                     inspection = ContentInspector.Inspect(fetch.Content, declared[url], fetch.ContentType);
@@ -306,14 +332,35 @@ public sealed class Checker
             }
 
             _log.WriteLine($"  {EnumText.ToSnake(fetch.Outcome),-17} {fetch.HttpStatus?.ToString() ?? "-",3} {inspection?.DetectedFormat ?? "",-9} {url}");
-            results.Add((url, (fetch.WithoutContent(), inspection)));
+            Add(url, fetch.WithoutContent(), inspection);
         }
 
         return results;
+
+        void Add(string url, FetchResult fetch, Inspection? inspection)
+        {
+            var link = new CheckedLink(url, fetch, inspection);
+            results.Add(link);
+            read(link);
+        }
     }
 
     /// <summary>What the site allows; null when the connection failed.</summary>
     private async Task<RobotsTxt?> FetchRobotsAsync(string authority, CancellationToken cancellationToken)
+    {
+        var turn = await _providers.EnterAsync(new Uri(authority), cancellationToken).ConfigureAwait(false);
+        RobotsTxt? robots = null;
+        try
+        {
+            return robots = await ReadRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
+        }
+        finally
+        {
+            turn.LeaveAfter((robots ?? RobotsTxt.AllowAll).DelayAtLeast(_options.DelayPerHost));
+        }
+    }
+
+    private async Task<RobotsTxt?> ReadRobotsAsync(string authority, CancellationToken cancellationToken)
     {
         try
         {
@@ -337,14 +384,29 @@ public sealed class Checker
         }
     }
 
-    private async Task<FetchResult> FetchWithRetriesAsync(Uri uri, UrlState? prior, CancellationToken cancellationToken)
+    /// <summary>
+    /// One request, in its turn: something else may be reading the same site, or another of the same provider, and the wait
+    /// that the site asks for goes between any two requests, whoever makes them.
+    /// </summary>
+    private async Task<FetchResult> FetchInTurnAsync(Uri uri, UrlState? prior, RobotsTxt robots, CancellationToken cancellationToken)
     {
-        await _providers.PauseAsync(uri, cancellationToken).ConfigureAwait(false);
-        var result = await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+        var turn = await _providers.EnterAsync(uri, cancellationToken).ConfigureAwait(false);
+        try
+        {
+            return await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+        }
+        finally
+        {
+            turn.LeaveAfter(robots.DelayAtLeast(_options.DelayPerHost));
+        }
+    }
+
+    private async Task<FetchResult> FetchWithRetriesAsync(Uri uri, UrlState? prior, RobotsTxt robots, CancellationToken cancellationToken)
+    {
+        var result = await FetchInTurnAsync(uri, prior, robots, cancellationToken).ConfigureAwait(false);
         for (var attempt = 0; result.SlowDown && _providers.SlowDown(uri, attempt, result.RetryAfter); attempt++)
         {
-            await _providers.PauseAsync(uri, cancellationToken).ConfigureAwait(false);
-            result = await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+            result = await FetchInTurnAsync(uri, prior, robots, cancellationToken).ConfigureAwait(false);
         }
 
         foreach (var delay in result.SlowDown ? [] : _options.RetryDelays)
@@ -355,7 +417,7 @@ public sealed class Checker
             }
 
             await Task.Delay(delay, cancellationToken).ConfigureAwait(false);
-            result = await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+            result = await FetchInTurnAsync(uri, prior, robots, cancellationToken).ConfigureAwait(false);
         }
 
         return result;
@@ -460,10 +522,11 @@ public sealed class Checker
         }
     }
 
-    private StateFile BuildState(
+    /// <param name="referenced">The links of the records: the others are forgotten; null: none is.</param>
+    private static StateFile BuildState(
         StateFile previous,
-        IReadOnlyDictionary<string, (FetchResult Fetch, Inspection? Inspection)> results,
-        HashSet<string> referenced,
+        IReadOnlyCollection<CheckedLink> results,
+        HashSet<string>? referenced,
         DateTimeOffset checkedAt,
         out int changed)
     {
@@ -475,13 +538,13 @@ public sealed class Checker
         // otherwise those the records still reference (the rotation reaches them in a later run).
         foreach (var (url, entry) in previous.Urls)
         {
-            if (_options.OnlyIstatCode is not null || referenced.Contains(url))
+            if (referenced?.Contains(url) != false)
             {
                 state.Urls[url] = entry;
             }
         }
 
-        foreach (var (url, (fetch, inspection)) in results)
+        foreach (var (url, fetch, inspection) in results)
         {
             previous.Urls.TryGetValue(url, out var prior);
             var entry = new UrlState

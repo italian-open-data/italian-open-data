@@ -341,10 +341,16 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 
    Resta: i calendari dei rifiuti che decine di comuni tengono su un solo host lento di Halley hanno fatto durare il passo dei servizi 21 minuti invece di 10.
 
-   *Sesta parte fatta il 30 dicembre 2026.* Halley richiede circa 16 minuti per comune, tre alla volta: quando risponde, un giro durava fino a 2 ore e 50 minuti,
+   *Sesta parte fatta il 30 dicembre 2026.* Halley richiede circa 16 minuti per comune, perché i suoi siti vogliono 20 secondi tra due richieste: quando risponde, un giro durava fino a 2 ore e 50 minuti,
    e tutto il resto aspettava. Ora le piattaforme segnate `slow` in `catalog/platforms.yaml` si leggono in sottofondo, dalla ricerca dei documenti alla fine del
-   giro, per almeno un'ora. I limiti restano gli stessi: sono del fornitore, e tutti i passi li condividono. Una versione si salva e si pubblica mentre la lettura va avanti,
+   giro, per almeno un'ora. Una versione si salva e si pubblica mentre la lettura va avanti,
    quindi ciò che hanno imparato gli altri passi non aspetta più; una lettura ancora in corso 20 minuti dopo la fine si lascia, e viene per prima la volta dopo.
+   Nel primo giro, lo stesso pomeriggio, gli altri passi sono finiti in 45 minuti e il database è uscito due volte prima della fine.
+
+   *Settima parte fatta il 31 dicembre 2026.* Nella notte un giro è durato di nuovo quasi 3 ore: i tre controlli dei link hanno usato tutti i loro 40 minuti, aspettando i file di Halley, uno
+   ogni 20 secondi per sito. Ora anche quei link si leggono in sottofondo, uno alla volta per fornitore, così gli altri posti restano ai comuni ancora da leggere.
+   Questo corregge anche un errore del giorno prima: il controllo dei link contava le attese per conto suo, quindi un sito letto da due passi insieme poteva ricevere il doppio delle richieste che vuole. Ora ogni richiesta, chiunque
+   la faccia, aspetta il suo turno nelle stesse code.
    Da misurare nei prossimi giri.
 
    **Come sono distribuite le letture.** Ogni cosa scade in base alla sua ultima lettura, 30 giorni ± 15%, e lo spostamento è fisso per ogni comune. Così ciò che è stato letto in un giorno non scade tutto in un

@@ -26,7 +26,7 @@ public sealed class Platform
 
     public required AdapterStatus Adapter { get; init; }
 
-    /// <summary>Its servers take long for every answer: an update reads its municipalities while it does the rest (<see cref="Discovery.BackgroundReading"/>).</summary>
+    /// <summary>It answers slowly, or wants a long wait between two requests: an update reads it while it does the rest (<see cref="Web.BackgroundReading{T}"/>).</summary>
     public bool Slow { get; init; }
 
     public required IReadOnlyList<Regex> MatchHost { get; init; }

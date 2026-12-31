@@ -174,7 +174,7 @@ Una riga appartiene a un aggiornamento, in `run`; quelle di prima del passaggio 
 
 `run_step` dice dove va il tempo di un aggiornamento, dal 24 dicembre 2026: per ogni passo che ha imparato qualcosa, quando è
 iniziato e finito, quanto era dovuto, quanto è stato fatto, quanto di questo non ha avuto risposta, e quanto è stato lasciato
-stare perché il fornitore rifiuta o non risponde. Un passo che non trova niente da fare non lascia righe. `discover_slow` è la lettura delle piattaforme lente, che va avanti durante gli altri passi.
+stare perché il fornitore rifiuta o non risponde. Un passo che non trova niente da fare non lascia righe. `discover_slow` e `check_slow` sono la lettura delle piattaforme lente e dei loro link, che vanno avanti durante gli altri passi.
 
 ### Orari degli autobus
 

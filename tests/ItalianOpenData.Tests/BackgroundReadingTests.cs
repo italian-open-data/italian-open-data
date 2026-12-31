@@ -1,4 +1,5 @@
 using ItalianOpenData.Discovery;
+using ItalianOpenData.Web;
 
 namespace ItalianOpenData.Tests;
 
@@ -12,7 +13,7 @@ public class BackgroundReadingTests
     public async Task What_was_read_is_taken_once_while_the_rest_goes_on()
     {
         var (first, second) = (new TaskCompletionSource(), new TaskCompletionSource());
-        var reading = new BackgroundReading(async (read, _, _) =>
+        var reading = new BackgroundReading<MunicipalityDiscovery>(async (read, _, _) =>
         {
             read(Read("071020"));
             first.SetResult();
@@ -33,7 +34,7 @@ public class BackgroundReadingTests
     [Fact]
     public async Task At_the_end_nothing_new_starts_and_those_at_work_may_end()
     {
-        var reading = new BackgroundReading(async (read, stop, cancel) =>
+        var reading = new BackgroundReading<MunicipalityDiscovery>(async (read, stop, cancel) =>
         {
             while (!stop())
             {
@@ -50,7 +51,7 @@ public class BackgroundReadingTests
     [Fact]
     public async Task One_that_takes_too_long_is_dropped()
     {
-        var reading = new BackgroundReading(async (read, _, cancel) =>
+        var reading = new BackgroundReading<MunicipalityDiscovery>(async (read, _, cancel) =>
         {
             read(Read("071020"));
             await Task.Delay(Timeout.Infinite, cancel);
@@ -64,7 +65,7 @@ public class BackgroundReadingTests
     [Fact]
     public async Task A_failure_is_told_and_keeps_what_was_read()
     {
-        var reading = new BackgroundReading((read, _, _) =>
+        var reading = new BackgroundReading<MunicipalityDiscovery>((read, _, _) =>
         {
             read(Read("071020"));
             throw new InvalidDataException("broken");

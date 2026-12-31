@@ -63,6 +63,10 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    # GitHub refuses a deployment while another is in progress: this one and the one of update.yml wait for each other.
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

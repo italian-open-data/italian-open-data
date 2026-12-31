@@ -17,7 +17,8 @@ skip=${1:-0}
 
 # --pages: meanwhile it reads the pages that a ministry has for each municipality, and the files of the national portals,
 # one every two seconds on each site, as long as the steps last.
-# --slow: the platforms that take 20 seconds for an answer (Halley) are read while the other steps work, for an hour at least.
+# --slow: the platforms that want 20 seconds between two requests (Halley) are read while the other steps work, for an hour at
+# least; and so are their links, one at a time for each provider, for a quarter of an hour at least.
 # The links take as long as the publications, so they are three steps: each goes on from the links the one before did not reach.
 steps=(
   survey --max-age 30 --budget 45 --pages yes
@@ -26,9 +27,9 @@ steps=(
   then transit --max-age 7 --budget 10
   then national --max-age 7 --budget 10
   then services --max-age 30 --budget 10
-  then check --max-age 7 --max-age-stable 30 --budget 40
-  then check --max-age 7 --max-age-stable 30 --budget 40
-  then run --max-age 7 --max-age-stable 30 --budget 40
+  then check --max-age 7 --max-age-stable 30 --budget 40 --slow 15
+  then check --max-age 7 --max-age-stable 30 --budget 40 --slow 15
+  then run --max-age 7 --max-age-stable 30 --budget 40 --slow 15
 )
 
 publish() {

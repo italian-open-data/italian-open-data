@@ -22,7 +22,7 @@ CREATE TABLE run (
 -- Where the time of an update goes: one row for each step that learned something.
 CREATE TABLE run_step (
   run_id      INTEGER NOT NULL REFERENCES run,
-  step        TEXT NOT NULL,                    -- survey, discover, apply, transit, check…; discover_slow: the slow platforms, during the others
+  step        TEXT NOT NULL,                    -- survey, discover, apply, transit, check…; discover_slow, check_slow: the slow platforms, during the others
   started_at  TEXT NOT NULL,
   finished_at TEXT NOT NULL,                    -- the end of the work: saving the database comes after
   due         INTEGER,                          -- municipalities or links to read; null for a step that counts nothing

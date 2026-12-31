@@ -174,7 +174,7 @@ halfway: what it had published stays.
 
 `run_step` says where the time of an update goes, since 24 December 2026: for each step that learned something, when it began and
 ended, how much was due, how much was done, how much of it had no answer, and how much was left alone because its provider refuses
-or does not answer. A step that finds nothing to do leaves no row. `discover_slow` is the reading of the slow platforms, which goes on during the other steps.
+or does not answer. A step that finds nothing to do leaves no row. `discover_slow` and `check_slow` are the reading of the slow platforms and of their links, which go on during the other steps.
 
 ### Bus timetables
 
