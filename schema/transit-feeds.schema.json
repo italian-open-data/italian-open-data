@@ -23,6 +23,7 @@
           "publisher_type": { "enum": ["operator", "municipality", "region"] },
           "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
           "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data or its terms." },
+          "timetable_page": { "type": "string", "format": "uri", "description": "Where a person reads the timetable." },
           "realtime": {
             "type": "object",
             "additionalProperties": false,

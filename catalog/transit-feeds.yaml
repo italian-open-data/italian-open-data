@@ -14,6 +14,8 @@
 #   publisher_type:  operator, municipality or region
 #   license:         as the publisher states it (an SPDX name when there is one); left out when we found none stated
 #   landing_page:    the publisher's page about the data or its terms
+#   timetable_page:  where a person reads the timetable: a page of the operator, or of the region or municipality that pays for the service.
+#                    `iod portals` opens each once a week; some refuse programs, and were looked up by a person or a search engine
 #   realtime:        the live data (GTFS-Realtime, binary or in JSON) that go with this timetable, if the publisher has
 #                    some: vehicle_positions (where the buses are), trip_updates (delays), service_alerts (notices), with
 #                    their own license and landing_page. Each address is asked once per run, to say whether it answers
@@ -29,6 +31,7 @@ feeds:
     address: https://gtfs.api.opendatahub.com/v1/dataset/sta-time-tables/raw
     publisher: STA, Strutture Trasporto Alto Adige (Open Data Hub)
     publisher_type: region
+    timetable_page: https://www.suedtirolmobil.info/it/il-mio-viaggio/orari
     license: CC0-1.0
     landing_page: https://gtfs.api.opendatahub.com/v1/dataset
     realtime:
@@ -41,11 +44,13 @@ feeds:
     address: https://mobilita.regione.calabria.it/gtfs/otp_gtfs.zip
     publisher: Regione Calabria (CORE, Centrale Operativa Regionale)
     publisher_type: region
+    timetable_page: https://mobilita.regione.calabria.it/
     landing_page: https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/
   - id: toscana-regione
     address: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs
     publisher: Regione Toscana
     publisher_type: region
+    timetable_page: https://www.at-bus.it/it
     realtime:
       # Every operator of the timetable is Autolinee Toscane, whose buses these are.
       vehicle_positions: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/vehicle-positions
@@ -58,6 +63,7 @@ feeds:
     address: https://www.sardegnamobilita.it/opendata/R_SARDEGTRASP_00007_1_dati_privati.zip
     publisher: Regione Sardegna (Sardegna Mobilità)
     publisher_type: region
+    timetable_page: https://www.sardegnamobilita.it/visore?travel
     license: CC-BY-4.0
     landing_page: https://www.sardegnamobilita.it/open-data
 
@@ -66,6 +72,7 @@ feeds:
     address: https://www.gtt.to.it/open_data/gtt_gtfs.zip
     publisher: GTT, Gruppo Torinese Trasporti
     publisher_type: operator
+    timetable_page: https://www.gtt.to.it/cms/linee-e-orari
     license: GTT's own licence
     landing_page: https://www.gtt.to.it/gtt_gtfs_license.html
     realtime:
@@ -77,34 +84,41 @@ feeds:
     address: https://www.magellanoprogetti.it/atap/google_transit.zip
     publisher: ATAP, Azienda Trasporti Automobilistici Pubblici
     publisher_type: operator
+    timetable_page: https://atapspa.it/linee-e-orari/?linee=nessuna
   - id: autolinee-varesine
     address: https://www.ctpi.it/Google_Transit/google_transit.zip
     publisher: Autolinee Varesine
     publisher_type: operator
+    timetable_page: https://www.varesine.it/
   - id: trentino-trasporti-urbano
     address: https://www.trentinotrasporti.it/opendata/google_transit_urbano_tte.zip
     publisher: Trentino Trasporti
     publisher_type: operator
+    timetable_page: https://www.trentinotrasporti.it/it/viaggia-con-noi/urbano
     landing_page: https://www.trentinotrasporti.it/it/opendata-it
   - id: trentino-trasporti-extraurbano
     address: https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip
     publisher: Trentino Trasporti
     publisher_type: operator
+    timetable_page: https://www.trentinotrasporti.it/it/viaggia-con-noi/extraurbano
     landing_page: https://www.trentinotrasporti.it/it/opendata-it
   - id: mobilita-di-marca
     address: https://mobilitadimarca.it/treviso/google_transit.zip
     publisher: Mobilità di Marca
     publisher_type: operator
+    timetable_page: https://mobilitadimarca.it/p/linee-e-orari/servizio-extraurbano
     license: CC-BY-4.0
   - id: actv-venezia
     address: https://actv.avmspa.it/sites/default/files/attachments/opendata/automobilistico/actv_aut.zip
     publisher: ACTV
     publisher_type: operator
+    timetable_page: https://avm.avmspa.it/it/content/orari-actv
     landing_page: https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv
   - id: amt-genova
     address: https://www.amt.genova.it/amt/GTFS/GTFS_AMT_GENOVA.zip
     publisher: AMT Genova
     publisher_type: operator
+    timetable_page: https://www.amt.genova.it/amt/trasporto-multimodale/
     landing_page: https://www.amt.genova.it/amt/societa_trasparente/altri-contenuti/open-data
   - id: tper-bologna
     address: https://solweb.tper.it/web/tools/open-data/open-data-download.aspx?source=solweb.tper.it&filename=gommagtfsbo&version={version}&format=zip
@@ -112,6 +126,7 @@ feeds:
     version_pattern: '<b>gommagtfsbo</b>[\s\S]{0,400}?<b>(\d{8})</b>'
     publisher: TPER, Trasporto Passeggeri Emilia-Romagna
     publisher_type: operator
+    timetable_page: https://www.tper.it/orari/linee
     license: CC-BY-3.0-IT
     landing_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
   - id: tper-ferrara
@@ -120,12 +135,14 @@ feeds:
     version_pattern: '<b>gommagtfsfe</b>[\s\S]{0,400}?<b>(\d{8})</b>'
     publisher: TPER, Trasporto Passeggeri Emilia-Romagna
     publisher_type: operator
+    timetable_page: https://www.tper.it/orari/linee
     license: CC-BY-3.0-IT
     landing_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
   - id: roma-mobilita
     address: https://romamobilita.it/sites/default/files/rome_static_gtfs.zip
     publisher: Roma Servizi per la Mobilità
     publisher_type: operator
+    timetable_page: https://www.atac.roma.it/
     landing_page: https://romamobilita.it/it/tecnologie/open-data/dataset
     realtime:
       vehicle_positions: https://romamobilita.it/sites/default/files/rome_rtgtfs_vehicle_positions_feed.pb
@@ -136,15 +153,18 @@ feeds:
     address: https://www.wimob.it/cfile/download.php?file=google-transit.zip
     publisher: EAV, Ente Autonomo Volturno
     publisher_type: operator
+    timetable_page: https://www.eavsrl.it/orari-autobus/
     license: CC-BY-4.0
   - id: anm-napoli
     address: https://www.anm.it/google/google-transit.zip
     publisher: ANM, Azienda Napoletana Mobilità
     publisher_type: operator
+    timetable_page: https://www.anm.it/
   - id: amtab-bari
     address: https://www.amtabservizio.it/gtfs/google_transit.zip
     publisher: AMTAB Bari
     publisher_type: operator
+    timetable_page: https://ro.autobus.it/TP/amtab/lines.aspx
     landing_page: https://www.amtab.it/it/openmobilitydata
     realtime:
       # "Vechicle" is how the operator writes it.
@@ -155,74 +175,89 @@ feeds:
     address: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
     publisher: Comune di Cerignola
     publisher_type: municipality
+    timetable_page: https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/
     license: CC-BY-4.0
     landing_page: https://github.com/Comune-di-Cerignola/trasporti-gtfs
   - id: stp-brindisi-extraurbano
     address: https://www.stpbrindisi.it/attachments/article/963/Extraurbano.zip
     publisher: STP Brindisi
     publisher_type: operator
+    timetable_page: https://www.stpbrindisi.it/index.php/linee-e-orari/12-linee-e-orari
     landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
   - id: stp-brindisi-urbano
     address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Brindisi.zip
     publisher: STP Brindisi
     publisher_type: operator
+    timetable_page: https://www.stpbrindisi.it/index.php/orari-brindisi
     landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
   - id: stp-brindisi-francavilla
     address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Francavilla.zip
     publisher: STP Brindisi
     publisher_type: operator
+    timetable_page: https://www.stpbrindisi.it/index.php/linee-e-orari/12-linee-e-orari
     landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
   - id: stp-brindisi-ostuni
     address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Ostuni.zip
     publisher: STP Brindisi
     publisher_type: operator
+    timetable_page: https://www.stpbrindisi.it/index.php/linee-e-orari/12-linee-e-orari
     landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
   - id: sgm-lecce
     address: https://dati.comune.lecce.it/trasporti/gtfs/google_transit.zip
     publisher: Comune di Lecce (SGM)
     publisher_type: municipality
+    timetable_page: https://www.sgmlecce.it/orari-linee
     license: CC-BY-4.0
   - id: amts-catania
     address: https://www.amts.ct.it/GTFS/AMTCT.zip
     publisher: AMTS Catania
     publisher_type: operator
+    timetable_page: https://www.amts.ct.it/
   - id: atm-messina
     address: https://www.atmmessinaspa.it/GTFS/GTFS_ATM_SPA.zip
     publisher: ATM Messina
     publisher_type: operator
+    timetable_page: https://www.atmmessinaspa.it/servizio_bus.php
     license: CC-BY-4.0
   - id: amat-palermo
     address: https://opendata.comune.palermo.it/js/server/uploads/dataset/gtfs/amat_gtfs.zip
     publisher: Comune di Palermo (AMAT)
     publisher_type: municipality
+    timetable_page: https://www.amat.pa.it/linee_perc_orari/linee_orario_tot.php
     license: CC-BY-4.0
     landing_page: https://opendata.comune.palermo.it/opendata-dataset.php?dataset=1303
   - id: marsala
     address: https://marsala-api.cloud.municipiumapp.it/s3/3885/allegati/comunedi-marsala-it.zip
     publisher: Comune di Marsala
     publisher_type: municipality
+    timetable_page: https://www.comune.marsala.tp.it/it/page/servizio-comunale-di-trasporto-pubblico-locale-orario-invernale-valido-dal-17-11-2025
   - id: arst-sardegna
     address: https://www.arstspa.info/arst-cagliari-it.zip
     publisher: ARST, Trasporti Regionali della Sardegna
     publisher_type: operator
+    timetable_page: https://www.sardegnamobilita.it/visore?travel
   - id: ctm-cagliari
     address: https://www.ctmcagliari.it/open_data/GTFS.zip
     publisher: CTM Cagliari
     publisher_type: operator
+    timetable_page: https://www.ctmcagliari.it/linee/
     license: CC-BY-3.0
   - id: aspo-olbia
     address: https://www.aspo.it/wp-content/uploads/open_data.zip
     publisher: ASPO Olbia
     publisher_type: operator
+    timetable_page: https://olbia.mycicero.it/tp/aspo/StampaOrari/Index
     landing_page: https://www.sardegnamobilita.it/open-data
   - id: atp-nuoro
     address: https://www.atpnuoro.it/media/files/dati_atpnu.zip
     publisher: ATP Nuoro
     publisher_type: operator
+    timetable_page: https://www.sardegnamobilita.it/visore?travel
     license: CC-BY-4.0
     landing_page: https://www.sardegnamobilita.it/open-data
   - id: atp-sassari
     address: https://atpsassari.it/media/files/atpss-gtfs.zip
     publisher: ATP Sassari
     publisher_type: operator
+    timetable_page: https://www.sardegnamobilita.it/visore?travel
     landing_page: https://www.sardegnamobilita.it/open-data

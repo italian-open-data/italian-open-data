@@ -215,19 +215,29 @@ async Task<int> CheckPortals()
     var catalog = RepositoryLoader.LoadCatalog(root, diagnostics);
     var portals = catalog is null ? null : PortalCatalog.Load(root, catalog, diagnostics);
     Print(diagnostics);
-    if (portals is null)
+    var transit = TransitCatalog.Load(root, diagnostics);
+    if (portals is null || transit is null)
     {
+        Print(diagnostics);
         return 1;
     }
 
     using var client = FileClient();
-    var problems = await portals.CheckAsync(FileFetcher(client), CancellationToken.None);
+    var web = FileFetcher(client);
+    var problems = (await portals.CheckAsync(web, CancellationToken.None)).ToList();
+    var timetables = await TimetablePages.CheckAsync(transit, web, CancellationToken.None);
+    foreach (var look in timetables.Where(l => !l.IsProblem))
+    {
+        Console.WriteLine($"timetable page: {look.Address}: {look.Says}");
+    }
+
+    problems.AddRange(timetables.Where(l => l.IsProblem).Select(l => $"timetable page: {l.Address}: {l.Says}"));
     foreach (var problem in problems)
     {
         Console.Error.WriteLine((Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true" ? "::error::" : "") + problem);
     }
 
-    Console.WriteLine($"portals: {portals.Links.Count} datasets, {problems.Count} problems");
+    Console.WriteLine($"portals: {portals.Links.Count} datasets, {timetables.Count} timetable pages, {problems.Count} problems");
     return problems.Count == 0 ? 0 : 1;
 }
 
@@ -1378,6 +1388,7 @@ int Site(IndexData? index = null)
         CorrectedWebsites = Corrections.Websites(root),
         Portals = File.Exists(Path.Combine(root, PortalCatalog.FileName)) ? PortalCatalog.Load(root, index.Repository.Catalog, quiet) : null,
         PortalFigures = index.Portals,
+        TimetablePages = TransitCatalog.Load(root, quiet)?.TimetablePages ?? new Dictionary<string, string>(),
     };
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");

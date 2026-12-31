@@ -42,6 +42,9 @@ public static class SitePages
         /// <summary>The national portals the pages lead to; null for none.</summary>
         public PortalCatalog? Portals { get; init; }
 
+        /// <summary>Where a person reads each bus timetable, by its id (catalog/transit-feeds.yaml).</summary>
+        public IReadOnlyDictionary<string, string> TimetablePages { get; init; } = new Dictionary<string, string>();
+
         /// <summary>How much those portals have for each municipality.</summary>
         public PortalFile? PortalFigures { get; init; }
 

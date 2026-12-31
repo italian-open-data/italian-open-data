@@ -96,7 +96,7 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `count`, `period`, `format`, `license`, `says` | Quante cose, di quando, in che formato, con che licenza, e che cos'è a parole; solo quello che si sa |
 | `stops`, `lines`, `valid_until` | Di un orario degli autobus (B01): quante fermate ci sono nel comune, quante linee ci passano, e il suo ultimo giorno |
 | `zones` | La zona sismica (C18), da 1 a 4: un elenco, perché qualche comune è in due |
-| `links` | Gli indirizzi, ognuno con il suo `kind`: `file`, `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
+| `links` | Gli indirizzi, ognuno con il suo `kind`: `timetable` (B01: dove una persona legge gli orari), `file`, `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
 
 Un dato è consultabile quando `sources` non è vuoto; se lo pubblica il comune lo dice `state`.
 

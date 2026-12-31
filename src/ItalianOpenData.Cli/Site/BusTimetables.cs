@@ -21,15 +21,18 @@ public static class BusTimetables
         /// <summary>The live data that go with it, the positions first.</summary>
         public IReadOnlyList<RealtimeState> Live { get; init; } = [];
 
+        /// <summary>Where a person reads it; null when we know of none.</summary>
+        public string? Page { get; init; }
+
         public bool IsExpired(DateOnly today) => Feed.ValidUntil is { } until && until < today;
     }
 
     /// <summary>The sources of every municipality that has some: the ones still valid first, then the ones with more stops.</summary>
-    public static ILookup<string, Source> ByMunicipality(TransitFile? transit, DateOnly today)
+    public static ILookup<string, Source> ByMunicipality(TransitFile? transit, DateOnly today, IReadOnlyDictionary<string, string>? pages = null)
     {
         var live = LiveBuses.ByTimetable(transit);
         return (transit?.Feeds ?? [])
-            .SelectMany(f => f.Municipalities.Select(m => new Source(f, m) { Live = live[f.Id].ToList() }))
+            .SelectMany(f => f.Municipalities.Select(m => new Source(f, m) { Live = live[f.Id].ToList(), Page = pages?.GetValueOrDefault(f.Id) }))
             .Where(s => s.Service.StopCount > 0)
             .OrderBy(s => s.IsExpired(today)).ThenByDescending(s => s.Service.StopCount).ThenBy(s => s.Feed.Id, StringComparer.Ordinal)
             .ToLookup(s => s.Service.IstatCode, StringComparer.Ordinal);
@@ -41,15 +44,22 @@ public static class BusTimetables
     /// <summary>One timetable, among the sources of a municipality.</summary>
     public static DataSource AsSource(Source source, DateOnly today)
     {
-        var links = new List<SourceLink> { new("file", source.Feed.Address) };
+        // The page for people comes first: it is what the label of the row opens.
+        var links = new List<SourceLink>();
+        if (source.Page is { } timetable)
+        {
+            links.Add(new SourceLink("timetable", timetable));
+        }
+
+        links.Add(new SourceLink("file", source.Feed.Address));
         if (source.Feed.LandingPage is { } page && DirectLink.IsWeb(page))
         {
             links.Add(new SourceLink("page", page));
         }
 
         var until = source.Feed.ValidUntil?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-        return new DataSource("GTFS", "timetable", source.Feed.Publisher, source.IsExpired(today) ? "expired" : "ok",
-            $"{Num(source.Service.StopCount)} {L.T("stops", "fermate")} · {Num(source.Service.RouteCount)} {L.T("lines", "linee")}{(until is null ? "" : $" · {L.T("valid until", "valido fino al")} {until}")}", links) { License = source.Feed.License, Timetable = (source.Service.StopCount, source.Service.RouteCount, source.Feed.ValidUntil) };
+        return new DataSource(L.T("Timetable", "Orari"), "timetable", source.Feed.Publisher, source.IsExpired(today) ? "expired" : "ok",
+            $"{Num(source.Service.StopCount)} {L.T("stops", "fermate")} · {Num(source.Service.RouteCount)} {L.T("lines", "linee")}{(until is null ? "" : $" · {L.T("valid until", "valido fino al")} {until}")}", links) { Format = "GTFS", Word = $"{Num(source.Service.RouteCount)} {(source.Service.RouteCount == 1 ? L.T("line", "linea") : L.T("lines", "linee"))}", License = source.Feed.License, Timetable = (source.Service.StopCount, source.Service.RouteCount, source.Feed.ValidUntil) };
     }
 
     /// <summary>The card of a municipality's page.</summary>
@@ -114,6 +124,11 @@ public static class BusTimetables
         b.Append($"</p><p><b>{Num(service.StopCount)}</b> {(service.StopCount == 1 ? L.T("stop", "fermata") : L.T("stops", "fermate"))} · <b>{Num(service.RouteCount)}</b> {(service.RouteCount == 1 ? L.T("line", "linea") : L.T("lines", "linee"))}{(service.RouteCount == 1 ? "" : $" ({lines})")}</p><p>");
 
         var links = new List<string>();
+        if (source.Page is { } timetable)
+        {
+            links.Add($"<a href=\"{E(timetable)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("Timetables to read", "Orari da consultare")}</a>");
+        }
+
         if (DirectLink.IsWeb(feed.Address))
         {
             links.Add($"<a href=\"{E(feed.Address)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("Official file (GTFS)", "File ufficiale (GTFS)")}</a>");
@@ -121,7 +136,7 @@ public static class BusTimetables
 
         if (feed.LandingPage is { } page && DirectLink.IsWeb(page))
         {
-            links.Add($"<a href=\"{E(page)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("Its page", "La sua pagina")}</a>");
+            links.Add($"<a href=\"{E(page)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("Page of the data", "Pagina dei dati")}</a>");
         }
 
         links.Add($"<small class=\"sub\">{L.T("license", "licenza")}: {E(feed.License ?? L.T("not stated", "non indicata"))}</small>");

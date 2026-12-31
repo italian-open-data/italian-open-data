@@ -16,6 +16,9 @@ public sealed record TransitFeed(string Id, string Address, string Publisher, Pu
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
 
+    /// <summary>Where a person reads the timetable: a file of data is of no use to who waits for a bus.</summary>
+    public string? TimetablePage { get; init; }
+
     public Uri? VersionPage { get; init; }
 
     public Regex? VersionPattern { get; init; }
@@ -44,6 +47,9 @@ public sealed class TransitCatalog
 
     public required IReadOnlyList<TransitFeed> Feeds { get; init; }
 
+    /// <summary>The pages for people, by the id of the timetable.</summary>
+    public IReadOnlyDictionary<string, string> TimetablePages => Feeds.Where(f => f.TimetablePage is not null).ToDictionary(f => f.Id, f => f.TimetablePage!, StringComparer.Ordinal);
+
     public static TransitCatalog? Load(string root, Diagnostics diagnostics)
     {
         var map = YamlMap.Load(Path.Combine(root, FileName), FileName, diagnostics);
@@ -63,6 +69,7 @@ public sealed class TransitCatalog
             var type = item.Enum<PublisherType>("publisher_type", required: true);
             var license = item.String("license");
             var landing = Address(item, "landing_page");
+            var timetable = Address(item, "timetable_page");
             var page = Address(item, "version_page");
             var pattern = Pattern(item, "version_pattern");
             var realtime = item.Map("realtime") is { } live ? Realtime(live) : null;
@@ -90,6 +97,7 @@ public sealed class TransitCatalog
 
             feeds.Add(new TransitFeed(id, address, publisher, type.Value, license, landing)
             {
+                TimetablePage = timetable,
                 VersionPage = page is null ? null : new Uri(page),
                 VersionPattern = pattern,
                 Realtime = realtime,

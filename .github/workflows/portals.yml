@@ -1,6 +1,6 @@
 # The site leads to a national portal for every municipality (catalog/portals.yaml), and an update reads once a month how much it
 # has there. Once a week this opens one page and the files of one municipality: when they no longer answer, or no longer have what
-# we look for, it fails and GitHub tells us.
+# we look for, it fails and GitHub tells us. It also opens the pages where people read the bus timetables (catalog/transit-feeds.yaml).
 name: Check the portals
 
 on:
@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - "catalog/portals.yaml"
+      - "catalog/transit-feeds.yaml"
 
 permissions:
   contents: read
@@ -26,5 +27,5 @@ jobs:
         with:
           global-json-file: global.json
 
-      - name: Open one page of each portal
+      - name: Open one page of each portal, and the pages of the timetables
         run: dotnet run --project src/ItalianOpenData.Cli -c Release -- portals

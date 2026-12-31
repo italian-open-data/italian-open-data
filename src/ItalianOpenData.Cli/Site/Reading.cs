@@ -169,7 +169,7 @@ public sealed class Reading
     {
         var surveys = (input.Survey?.Municipalities ?? []).GroupBy(e => e.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
-        var buses = BusTimetables.AreIndexed(input) ? BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate) : null;
+        var buses = BusTimetables.AreIndexed(input) ? BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate, input.TimetablePages) : null;
         var national = new NationalLists.Answers(input.National);
         var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
         var services = (input.Services?.Pages ?? []).ToLookup(p => p.IstatCode, StringComparer.Ordinal);

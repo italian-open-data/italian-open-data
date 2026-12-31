@@ -71,6 +71,50 @@ public class BusTimetablesTests
     }
 
     [Fact]
+    public void A_person_is_led_to_the_page_and_a_program_to_the_file()
+    {
+        var feed = Feed("new", "2027-06-30", 40, 3, 1);
+        var input = Inputs(feed) with { TimetablePages = new Dictionary<string, string> { ["new"] = "https://example.org/timetables?a=1&b=2" } };
+        var html = SitePages.Municipality(input, input.Scores.Municipalities[0]);
+        Assert.Contains("<a class=\"chip\" href=\"https://example.org/timetables?a=1&amp;b=2\" target=\"_blank\" rel=\"noopener noreferrer\"><b>Timetable</b> 3 lines</a>", html, StringComparison.Ordinal);
+        Assert.Contains(">Timetables to read</a>", html, StringComparison.Ordinal);
+        var json = System.Text.Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0]));
+        Assert.Contains("\"links\":[{\"kind\":\"timetable\",\"url\":\"https://example.org/timetables?a=1\\u0026b=2\"},{\"kind\":\"file\",\"url\":\"https://example.org/new.zip\"}]", json.Replace("a=1&b", "a=1\\u0026b", StringComparison.Ordinal), StringComparison.Ordinal);
+        Assert.DoesNotContain("Timetables to read", Page(Inputs(feed)), StringComparison.Ordinal);
+    }
+
+    [Theory]
+    [InlineData(HttpStatusCode.OK, "https://www.example.org/orari", false)]
+    [InlineData(HttpStatusCode.OK, "https://bus.example.org/", false)] // the same operator
+    [InlineData(HttpStatusCode.OK, "https://www.google.example/", true)]
+    [InlineData(HttpStatusCode.NotFound, "https://www.example.org/orari", true)]
+    [InlineData(HttpStatusCode.Forbidden, "https://www.example.org/orari", false)] // it refuses programs, not people
+    [InlineData(HttpStatusCode.ServiceUnavailable, "https://www.example.org/orari", false)]
+    public async Task The_weekly_check_tells_a_page_that_is_gone_from_one_that_refuses_us(HttpStatusCode status, string final, bool problem)
+    {
+        var catalog = new TransitCatalog { Version = "0", Feeds = [.. new[] { "a", "b" }.Select(id => new TransitFeed(id, "https://e.org/a.zip", "X", PublisherType.Operator) { TimetablePage = "https://www.example.org/orari" })] };
+        using var site = new Site(status, new Uri(final));
+        using var client = new HttpClient(site, disposeHandler: false);
+        var web = new Web.PoliteFetcher(client, new Web.FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        Assert.Equal(problem, Assert.Single(await TimetablePages.CheckAsync(catalog, web, CancellationToken.None)).IsProblem); // two timetables, one page
+    }
+
+    private sealed class Site(HttpStatusCode status, Uri final) : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            if (request.RequestUri!.AbsolutePath == "/robots.txt")
+            {
+                return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+            }
+
+            var answer = new HttpResponseMessage(request.RequestUri == final ? status : HttpStatusCode.Found) { RequestMessage = request, Content = new StringContent("<html></html>", System.Text.Encoding.UTF8, "text/html") };
+            answer.Headers.Location = request.RequestUri == final ? null : final;
+            return Task.FromResult(answer);
+        }
+    }
+
+    [Fact]
     public void No_timetable_is_not_no_buses_and_an_empty_index_says_nothing()
     {
         Assert.Contains("It does not mean that there are no buses", Page(Inputs(Feed("a", "2027-01-01", 1, 1, 1, istat: "071002"))), StringComparison.Ordinal);
