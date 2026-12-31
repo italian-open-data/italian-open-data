@@ -17,7 +17,8 @@ public sealed record Portal(string Id, string Name, string Publisher, string? Li
 /// <param name="Count">Where <see cref="Portal.File"/> says how many there are.</param>
 /// <param name="Date">Where it says of when the data are.</param>
 /// <param name="Has">What is in the file when there is something, for what has neither.</param>
-public sealed record PortalLink(Portal Portal, string Dataset, string Topic, string Source, string Holds, string? HoldsIt, bool Everywhere = true, string? Name = null, string? Json = null, string? Count = null, string? Date = null, string? Has = null)
+/// <param name="Since">The version of the reader that first looked for it: a file read by an earlier one says nothing about it.</param>
+public sealed record PortalLink(Portal Portal, string Dataset, string Topic, string Source, string Holds, string? HoldsIt, bool Everywhere = true, string? Name = null, string? Json = null, string? Count = null, string? Date = null, string? Has = null, int Since = 1)
 {
     public string Address(string istatCode) => PortalCatalog.Address(Portal.MunicipalityPage, istatCode, Topic);
 
@@ -88,6 +89,7 @@ public sealed class PortalCatalog
                 var everywhere = entry.Bool("everywhere") ?? true;
                 var (shortName, json) = (entry.String("name"), entry.String("json"));
                 var (count, date, has) = (entry.String("count"), entry.String("date"), entry.String("has"));
+                var since = entry.Int("since") ?? 1;
                 entry.ReportUnknownKeys();
                 if (dataset is null || topic is null || source is null || holds is null)
                 {
@@ -104,11 +106,16 @@ public sealed class PortalCatalog
                     entry.Error(entry.MarkOf("dataset"), $"'{dataset}' does not say where the file tells whether there is something: count, date or has");
                 }
 
+                if (since is < 1 or > PortalReader.Version)
+                {
+                    entry.Error(entry.MarkOf("since"), $"'{since}' is not a version of the reader: they go from 1 to {PortalReader.Version}");
+                }
+
                 if (catalog.Dataset(dataset) is null)
                 {
                     entry.Error(entry.MarkOf("dataset"), $"unknown dataset '{dataset}'");
                 }
-                else if (!links.TryAdd(dataset, new PortalLink(portal, dataset, topic, source, holds, holdsIt, everywhere, shortName, json, count, date, has)))
+                else if (!links.TryAdd(dataset, new PortalLink(portal, dataset, topic, source, holds, holdsIt, everywhere, shortName, json, count, date, has, since)))
                 {
                     entry.Error(entry.MarkOf("dataset"), $"'{dataset}' already leads to a portal");
                 }

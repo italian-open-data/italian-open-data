@@ -49,7 +49,7 @@ public static class BusTimetables
 
         var until = source.Feed.ValidUntil?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
         return new DataSource("GTFS", "timetable", source.Feed.Publisher, source.IsExpired(today) ? "expired" : "ok",
-            $"{Num(source.Service.StopCount)} {L.T("stops", "fermate")} · {Num(source.Service.RouteCount)} {L.T("lines", "linee")}{(until is null ? "" : $" · {L.T("valid until", "valido fino al")} {until}")}", links) { License = source.Feed.License };
+            $"{Num(source.Service.StopCount)} {L.T("stops", "fermate")} · {Num(source.Service.RouteCount)} {L.T("lines", "linee")}{(until is null ? "" : $" · {L.T("valid until", "valido fino al")} {until}")}", links) { License = source.Feed.License, Timetable = (source.Service.StopCount, source.Service.RouteCount, source.Feed.ValidUntil) };
     }
 
     /// <summary>The card of a municipality's page.</summary>

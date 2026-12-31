@@ -294,7 +294,8 @@ every two seconds, each once in 30 days.
 
 - `portal`: a row for each portal, with the last try and its failure. `portal_page`: when the file of a municipality was read.
 - `portal_figure`: a row for each dataset it has there, with `item_count` (how many contracts, buildings, hospitals; null when it is not
-  something to count) and `period` (the last year, month or day). **A municipality with a `portal_page` and no row for a dataset has none there.**
+  something to count) and `period` (the last year, month or day). **A municipality with a `portal_page` and no row for a dataset has none there**,
+  unless `reader_version` is lower than the `since` of the dataset in the catalog: then it was not looked for yet, and will be at the next reading.
 - **Never the data**: the rest of the file, which also names people, is not kept.
 - The counts are those of the lists in the file, not those of its summary, which can differ.
 - When the portal refuses, asks to slow down or fails five times in a row, the reading stops; what was known stays.

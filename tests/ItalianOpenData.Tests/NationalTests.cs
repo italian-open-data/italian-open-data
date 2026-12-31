@@ -729,6 +729,7 @@ public class NationalTests
         var input = Inputs("001001", List("seismic-zones", "C10", read: true, new NationalCount("001001", "seismic_zone_2", 1), new NationalCount("001001", "seismic_zone_3", 1)));
         Assert.Contains("<b>Civil Protection</b> zone 2-3</a>", Page(input), StringComparison.Ordinal);
         Assert.Contains("</b>: zone 2-3", Page(input), StringComparison.Ordinal);
+        Assert.Contains("\"zones\":[2,3]", Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])), StringComparison.Ordinal);
     }
 
     [Fact]

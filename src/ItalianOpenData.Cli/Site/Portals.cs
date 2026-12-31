@@ -15,7 +15,11 @@ public static class Portals
     /// rest, a hospital, we do not know.
     /// </summary>
     public static bool Has(PortalLink link, Reading reading) =>
-        reading.Portals.GetValueOrDefault(link.Portal.Id) is { } page ? page.Figures.Exists(f => f.Dataset == link.Dataset) : link.Everywhere;
+        PageOf(link, reading) is { } page ? page.Figures.Exists(f => f.Dataset == link.Dataset) : link.Everywhere;
+
+    /// <summary>What the portal said of this municipality; null when its file was not read yet, or was before we looked there for this dataset.</summary>
+    private static PortalPage? PageOf(PortalLink link, Reading reading) =>
+        reading.Portals.GetValueOrDefault(link.Portal.Id) is { } page && page.ReaderVersion >= link.Since ? page : null;
 
     /// <summary>The places in the list of the datasets that can be looked up on a portal.</summary>
     public static IReadOnlySet<int> Places(PortalCatalog? catalog, Reading reading) =>
@@ -35,9 +39,9 @@ public static class Portals
             return null;
         }
 
-        var figure = reading.Portals.GetValueOrDefault(link.Portal.Id)?.Figures.Find(f => f.Dataset == dataset);
-        var read = reading.Portals.ContainsKey(link.Portal.Id);
-        if (read && figure is null)
+        var page = PageOf(link, reading);
+        var figure = page?.Figures.Find(f => f.Dataset == dataset);
+        if (page is not null && figure is null)
         {
             return null;
         }

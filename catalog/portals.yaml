@@ -5,7 +5,8 @@
 # municipality and keeps only how many things there are and of when (docs/STORAGE.md, "National portals"). It does not tell whether
 # the municipality publishes them: the site has a colour for these sources (docs/DATA-STUDY.md, "Cruscotto Italia").
 #
-# What we find ourselves, on the site of the municipality or in an official list, always comes first.
+# What we find ourselves, on the site of the municipality or in an official list, always comes first. Of pharmacies, schools and fuel
+# stations we have the official lists, but they are files of all Italy: here a person finds the ones of a municipality.
 #
 #   municipality_page:  the page of one municipality: {istat} is its six-digit code, {topic} the part of the page
 #   file, code:         its JSON file of one municipality, and where the file says which one it is
@@ -16,6 +17,8 @@
 #     everywhere:       false when many municipalities have none (a hospital): the site does not count it before reading the file
 #     name:             the source in a word or two, for its label
 #     json:             the file of this dataset alone, for who wants the data; not for all: contracts and works are only in the whole one
+#     since:            the version of the reader (PortalReader.Version) that first looked for it: until a file is read again, once a
+#                       month, the site leads to the page without saying how many there are. Default: 1
 #     count, date, has: where the file says how many there are, and of when; "has" for what has neither
 #
 # `iod portals` checks that the pages still answer and still have these parts (.github/workflows/portals.yml, once a week).
@@ -92,6 +95,39 @@ portals:
         date: territorio.kpi.suolo_consumato_anno
         holds: How much land is built on
         holds_it: Quanto suolo è stato costruito
+      - dataset: C10
+        topic: sanita
+        source: Ministero della Salute
+        name: Salute
+        json: https://cruscotto-italia.dati.gov.it/data/sanita_mds/{istat}.json
+        count: sanita_mds.farmacie.kpi.n_totale
+        date: sanita_mds._fonti.farmacie.data_riferimento
+        everywhere: false
+        since: 2
+        holds: The pharmacies, on a map and with their address
+        holds_it: Le farmacie, sulla mappa e con l'indirizzo
+      - dataset: C11
+        topic: scuole
+        source: Ministero dell'Istruzione e del Merito
+        name: Istruzione
+        json: https://cruscotto-italia.dati.gov.it/data/scuole/{istat}.json
+        count: scuole.kpi.n_scuole
+        date: scuole.data_estrazione
+        everywhere: false
+        since: 2
+        holds: The state schools, with their address
+        holds_it: Le scuole statali, con l'indirizzo
+      - dataset: C13
+        topic: carburanti
+        source: Ministero delle Imprese e del Made in Italy
+        name: MIMIT
+        json: https://cruscotto-italia.dati.gov.it/data/carburanti/{istat}.json
+        count: carburanti.kpi.n_impianti
+        date: carburanti._data_last_modified
+        everywhere: false
+        since: 2
+        holds: The fuel stations, on a map and with their prices
+        holds_it: I distributori, sulla mappa e con i prezzi
       - dataset: C14
         topic: pun
         source: Piattaforma Unica Nazionale (GSE)

@@ -28,6 +28,12 @@ public sealed record DataSource(string Name, string Kind, string Publisher, stri
 
     public string? License { get; init; }
 
+    /// <summary>Of a bus timetable: how many stops are here, how many lines call at them, and its last day.</summary>
+    public (int Stops, int Lines, DateOnly? Until)? Timetable { get; init; }
+
+    /// <summary>The earthquake zone, from 1 to 4; two for a municipality in two.</summary>
+    public IReadOnlyList<int> Zones { get; init; } = [];
+
     /// <summary>What a label says beside the name.</summary>
     public string? Value => State switch
     {
@@ -100,7 +106,7 @@ public static class Sources
         var ordered = sources.OrderBy(s => s.State != "ok").ToList();
         if (Portals.Of(input, reading, d.Id) is { } portal && !(state == DatasetState.NoneListed && portal.Word == Portals.Unknown)) // the list has answered already
         {
-            ordered.Add(portal);
+            ordered.Add(portal.Word == Portals.Unknown && ordered.Exists(s => s.Kind == "list" && s.State == "ok") ? portal with { Word = null } : portal);
         }
 
         return ordered;
@@ -149,6 +155,24 @@ public static class Sources
             Text("format", s.Format);
             Text("license", s.License);
             Text("says", s.Says);
+            if (s.Timetable is { } timetable)
+            {
+                w.WriteNumber("stops", timetable.Stops);
+                w.WriteNumber("lines", timetable.Lines);
+                Text("valid_until", timetable.Until?.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture));
+            }
+
+            if (s.Zones.Count > 0)
+            {
+                w.WriteStartArray("zones");
+                foreach (var zone in s.Zones)
+                {
+                    w.WriteNumberValue(zone);
+                }
+
+                w.WriteEndArray();
+            }
+
             w.WriteStartArray("links");
             foreach (var link in s.Links)
             {

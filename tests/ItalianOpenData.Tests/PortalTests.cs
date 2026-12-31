@@ -139,6 +139,24 @@ public class PortalTests
     }
 
     [Fact]
+    public void What_was_not_looked_for_yet_in_a_file_is_not_said_to_be_missing()
+    {
+        // The file was read before we looked there for hospitals: as if it was still to read, but only for them.
+        var later = new PortalCatalog { Links = Portals.Links.Values.ToDictionary(l => l.Dataset, l => l.Dataset == "C19" ? l with { Since = 2 } : l) };
+        SitePages.Inputs New(NationalFile? national) => Inputs(Dataset("A03", "missing"), Dataset("C19", "to_verify", "other")) with { Portals = later, PortalFigures = Read(new PortalFigure("A03", null, "2026")), National = national };
+        Assert.Contains("<b>Cruscotto</b> ?</a>", Page(New(null)), StringComparison.Ordinal);
+
+        // With a list that has them there is no doubt, and the page of the portal is there to look them up.
+        var list = new NationalSourceState { Id = "hospitals", Dataset = "C19", Title = "Hospital care", Address = "https://health.example/f.csv", Publisher = "Health", LandingPage = "https://health.example/", AttemptedAt = DateTimeOffset.UnixEpoch, ReadAt = DateTimeOffset.UnixEpoch, Municipalities = [new NationalCount("071020", "hospital", 1)] };
+        var input = New(new NationalFile { Sources = [list] });
+        Assert.DoesNotContain("</b> ?</a>", Page(input), StringComparison.Ordinal);
+        var sources = JsonDocument.Parse(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])).RootElement.GetProperty("datasets")[1].GetProperty("sources");
+        Assert.Equal(["list", "portal"], sources.EnumerateArray().Select(s => s.GetProperty("kind").GetString()));
+        Assert.Equal("https://board.example/town.html?istat=071020#health", sources[1].GetProperty("links")[0].GetProperty("url").GetString());
+        Assert.False(sources[1].TryGetProperty("count", out _));
+    }
+
+    [Fact]
     public void A_source_reached_directly_has_one_label_and_both_links()
     {
         var list = new DataSource("SIOPE", "list", "MEF", "ok", null, [new SourceLink("list", "https://siope.example/")]);
@@ -182,6 +200,15 @@ public class PortalTests
     public void A_period_is_written_one_way(string? text, string? period) => Assert.Equal(period, PortalReader.Period(text));
 
     [Fact]
+    public void A_file_read_before_we_looked_for_more_waits_for_its_month()
+    {
+        var now = new DateTimeOffset(2026, 12, 31, 12, 0, 0, TimeSpan.Zero);
+        Assert.False(PortalReader.IsDue(new PortalPage("071020", now.AddDays(-5), 1, []), now)); // 7,900 files are not asked again at once
+        Assert.True(PortalReader.IsDue(new PortalPage("071020", now.AddDays(-30), 1, []), now));
+        Assert.True(PortalReader.IsDue(new PortalPage("071020", now.AddDays(-5), 0, []), now));
+    }
+
+    [Fact]
     public async Task The_files_are_read_once_a_month_and_a_refusal_keeps_what_was_known()
     {
         var now = new DateTimeOffset(2026, 12, 26, 12, 0, 0, TimeSpan.Zero);
@@ -214,6 +241,7 @@ public class PortalTests
         var portals = PortalCatalog.Load(root, catalog, diagnostics)!;
         Assert.False(diagnostics.HasErrors);
         Assert.Equal("https://cruscotto-italia.dati.gov.it/comune.html?istat=071020#opere", portals.Links["A09"].Address("071020"));
+        Assert.Equal(["sanita", "scuole", "carburanti"], new[] { "C10", "C11", "C13" }.Select(id => portals.Links[id].Topic));
         Assert.DoesNotContain(portals.Links.Values, l => l.Topic == "runts" || l.Json?.Contains("dashboard", StringComparison.Ordinal) == true); // it names people, and so does the whole file
         Assert.All(portals.Links.Values, l => Assert.NotNull(l.Name));
         Assert.All(portals.Links.Keys, id => Assert.NotNull(catalog.Dataset(id)!.Theme)); // each has a place on the site
@@ -225,6 +253,7 @@ public class PortalTests
         Assert.Null(Read(Text.Replace("{istat}", "1", StringComparison.Ordinal)));
         Assert.Null(Read(Text.Replace("https://a.example/?", "javascript:a?", StringComparison.Ordinal)));
         Assert.Null(Read(Text.Replace("    datasets:", "    file: https://a.example/{istat}.json\n    datasets:", StringComparison.Ordinal))); // where in the file?
+        Assert.Null(Read(Text.Replace("holds: H }", "holds: H, since: 99 }", StringComparison.Ordinal))); // a reader that does not exist
         Assert.Null(Read(Text + "      - { dataset: A03, topic: y, source: S, holds: H }\n")); // two portals for one dataset
     }
 

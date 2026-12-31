@@ -39,7 +39,8 @@
                 "count": { "type": "string", "description": "The path, inside the file, of how many there are: none, or 0, means nothing there." },
                 "date": { "type": "string", "description": "The path of the year or the day of the data; of a list, its last item." },
                 "has": { "type": "string", "description": "The path of something that is there when there are data, for what has neither." },
-                "everywhere": { "type": "boolean", "description": "False when many municipalities have none: the site does not count it before reading the file. Default: true." }
+                "everywhere": { "type": "boolean", "description": "False when many municipalities have none: the site does not count it before reading the file. Default: true." },
+                "since": { "type": "integer", "minimum": 1, "description": "The version of the reader that first looked for it: a municipality whose file was read by an earlier one is as not read yet, for this dataset. Default: 1." }
               }
             }
           }

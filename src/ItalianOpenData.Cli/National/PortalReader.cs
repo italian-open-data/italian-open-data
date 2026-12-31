@@ -13,8 +13,11 @@ namespace ItalianOpenData.National;
 /// </summary>
 public sealed partial class PortalReader(PoliteFetcher web, IReadOnlyList<string> municipalities, Func<DateTimeOffset> clock, TextWriter log)
 {
-    /// <summary>Raised when more is read from the files, or differently: they are all read again.</summary>
-    public const int Version = 1;
+    /// <summary>Raised when more is read from the files: each gets it at its next monthly reading, and until then says nothing about it (`since` in the catalog).</summary>
+    public const int Version = 2;
+
+    /// <summary>Raised to <see cref="Version"/> when something is read differently: the files read by an earlier version are all read again.</summary>
+    private const int OldestGood = 1;
 
     /// <summary>The file of a large city has every one of its streets, contracts and schools.</summary>
     private const int MaxBytes = 40 * 1024 * 1024;
@@ -24,7 +27,7 @@ public sealed partial class PortalReader(PoliteFetcher web, IReadOnlyList<string
 
     public static readonly TimeSpan MaxAge = TimeSpan.FromDays(30);
 
-    public static bool IsDue(PortalPage? known, DateTimeOffset now) => known is null || known.ReaderVersion != Version || now - known.ReadAt >= MaxAge;
+    public static bool IsDue(PortalPage? known, DateTimeOffset now) => known is null || known.ReaderVersion < OldestGood || now - known.ReadAt >= MaxAge;
 
     /// <summary>Reads what is due until told to stop. Null when nothing was.</summary>
     public async Task<PortalState?> RunAsync(Portal portal, IReadOnlyList<PortalLink> links, PortalState? before, Func<bool> stop, CancellationToken cancellationToken)

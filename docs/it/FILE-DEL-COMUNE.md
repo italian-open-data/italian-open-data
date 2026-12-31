@@ -83,7 +83,7 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `editions`, `other_sources` | Ogni file, con il suo ultimo controllo |
 | `national` | Che cosa hanno qui gli elenchi nazionali e regionali |
 | `sources` | **Tutte le fonti dove oggi il dato si può aprire o consultare**, prima le nostre: la tabella qui sotto. Vuoto quando non ce n'è nessuna |
-| `portal` | La pagina di un portale nazionale: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. C'è anche quando non abbiamo ancora letto che cosa ha. Non cambia mai `state` |
+| `portal` | La pagina di un portale nazionale: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. C'è anche quando non abbiamo ancora letto che cosa ha, o quando qui non ha niente: in `sources` c'è solo quello che si può consultare. Non cambia mai `state` |
 | `service_page` | La pagina del suo sito che ne parla |
 | `realtime` | I dati dal vivo: [TEMPO-REALE.md](TEMPO-REALE.md) |
 
@@ -94,6 +94,8 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `via` | Il portale attraverso cui ci si arriva, quando non è una fonte diretta. **Non vuol dire che il comune pubblichi i dati** |
 | `state` | `ok`, `unchecked`, `closed`, `expired`, come nella tabella qui sotto |
 | `count`, `period`, `format`, `license`, `says` | Quante cose, di quando, in che formato, con che licenza, e che cos'è a parole; solo quello che si sa |
+| `stops`, `lines`, `valid_until` | Di un orario degli autobus (B01): quante fermate ci sono nel comune, quante linee ci passano, e il suo ultimo giorno |
+| `zones` | La zona sismica (C18), da 1 a 4: un elenco, perché qualche comune è in due |
 | `links` | Gli indirizzi, ognuno con il suo `kind`: `file`, `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
 
 Un dato è consultabile quando `sources` non è vuoto; se lo pubblica il comune lo dice `state`.

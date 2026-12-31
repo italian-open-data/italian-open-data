@@ -66,6 +66,7 @@ public class BusTimetablesTests
         var input = Inputs(Feed("old", "2025-12-31", 90, 5, 0), Feed("new", "2027-06-30", 40, 3, 1));
         var json = System.Text.Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0]));
         Assert.Contains("\"link\":{\"url\":\"https://example.org/new.zip\",\"period\":\"current\",\"format\":\"GTFS\"}", json, StringComparison.Ordinal);
+        Assert.Contains("\"stops\":40,\"lines\":3,\"valid_until\":\"2027-06-30\"", json, StringComparison.Ordinal); // numbers, for who does not want to read the words
         Assert.Contains("<a href=\"https://example.org/new.zip\"", SitePages.Municipality(input, input.Scores.Municipalities[0]), StringComparison.Ordinal);
     }
 

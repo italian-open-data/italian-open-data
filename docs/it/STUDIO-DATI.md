@@ -143,6 +143,7 @@ più alto, e per molti comuni chiedono di usare proprio questi file.
 | Contratti (C05) | ANAC | Anche i piccoli: i nostri sono solo sopra le soglie europee |
 | Progetti PNRR (C06) | Italia Domani | Tutti: i nostri sono solo quelli digitali |
 | Consumo di suolo (C09) | ISPRA | Quanto suolo è costruito |
+| Farmacie (C10), scuole statali (C11), distributori (C13) | Ministeri della Salute, dell'Istruzione, delle Imprese | Dal 31 dicembre 2026. Abbiamo gli elenchi originali, ma sono file di tutta Italia: qui una persona trova quelli di un comune, sulla mappa |
 | Colonnine di ricarica (C14) | GSE | Tutte le reti: le nostre sono due |
 | Redditi (C15), incidenti stradali (C16), banda larga (C17), terremoti, frane e alluvioni (C18), ospedali (C19) | MEF; ACI e ISTAT; AGCOM; Protezione Civile e ISPRA; Ministero della Salute | Nuovi nel catalogo. Dal 26 dicembre redditi, zone sismiche, ospedali e banda larga vengono anche dalla fonte originale (più sotto) |
 
@@ -153,7 +154,7 @@ domani, o a mano, entra nei conti da sola (`Reading.Seen`). Quali siano le fonti
 **Le regole.** Un dato può avere più fonti: ognuna ha la sua etichetta, e prima vengono quelle che apriamo noi. Quelle di Cruscotto Italia
 sono viola, con il nome di chi produce i dati ("SIOPE 2026", "ANAC 130"). Contano fra i dati consultabili, non fra quelli che il comune
 pubblica: non diciamo mai che lo faccia, e i punteggi non le vedono. Finché il suo file non è letto, ospedali e colonnine mostrano "?",
-perché non sono dappertutto. Alcuni argomenti hanno un file loro, che una pagina o un gioco possono leggere direttamente (`json`); contratti
+perché non sono dappertutto; farmacie, scuole e distributori no, perché i nostri elenchi dicono già se ce ne sono. Alcuni argomenti hanno un file loro, che una pagina o un gioco possono leggere direttamente (`json`); contratti
 e opere sono solo nel file generale. A quello il sito non porta, perché nomina persone (il registro del terzo settore), e di quella parte
 non teniamo niente. Una volta a settimana `iod portals` controlla che la pagina e i file ci siano ancora.
 

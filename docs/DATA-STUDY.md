@@ -145,6 +145,7 @@ municipalities they ask to use these very files.
 | Contracts (C05) | ANAC | The small ones too: ours are only above the European thresholds |
 | PNRR projects (C06) | Italia Domani | All of them: ours are only the digital ones |
 | Land consumption (C09) | ISPRA | How much land is built on |
+| Pharmacies (C10), state schools (C11), fuel stations (C13) | Ministries of Health, of Education, of Enterprise | Since 31 December 2026. We have the original lists, but they are files of all Italy: here a person finds the ones of a municipality, on a map |
 | Charging stations (C14) | GSE | All the networks: ours are two |
 | Incomes (C15), road accidents (C16), broadband (C17), earthquakes, landslides and floods (C18), hospitals (C19) | MEF; ACI and ISTAT; AGCOM; Protezione Civile and ISPRA; Ministry of Health | New in the catalog. Since 26 December incomes, earthquake zones, hospitals and broadband also come from the original source (below) |
 
@@ -155,7 +156,7 @@ tomorrow, or by hand, enters the counts by itself (`Reading.Seen`). Which source
 **The rules.** A dataset can have several sources: each has its label, and the ones we open ourselves come first. Those of Cruscotto Italia
 are violet, with the name of who produces the data ("SIOPE 2026", "ANAC 130"). They count among the data that can be looked up, not among
 what the municipality publishes: we never say that it does, and the scores do not see them. Until its file is read, hospitals and charging
-stations show "?", since they are not everywhere. Some topics have a file of their own, which a page or a game can read directly (`json`);
+stations show "?", since they are not everywhere; pharmacies, schools and fuel stations do not, because our lists already say whether there are any. Some topics have a file of their own, which a page or a game can read directly (`json`);
 contracts and public works are only in the general file. The site does not lead to that one, because it names people (the register of the
 third sector), and we keep nothing of that part. Once a week `iod portals` checks that the page and the files are still there.
 

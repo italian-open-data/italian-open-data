@@ -134,8 +134,11 @@ public static class NationalLists
 
     private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or WasteCalendars.Kind or NationalReaders.TrafficCameras or NationalReaders.Coverage || Zone(source) is not null;
 
+    /// <summary>The earthquake zones, from 1 to 4; none when the list is not of them.</summary>
+    private static List<int> ZonesOf(Source source) => source.Counts[0].Kind.StartsWith(NationalReaders.SeismicZone, StringComparison.Ordinal) ? source.Counts.Select(c => c.Kind[^1] - '0').ToList() : [];
+
     /// <summary>"zone 2", or "zone 2-3" for a municipality in two; null when the list is not of the earthquake zones.</summary>
-    private static string? Zone(Source source) => source.Counts[0].Kind.StartsWith(NationalReaders.SeismicZone, StringComparison.Ordinal) ? $"{L.T("zone", "zona")} {string.Join('-', source.Counts.Select(c => c.Kind[^1]))}" : null;
+    private static string? Zone(Source source) => ZonesOf(source) is { Count: > 0 } zones ? $"{L.T("zone", "zona")} {string.Join('-', zones)}" : null;
 
     /// <summary>A calendar whose page does not say the year: the day we read it is not the one it is of.</summary>
     private static bool HasNoYear(Source source) => IsCalendar(source) && source.Counts[0].Edition is null;
@@ -199,6 +202,7 @@ public static class NationalLists
             Period = HasNoYear(source) ? null : Date(source),
             Word = source.Counts[0].Kind == NationalReaders.TrafficCameras ? L.T("cameras", "telecamere") : vote || source.Counts[0].Kind is NationalReaders.Taxpayer or NationalReaders.Coverage ? Date(source)[..4] : Zone(source),
             License = list.License,
+            Zones = ZonesOf(source),
         };
     }
 

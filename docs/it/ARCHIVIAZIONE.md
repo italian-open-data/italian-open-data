@@ -294,7 +294,8 @@ una volta ogni 30 giorni.
 
 - `portal`: una riga per portale, con l'ultimo tentativo e il suo errore. `portal_page`: quando è stato letto il file di un comune.
 - `portal_figure`: una riga per ogni dato che ha lì, con `item_count` (quanti contratti, immobili, ospedali; vuoto quando non è una cosa che si
-  conta) e `period` (l'ultimo anno, mese o giorno). **Un comune con un `portal_page` e senza riga per un dato lì non ne ha.**
+  conta) e `period` (l'ultimo anno, mese o giorno). **Un comune con un `portal_page` e senza riga per un dato lì non ne ha**,
+  a meno che `reader_version` sia più basso del `since` di quel dato nel catalogo: allora non è ancora stato cercato, e lo sarà alla prossima lettura.
 - **Mai i dati**: il resto del file, che nomina anche persone, non viene tenuto.
 - I conti sono quelli degli elenchi nel file, non quelli del suo riassunto, che possono essere diversi.
 - Quando il portale rifiuta, chiede di rallentare o sbaglia cinque volte di fila, la lettura si ferma; quello che si sapeva resta.
