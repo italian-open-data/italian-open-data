@@ -205,6 +205,24 @@ public class ServicePagesTests
     }
 
     [Fact]
+    public async Task The_places_found_before_their_sheets_are_read_again_once_and_after_who_was_waiting()
+    {
+        var file = ServicePageReader.Merge(new ServiceFile(), (await Visit(Pages)).Pages.Select(p => p with { ReaderVersion = 1, Places = [] }).ToList());
+        var (again, asked) = await Visit(Pages, file, Now.AddDays(2));
+        Assert.Equal(["/luoghi"], asked); // not the events
+        file = ServicePageReader.Merge(file, again);
+        Assert.Equal("town_hall", Assert.Single(file.Pages.Single(p => p.Dataset == "B04").Places).Kind);
+        Assert.Empty((await Visit(Pages, file, Now.AddDays(4))).Asked);
+
+        // Not where there was no page: there is nothing to add.
+        ServicePage Old(string istat, string outcome, int daysAgo) => new() { IstatCode = istat, Dataset = "B04", Outcome = outcome, Url = Site + "luoghi", ReadAt = Now.AddDays(-daysAgo), AttemptedAt = Now.AddDays(-daysAgo), ReaderVersion = 1 };
+        ServicePage Other(string istat, string dataset) => new() { IstatCode = istat, Dataset = dataset, Outcome = "found", Url = Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1 };
+        string[] towns = ["110001", "110002", "110003"];
+        var known = new ServiceFile { Pages = [Old("110001", "found", 1), Old("110002", "found", 60), Old("110003", "empty", 1), .. towns.SelectMany(t => new[] { Other(t, "B03"), Other(t, "B07") })] };
+        Assert.Equal(["110002", "110001"], ServicePageReader.Due(towns.Select(t => new SurveyEntry { IstatCode = t, Name = t, Result = "known_platform", Website = Site, WebsiteHttpStatus = 200, SurveyedAt = Now }), known, TimeSpan.FromDays(30), Now).Select(v => v.IstatCode));
+    }
+
+    [Fact]
     public void A_site_that_does_not_open_waits_for_the_survey()
     {
         var closed = new SurveyEntry { IstatCode = "110098", Name = "Chiuso", Result = "website_unreachable", Website = Site, SurveyedAt = Now };

@@ -19,6 +19,9 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
     /// <summary>A better reader reads again, at once, the pages it could not make out before.</summary>
     public const int Version = 1;
 
+    /// <summary>Since this one the page of the places also says where their sheets are: those found before are read again without waiting for their month.</summary>
+    public const int PlacesVersion = 2;
+
     /// <summary>Municipalities visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.</summary>
     private const int MaxParallel = 48;
 
@@ -46,12 +49,22 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
             .Select(v => v.Visit)
             .ToList();
 
-        DateTimeOffset DueAt(ServiceVisit visit, string dataset) => Rotation.DueAt(Page(visit, dataset) is { } page && !IsOutdated(page) ? page.Attempt() : null, visit.IstatCode, age);
+        // Those read again for the sheets come after the ones whose month is over.
+        DateTimeOffset DueAt(ServiceVisit visit, string dataset) => Page(visit, dataset) is { } known && LacksSheets(known) ? Earlier(now, MonthlyAt(visit, dataset)) : MonthlyAt(visit, dataset);
+
+        DateTimeOffset MonthlyAt(ServiceVisit visit, string dataset) => Rotation.DueAt(Page(visit, dataset) is { } page && !IsOutdated(page) ? page.Attempt() : null, visit.IstatCode, age);
     }
 
     /// <summary>What a better reader may now understand: not a page it already counted, nor one that did not open.</summary>
     private static bool IsOutdated(ServicePage page) =>
         page.ReaderVersion < Version && page.Reason is null && page.Outcome is not null && page.Outcome != EnumText.ToSnake(ServiceOutcome.Found);
+
+    private static bool LacksSheets(ServicePage page) =>
+        page.Dataset == ServicePageFinder.Places && page.ReaderVersion < PlacesVersion && page.Reason is null && page.Outcome == EnumText.ToSnake(ServiceOutcome.Found);
+
+    private static DateTimeOffset Earlier(DateTimeOffset a, DateTimeOffset b) => a < b ? a : b;
+
+    private static int VersionOf(string dataset) => dataset == ServicePageFinder.Places ? PlacesVersion : Version;
 
     internal static bool IsOpen(SurveyEntry entry) =>
         entry.WebsiteHttpStatus == 200 && Uri.TryCreate(entry.Website, UriKind.Absolute, out _) && entry.Problem?.StartsWith("website:", StringComparison.Ordinal) != true;
@@ -210,7 +223,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
         {
             if (links[dataset] is not { } url)
             {
-                pages.Add(new ServicePage { IstatCode = visit.IstatCode, Dataset = dataset, Outcome = EnumText.ToSnake(ServiceOutcome.NoLink), ReadAt = clock(), AttemptedAt = clock(), ReaderVersion = Version });
+                pages.Add(new ServicePage { IstatCode = visit.IstatCode, Dataset = dataset, Outcome = EnumText.ToSnake(ServiceOutcome.NoLink), ReadAt = clock(), AttemptedAt = clock(), ReaderVersion = VersionOf(dataset) });
                 continue;
             }
 
@@ -240,7 +253,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
                 Places = places,
                 ReadAt = clock(),
                 AttemptedAt = clock(),
-                ReaderVersion = Version,
+                ReaderVersion = VersionOf(dataset),
             });
         }
 
@@ -274,7 +287,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
             Reason = Reasons.ToText(reason),
             Problem = problem ?? page?.Problem ?? "robots.txt forbids automated access",
             Failures = (known?.Failures ?? 0) + 1,
-            ReaderVersion = Version,
+            ReaderVersion = VersionOf(dataset),
         };
     }
 }
