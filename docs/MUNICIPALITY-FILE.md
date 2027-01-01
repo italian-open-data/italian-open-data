@@ -96,7 +96,8 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `count`, `period`, `format`, `license`, `says` | How many things, of when, in what format, with what licence, and what it is in words; only what is known |
 | `stops`, `lines`, `valid_until` | Of a bus timetable (B01): how many stops are in the municipality, how many lines call at them, and its last day |
 | `zones` | The earthquake zone (C18), from 1 to 4: a list, because some municipalities are in two |
-| `links` | The addresses, each with its `kind`: `timetable` (B01: where a person reads the timetable), `file`, `page` (to look it up), `json` (a program reads it directly, from a web page too), `list` (the whole country), `live` |
+| `links` | The addresses, each with its `kind`: `timetable` (B01: where a person reads the timetable), `file`, `page` (to look it up), `place` (B04: the page about a place, see below), `json` (a program reads it directly, from a web page too), `list` (the whole country), `live` |
+| `links` of a `place` | `place`, its kind: `cemetery`, `library`, `town_hall`, `recycling_centre`, `sports`, `museum`, `theatre`, `park`; `text`, the word to show; `count`, how many there are, only when the site says it. The address is the page of that place; with several, the page of the kind or the whole list. We give neither names nor opening hours: who opens it reads them, when the municipality wrote them |
 
 A dataset can be looked up when `sources` is not empty; whether the municipality publishes it is in `state`.
 

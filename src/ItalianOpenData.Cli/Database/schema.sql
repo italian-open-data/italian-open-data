@@ -389,6 +389,17 @@ CREATE TABLE service_page (
   PRIMARY KEY (istat_code, dataset_id)
 ) WITHOUT ROWID;
 
+-- Where the site speaks of the places people look for: never their names, nor their hours.
+CREATE TABLE service_place (
+  istat_code      TEXT NOT NULL,
+  dataset_id      TEXT NOT NULL,
+  kind            TEXT NOT NULL,                -- cemetery, library, town_hall, recycling_centre, sports, museum, theatre, park
+  url             TEXT NOT NULL,                -- the sheet when there is one; with several, the page of the kind, or the list
+  item_count      INTEGER,                      -- null: the site shows only some
+  PRIMARY KEY (istat_code, dataset_id, kind),
+  FOREIGN KEY (istat_code, dataset_id) REFERENCES service_page ON DELETE CASCADE
+) WITHOUT ROWID;
+
 -- ---- Scores: computed again at every update ----
 
 CREATE TABLE score (

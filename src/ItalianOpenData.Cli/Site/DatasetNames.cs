@@ -46,7 +46,7 @@ public static class DatasetNames
         ["B01"] = ("Buses", "Autobus"),
         ["B02"] = ("Live buses", "Autobus dal vivo"),
         ["B03"] = ("Waste calendar", "Calendario rifiuti"),
-        ["B04"] = ("Facilities", "Strutture"),
+        ["B04"] = ("Places", "Luoghi"),
         ["B05"] = ("Parking", "Parcheggi e ZTL"),
         ["B06"] = ("Defibrillators", "Defibrillatori"),
         ["B07"] = ("Events", "Eventi"),

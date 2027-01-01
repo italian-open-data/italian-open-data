@@ -156,6 +156,7 @@ comment on every table that needs one. The program builds the database from that
 | `transit_realtime` | The live data that go with a timetable: where to ask for them, and whether they answer |
 | `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |
 | `service_page` | The pages of places and events on the municipalities' own sites: where they are and how much they list |
+| `service_place` | Where those sites speak of the cemetery, the library, the town hall… |
 | `portal`, `portal_page`, `portal_figure` | What a national portal has about each municipality: how many things, and of when |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
@@ -273,6 +274,10 @@ whose site is closed included. An edition already read is not downloaded again.
 pages every 30 days and counts what they list. Table `service_page`, a row for each municipality and dataset:
 
 - **Never what they list**, only where the page is and how much is there: no name of a place, no title of an event.
+- **The places people look for** have their own address, in `service_place`: cemetery, library, town hall, recycling centre, sports facilities, museum, theatre, park.
+  `url` is the sheet of the place; with several, the page of the kind, or the list. `item_count` is null when the site shows only some. The kind is told by how the
+  name begins ("Chiesa del cimitero" is a church); the name and the opening hours are not kept. They come from the page opened anyway; a WordPress site, whose page
+  shows the first few, is also asked for the list it makes for search engines: one request more, two at most.
 - `is_total` is 1 when the page says how many there are ("27 luoghi trovati"); with 0, `item_count` is what its first screen shows, and there can be more.
 - `outcome` is `found`; `empty`, when the page says it has nothing: for the events the site says that there may be nothing to publish, for the places that they
   are missing; `unclear`, when nothing on it was recognised, often because it is filled by JavaScript; `no_link`, when the home page does not link it.

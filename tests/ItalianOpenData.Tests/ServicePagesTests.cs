@@ -143,6 +143,67 @@ public class ServicePagesTests
         Assert.All((await Visit(new() { ["/"] = "<p>Benvenuti</p>" })).Pages, p => Assert.Equal(("no_link", null), (p.Outcome, p.Reason)));
     }
 
+    [Theory]
+    [InlineData("Cimitero comunale", "cemetery")]
+    [InlineData("cimitero-di-caronno", "cemetery")]
+    [InlineData("Chiesa del Cimitero", null)]
+    [InlineData("Ex cimitero napoleonico", null)]
+    [InlineData("Biblioteche", "library")]
+    [InlineData("Parcheggio Biblioteca", null)]
+    [InlineData("Palazzo di Città", "town_hall")]
+    [InlineData("Sede municipale", "town_hall")]
+    [InlineData("Palazzo Santa Croce", null)]
+    [InlineData("Municipio vecchio", null)]
+    [InlineData("Isola ecologica", "recycling_centre")]
+    [InlineData("Centro di raccolta della popolazione", null)] // civil protection
+    [InlineData("Campo da calcio", "sports")]
+    [InlineData("Ecomuseo della pietra", "museum")]
+    [InlineData("Cinema Teatro Odeon", "theatre")]
+    [InlineData("Parco giochi", "park")]
+    [InlineData("Parco archeologico", null)]
+    public void A_place_is_known_by_how_its_name_begins(string name, string? kind) => Assert.Equal(kind, PlaceSheets.KindOf(name));
+
+    private static string Places(string html, int? total = null, string? map = null, string path = "luoghi")
+    {
+        var page = new Uri(Site + path);
+        return string.Join(" | ", PlaceSheets.Find(html, page, total, map is null ? null : PlaceSheets.InMap(map, page)).Select(s => $"{s.Kind} {s.Items} {s.Url[Site.Length..]}"));
+    }
+
+    [Theory]
+    [InlineData("""<a href="/it/luoghi/7">Cimitero (2)</a><a href="/it/luoghi/7">Leggi di più</a><a href="/it/luoghi/8">Palazzo (1)</a>""", null, "cemetery 2 it/luoghi/7")] // the page of a kind says how many
+    [InlineData("""<a href="/luoghi/3/cimitero"><img></a><a href="/luoghi/3/cimitero">Leggi di più</a><a href="/luoghi/4/torre">Torre</a>""", 2, "cemetery 1 luoghi/3/cimitero")]
+    [InlineData("""<a href="/luoghi/3/cimitero">Cimitero</a>""", 9, "cemetery  luoghi/3/cimitero")] // it shows one place of nine: there can be another cemetery
+    [InlineData("""<a href="Luoghi?ID=1">Cimitero nord</a><a href="Luoghi?ID=2">Cimitero sud</a>""", 2, "cemetery 2 luoghi")] // several: the list
+    [InlineData("""<a href="/luoghi/a">Torre</a><a href="/tipi_luogo/biblioteca/">Biblioteca</a>""", null, "library  tipi_luogo/biblioteca/")]
+    [InlineData("""<a href="/luoghi/b">Biblioteca</a><a href="/tipi_luogo/biblioteca/">Biblioteca</a>""", 1, "library 1 luoghi/b")] // one click less
+    [InlineData("""<a href="https://www.altrove.it/luoghi/cimitero">Cimitero</a><a href="/novita/cimitero-chiuso">Cimitero chiuso</a>""", null, "")]
+    public void The_sheets_people_look_for_are_linked(string html, int? total, string expected) => Assert.Equal(expected, Places(html, total));
+
+    [Fact]
+    public void The_map_of_the_site_has_them_all()
+    {
+        const string Map = "<urlset><url><loc>https://www.comune.esempio.bt.it/luoghi/</loc></url><url><loc><![CDATA[https://www.comune.esempio.bt.it/luoghi/cimitero-comunale/]]></loc></url><url><loc>https://www.comune.esempio.bt.it/luoghi/biblioteca-civica/</loc></url><url><loc>https://www.comune.esempio.bt.it/luoghi/biblioteca-ragazzi/</loc></url><url><loc>https://altrove.it/luoghi/museo/</loc></url></urlset>";
+        Assert.Equal("cemetery 1 luoghi/cimitero-comunale/ | library 2 tipi_luogo/biblioteca/", Places("""<a href="/luoghi/biblioteca-civica/">Biblioteca civica</a><a href="/tipi_luogo/biblioteca/">Biblioteca</a>""", map: Map));
+    }
+
+    [Fact]
+    public async Task Only_a_WordPress_site_is_asked_for_its_map()
+    {
+        var pages = new Dictionary<string, string>(Pages)
+        {
+            ["/luoghi"] = """<script src="/wp-content/x.js"></script><a href="/luoghi/municipio">Municipio</a>""",
+            ["/luogo-sitemap.xml"] = $"<urlset><url><loc>{Site}luoghi/municipio</loc></url><url><loc>{Site}luoghi/cimitero</loc></url></urlset>",
+        };
+        var (read, asked) = await Visit(pages);
+        Assert.Equal(["/", "/luoghi", "/wp-sitemap-posts-luogo-1.xml", "/luogo-sitemap.xml", "/eventi"], asked);
+        Assert.Equal([new PlaceSheet("cemetery", Site + "luoghi/cimitero", 1), new PlaceSheet("town_hall", Site + "luoghi/municipio", 1)], read[0].Places);
+
+        // A failure keeps the sheets with the rest.
+        var file = ServicePageReader.Merge(new ServiceFile(), read);
+        var (failed, _) = await Visit(new() { ["/"] = Pages["/"] }, file, Now.AddDays(40));
+        Assert.Equal(("not_found", 2), (failed[0].Reason, failed[0].Places.Count));
+    }
+
     [Fact]
     public void A_site_that_does_not_open_waits_for_the_survey()
     {

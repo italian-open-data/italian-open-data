@@ -46,6 +46,9 @@ public sealed record ServicePage
     /// <summary>For the waste calendar, the year it is of; null when the site does not say.</summary>
     public int? Year { get; init; }
 
+    /// <summary>For the page of the places, where the sheets of the ones people look for are; empty for the others.</summary>
+    public IReadOnlyList<PlaceSheet> Places { get; init; } = [];
+
     public DateTimeOffset? ReadAt { get; init; }
 
     public required DateTimeOffset AttemptedAt { get; init; }

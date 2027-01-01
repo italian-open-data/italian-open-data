@@ -4,6 +4,7 @@ using System.Text.Json;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Services;
 
 namespace ItalianOpenData.Site;
 
@@ -43,8 +44,12 @@ public sealed record DataSource(string Name, string Kind, string Publisher, stri
     };
 }
 
-/// <param name="Kind">file, page (of this municipality), json, list (the page of a list of all of them), live.</param>
-public sealed record SourceLink(string Kind, string Url);
+/// <param name="Kind">file, page (of this municipality), timetable, place, json, list (the page of a list of all of them), live.</param>
+public sealed record SourceLink(string Kind, string Url)
+{
+    /// <summary>Of a place: its kind (<see cref="PlaceSheets.Kinds"/>), the word for it, and how many there are, when we know.</summary>
+    public (string Kind, string Text, int? Items)? Place { get; init; }
+}
 
 /// <summary>
 /// All the sources of a dataset, one list for the page and for the file of a municipality: first its own site, then the official lists,
@@ -74,12 +79,12 @@ public static class Sources
                     "ok" => L.T("opens at the last check", "si apre, all'ultimo controllo"),
                     "unchecked" => L.T("file still to check", "file ancora da controllare"),
                     _ => L.T("its files do not open", "i file non si aprono"),
-                }, [new SourceLink("file", own.Url)]) with { Period = own.Period, Format = own.Format, License = record!.License });
+                }, [new SourceLink("file", own.Url), .. ServiceLists.Places(service)]) with { Period = own.Period, Format = own.Format, License = record!.License });
             }
         }
         else if (ServiceLists.StateOf(service, today) is DatasetState.Available or DatasetState.Expired && ServiceLists.Link(service) is { } page)
         {
-            sources.Add(Municipality(reading, ServiceLists.StateOf(service, today) == DatasetState.Available ? "ok" : "expired", L.T("a page of its site", "una pagina del suo sito"), [new SourceLink("page", page.Url)]) with { Word = ServiceLists.Says(service), Period = page.Period });
+            sources.Add(Municipality(reading, ServiceLists.StateOf(service, today) == DatasetState.Available ? "ok" : "expired", L.T("a page of its site", "una pagina del suo sito"), [new SourceLink("page", page.Url), .. ServiceLists.Places(service)]) with { Word = ServiceLists.Says(service), Period = page.Period });
         }
 
         foreach (var other in (record?.OtherSources ?? []).Where(o => DirectLink.IsWeb(o.Url)))
@@ -179,6 +184,16 @@ public static class Sources
                 w.WriteStartObject();
                 w.WriteString("kind", link.Kind);
                 w.WriteString("url", link.Url);
+                if (link.Place is var (kind, text, items))
+                {
+                    w.WriteString("place", kind);
+                    w.WriteString("text", text);
+                    if (items is { } many)
+                    {
+                        w.WriteNumber("count", many);
+                    }
+                }
+
                 w.WriteEndObject();
             }
 

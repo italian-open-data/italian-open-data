@@ -26,5 +26,23 @@ public static class ServiceLists
         ? page.IsTotal ? L.N(items, "#,0") : L.T($"at least {L.N(items, "#,0")}", $"almeno {L.N(items, "#,0")}")
         : null;
 
+    /// <summary>The places that people look for, each with the page that speaks of it.</summary>
+    public static IEnumerable<SourceLink> Places(ServicePage? page) => (page?.Places ?? [])
+        .Where(p => DirectLink.IsWeb(p.Url))
+        .Select(p => new SourceLink("place", p.Url) { Place = (p.Kind, PlaceName(p.Kind), p.Items) });
+
+    private static string PlaceName(string kind) => kind switch
+    {
+        "cemetery" => L.T("Cemetery", "Cimitero"),
+        "library" => L.T("Library", "Biblioteca"),
+        "town_hall" => L.T("Town hall", "Municipio"),
+        "recycling_centre" => L.T("Recycling centre", "Centro di raccolta rifiuti"),
+        "sports" => L.T("Sports facilities", "Impianti sportivi"),
+        "museum" => L.T("Museum", "Museo"),
+        "theatre" => L.T("Theatre", "Teatro"),
+        "park" => L.T("Park", "Parco"),
+        _ => kind,
+    };
+
     private static bool Is(ServicePage page, ServiceOutcome outcome) => page.Outcome == EnumText.ToSnake(outcome);
 }

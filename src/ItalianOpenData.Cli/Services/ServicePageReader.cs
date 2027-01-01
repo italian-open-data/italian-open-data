@@ -99,7 +99,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
 
         lock (_logLock)
         {
-            log.WriteLine($"  {visit.IstatCode} {visit.Name,-30} {string.Join(" | ", pages.Select(p => $"{p.Dataset} {(p.Problem ?? p.Outcome)}{(p is { Problem: null, Items: > 0 } ? $" {(p.IsTotal ? "" : "at least ")}{p.Items}" : "")}{(p is { Problem: null, Year: { } year } ? $" of {year}" : "")}"))}");
+            log.WriteLine($"  {visit.IstatCode} {visit.Name,-30} {string.Join(" | ", pages.Select(p => $"{p.Dataset} {(p.Problem ?? p.Outcome)}{(p is { Problem: null, Items: > 0 } ? $" {(p.IsTotal ? "" : "at least ")}{p.Items}" : "")}{(p is { Problem: null, Year: { } year } ? $" of {year}" : "")}{(p is { Problem: null, Places.Count: > 0 } ? $" ({string.Join(", ", p.Places.Select(s => s.Items > 1 ? $"{s.Kind} {s.Items}" : s.Kind))})" : "")}"))}");
         }
 
         return pages;
@@ -228,6 +228,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
             }
 
             var (outcome, items, isTotal) = ServicePageFinder.Read(page.Html!, page.FinalUrl!, dataset);
+            var places = dataset == ServicePageFinder.Places && outcome != ServiceOutcome.Empty ? await PlacesAsync(page, isTotal ? items : null) : [];
             pages.Add(new ServicePage
             {
                 IstatCode = visit.IstatCode,
@@ -236,6 +237,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
                 Outcome = EnumText.ToSnake(outcome),
                 Items = items,
                 IsTotal = isTotal,
+                Places = places,
                 ReadAt = clock(),
                 AttemptedAt = clock(),
                 ReaderVersion = Version,
@@ -243,6 +245,19 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
         }
 
         return pages;
+
+        async Task<IReadOnlyList<PlaceSheet>> PlacesAsync(WebPage list, int? total)
+        {
+            foreach (var address in PlaceSheets.MapsOf(list.Html!, list.FinalUrl!))
+            {
+                if (await web.DownloadAsync(address, 5 << 20, cancellationToken) is { Ok: true, Content: { } bytes } && PlaceSheets.InMap(System.Text.Encoding.UTF8.GetString(bytes), list.FinalUrl!) is { Count: > 0 } map)
+                {
+                    return PlaceSheets.Find(list.Html!, list.FinalUrl!, total, map);
+                }
+            }
+
+            return PlaceSheets.Find(list.Html!, list.FinalUrl!, total, map: null);
+        }
 
         async Task<WebPage> OpenAsync(Uri url) => opened.TryGetValue(url, out var known) ? known : opened[url] = await web.GetAsync(url, cancellationToken);
     }

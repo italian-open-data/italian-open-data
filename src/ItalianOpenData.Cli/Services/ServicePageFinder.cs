@@ -128,6 +128,9 @@ public static partial class ServicePageFinder
         Parts(url) is [.., "luoghi", "(view)", { Length: > 0 }]
         || (Parts(page) is [.. var above, "vivere-luoghi"] && Parts(url) is [.. var beside, "scheda" or "cosa-vedere" or "sport" or "cultura" or "scuole" or "strutture-sanitarie"] && above.SequenceEqual(beside));
 
+    /// <summary>What tells a place from the others, for the address of its sheet; null for any other address.</summary>
+    public static string? PlaceItem(Uri url) => Item(url, OnePlaceRegex());
+
     /// <summary>What tells an item from the others, for the address of one; null for any other address.</summary>
     private static string? Item(Uri url, Regex one)
     {

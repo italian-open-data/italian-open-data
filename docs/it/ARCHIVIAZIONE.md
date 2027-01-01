@@ -155,6 +155,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `transit_realtime` | I dati in tempo reale che vanno con un orario: dove chiederli, e se rispondono |
 | `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |
 | `service_page` | Le pagine di luoghi ed eventi sui siti dei comuni: dove sono e quanto elencano |
+| `service_place` | Dove quei siti parlano del cimitero, della biblioteca, del municipio… |
 | `portal`, `portal_page`, `portal_figure` | Che cosa ha un portale nazionale su ogni comune: quante cose, e di quando |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
@@ -273,6 +274,10 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
 giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comune e dato:
 
 - **Mai che cosa elencano**, solo dov'è la pagina e quanto c'è: nessun nome di luogo, nessun titolo di evento.
+- **I luoghi che la gente cerca** hanno il loro indirizzo, in `service_place`: cimitero, biblioteca, municipio, centro di raccolta, impianti sportivi, museo, teatro, parco.
+  `url` è la scheda del luogo; quando sono più di uno, la pagina del tipo, o l'elenco. `item_count` è vuoto quando il sito ne mostra solo alcuni. Il tipo si riconosce da come
+  comincia il nome («Chiesa del cimitero» è una chiesa); il nome e gli orari non si conservano. Arrivano dalla pagina che si apre comunque; a un sito WordPress, la cui
+  pagina mostra solo i primi, si chiede anche l'elenco che prepara per i motori di ricerca: una richiesta in più, due al massimo.
 - `is_total` vale 1 quando è la pagina a dire quanti sono («27 luoghi trovati»); con 0, `item_count` è ciò che mostra la prima schermata, e possono essere di più.
 - `outcome` è `found` (trovato); `empty`, quando la pagina dice di non avere niente: per gli eventi il sito scrive che forse non c'è nulla da pubblicare, per i
   luoghi che mancano; `unclear`, quando non si è riconosciuto niente, spesso perché la pagina è riempita da JavaScript; `no_link`, quando la pagina iniziale non ha il link.

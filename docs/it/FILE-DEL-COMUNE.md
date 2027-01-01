@@ -96,7 +96,8 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `count`, `period`, `format`, `license`, `says` | Quante cose, di quando, in che formato, con che licenza, e che cos'è a parole; solo quello che si sa |
 | `stops`, `lines`, `valid_until` | Di un orario degli autobus (B01): quante fermate ci sono nel comune, quante linee ci passano, e il suo ultimo giorno |
 | `zones` | La zona sismica (C18), da 1 a 4: un elenco, perché qualche comune è in due |
-| `links` | Gli indirizzi, ognuno con il suo `kind`: `timetable` (B01: dove una persona legge gli orari), `file`, `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
+| `links` | Gli indirizzi, ognuno con il suo `kind`: `timetable` (B01: dove una persona legge gli orari), `file`, `place` (B04: la pagina di un luogo, vedi sotto), `page` (per consultarlo), `json` (un programma lo legge direttamente, anche da una pagina web), `list` (tutta l'Italia), `live` |
+| `links` di un `place` | `place`, il tipo: `cemetery`, `library`, `town_hall`, `recycling_centre`, `sports`, `museum`, `theatre`, `park`; `text`, la parola da mostrare; `count`, quanti sono, solo quando il sito lo dice. L'indirizzo è la pagina di quel luogo; quando sono più di uno, la pagina del tipo o l'elenco intero. Non diamo né nomi né orari: li legge chi apre la pagina, se il comune li ha scritti |
 
 Un dato è consultabile quando `sources` non è vuoto; se lo pubblica il comune lo dice `state`.
 

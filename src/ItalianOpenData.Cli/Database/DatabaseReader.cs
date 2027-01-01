@@ -368,8 +368,14 @@ public static class DatabaseReader
             .Select(r => new StepRow(r.Long(0), r.Text(1), r.TimeOrNull(2)!.Value, r.TimeOrNull(3)!.Value, r.IntOrNull(4), r.IntOrNull(5), r.IntOrNull(6), r.IntOrNull(7))).ToList();
 
     /// <summary>Empty for a database made before the pages of services.</summary>
-    public static ServiceFile Services(SqliteConnection connection) => new()
+    public static ServiceFile Services(SqliteConnection connection)
     {
+        var order = PlaceSheets.Kinds.ToList();
+        var places = !HasTable(connection, "service_place") ? [] : Rows(connection, "SELECT istat_code, dataset_id, kind, url, item_count FROM service_place")
+            .GroupBy(r => (r.Text(0), r.Text(1)), r => new PlaceSheet(r.Text(2), r.Text(3), r.IntOrNull(4)))
+            .ToDictionary(g => g.Key, g => (IReadOnlyList<PlaceSheet>)g.OrderBy(s => order.IndexOf(s.Kind)).ToList());
+        return new ServiceFile
+        {
         Pages = !HasTable(connection, "service_page") ? [] :
             Rows(connection, $"SELECT istat_code, dataset_id, url, outcome, item_count, is_total, read_at, attempted_at, reason, problem, failures, reader_version, {(HasColumn(connection, "service_page", "year") ? "year" : "NULL")} FROM service_page ORDER BY istat_code, dataset_id")
                 .Select(r => new ServicePage
@@ -387,9 +393,11 @@ public static class DatabaseReader
                     Failures = r.Int(10),
                     ReaderVersion = r.Int(11),
                     Year = r.IntOrNull(12),
+                    Places = places.GetValueOrDefault((r.Text(0), r.Text(1))) ?? [],
                 })
                 .ToList(),
-    };
+        };
+    }
 
     /// <summary>Empty for a database made before the figures of the national portals.</summary>
     public static PortalFile Portals(SqliteConnection connection)
