@@ -20,7 +20,10 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
     public const int Version = 1;
 
     /// <summary>Since this one the page of the places also says where their sheets are: those found before are read again without waiting for their month.</summary>
-    public const int PlacesVersion = 2;
+    public const int PlacesVersion = 3;
+
+    /// <summary>Those of the other sites were already read by this version; the next one is for OpenCity and ComWeb (<see cref="PlaceIndexes"/>).</summary>
+    private const int SheetsVersion = 2;
 
     /// <summary>Municipalities visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.</summary>
     private const int MaxParallel = 48;
@@ -60,7 +63,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
         page.ReaderVersion < Version && page.Reason is null && page.Outcome is not null && page.Outcome != EnumText.ToSnake(ServiceOutcome.Found);
 
     private static bool LacksSheets(ServicePage page) =>
-        page.Dataset == ServicePageFinder.Places && page.ReaderVersion < PlacesVersion && page.Reason is null && page.Outcome == EnumText.ToSnake(ServiceOutcome.Found);
+        page.Dataset == ServicePageFinder.Places && page.ReaderVersion < (PlaceIndexes.IsAddress(page.Url) ? PlacesVersion : SheetsVersion) && page.Reason is null && page.Outcome == EnumText.ToSnake(ServiceOutcome.Found);
 
     private static DateTimeOffset Earlier(DateTimeOffset a, DateTimeOffset b) => a < b ? a : b;
 
@@ -261,6 +264,11 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
 
         async Task<IReadOnlyList<PlaceSheet>> PlacesAsync(WebPage list, int? total)
         {
+            if (await PlaceIndexes.FindAsync(web, list.Html!, list.FinalUrl!, cancellationToken) is { } own)
+            {
+                return own;
+            }
+
             foreach (var address in PlaceSheets.MapsOf(list.Html!, list.FinalUrl!))
             {
                 if (await web.DownloadAsync(address, 5 << 20, cancellationToken) is { Ok: true, Content: { } bytes } && PlaceSheets.InMap(System.Text.Encoding.UTF8.GetString(bytes), list.FinalUrl!) is { Count: > 0 } map)

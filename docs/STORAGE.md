@@ -274,7 +274,7 @@ whose site is closed included. An edition already read is not downloaded again.
 pages every 30 days and counts what they list. Table `service_page`, a row for each municipality and dataset:
 
 - **Never what they list**, only where the page is and how much is there: no name of a place, no title of an event.
-- **The places people look for** have their own address, in `service_place`: cemetery, library, town hall, recycling centre, sports facilities, museum, theatre, park.
+- **The places people look for** have their own address, in `service_place`: cemetery, library, town hall, recycling centre, sports facilities, museum, theatre, park. OpenCity gives its places through the open data API that its robots.txt allows, one request for a hundred; ComWeb keeps them in the pages "Cultura", "Sport" and "Cosa vedere".
   `url` is the sheet of the place; with several, the page of the kind, or the list. `item_count` is null when the site shows only some. The kind is told by how the
   name begins ("Chiesa del cimitero" is a church); the name and the opening hours are not kept. They come from the page opened anyway; a WordPress site, whose page
   shows the first few, is also asked for the list it makes for search engines: one request more, two at most.

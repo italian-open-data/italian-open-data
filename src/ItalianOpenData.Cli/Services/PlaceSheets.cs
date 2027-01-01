@@ -12,7 +12,7 @@ public sealed record PlaceSheet(string Kind, string Url, int? Items);
 
 /// <summary>
 /// The sheets of the places that people look for, among the links of the page of the places. That page is opened anyway; only a WordPress site,
-/// which shows the first few, is also asked for the addresses it lists for the search engines.
+/// which shows the first few, is also asked for the addresses it lists for the search engines. Two platforms have a way of their own (<see cref="PlaceIndexes"/>).
 /// </summary>
 public static partial class PlaceSheets
 {
@@ -56,6 +56,14 @@ public static partial class PlaceSheets
     [GeneratedRegex(@"^(?:il )?(?:parc(?:o|hi)|giardin[oi]|villa comunale)\b(?!.*(?:archeologic|eolic|fotovolt|commerciale|infanzia|nazional|regional|tecnologic|industrial))", RegexOptions.CultureInvariant)]
     private static partial Regex ParkRegex();
 
+    /// <summary>"Sede Biblioteca comunale", "Sede del Museo civico".</summary>
+    [GeneratedRegex(@"^sede (?:del(?:la|lo)? |di )?", RegexOptions.CultureInvariant)]
+    private static partial Regex SeatRegex();
+
+    /// <summary>A draft WordPress saved by itself, which some sites list among the sheets.</summary>
+    [GeneratedRegex(@"^\d+-(?:autosave|revision)-v\d+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex DraftRegex();
+
     /// <summary>"Cimitero (1)": the page of a kind, with how many it has.</summary>
     [GeneratedRegex(@"\((\d{1,4})\)\s*$", RegexOptions.CultureInvariant)]
     private static partial Regex HowManyRegex();
@@ -71,7 +79,9 @@ public static partial class PlaceSheets
     public static string? KindOf(string name)
     {
         var words = Loading.Slugs.Of(name, int.MaxValue).Replace('-', ' ');
-        return Names.FirstOrDefault(n => n.Name.IsMatch(words)).Kind;
+        return Kind(words) ?? (SeatRegex().Match(words) is { Success: true } seat && Kind(words[seat.Length..]) is "cemetery" or "library" or "museum" or "theatre" ? Kind(words[seat.Length..]) : null);
+
+        static string? Kind(string words) => Names.FirstOrDefault(n => n.Name.IsMatch(words)).Kind;
     }
 
     /// <summary>The maps a WordPress site can have of its places: its own, and that of the commonest plug-in. None for the other sites.</summary>
@@ -83,7 +93,7 @@ public static partial class PlaceSheets
     public static IReadOnlyList<Uri> InMap(string xml, Uri page) => LocationRegex().Matches(xml)
         .Select(m => Uri.TryCreate(WebUtilityDecode(m.Groups[1].Value), UriKind.Absolute, out var url) ? url : null)
         .OfType<Uri>()
-        .Where(u => IsWeb(u) && HtmlLinks.SameSite(u.Host, page.Host) && !HtmlLinks.SamePage(u, page) && ServicePageFinder.PlaceItem(u) is not null)
+        .Where(u => IsWeb(u) && HtmlLinks.SameSite(u.Host, page.Host) && !HtmlLinks.SamePage(u, page) && ServicePageFinder.PlaceItem(u) is not null && !DraftRegex().IsMatch(LastPart(u)))
         .ToList();
 
     /// <param name="total">How many places there are in all, when the page says so.</param>

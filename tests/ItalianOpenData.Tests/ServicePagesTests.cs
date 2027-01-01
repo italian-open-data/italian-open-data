@@ -161,6 +161,10 @@ public class ServicePagesTests
     [InlineData("Cinema Teatro Odeon", "theatre")]
     [InlineData("Parco giochi", "park")]
     [InlineData("Parco archeologico", null)]
+    [InlineData("Sede Biblioteca comunale \"Angelo Alfieri\"", "library")]
+    [InlineData("Sede Cimitero comunale", "cemetery")]
+    [InlineData("Sede Ufficio Cimitero", null)]
+    [InlineData("Sede Parco dei Monti", null)] // its offices
     public void A_place_is_known_by_how_its_name_begins(string name, string? kind) => Assert.Equal(kind, PlaceSheets.KindOf(name));
 
     private static string Places(string html, int? total = null, string? map = null, string path = "luoghi")
@@ -202,6 +206,89 @@ public class ServicePagesTests
         var file = ServicePageReader.Merge(new ServiceFile(), read);
         var (failed, _) = await Visit(new() { ["/"] = Pages["/"] }, file, Now.AddDays(40));
         Assert.Equal(("not_found", 2), (failed[0].Reason, failed[0].Places.Count));
+    }
+
+    [Fact]
+    public void A_draft_in_the_map_is_not_a_sheet() =>
+        Assert.Equal("", Places("<a href=\"/luoghi/2552-autosave-v1\">x</a>", map: $"<urlset><url><loc>{Site}luoghi/2552-autosave-v1/</loc></url></urlset>"));
+
+    private static async Task<(string Places, List<string> Asked)> Platform(string path, string html, Dictionary<string, string> pages)
+    {
+        var web = new FakeWeb(pages);
+        using var client = new HttpClient(web);
+        var page = new Uri(Site + path);
+        var found = await PlaceIndexes.FindAsync(new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }), html, page, CancellationToken.None);
+        return (found is null ? "none" : string.Join(" | ", found.Select(s => $"{s.Kind} {s.Items} {s.Url[Site.Length..]}")), web.Asked);
+    }
+
+    [Fact]
+    public async Task OpenCity_gives_its_places_in_one_answer()
+    {
+        const string Page = """<link href="/extension/openpa_bootstrapitalia/x.css"><a href="/Vivere-il-comune/Luoghi/(view)/Biblioteche">Biblioteche</a>""";
+        const string Search = "/api/opendata/v2/content/search/classes%20%5Bplace%5D%20select-fields%20%5Bmetadata.name%2Cdata.type%2Cextradata%5D%20limit%20100";
+        static string Row(string name, string type, string alias) => $$"""["{{name}}",["{{type}}"],{"urlAlias":"/Vivere-il-comune/Luoghi/{{alias}}"}]""";
+        string[] rows =
+        [
+            Row("Piazza Sant'Anna", "Museo", "Piazza"), // the type alone is often wrong
+            Row("Palazzo Barbieri - Municipio", "Sede municipale", "Palazzo-Barbieri"),
+            Row("Sede Cimitero comunale", "Cimitero", "Cimitero"),
+            Row("Biblioteca Uno", "Biblioteca", "Uno"),
+            Row("Biblioteca Due", "Biblioteca", "Due"),
+            """[{"ger-DE":"Stadtmuseum","ita-IT":"Museo civico"},["Museo"],{"ita-IT":{"urlAlias":"/Vivere-il-comune/Luoghi/Museo"}}]""",
+            """["Teatro senza pagina",null,null]""",
+        ];
+        const string Expected = "cemetery 1 Vivere-il-comune/Luoghi/Cimitero | library 2 Vivere-il-comune/Luoghi | town_hall 1 Vivere-il-comune/Luoghi/Palazzo-Barbieri | museum 1 Vivere-il-comune/Luoghi/Museo";
+        var (places, asked) = await Platform("Vivere-il-comune/Luoghi", Page, new() { [Search] = $"[{string.Join(',', rows)}]" });
+        Assert.Equal(Expected, places);
+        Assert.Equal(Search, Assert.Single(asked));
+
+        // A hundred rows: there may be more. Where the next do not come, the count is not known.
+        var full = $"[{string.Join(',', rows.Concat(Enumerable.Range(rows.Length, 100 - rows.Length).Select(i => Row($"Chiesa {i}", "Chiesa", $"c{i}"))))}]";
+        (places, asked) = await Platform("Vivere-il-comune/Luoghi", Page, new() { [Search] = full, [Search + "%20offset%20100"] = $"[{Row("Teatro", "Teatro", "Teatro")}]" });
+        Assert.Equal(Expected + " | theatre 1 Vivere-il-comune/Luoghi/Teatro", places);
+        Assert.Equal(2, asked.Count);
+        Assert.StartsWith("cemetery  Vivere", (await Platform("Vivere-il-comune/Luoghi", Page, new() { [Search] = full })).Places);
+
+        // Refused, or something else than places: what the page shows is used, as for the others.
+        Assert.Equal("none", (await Platform("Vivere-il-comune/Luoghi", Page, [])).Places);
+        Assert.Equal("none", (await Platform("Vivere-il-comune/Luoghi", Page, new() { [Search] = """{"error":"x"}""" })).Places);
+        (places, asked) = await Platform("Vivere-il-comune/Luoghi", Page, new() { ["/robots.txt"] = "User-agent: *\nDisallow: /api/", [Search] = "[]" });
+        Assert.Equal(("none", 0), (places, asked.Count));
+    }
+
+    [Fact]
+    public async Task ComWeb_keeps_them_in_the_pages_of_culture_sport_and_sights()
+    {
+        const string Here = "it-it/vivere-il-comune/";
+        const string Page = """
+            <meta name="generator" content="ComWeb - www.epublic.it"><a href="/it-it/vivere-il-comune/scheda">Il Municipio</a>
+            <a href="/it-it/vivere-il-comune/cultura">Cultura</a><a href="/it-it/vivere-il-comune/sport">Sport</a><a href="/it-it/vivere-il-comune/cosa-vedere">Cosa vedere</a><a href="/it-it/vivere-il-comune/cultura">Vedi</a>
+            """;
+        var pages = new Dictionary<string, string>
+        {
+            ["/" + Here + "cultura"] = """<p>2 luoghi trovati</p><a href="/it-it/vivere-il-comune/cultura/biblioteca-1-1-a">Biblioteca civica</a><a href="/it-it/vivere-il-comune/cultura/biblioteca-1-1-a">Leggi tutto</a><a href="/it-it/vivere-il-comune/cultura/museo-2-1-b">Museo del costume</a>""",
+            ["/" + Here + "sport"] = """<a href="/it-it/vivere-il-comune/sport/campo-3-1-c">Campo da calcio</a><a href="/it-it/vivere-il-comune/sport/palestra-4-1-d">Palestra</a><a href="/it-it/vivere-il-comune/eventi/oggi">Parco in festa</a>""",
+            ["/" + Here + "cosa-vedere"] = """<a href="/it-it/vivere-il-comune/cosa-vedere/museo-9-1-e">Museo del Costume</a><a href="/it-it/vivere-il-comune/cosa-vedere/palazzo-8-1-f">Palazzo comunale</a>""",
+        };
+        var (places, asked) = await Platform(Here + "vivere-luoghi", Page, pages);
+        Assert.Equal($"library 1 {Here}cultura/biblioteca-1-1-a | town_hall 1 {Here}scheda | sports 2 {Here}sport | museum 1 {Here}cultura/museo-2-1-b", places);
+        Assert.Equal(3, asked.Count);
+
+        pages.Remove("/" + Here + "sport");
+        Assert.Equal($"library  {Here}cultura/biblioteca-1-1-a | town_hall  {Here}scheda | museum  {Here}cultura/museo-2-1-b", (await Platform(Here + "vivere-luoghi", Page, pages)).Places);
+        Assert.Equal("none", (await Platform("luoghi", "<a href=\"/luoghi/museo\">Museo</a>", pages)).Places);
+    }
+
+    [Theory]
+    [InlineData("Vivere-il-Comune/Luoghi", true)]
+    [InlineData("it-it/vivere-il-comune/vivere-luoghi", true)]
+    [InlineData("vivere-il-comune/luoghi/", false)] // WordPress: read by the version before
+    [InlineData("it/point-of-interests", false)]
+    public void Only_the_two_platforms_are_read_once_more(string path, bool due)
+    {
+        ServicePage Known(string dataset) => new() { IstatCode = "110099", Dataset = dataset, Outcome = "found", Url = dataset == "B04" ? Site + path : Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = dataset == "B04" ? 2 : 1 };
+        var file = new ServiceFile { Pages = [Known("B03"), Known("B04"), Known("B07")] };
+        Assert.Equal(due ? 1 : 0, ServicePageReader.Due([Surveyed], file, TimeSpan.FromDays(30), Now).Count);
     }
 
     [Fact]

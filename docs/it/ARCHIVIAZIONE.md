@@ -274,7 +274,7 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
 giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comune e dato:
 
 - **Mai che cosa elencano**, solo dov'è la pagina e quanto c'è: nessun nome di luogo, nessun titolo di evento.
-- **I luoghi che la gente cerca** hanno il loro indirizzo, in `service_place`: cimitero, biblioteca, municipio, centro di raccolta, impianti sportivi, museo, teatro, parco.
+- **I luoghi che la gente cerca** hanno il loro indirizzo, in `service_place`: cimitero, biblioteca, municipio, centro di raccolta, impianti sportivi, museo, teatro, parco. OpenCity dà i suoi luoghi con l'API dei dati aperti che il suo robots.txt permette, una richiesta ogni cento; ComWeb li tiene nelle pagine "Cultura", "Sport" e "Cosa vedere".
   `url` è la scheda del luogo; quando sono più di uno, la pagina del tipo, o l'elenco. `item_count` è vuoto quando il sito ne mostra solo alcuni. Il tipo si riconosce da come
   comincia il nome («Chiesa del cimitero» è una chiesa); il nome e gli orari non si conservano. Arrivano dalla pagina che si apre comunque; a un sito WordPress, la cui
   pagina mostra solo i primi, si chiede anche l'elenco che prepara per i motori di ricerca: una richiesta in più, due al massimo.
