@@ -306,6 +306,8 @@ Palermo and Trento; Cagliari refuses programs. South Tyrol also brought its time
    operators; it is a PDF or an image, never a table, so the site can only link it, with its year.
    *Built the same day* for 17 operators, 728 municipalities: section `calendars` of `catalog/national-sources.yaml`; and on the municipalities' own
    sites, with `iod services` ([STORAGE.md](STORAGE.md#places-and-events)).
+   *Studied on 2 January 2027* ([results](../studies/waste-places/README.md)): the recycling centre, for 24 municipalities of 100, and bulky
+   waste, 18 of 100, almost always "on request".
 
 Each step joins the update that already runs. The cost to watch is time: more sections mean more pages per municipality, so
 steps 1 and 2 are to be added in groups, measuring the round.

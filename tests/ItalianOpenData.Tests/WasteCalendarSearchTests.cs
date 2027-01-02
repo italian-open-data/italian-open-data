@@ -63,7 +63,7 @@ public class WasteCalendarSearchTests
     {
         var (page, asked) = await Visit(new()
         {
-            ["/"] = """<a href="/rifiuti">Raccolta differenziata</a><a href="/albo-pretorio/rifiuti">Rifiuti</a><a href="/sport">Sport</a>""",
+            ["/"] = """<a href="/rifiuti">Raccolta differenziata</a><a href="/albo-pretorio/rifiuti">Rifiuti</a><a href="/auth-service/sso?backUrl=/rifiuti">Rifiuti</a><a href="/sport">Sport</a>""",
             ["/rifiuti"] = """<h1>Raccolta differenziata</h1><a href="/f/consegna-calendari.pdf">Consegna sacchi e calendari 2026</a><a href="/f/calendario-2026.pdf">Calendario 2026</a>""",
         });
         Assert.Equal(("found", Site + "/f/calendario-2026.pdf", 2026), (page.Outcome, page.Url, page.Year));

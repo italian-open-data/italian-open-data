@@ -305,6 +305,8 @@ Milano, Genova, Palermo e Trento; Cagliari rifiuta i programmi. L'Alto Adige ha 
    gestori; è un PDF o un'immagine, mai una tabella, quindi il sito può solo dare il link, con l'anno.
    *Costruito lo stesso giorno* per 17 gestori, 728 comuni: sezione `calendars` di `catalog/national-sources.yaml`; e sui siti dei comuni, con
    `iod services` ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#luoghi-ed-eventi)).
+   *Studiati il 2 gennaio 2027* ([risultati](../../studies/waste-places/README.md), in inglese): il centro di raccolta, per 24 comuni su 100, e gli
+   ingombranti, 18 su 100, quasi sempre "su richiesta".
 
 Ogni passo entra nell'aggiornamento che gira già. Il costo da tenere d'occhio è il tempo: più sezioni vuol dire più pagine
 per ogni comune, quindi i passi 1 e 2 vanno aggiunti a gruppi, misurando il giro.

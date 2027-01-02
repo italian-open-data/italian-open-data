@@ -33,7 +33,7 @@ internal static partial class WasteCalendarWords
     public static partial Regex Map();
 
     /// <summary>Never opened, nor kept: the register of the acts, what starts a job on the server, a login; and what names people.</summary>
-    [GeneratedRegex(@"albo.?pretorio|/albo|csv-download|/batch|/login|/wp-admin|logout|/feed/?$|appalt|bandi|gara|delibera|determin", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"albo.?pretorio|/albo|csv-download|/batch|/login|/auth-service/|/sso\b|/wp-admin|logout|/feed/?$|appalt|bandi|gara|delibera|determin", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     public static partial Regex Never();
 
     [GeneratedRegex(@"\bsig\b|\bdott|curricul|graduatori", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
