@@ -90,6 +90,40 @@ public class WasteCalendarTests
         Assert.False(WasteCalendars.IsOver(calendar with { Edition = null }, new DateOnly(2030, 1, 1)));
     }
 
+    private const string Map = """
+        <?xml version="1.0"?><urlset><url><loc>https://company.example/veneto/breda-di-piave/</loc></url><url><loc> https://company.example/veneto/zero-branco/ </loc></url>
+        <url><loc>https://company.example/veneto/ponte/ponte-alta/</loc></url><url><loc>https://company.example/veneto/ponte/ponte-bassa/</loc></url></urlset>
+        """;
+
+    private const string Others = """
+        <urlset><url><loc>https://company.example/breda-di-piave/</loc></url><url><loc>https://company.example/ponte-alta/</loc></url><url><loc>https://company.example/rosolina/</loc></url>
+        <url><loc>https://company.example/avvisi/zero-branco/ingombranti/</loc></url><url><loc>https://company.example/avvisi/zero-branco/festivo/</loc></url></urlset>
+        """;
+
+    [Fact]
+    public void The_map_of_a_site_says_who_has_a_page_and_what_it_speaks_of()
+    {
+        var rules = Rules("example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ ", "026", "029") with
+        {
+            Sections = [new("recycling_centre", "#centre", new("example/(?<name>[a-z-]+)/ ")), new("waste_notices", "#notices", new("example/avvisi/(?<name>[a-z-]+)/[^/]+/ "))],
+        };
+        var (counts, elsewhere) = Read(rules, Map + Others);
+
+        Assert.Empty(elsewhere);
+        Assert.Equal(
+            [
+                new NationalCount("026006", "calendar", 1, null, "veneto/breda-di-piave"),
+                new NationalCount("026006", "recycling_centre", 1, null, "#centre"),
+                new NationalCount("026058", "calendar", 2), // a page for each zone: neither is the one of the centre
+                new NationalCount("026094", "calendar", 1, null, "veneto/zero-branco"),
+                new NationalCount("026094", "waste_notices", 1, null, "#notices"), // once, however many they are
+            ],
+            counts); // and nothing for who has a centre but no page
+
+        (counts, _) = Read(rules with { Without = ["zero-branco"] }, Map + Others);
+        Assert.Equal(["waste_page", "waste_notices"], counts.Where(c => c.IstatCode == "026094").Select(c => c.Kind));
+    }
+
     // ---- The catalog ----
 
     private const string Entry = """
@@ -137,7 +171,67 @@ public class WasteCalendarTests
         Assert.Contains(problems.Items, i => i.Message.Contains(problem, StringComparison.Ordinal));
     }
 
+    private const string Parts = """
+            more_pages: [https://company.example/more.xml]
+            sections:
+              - { kind: recycling_centre, anchor: '#centre', link_pattern: 'example/(?<name>[a-z-]+)/ ' }
+              - { kind: waste_notices, anchor: '#notices', link_pattern: 'example/avvisi/(?<name>[a-z-]+)/' }
+        """;
+
+    private static readonly string WithParts = """
+        version: "0.1"
+        sources: []
+        calendars:
+          - id: calendar-company
+            address: https://company.example/map.xml
+            link_pattern: 'example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ '
+            municipality_page: https://company.example/{code}/#calendar
+            provinces: ['026']
+            publisher: Company
+            landing_page: https://company.example/
+
+        """ + Parts;
+
+    [Fact]
+    public void The_catalog_names_the_parts_of_a_page()
+    {
+        var (catalog, problems) = Parse(WithParts);
+        Assert.Empty(problems.Items.Select(i => i.Message));
+        var rules = Assert.Single(catalog!.Sources).Calendars!;
+        Assert.Equal("https://company.example/more.xml", Assert.Single(rules.MorePages).AbsoluteUri);
+        Assert.Equal([("recycling_centre", "#centre"), ("waste_notices", "#notices")], rules.Sections.Select(s => (s.Kind, s.Anchor)));
+    }
+
+    [Theory]
+    [InlineData("kind: waste_notices", "kind: news", "is not one of")]
+    [InlineData("'#notices'", "'notices'", "does not begin with #")]
+    [InlineData("avvisi/(?<name>", "avvisi/(?<town>", "a group named 'name'")]
+    [InlineData("[https://company.example/more.xml]", "[more.xml]", "is not a web address")]
+    public void A_wrong_part_is_refused(string from, string to, string problem)
+    {
+        var (catalog, problems) = Parse(WithParts.Replace(from, to, StringComparison.Ordinal));
+        Assert.Null(catalog);
+        Assert.Contains(problems.Items, i => i.Message.Contains(problem, StringComparison.Ordinal));
+    }
+
     // ---- The reading ----
+
+    [Fact]
+    public async Task Pages_that_go_together_are_read_together_or_not_at_all()
+    {
+        var pages = new Dictionary<string, string> { ["https://company.example/robots.txt"] = "User-agent: *\nAllow: /\n", ["https://company.example/map.xml"] = Map, ["https://company.example/more.xml"] = Others };
+        var source = Parse(WithParts).Catalog!.Sources[0];
+        using var client = new HttpClient(new Handler(pages));
+        async Task<NationalSourceState> Run(NationalFile known) => Assert.Single(await new NationalIndexer(new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }), () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([source], known, () => false, CancellationToken.None));
+
+        var state = await Run(new NationalFile());
+        Assert.Equal((null, 3, 0, 5), (state.Problem, state.ItemCount, state.ItemsElsewhere, state.Municipalities.Count));
+
+        pages.Remove("https://company.example/more.xml");
+        state = await Run(new NationalFile { Sources = [state] });
+        Assert.NotNull(state.Problem);
+        Assert.Equal(5, state.Municipalities.Count); // what we knew stays
+    }
 
     [Fact]
     public async Task The_page_of_this_year_is_read_every_time_it_is_due()
@@ -212,6 +306,34 @@ public class WasteCalendarTests
         (state, link, card) = Show(Today, calendar with { Code = null, Count = 3, Edition = null });
         Assert.Equal((DatasetState.Available, "https://company.example/calendars-2026/", null), (state, link!.Url, link.Period));
         Assert.DoesNotContain("{code}", card, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void The_recycling_centre_and_the_notices_are_links_beside_the_calendar()
+    {
+        NationalCount[] counts = [new("026006", "calendar", 1, null, "a"), new("026006", "recycling_centre", 1, null, "#centre"), new("026006", "waste_notices", 1, null, "#notices")];
+        var (state, link, card) = Show(Today, counts);
+        Assert.Equal((DatasetState.Available, "https://company.example/files/a"), (state, link!.Url));
+        Assert.Contains("https://company.example/files/a#centre", card, StringComparison.Ordinal);
+        Assert.Contains("https://company.example/files/a#notices", card, StringComparison.Ordinal);
+
+        var input = Inputs(Today, counts);
+        var source = NationalLists.AsSource(NationalLists.Of(input.Readings["026006"], "B03").Single(), input.Readings["026006"].Score, Today);
+        Assert.Equal(["page", "place", "notices", "list"], source.Links.Select(l => l.Kind));
+        Assert.Equal("recycling_centre", source.Links[1].Place!.Value.Kind);
+    }
+
+    [Fact]
+    public void A_page_with_no_calendar_is_a_link_and_not_the_calendar()
+    {
+        NationalCount[] counts = [new("026006", "recycling_centre", 1, null, "#centre"), new("026006", "waste_page", 1, null, "a#calendar")];
+        var (state, link, card) = Show(Today, counts);
+        Assert.Equal((DatasetState.NotSearched, null), (state, link));
+        Assert.Contains("https://company.example/files/a\"", card, StringComparison.Ordinal);
+
+        var input = Inputs(Today, counts);
+        Assert.Empty(Sources.Of(input, input.Readings["026006"], 0, null, null)); // the data cannot be looked up
+        Assert.Contains("https://company.example/files/a#centre", card, StringComparison.Ordinal);
     }
 
     [Fact]

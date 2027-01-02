@@ -72,9 +72,9 @@ public sealed record NationalSourceState
 /// <param name="Kind">
 /// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary; residents; project_paid, project_running; fuel_station, motorway_fuel_station; tender_call, tender_award; market, market_undated; hotspot_working, hotspot_faulty, hotspot_unknown; defibrillator_always, defibrillator; traffic_cameras; parking; charging_station. For what a list has once for each municipality, whose
 /// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one. vote: the
-/// municipality voted. calendar: the calendars of the waste collection (<see cref="WasteCalendars"/>). report: how many years have a report, on the page of the municipality (<see cref="MunicipalityPages"/>).
+/// municipality voted. calendar: the calendars of the waste collection (<see cref="WasteCalendars"/>); waste_page: its page there, with no calendar; recycling_centre, waste_notices: that page speaks of them too. report: how many years have a report, on the page of the municipality (<see cref="MunicipalityPages"/>).
 /// </param>
 /// <param name="Edition">For a vote, its day: the last one the municipality is in. For the reports, the last day of the last year; for a calendar, of its year.</param>
-/// <param name="Code">The code the publisher gives to the municipality, when its page is found with it.</param>
+/// <param name="Code">The code the publisher gives to the municipality, when its page is found with it; for a part of that page, its anchor.</param>
 /// <param name="ReadAt">When the page of the municipality was read; null: not yet, and the count says nothing.</param>
 public sealed record NationalCount(string IstatCode, string Kind, int Count, DateOnly? Edition = null, string? Code = null, DateTimeOffset? ReadAt = null);

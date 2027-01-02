@@ -81,7 +81,7 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `latest`, `expected`, `best_format` | The last period that opens, the one we expect, the best format |
 | `search` | What the program found in the section of the site |
 | `editions`, `other_sources` | Every file, with its last check |
-| `national` | What the national and regional lists have here |
+| `national` | What the national and regional lists have here. For the waste (B03), `counts` is `calendar` or `waste_page`: the company has a page about the municipality, with no calendar; then `sources` is empty. `links`, when that page has them: the recycling centre (`place`) and the notices (`notices`) |
 | `sources` | **Every source where the data can be opened or looked up today**, ours first: the table below. Empty when there is none |
 | `portal` | The page of a national portal: `name`, `url`, what it `holds`, `source` (who produces the data), `license`. It is there even when we have not read what it has yet, or when it has nothing here: `sources` has only what can be looked up. It never changes `state` |
 | `service_page` | The page of its site about it |
@@ -96,7 +96,7 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `count`, `period`, `format`, `license`, `says` | How many things, of when, in what format, with what licence, and what it is in words; only what is known |
 | `stops`, `lines`, `valid_until` | Of a bus timetable (B01): how many stops are in the municipality, how many lines call at them, and its last day |
 | `zones` | The earthquake zone (C18), from 1 to 4: a list, because some municipalities are in two |
-| `links` | The addresses, each with its `kind`: `timetable` (B01: where a person reads the timetable), `file`, `page` (to look it up), `place` (B04: the page about a place, see below), `json` (a program reads it directly, from a web page too), `list` (the whole country), `live` |
+| `links` | The addresses, each with its `kind`: `timetable` (B01: where a person reads the timetable), `file`, `page` (to look it up), `place` (B04: the page about a place, see below; B03: the recycling centre, on the page of the waste company), `notices` (B03: the notices of the company, such as the days for bulky waste), `json` (a program reads it directly, from a web page too), `list` (the whole country), `live` |
 | `links` of a `place` | `place`, its kind: `cemetery`, `library`, `town_hall`, `recycling_centre`, `sports`, `museum`, `theatre`, `park`; `text`, the word to show; `count`, how many there are, only when the site says it. The address is the page of that place; with several, the page of the kind or the whole list. We give neither names nor opening hours: who opens it reads them, when the municipality wrote them |
 
 A dataset can be looked up when `sources` is not empty; whether the municipality publishes it is in `state`.

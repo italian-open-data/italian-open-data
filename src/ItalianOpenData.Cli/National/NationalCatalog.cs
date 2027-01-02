@@ -185,7 +185,49 @@ public sealed class NationalCatalog
             item.Error(item.MarkOf("provinces"), $"'{wrong}' is not the three digits of a province");
         }
 
-        return new CalendarRules(link, provinces, names);
+        var more = new List<Uri>();
+        foreach (var address in item.StringList("more_pages"))
+        {
+            if (Uri.TryCreate(address, UriKind.Absolute, out var url) && url.Scheme == Uri.UriSchemeHttps)
+            {
+                more.Add(url);
+            }
+            else
+            {
+                item.Error(item.MarkOf("more_pages"), $"'{address}' is not a web address");
+            }
+        }
+
+        var sections = new List<CalendarSection>();
+        foreach (var section in item.MapList("sections"))
+        {
+            var (kind, anchor) = (section.String("kind", required: true), section.String("anchor", required: true));
+            var pattern = Pattern(section, section.String("link_pattern", required: true), "link_pattern");
+            section.ReportUnknownKeys();
+            if (kind is not null && !WasteCalendars.SectionKinds.Contains(kind))
+            {
+                section.Error(section.MarkOf("kind"), $"'{kind}' is not one of {string.Join(", ", WasteCalendars.SectionKinds)}");
+            }
+            else if (anchor is not null && !anchor.StartsWith('#'))
+            {
+                section.Error(section.MarkOf("anchor"), $"'{anchor}' does not begin with #: it is a part of municipality_page");
+            }
+            else if (pattern is not null && !pattern.GetGroupNames().Contains("name"))
+            {
+                section.Error(section.MarkOf("link_pattern"), "the pattern needs a group named 'name': the municipality");
+            }
+            else if (kind is not null && anchor is not null && pattern is not null)
+            {
+                sections.Add(new CalendarSection(kind, anchor, pattern));
+            }
+        }
+
+        if (sections.Count > 0 && !groups.Contains("code"))
+        {
+            item.Error(item.MarkOf("sections"), "the sections are parts of municipality_page: it is needed");
+        }
+
+        return new CalendarRules(link, provinces, names) { MorePages = more, Sections = sections, Without = item.StringList("no_calendar") };
     }
 
     private static NationalPages? ParsePages(YamlMap item, Catalog catalog, List<NationalSource> sources)

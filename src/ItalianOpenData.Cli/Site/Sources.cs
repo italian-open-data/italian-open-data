@@ -44,7 +44,7 @@ public sealed record DataSource(string Name, string Kind, string Publisher, stri
     };
 }
 
-/// <param name="Kind">file, page (of this municipality), timetable, place, json, list (the page of a list of all of them), live.</param>
+/// <param name="Kind">file, page (of this municipality), timetable, place, notices, json, list (the page of a list of all of them), live.</param>
 public sealed record SourceLink(string Kind, string Url)
 {
     /// <summary>Of a place: its kind (<see cref="PlaceSheets.Kinds"/>), the word for it, and how many there are, when we know.</summary>
@@ -98,7 +98,7 @@ public static class Sources
             sources.AddRange(reading.Buses.SelectMany(LiveBuses.AsSources));
         }
 
-        sources.AddRange(NationalLists.Of(reading, d.Id).Select(s => NationalLists.AsSource(s, reading.Score, today)));
+        sources.AddRange(NationalLists.Of(reading, d.Id).Where(NationalLists.IsTheData).Select(s => NationalLists.AsSource(s, reading.Score, today)));
         if (Themes.IsFound(state) && sources.Count == 0 && DirectLink.Of(input, reading, place, record, section) is { } found)
         {
             sources.Add(Municipality(reading, state == DatasetState.Closed ? "closed" : state == DatasetState.Available ? "ok" : "unchecked", Reading.Label(state), [new SourceLink("page", found.Url)]) with

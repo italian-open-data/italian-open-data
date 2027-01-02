@@ -204,7 +204,7 @@ public static class MunicipalityDetail
         {
             var (list, counts) = source;
             w.WriteStartObject();
-            w.WriteString("title", L.It ? list.TitleIt ?? list.Title : list.Title);
+            w.WriteString("title", NationalLists.TitleOf(source));
             w.WriteString("publisher", list.Publisher);
             Text(w, "date", (counts[0].Edition ?? list.DataDate)?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
             Text(w, "municipality_page", NationalLists.OwnPage(source, m));
@@ -212,12 +212,28 @@ public static class MunicipalityDetail
             w.WriteString("url", NationalLists.FileOf(source));
             Text(w, "license", list.License);
             w.WriteStartObject("counts");
-            foreach (var count in counts)
+            foreach (var count in counts.Where(c => !WasteCalendars.SectionKinds.Contains(c.Kind)))
             {
                 w.WriteNumber(count.Kind, count.Count);
             }
 
             w.WriteEndObject();
+            if (NationalLists.OwnPage(source, m) is { } own && NationalLists.Sections(source, own).ToList() is { Count: > 0 } sections)
+            {
+                w.WriteStartArray("links");
+                foreach (var link in sections)
+                {
+                    w.WriteStartObject();
+                    w.WriteString("kind", link.Kind);
+                    w.WriteString("url", link.Url);
+                    Text(w, "place", link.Place?.Kind);
+                    Text(w, "text", link.Place?.Text);
+                    w.WriteEndObject();
+                }
+
+                w.WriteEndArray();
+            }
+
             w.WriteEndObject();
         }
 
@@ -521,7 +537,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const k='s_'+s.outcome,t=s.outcome?d.id==='B03'&&W[k+'_waste']||W[k]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.year?' '+s.year:'',s.outcome==='found'&&s.items!==undefined&&d.id!=='B03'?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}const q=d.portal;if(q)b.append(el('p','',el('span','e',q.name),': ',link(q.url,q.holds),small(' '+W.data+': '+q.source)));if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s&&!q)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts||'traffic_cameras'in n.counts||'waste_page'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));for(const r of d.realtime??[])b.append(el('p','',link(r.url,word(T.live,r.kind)),' · ',r.page?link(r.page,r.publisher):r.publisher,small(' '+(r.answered?r.format:W.no_answer)+' '+r.checked.slice(0,10))));const s=d.service_page;if(s){const k='s_'+s.outcome,t=s.outcome?d.id==='B03'&&W[k+'_waste']||W[k]:W.s_failed;b.append(el('p','',s.url?link(s.url,t):t,s.year?' '+s.year:'',s.outcome==='found'&&s.items!==undefined&&d.id!=='B03'?el('b','',': '+(s.is_total?'':W.at_least+' ')+number(s.items,0)):'',s.read?small(' '+s.read):''));if(s.outcome&&s.problem)b.append(el('p','note',W.s_failed))}const q=d.portal;if(q)b.append(el('p','',el('span','e',q.name),': ',link(q.url,q.holds),small(' '+W.data+': '+q.source)));if(!d.search&&!d.editions&&!d.national&&!d.realtime&&!s&&!q)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

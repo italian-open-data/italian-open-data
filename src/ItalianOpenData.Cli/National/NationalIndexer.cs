@@ -177,11 +177,24 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                     return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
                 }
 
+                // The municipalities of a company can be on more pages: one missing would take away those in it.
+                var content = file.Content!;
+                foreach (var page in source.Calendars?.MorePages ?? [])
+                {
+                    var more = await web.DownloadAsync(page, MaxBytes, cancellationToken);
+                    if (!more.Ok)
+                    {
+                        return Failed(Reasons.OfRequest(more.Status, more.Problem), $"{page.AbsolutePath}: {more.Problem}");
+                    }
+
+                    content = [.. content, (byte)'\n', .. more.Content!];
+                }
+
                 try
                 {
                     var today = DateOnly.FromDateTime(clock().UtcDateTime);
                     var day = named ?? NationalReaders.LastDay(source.Reader, file.Content!, today, file.LastModified);
-                    var (counts, items, elsewhere) = source.Calendars is { } rules ? Calendars(rules, file.Content!, day, where) : Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
+                    var (counts, items, elsewhere) = source.Calendars is { } rules ? Calendars(rules, content, day, where) : Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
                     if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                     {
                         return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
@@ -202,7 +215,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                     }
 
                     // For a list with many editions, the ones already read stay even if the next fails: it goes on from there.
-                    before = usable = Read(Address(name), day, file.Content!.Length, items, elsewhere, counts);
+                    before = usable = Read(Address(name), day, content.Length, items, elsewhere, counts);
                 }
                 catch (InvalidDataException ex)
                 {
@@ -221,7 +234,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 log.WriteLine($"national: {source.Id}: no municipality for {string.Join(", ", elsewhere.Take(20).Select(n => $"'{n}'"))}"); // for who keeps the catalog
             }
 
-            return (counts, counts.Count + elsewhere.Count, elsewhere.Count);
+            return (counts, counts.DistinctBy(c => c.IstatCode).Count() + elsewhere.Count, elsewhere.Count);
         }
 
         // The notices of the last year, by a public search: there is no file.

@@ -402,6 +402,10 @@ pages:
 #   provinces:       the first three digits of the ISTAT codes of the municipalities it serves: a name is looked for only there. It can also
 #                    have the name of a zone after it, or be only the first words, when no other municipality there begins with them
 #   names:           what the company calls some municipalities, when it is neither; and, with a dot in it, a short form it uses in any name
+#   more_pages:      other pages that go with the address. A page can also be the map of the site (sitemap): its addresses are links with no text
+#   no_calendar:     the municipalities, named as link_pattern finds them, whose page has no calendar: a link, that does not count as the data
+#   sections:        what else municipality_page speaks of, each in a part of its own: kind (recycling_centre, waste_notices), anchor, and a
+#                    link_pattern that finds the municipalities that have it
 #
 # The calendars of the others are still to be looked for on the municipalities' own sites (studies/waste-calendar).
 calendars:

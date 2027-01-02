@@ -31,7 +31,7 @@ public static class ServiceLists
         .Where(p => DirectLink.IsWeb(p.Url))
         .Select(p => new SourceLink("place", p.Url) { Place = (p.Kind, PlaceName(p.Kind), p.Items) });
 
-    private static string PlaceName(string kind) => kind switch
+    internal static string PlaceName(string kind) => kind switch
     {
         "cemetery" => L.T("Cemetery", "Cimitero"),
         "library" => L.T("Library", "Biblioteca"),

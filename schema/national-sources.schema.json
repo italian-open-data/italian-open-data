@@ -50,6 +50,22 @@
           "file_pattern": { "type": "string", "description": "Regular expression: its first group is what goes in place of {version} in the address." },
           "link_pattern": { "type": "string", "description": "Regular expression, tried on every link written as 'address text' and on every choice of a list, 'value text'. Its groups: name, of the municipality; code, for municipality_page; year." },
           "municipality_page": { "type": "string", "pattern": "^https://.*\\{code\\}", "description": "The calendar of one municipality, or the page with it: {code} is what link_pattern finds." },
+          "more_pages": { "type": "array", "items": { "type": "string", "pattern": "^https://" }, "description": "Other pages that go with the address, read as if they were one." },
+          "no_calendar": { "type": "array", "items": { "type": "string" }, "description": "The municipalities, as link_pattern finds their names, whose page has no calendar." },
+          "sections": {
+            "type": "array",
+            "description": "What else the page of a municipality speaks of, each in a part of its own.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "anchor", "link_pattern"],
+              "properties": {
+                "kind": { "enum": ["recycling_centre", "waste_notices"] },
+                "anchor": { "type": "string", "pattern": "^#", "description": "What leads to it in municipality_page." },
+                "link_pattern": { "type": "string", "description": "Regular expression, tried as the one above: the municipalities it finds, by the group name, have it." }
+              }
+            }
+          },
           "provinces": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[0-9]{3}$" }, "description": "The first three digits of the ISTAT codes of the municipalities it serves." },
           "names": { "type": "object", "additionalProperties": { "type": "string" }, "description": "What the company calls some municipalities, and their name." },
           "publisher": { "type": "string" },
