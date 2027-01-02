@@ -403,10 +403,10 @@ pages:
 #                    have the name of a zone after it, or be only the first words, when no other municipality there begins with them
 #   names:           what the company calls some municipalities, when it is neither; and, with a dot in it, a short form it uses in any name
 #   more_pages:      other pages that go with the address. A page can also be the map of the site (sitemap): its addresses are links with no text
-#   no_calendar:     the municipalities, named as link_pattern finds them, whose page has no calendar: a link, that does not count as the data
-#   sections:        what else municipality_page speaks of, each in a part of its own: kind (recycling_centre, waste_notices), anchor, and a
-#                    link_pattern that finds the municipalities that have it
-#                    (also: those that have it though no link says so)
+#   parts:           for a company with a page for each municipality made of parts, how the ids of the parts begin. Each page is then read once a
+#                    month, while an update does the rest: whether it has a calendar, of which year, and the parts in sections. municipality_page
+#                    ends with # and the id of the calendar's
+#   sections:        what else those pages speak of: kind (recycling_centre, waste_notices) and the ids the part can have
 #
 # The calendars of the others are still to be looked for on the municipalities' own sites (studies/waste-calendar).
 calendars:
@@ -567,45 +567,22 @@ calendars:
     landing_page: https://www.picenambiente.it/
 
   # A page for each municipality, always in the same parts: the calendar, the recycling centre with its address and hours, the notices, which
-  # are at times the days when bulky waste is collected. The maps of the site say who has them. Some towns have a page for each zone (Ventimiglia).
+  # are at times the days when bulky waste is collected. Ventimiglia has a page for each zone: they are not read.
   - id: calendar-teknoservice
     address: https://www.teknoserviceitalia.com/comune-sitemap1.xml
-    more_pages:
-      - https://www.teknoserviceitalia.com/comune-sitemap2.xml
-      - https://www.teknoserviceitalia.com/centri-sitemap1.xml
-      - https://www.teknoserviceitalia.com/centri-sitemap2.xml
-      - https://www.teknoserviceitalia.com/avvisi-sitemap1.xml
-      - https://www.teknoserviceitalia.com/avvisi-sitemap2.xml
-    link_pattern: '//www\.teknoserviceitalia\.com/(?<code>(?!avvisi/|comune/|centri/)[a-z-]+/(?:[a-z-]+/)*(?!caat-|unione-|barigadu|san-pietro-paese|[^/]*-zona-industriale)(?<name>[a-z0-9-]+))/ '
+    more_pages: [https://www.teknoserviceitalia.com/comune-sitemap2.xml]
+    link_pattern: '//www\.teknoserviceitalia\.com/(?<code>(?!comune/)[a-z-]+/(?:[a-z-]+/)*(?!caat-|unione-|barigadu|san-pietro-paese|[^/]*-zona-industriale)(?<name>[a-z0-9-]+))/ '
     municipality_page: https://www.teknoserviceitalia.com/{code}/#sez-calendario
+    parts: sez-
     sections:
-      - kind: recycling_centre
-        anchor: '#sez-centri-di-raccolta'
-        link_pattern: '//www\.teknoserviceitalia\.com/(?<name>[a-z0-9-]+)/ '
-        also: [valsinni]
-      - kind: waste_notices
-        anchor: '#sez-avvisi'
-        link_pattern: '//www\.teknoserviceitalia\.com/avvisi/(?<name>[a-z0-9-]+)/[^/ ]+/ '
-        # Read in the pages on 2 January 2027: a notice for many municipalities is in the map under one of them.
-        also: [
-          apricale, bordighera, bosconero, breme, bruino, candiolo, carignano, castagnole-piemonte, ceresole-reale, champorcher, chiesanuova, ciconio,
-          donnas, favria, feletto, fontainemore, forno-canavese, gavoi, gressoney-la-trinite, isolabona, issime, la-loggia, levone, lillianes, locana,
-          lodine, lombriasco, moncalieri, nichelino, olivetta-san-michele, ollolai, oniferi, orbassano, osasio, ozegna, pancalieri, perinaldo, perloz,
-          piobesi-torinese, piossasco, prascorsano, pratiglione, rivalta-di-torino, rivarossa, rocchetta-nervina, ronco-canavese, sarule, traversella,
-          trofarello, valchiusa, vallebona, valprato-soana, villastellone, vinovo, virle-piemonte, vistrorio]
-    # Read in the pages on 2 January 2027: most have containers open every day.
-    no_calendar: [
-      acquaviva-delle-fonti, airole, apricale, balvano, castelvittorio, dolceacqua, fragagnano, olivetta-san-michele, perinaldo, soldano, vallebona,
-      ventimiglia]
+      - { kind: recycling_centre, ids: [sez-centri-di-raccolta, sez-centro-di-raccolta, sez-centri] }
+      - { kind: waste_notices, ids: [sez-avvisi] }
     provinces: ['001', '002', '003', '007', '008', '015', '018', '058', '060', '061', '063', '071', '072', '073', '074', '076', '077', '080', '084', '098', '108', '110', '113', '114', '115', '116', '117', '118', '119']
     names:
       olevano-lomellina: Olevano di Lomellina
       castelvittorio: Castel Vittorio
       barisardo-2: Bari Sardo
-      barisardo: Bari Sardo
       san-giorgio-jonico: San Giorgio Ionico
       santantonio-di-gallura: Sant'Antonio di Gallura
-      gressoney-la-trinitee: Gressoney-La-Trinité
-      centri-di-raccolta-altamura: Altamura
     publisher: Teknoservice
     landing_page: https://www.teknoserviceitalia.com/il-tuo-comune/

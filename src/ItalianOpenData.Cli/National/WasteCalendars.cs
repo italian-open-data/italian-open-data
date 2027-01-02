@@ -15,22 +15,19 @@ public sealed record CalendarRules(Regex Link, IReadOnlyList<string> Provinces, 
     /// <summary>Other pages that go with the address, read one after the other as if they were one.</summary>
     public IReadOnlyList<Uri> MorePages { get; init; } = [];
 
-    /// <summary>What else the company's page of a municipality speaks of, each in a part of its own.</summary>
-    public IReadOnlyList<CalendarSection> Sections { get; init; } = [];
-
-    /// <summary>Who has a page there with no calendar in it, as the link names them: the containers can be open every day.</summary>
-    public IReadOnlyList<string> Without { get; init; } = [];
+    /// <summary>For a company with a page for each municipality, how the page is made: each is then read, by <see cref="CalendarPages"/>.</summary>
+    public CalendarParts? Parts { get; init; }
 }
 
-/// <summary>A part of the company's page of a municipality: where the recycling centre is and when it opens, the notices.</summary>
+/// <summary>The parts a company's page of a municipality is made of.</summary>
+/// <param name="Prefix">How the id of every part begins: "sez-". A part ends where the next begins.</param>
+/// <param name="Calendar">The id of the one with the calendars.</param>
+/// <param name="Sections">What else it speaks of: where the recycling centre is and when it opens, the notices.</param>
+public sealed record CalendarParts(string Prefix, string Calendar, IReadOnlyList<CalendarSection> Sections);
+
 /// <param name="Kind">One of <see cref="WasteCalendars.SectionKinds"/>.</param>
-/// <param name="Anchor">What leads to it in the page: "#sez-centri-di-raccolta".</param>
-/// <param name="Link">Tried on every link, as the one of the calendars: the municipalities it finds, by the group "name", have it.</param>
-public sealed record CalendarSection(string Kind, string Anchor, Regex Link)
-{
-    /// <summary>Who has it too, though no link says so: a notice for many municipalities is filed under one of them.</summary>
-    public IReadOnlyList<string> Also { get; init; } = [];
-}
+/// <param name="Ids">The ids it can have; the first that is in the page.</param>
+public sealed record CalendarSection(string Kind, IReadOnlyList<string> Ids);
 
 /// <summary>
 /// The calendars of the waste collection, from the pages where a company lists them all: one page for tens of municipalities.
@@ -61,8 +58,7 @@ public static partial class WasteCalendars
     {
         var found = new Dictionary<string, HashSet<(int? Year, string Code)>>(StringComparer.Ordinal);
         var elsewhere = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        var lines = Lines(Markup.Clean(Encoding.UTF8.GetString(page))).ToList();
-        foreach (var line in lines)
+        foreach (var line in Lines(Markup.Clean(Encoding.UTF8.GetString(page))))
         {
             if (rules.Link.Match(line) is not { Success: true } match)
             {
@@ -92,19 +88,44 @@ public static partial class WasteCalendars
             return new NationalCount(f.Key, Kind, codes.Count, year is { } of ? new DateOnly(of, 12, 31) : null, codes is [{ Length: > 0 } one] ? one : null);
         }).ToList();
 
-        var without = rules.Without.Select(Municipality).OfType<string>().ToHashSet(StringComparer.Ordinal);
-        counts = counts.ConvertAll(c => without.Contains(c.IstatCode) ? c with { Kind = ServicePage, Edition = null } : c);
-
-        // A section is a part of the page of the municipality: where there are more pages, or none, there is nowhere to lead.
-        var own = counts.Where(c => c.Code is not null).Select(c => c.IstatCode).ToHashSet(StringComparer.Ordinal);
-        var sections = rules.Sections.SelectMany(s => lines.Select(l => s.Link.Match(l)).Where(m => m.Success).Select(Name).Concat(s.Also).Select(Municipality).OfType<string>().Distinct(StringComparer.Ordinal)
-            .Where(own.Contains).Select(istat => new NationalCount(istat, s.Kind, 1, Code: s.Anchor)));
-        return ([.. counts.Concat(sections).OrderBy(c => c.IstatCode, StringComparer.Ordinal).ThenBy(c => c.Kind, StringComparer.Ordinal)], elsewhere);
+        return ([.. counts.OrderBy(c => c.IstatCode, StringComparer.Ordinal)], elsewhere);
 
         static string Name(Match match) => Uri.UnescapeDataString(match.Groups["name"].Value).Replace('_', ' ').Trim();
 
         string? Municipality(string name) => places.InProvinces(
             rules.Names.GetValueOrDefault(name) ?? rules.Names.Where(n => n.Key.Contains('.', StringComparison.Ordinal)).Aggregate(name, (whole, n) => whole.Replace(n.Key, n.Value, StringComparison.Ordinal)), rules.Provinces);
+    }
+
+    /// <summary>
+    /// What the company's page of a municipality has: a calendar, with its year when a file or the words beside it say one, and the
+    /// other parts, each with what leads to it. Null when it is not a page made of these parts.
+    /// </summary>
+    public static List<NationalCount>? ReadPage(CalendarParts parts, NationalCount known, string html, DateOnly today, DateTimeOffset now)
+    {
+        html = Markup.Clean(html);
+        var ids = IdRegex().Matches(html).Where(m => m.Groups["id"].Value.StartsWith(parts.Prefix, StringComparison.Ordinal)).ToList();
+        if (ids.Count == 0)
+        {
+            return null;
+        }
+
+        var (files, years) = (0, new List<int>());
+        foreach (var (at, _) in ids.Index().Where(x => x.Item.Groups["id"].Value == parts.Calendar))
+        {
+            var part = html[ids[at].Index..(at + 1 < ids.Count ? ids[at + 1].Index : html.Length)];
+            var names = FileRegex().Matches(part).Select(m => m.Groups["name"].Value).ToList(); // the folder has the year it was put there
+            files += names.Count;
+            years.AddRange(names.Append(Markup.Text(part[(part.IndexOf('>', StringComparison.Ordinal) + 1)..])).SelectMany(s => YearRegex().Matches(s)).Select(m => int.Parse(m.ValueSpan, CultureInfo.InvariantCulture)).Where(y => y <= today.Year + 1));
+        }
+
+        var counts = new List<NationalCount>
+        {
+            files == 0 ? known with { Kind = ServicePage, Edition = null, ReadAt = now }
+                : known with { Kind = Kind, Edition = Best(years, today.Year) is { } year ? new DateOnly(year, 12, 31) : null, ReadAt = now },
+        };
+        var has = ids.Select(m => m.Groups["id"].Value).ToHashSet(StringComparer.Ordinal);
+        counts.AddRange(parts.Sections.Select(s => (s.Kind, Id: s.Ids.FirstOrDefault(has.Contains))).Where(s => s.Id is not null).Select(s => new NationalCount(known.IstatCode, s.Kind, 1, Code: "#" + s.Id)));
+        return counts;
     }
 
     /// <summary>The year that is good today; otherwise the next one, that companies publish in December; otherwise the last there is.</summary>
@@ -120,6 +141,15 @@ public static partial class WasteCalendars
     private static IEnumerable<string> Lines(string html) =>
         LinkRegex().Matches(html).Select(m => $"{WebUtility.HtmlDecode(m.Groups["to"].Value).Trim()} {Markup.Text(m.Groups["text"].Value)}")
             .Concat(MapRegex().Matches(html).Select(m => $"{WebUtility.HtmlDecode(m.Groups["to"].Value)} "));
+
+    [GeneratedRegex("""\sid\s*=\s*["'](?<id>[^"']+)["']""", RegexOptions.IgnoreCase)]
+    private static partial Regex IdRegex();
+
+    [GeneratedRegex("""\shref\s*=\s*["'](?:[^"']*/)?(?<name>[^"'/]+\.(?:pdf|jpe?g|png))["']""", RegexOptions.IgnoreCase)]
+    private static partial Regex FileRegex();
+
+    [GeneratedRegex(@"(?<!\d)20[2-9]\d(?!\d)")]
+    private static partial Regex YearRegex();
 
     [GeneratedRegex(@"<loc>\s*(?<to>[^<\s]+)\s*</loc>", RegexOptions.IgnoreCase)]
     private static partial Regex MapRegex();

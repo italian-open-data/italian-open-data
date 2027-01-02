@@ -136,7 +136,7 @@ public static class NationalLists
     public static bool IsTheData(Source source) => source.Counts[0].Kind != WasteCalendars.ServicePage;
 
     /// <summary>What the list is about, here.</summary>
-    internal static string TitleOf(Source source) => !IsTheData(source) ? L.T("Waste collection, with no calendar", "Raccolta dei rifiuti, senza calendario") : L.It ? source.List.TitleIt ?? source.List.Title : source.List.Title;
+    internal static string TitleOf(Source source) => !IsTheData(source) ? source.Counts[0].ReadAt is null ? L.T("Waste collection", "Raccolta dei rifiuti") : L.T("Waste collection, with no calendar", "Raccolta dei rifiuti, senza calendario") : L.It ? source.List.TitleIt ?? source.List.Title : source.List.Title;
 
     /// <summary>Whether what the list has here was good for a year that is over.</summary>
     public static bool IsOver(Source source, DateOnly today) => IsCalendar(source) && WasteCalendars.IsOver(source.Counts[0], today);

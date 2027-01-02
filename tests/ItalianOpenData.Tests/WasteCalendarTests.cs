@@ -95,33 +95,47 @@ public class WasteCalendarTests
         <url><loc>https://company.example/veneto/ponte/ponte-alta/</loc></url><url><loc>https://company.example/veneto/ponte/ponte-bassa/</loc></url></urlset>
         """;
 
-    private const string Others = """
-        <urlset><url><loc>https://company.example/breda-di-piave/</loc></url><url><loc>https://company.example/ponte-alta/</loc></url><url><loc>https://company.example/rosolina/</loc></url>
-        <url><loc>https://company.example/avvisi/zero-branco/ingombranti/</loc></url><url><loc>https://company.example/avvisi/zero-branco/festivo/</loc></url></urlset>
-        """;
+    [Fact]
+    public void The_map_of_a_site_says_who_has_a_page()
+    {
+        var (counts, elsewhere) = Read(Rules("example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ ", "026", "029"), Map);
+        Assert.Empty(elsewhere);
+        Assert.Equal([new NationalCount("026006", "calendar", 1, null, "veneto/breda-di-piave"), new NationalCount("026058", "calendar", 2), new NationalCount("026094", "calendar", 1, null, "veneto/zero-branco")], counts);
+    }
+
+    // ---- The page of a municipality ----
+
+    private static readonly CalendarParts PageParts = new("sez-", "sez-calendario", [new("recycling_centre", ["sez-centri", "sez-centro"]), new("waste_notices", ["sez-avvisi"])]);
+
+    private static string Page(params string[] parts) => $"""<html><body id="top"><script>var x = '<div id="sez-avvisi">';</script>{string.Concat(parts)}</body></html>""";
+
+    private static string Part(string id, string html) => $"""<div class="row" id="{id}"><h2>{id}</h2>{html}</div>""";
+
+    private static string Calendar(string file, string text = "") => Part("sez-calendario", $"""{text}<a class="b" href="https://files.example/uploads/2024/09/{file}" target="_blank">SCARICA</a>""");
+
+    [Theory]
+    [InlineData("Calendario-2027-Breda.pdf", "", 2027)]
+    [InlineData("Calendario-Breda.pdf", "", null)] // the folder says when it was put there, not what it is of
+    [InlineData("Breda-UD.PDF", "Calendario 2026", 2026)]
+    [InlineData("Breda-2025-2026.pdf", "", 2026)]
+    [InlineData("Breda-12027.pdf", "", null)]
+    [InlineData("Breda-2045.pdf", "", null)]
+    public void A_page_says_whether_it_has_a_calendar_and_of_which_year(string file, string text, int? year)
+    {
+        var known = new NationalCount("026006", "waste_page", 1, null, "a");
+        var found = WasteCalendars.ReadPage(PageParts, known, Page(Calendar(file, text), Part("sez-contatti", "Dal 2027 <a href='/Modulo-2027.pdf'>Modulo</a>")), Today, Now);
+        Assert.Equal([new NationalCount("026006", "calendar", 1, year is { } y ? new DateOnly(y, 12, 31) : null, "a", Now)], found);
+    }
 
     [Fact]
-    public void The_map_of_a_site_says_who_has_a_page_and_what_it_speaks_of()
+    public void A_page_says_what_else_it_speaks_of()
     {
-        var rules = Rules("example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ ", "026", "029") with
-        {
-            Sections = [new("recycling_centre", "#centre", new("example/(?<name>[a-z-]+)/ ")), new("waste_notices", "#notices", new("example/avvisi/(?<name>[a-z-]+)/[^/]+/ ")) { Also = ["zero-branco", "rosolina"] }],
-        };
-        var (counts, elsewhere) = Read(rules, Map + Others);
-
-        Assert.Empty(elsewhere);
+        var known = new NationalCount("026006", "calendar", 1, new DateOnly(2026, 12, 31), "a");
         Assert.Equal(
-            [
-                new NationalCount("026006", "calendar", 1, null, "veneto/breda-di-piave"),
-                new NationalCount("026006", "recycling_centre", 1, null, "#centre"),
-                new NationalCount("026058", "calendar", 2), // a page for each zone: neither is the one of the centre
-                new NationalCount("026094", "calendar", 1, null, "veneto/zero-branco"),
-                new NationalCount("026094", "waste_notices", 1, null, "#notices"), // once, however many they are
-            ],
-            counts); // and nothing for who has a centre but no page
-
-        (counts, _) = Read(rules with { Without = ["zero-branco"] }, Map + Others);
-        Assert.Equal(["waste_notices", "waste_page"], counts.Where(c => c.IstatCode == "026094").Select(c => c.Kind));
+            [new NationalCount("026006", "waste_page", 1, null, "a", Now), new NationalCount("026006", "recycling_centre", 1, null, "#sez-centro"), new NationalCount("026006", "waste_notices", 1, null, "#sez-avvisi")],
+            WasteCalendars.ReadPage(PageParts, known, Page(Part("sez-avvisi", "<a href='/avviso-2027.pdf'>Avviso</a>"), Part("sez-centro", "Via Roma")), Today, Now));
+        Assert.Equal("waste_page", Assert.Single(WasteCalendars.ReadPage(PageParts, known, Page(Part("sez-calendario", "In arrivo")), Today, Now)!).Kind); // the title alone
+        Assert.Null(WasteCalendars.ReadPage(PageParts, known, Page("<p>Manutenzione</p>"), Today, Now));
     }
 
     // ---- The catalog ----
@@ -171,26 +185,23 @@ public class WasteCalendarTests
         Assert.Contains(problems.Items, i => i.Message.Contains(problem, StringComparison.Ordinal));
     }
 
-    private const string Parts = """
-            more_pages: [https://company.example/more.xml]
-            sections:
-              - { kind: recycling_centre, anchor: '#centre', link_pattern: 'example/(?<name>[a-z-]+)/ ' }
-              - { kind: waste_notices, anchor: '#notices', link_pattern: 'example/avvisi/(?<name>[a-z-]+)/' }
-        """;
-
-    private static readonly string WithParts = """
+    private const string WithParts = """
         version: "0.1"
         sources: []
         calendars:
           - id: calendar-company
             address: https://company.example/map.xml
+            more_pages: [https://company.example/more.xml]
             link_pattern: 'example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ '
-            municipality_page: https://company.example/{code}/#calendar
-            provinces: ['026']
+            municipality_page: https://company.example/{code}/#sez-calendario
+            parts: sez-
+            sections:
+              - { kind: recycling_centre, ids: [sez-centri, sez-centro] }
+              - { kind: waste_notices, ids: [sez-avvisi] }
+            provinces: ['026', '029']
             publisher: Company
             landing_page: https://company.example/
-
-        """ + Parts;
+        """;
 
     [Fact]
     public void The_catalog_names_the_parts_of_a_page()
@@ -199,16 +210,20 @@ public class WasteCalendarTests
         Assert.Empty(problems.Items.Select(i => i.Message));
         var rules = Assert.Single(catalog!.Sources).Calendars!;
         Assert.Equal("https://company.example/more.xml", Assert.Single(rules.MorePages).AbsoluteUri);
-        Assert.Equal([("recycling_centre", "#centre"), ("waste_notices", "#notices")], rules.Sections.Select(s => (s.Kind, s.Anchor)));
+        Assert.Equal(("sez-", "sez-calendario"), (rules.Parts!.Prefix, rules.Parts.Calendar));
+        Assert.Equal(["recycling_centre", "waste_notices"], rules.Parts.Sections.Select(s => s.Kind));
+        Assert.Null(Parse(Entry).Catalog!.Sources[0].Calendars!.Parts);
     }
 
     [Theory]
     [InlineData("kind: waste_notices", "kind: news", "is not one of")]
-    [InlineData("'#notices'", "'notices'", "does not begin with #")]
-    [InlineData("avvisi/(?<name>", "avvisi/(?<town>", "a group named 'name'")]
+    [InlineData("[sez-avvisi]", "[avvisi]", "how the ids of all the parts")]
+    [InlineData("/#sez-calendario", "/", "how the ids of all the parts")]
+    [InlineData("    parts: sez-\n", "", "how the ids of all the parts")]
     [InlineData("[https://company.example/more.xml]", "[more.xml]", "is not a web address")]
     public void A_wrong_part_is_refused(string from, string to, string problem)
     {
+        Assert.Contains(from, WithParts, StringComparison.Ordinal);
         var (catalog, problems) = Parse(WithParts.Replace(from, to, StringComparison.Ordinal));
         Assert.Null(catalog);
         Assert.Contains(problems.Items, i => i.Message.Contains(problem, StringComparison.Ordinal));
@@ -217,21 +232,57 @@ public class WasteCalendarTests
     // ---- The reading ----
 
     [Fact]
-    public async Task Pages_that_go_together_are_read_together_or_not_at_all()
+    public async Task Each_page_is_read_once_a_month_and_says_what_it_has()
     {
-        var pages = new Dictionary<string, string> { ["https://company.example/robots.txt"] = "User-agent: *\nAllow: /\n", ["https://company.example/map.xml"] = Map, ["https://company.example/more.xml"] = Others };
+        const string Site = "https://company.example/";
+        var pages = new Dictionary<string, string>
+        {
+            [Site + "robots.txt"] = "User-agent: *\nAllow: /\n", [Site + "map.xml"] = Map, [Site + "more.xml"] = "<urlset><url><loc>https://company.example/veneto/rosolina/</loc></url></urlset>",
+            [Site + "veneto/breda-di-piave/"] = Page(Calendar("Breda-2026.pdf"), Part("sez-avvisi", "")), [Site + "veneto/zero-branco/"] = Page(Part("sez-centri", "")), // and none for Rosolina
+        };
         var source = Parse(WithParts).Catalog!.Sources[0];
-        using var client = new HttpClient(new Handler(pages));
-        async Task<NationalSourceState> Run(NationalFile known) => Assert.Single(await new NationalIndexer(new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }), () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([source], known, () => false, CancellationToken.None));
+        var handler = new Handler(pages);
+        using var client = new HttpClient(handler);
+        var (now, log, atMost) = (Now, new StringWriter(), int.MaxValue);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var lists = new NationalIndexer(web, () => Task.FromResult<NationalPlaces?>(Places), () => now, log);
+        var reader = new CalendarPages(web, async (s, known) => (await lists.RunAsync([s], new NationalFile { Sources = known is null ? [] : [known] }, () => false, CancellationToken.None))[0], () => now, log);
+        Task<NationalSourceState?> Run(NationalSourceState? known) => reader.RunAsync(source, known, () => atMost-- <= 0, CancellationToken.None);
+        static IEnumerable<(string, string, int?)> What(NationalSourceState state) => state.Municipalities.Select(m => (m.IstatCode, m.Kind, m.Edition?.Year));
 
-        var state = await Run(new NationalFile());
-        Assert.Equal("https://company.example/", state.LandingPage);
-        Assert.Equal((null, 3, 0, 5), (state.Problem, state.ItemCount, state.ItemsElsewhere, state.Municipalities.Count));
+        // No time for the pages: only where they are, and nobody can say there is a calendar.
+        atMost = 0;
+        var state = (await Run(null))!;
+        Assert.Equal([("026006", "waste_page", null), ("026058", "waste_page", null), ("026094", "waste_page", null), ("029040", "waste_page", null)], What(state));
+        Assert.Equal((4, 0, Site), (state.ItemCount, state.ItemsElsewhere, state.LandingPage));
 
-        pages.Remove("https://company.example/more.xml");
-        state = await Run(new NationalFile { Sources = [state] });
-        Assert.NotNull(state.Problem);
-        Assert.Equal(5, state.Municipalities.Count); // what we knew stays
+        atMost = int.MaxValue;
+        state = (await Run(state))!;
+        Assert.Equal(
+            [("026006", "calendar", 2026), ("026006", "waste_notices", null), ("026058", "waste_page", null), ("026094", "recycling_centre", null), ("026094", "waste_page", null), ("029040", "waste_page", null)], What(state));
+        Assert.Null(state.Municipalities[^1].ReadAt); // still due: it did not open
+        Assert.DoesNotContain(Site + "veneto/ponte/ponte-alta/", handler.Asked); // several zones
+
+        // Nothing to ask for but the page that did not open, until the list is due after a week, and the pages after a month.
+        handler.Asked.Clear();
+        Assert.Null(await Run(state));
+        Assert.Equal([Site + "veneto/rosolina/"], handler.Asked);
+        (now, pages[Site + "veneto/breda-di-piave/"]) = (Now.AddDays(8), Page(Calendar("Breda-2027.pdf")));
+        pages[Site + "more.xml"] = "<urlset></urlset>";
+        state = (await Run(state))!;
+        Assert.Equal([("026006", "calendar", 2026), ("026006", "waste_notices", null), ("026058", "waste_page", null), ("026094", "recycling_centre", null), ("026094", "waste_page", null)], What(state));
+        now = Now.AddDays(31);
+        state = (await Run(state))!;
+        Assert.Equal(("026006", "calendar", 2027), What(state).First());
+        Assert.Equal(4, state.Municipalities.Count); // no notices any more
+
+        // A list that is not whole: what we knew stays.
+        now = Now.AddDays(50);
+        pages.Remove(Site + "more.xml");
+        state = (await Run(state))!;
+        Assert.NotNull(state.Reason);
+        Assert.Equal(4, state.Municipalities.Count);
+        Assert.Null(await Run(state)); // and it is not time to ask again
     }
 
     [Fact]
@@ -327,7 +378,7 @@ public class WasteCalendarTests
     [Fact]
     public void A_page_with_no_calendar_is_a_link_and_not_the_calendar()
     {
-        NationalCount[] counts = [new("026006", "recycling_centre", 1, null, "#centre"), new("026006", "waste_page", 1, null, "a#calendar")];
+        NationalCount[] counts = [new("026006", "recycling_centre", 1, null, "#centre"), new("026006", "waste_page", 1, null, "a#calendar", Now)];
         var (state, link, card) = Show(Today, counts);
         Assert.Equal((DatasetState.NotSearched, null), (state, link));
         Assert.Contains("https://company.example/files/a\"", card, StringComparison.Ordinal);
@@ -347,9 +398,14 @@ public class WasteCalendarTests
 
     private sealed class Handler(Dictionary<string, string> pages) : HttpMessageHandler
     {
-        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) => Task.FromResult(
-            pages.TryGetValue(request.RequestUri!.AbsoluteUri, out var body)
+        public List<string> Asked { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Asked.Add(request.RequestUri!.AbsoluteUri);
+            return Task.FromResult(pages.TryGetValue(request.RequestUri!.AbsoluteUri, out var body)
                 ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(body, Encoding.UTF8, request.RequestUri.AbsolutePath == "/robots.txt" ? "text/plain" : "text/html"), RequestMessage = request }
                 : new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+        }
     }
 }

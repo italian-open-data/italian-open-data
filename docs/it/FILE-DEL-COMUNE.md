@@ -81,7 +81,7 @@ Un motivo che comincia con `files_` riguarda i file, non il sito: `files_robots_
 | `latest`, `expected`, `best_format` | L'ultimo periodo che si apre, quello che ci aspettiamo, il formato migliore |
 | `search` | Che cosa ha trovato il programma nella sezione del sito |
 | `editions`, `other_sources` | Ogni file, con il suo ultimo controllo |
-| `national` | Che cosa hanno qui gli elenchi nazionali e regionali. Per i rifiuti (B03) in `counts` c'è `calendar` o `waste_page`: il gestore ha una pagina sul comune, ma senza calendario; allora `sources` è vuoto. `links`, quando quella pagina li ha: il centro di raccolta (`place`) e gli avvisi (`notices`) |
+| `national` | Che cosa hanno qui gli elenchi nazionali e regionali. Per i rifiuti (B03) in `counts` c'è `calendar` o `waste_page`: il gestore ha una pagina sul comune, ma senza calendario o non ancora letta; allora `sources` è vuoto. `links`, quando quella pagina li ha: il centro di raccolta (`place`) e gli avvisi (`notices`) |
 | `sources` | **Tutte le fonti dove oggi il dato si può aprire o consultare**, prima le nostre: la tabella qui sotto. Vuoto quando non ce n'è nessuna |
 | `portal` | La pagina di un portale nazionale: `name`, `url`, che cosa contiene (`holds`), `source` (chi produce i dati), `license`. C'è anche quando non abbiamo ancora letto che cosa ha, o quando qui non ha niente: in `sources` c'è solo quello che si può consultare. Non cambia mai `state` |
 | `service_page` | La pagina del suo sito che ne parla |

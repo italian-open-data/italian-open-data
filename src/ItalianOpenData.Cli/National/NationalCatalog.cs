@@ -201,34 +201,26 @@ public sealed class NationalCatalog
         var sections = new List<CalendarSection>();
         foreach (var section in item.MapList("sections"))
         {
-            var (kind, anchor) = (section.String("kind", required: true), section.String("anchor", required: true));
-            var pattern = Pattern(section, section.String("link_pattern", required: true), "link_pattern");
-            var also = section.StringList("also");
+            var (kind, ids) = (section.String("kind", required: true), section.StringList("ids", required: true));
             section.ReportUnknownKeys();
             if (kind is not null && !WasteCalendars.SectionKinds.Contains(kind))
             {
                 section.Error(section.MarkOf("kind"), $"'{kind}' is not one of {string.Join(", ", WasteCalendars.SectionKinds)}");
             }
-            else if (anchor is not null && !anchor.StartsWith('#'))
+            else if (kind is not null && ids.Count > 0)
             {
-                section.Error(section.MarkOf("anchor"), $"'{anchor}' does not begin with #: it is a part of municipality_page");
-            }
-            else if (pattern is not null && !pattern.GetGroupNames().Contains("name"))
-            {
-                section.Error(section.MarkOf("link_pattern"), "the pattern needs a group named 'name': the municipality");
-            }
-            else if (kind is not null && anchor is not null && pattern is not null)
-            {
-                sections.Add(new CalendarSection(kind, anchor, pattern) { Also = also });
+                sections.Add(new CalendarSection(kind, ids));
             }
         }
 
-        if (sections.Count > 0 && !groups.Contains("code"))
+        var parts = item.String("parts");
+        var calendar = item.String("municipality_page")?.Split('#') is [_, { Length: > 0 } anchor] ? anchor : null;
+        if (parts is null ? sections.Count > 0 : calendar?.StartsWith(parts, StringComparison.Ordinal) != true || sections.SelectMany(s => s.Ids).Any(id => !id.StartsWith(parts, StringComparison.Ordinal)))
         {
-            item.Error(item.MarkOf("sections"), "the sections are parts of municipality_page: it is needed");
+            item.Error(item.MarkOf(parts is null ? "sections" : "parts"), "parts is how the ids of all the parts of municipality_page begin: the one it ends with, after #, is the calendar's");
         }
 
-        return new CalendarRules(link, provinces, names) { MorePages = more, Sections = sections, Without = item.StringList("no_calendar") };
+        return new CalendarRules(link, provinces, names) { MorePages = more, Parts = parts is null || calendar is null ? null : new CalendarParts(parts, calendar, sections) };
     }
 
     private static NationalPages? ParsePages(YamlMap item, Catalog catalog, List<NationalSource> sources)

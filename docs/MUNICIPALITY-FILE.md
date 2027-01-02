@@ -81,7 +81,7 @@ A reason that starts with `files_` is about the files, not the site: `files_robo
 | `latest`, `expected`, `best_format` | The last period that opens, the one we expect, the best format |
 | `search` | What the program found in the section of the site |
 | `editions`, `other_sources` | Every file, with its last check |
-| `national` | What the national and regional lists have here. For the waste (B03), `counts` is `calendar` or `waste_page`: the company has a page about the municipality, with no calendar; then `sources` is empty. `links`, when that page has them: the recycling centre (`place`) and the notices (`notices`) |
+| `national` | What the national and regional lists have here. For the waste (B03), `counts` is `calendar` or `waste_page`: the company has a page about the municipality, with no calendar or not read yet; then `sources` is empty. `links`, when that page has them: the recycling centre (`place`) and the notices (`notices`) |
 | `sources` | **Every source where the data can be opened or looked up today**, ours first: the table below. Empty when there is none |
 | `portal` | The page of a national portal: `name`, `url`, what it `holds`, `source` (who produces the data), `license`. It is there even when we have not read what it has yet, or when it has nothing here: `sources` has only what can be looked up. It never changes `state` |
 | `service_page` | The page of its site about it |

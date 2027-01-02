@@ -412,9 +412,9 @@ async Task<int> Update()
 
         Volatile.Write(ref stopPages, false);
         var diagnostics = new Diagnostics();
-        if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { Pages.Count: > 0 } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
+        if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
         {
-            pagesRead = ReadPages(index, pagesOf.Pages, former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
+            pagesRead = ReadPages(index, pagesOf.Pages, pagesOf.Sources.Where(s => s.Calendars?.Parts is not null).ToList(), former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
         }
 
         if (File.Exists(Path.Combine(root, PortalCatalog.FileName)) && PortalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { } portals)
@@ -1069,20 +1069,15 @@ async Task<int> RunNational(IndexData index)
         return UsageError($"'{unknown}' is not a source of {NationalCatalog.FileName}");
     }
 
-    var due = positional.Count > 0 ? catalog.Sources.Where(s => positional.Contains(s.Id)).ToList()
-        : MaxAge() is { } maxAge ? NationalIndexer.Due(catalog, index.National, maxAge, now)
-        : catalog.Sources.ToList();
+    var due = positional.Count > 0 ? catalog.Sources.Where(s => positional.Contains(s.Id) && s.Calendars?.Parts is null).ToList()
+        : (MaxAge() is { } maxAge ? NationalIndexer.Due(catalog, index.National, maxAge, now) : catalog.Sources).Where(s => s.Calendars?.Parts is null).ToList(); // those are read with the pages
     Console.WriteLine($"national: {due.Count} national lists{(positional.Count > 0 ? "" : Rotated(due.Count, catalog.Sources.Count))}");
     IReadOnlyList<NationalSourceState> read = [];
     if (due.Count > 0)
     {
         using var client = FileClient();
         var web = FileFetcher(client);
-        var places = new Lazy<Task<NationalPlaces?>>(async () =>
-        {
-            var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
-            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content), index.Repository.Municipalities.Where(m => m.Info.Province.Code is not null).DistinctBy(m => m.Info.Province.Code).ToDictionary(m => m.Info.Province.Code!, m => m.Info.Region.Name, StringComparer.Ordinal)) : null;
-        });
+        var places = PlacesOf(index, former, web);
         async Task<IReadOnlyDictionary<string, string>?> TaxCodes()
         {
             try
@@ -1102,12 +1097,10 @@ async Task<int> RunNational(IndexData index)
         ReportStep("national", "national lists", new StepCount(due.Count, read.Count, read.Count(s => Reasons.IsTemporary(Reasons.Parse(s.Reason))), 0));
     }
 
-    foreach (var page in catalog.Pages.Where(p => positional.Contains(p.Id)))
+    if (positional.Count > 0)
     {
-        if (await ReadPages(index, [page], former, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow)) is { Count: > 0 } states)
-        {
-            read = [.. read, .. states];
-        }
+        read = [.. read, .. await ReadPages(index, catalog.Pages.Where(p => positional.Contains(p.Id)).ToList(), catalog.Sources.Where(s => s.Calendars?.Parts is not null && positional.Contains(s.Id)).ToList(),
+            former, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow))];
     }
 
     if (portals is not null)
@@ -1161,20 +1154,40 @@ async Task<int> RunServices(IndexData index)
     return 0;
 }
 
-// What national bodies publish with a page for each municipality.
-async Task<List<NationalSourceState>> ReadPages(IndexData index, IReadOnlyList<NationalPages> pages, FormerCodes former, Func<bool> stop)
+// How to give the items of a list to the municipalities; the boundaries are asked for only when something needs them.
+Lazy<Task<NationalPlaces?>> PlacesOf(IndexData index, FormerCodes former, PoliteFetcher web)
+{
+    var municipalities = index.Repository.Municipalities; // now: the index can change while the pages are read
+    return new Lazy<Task<NationalPlaces?>>(async () =>
+    {
+        var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
+        return boundaries.Ok ? new NationalPlaces(municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content), municipalities.Where(m => m.Info.Province.Code is not null).DistinctBy(m => m.Info.Province.Code).ToDictionary(m => m.Info.Province.Code!, m => m.Info.Region.Name, StringComparer.Ordinal)) : null;
+    });
+}
+
+// What national bodies, and the waste companies, publish with a page for each municipality. One after the other for the former; the
+// companies meanwhile, each on a site of its own.
+async Task<List<NationalSourceState>> ReadPages(IndexData index, IReadOnlyList<NationalPages> pages, IReadOnlyList<NationalSource> companies, FormerCodes former, Func<bool> stop)
 {
     using var client = FileClient();
-    var reader = new MunicipalityPages(FileFetcher(client), former, index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)).ToList(), Clock, Console.Out);
+    var web = FileFetcher(client);
+    var known = index.National.Sources.ToDictionary(s => s.Id, StringComparer.Ordinal);
+    var reader = new MunicipalityPages(web, former, index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)).ToList(), Clock, Console.Out);
+    var places = PlacesOf(index, former, web);
+    var lists = new NationalIndexer(web, () => places.Value, Clock, Console.Out);
+    var company = new CalendarPages(
+        web, async (source, before) => (await lists.RunAsync([source], new NationalFile { Sources = before is null ? [] : [before] }, stop, CancellationToken.None)).FirstOrDefault(), Clock, Console.Out);
+    var companiesRead = Task.WhenAll(companies.Select(c => company.RunAsync(c, known.GetValueOrDefault(c.Id), stop, CancellationToken.None)));
     var states = new List<NationalSourceState>();
     foreach (var page in pages)
     {
-        if (!stop() && await reader.RunAsync(page, index.National.Sources.Find(s => s.Id == page.Id), stop, CancellationToken.None) is { } state)
+        if (!stop() && await reader.RunAsync(page, known.GetValueOrDefault(page.Id), stop, CancellationToken.None) is { } state)
         {
             states.Add(state);
         }
     }
 
+    states.AddRange((await companiesRead).OfType<NationalSourceState>());
     return states;
 }
 
