@@ -74,6 +74,8 @@ the operator's page of the municipality. Another 51 operators were tried to find
 | Ambiente SpA, COSIR, Ambiente Servizi | No calendar in the pages of the municipalities we opened |
 | Covar 14, Marche Multiservizi, Casalasca Servizi, ACSEL, AMNU, Cosmari, Tekneko, Idealservice, Enval | They refuse programs, or their certificate is not valid |
 
+**Added on 2 January 2027: Teknoservice**, 220 municipalities, with the links to the recycling centre and to the notices too.
+
 **Built on 28 December 2026: the municipalities' own sites.** `iod services` does the search of this study (`Services/WasteCalendarSearch.cs`), with six
 requests for each site instead of seven. On the pages saved here it finds 39 calendars: 36 of the 37, and three that the study had missed, in the page
 that Municipium has on every site (`/it/garbage-calendars`, with a calendar for each zone; without any, the service is switched off). On 60 other municipalities it finds

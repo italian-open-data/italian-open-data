@@ -62,7 +62,8 @@
               "properties": {
                 "kind": { "enum": ["recycling_centre", "waste_notices"] },
                 "anchor": { "type": "string", "pattern": "^#", "description": "What leads to it in municipality_page." },
-                "link_pattern": { "type": "string", "description": "Regular expression, tried as the one above: the municipalities it finds, by the group name, have it." }
+                "link_pattern": { "type": "string", "description": "Regular expression, tried as the one above: the municipalities it finds, by the group name, have it." },
+                "also": { "type": "array", "items": { "type": "string" }, "description": "The municipalities that have it though no link says so." }
               }
             }
           },

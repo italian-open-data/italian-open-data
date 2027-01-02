@@ -334,7 +334,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         TitleIt = source.TitleIt,
         Publisher = source.Publisher,
         License = source.License,
-        LandingPage = source.Calendars is not null ? state.ReadAt is null ? source.LandingPage : state.Address // the page of the year we read
+        LandingPage = source.Calendars is not null ? state.ReadAt is null || state.Address.EndsWith(".xml", StringComparison.Ordinal) ? source.LandingPage : state.Address // the page of the year we read; the map of a site is not for a person
             : source.EditionPage?.Split(NationalSource.VersionMark)[0] is { } page && state.LandingPage.StartsWith(page, StringComparison.Ordinal) ? state.LandingPage : source.LandingPage, // the page of the edition we read
         MunicipalityPage = source.MunicipalityPage,
         Region = source.Region,

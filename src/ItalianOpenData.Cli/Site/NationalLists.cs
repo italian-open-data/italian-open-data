@@ -332,7 +332,7 @@ public static class NationalLists
             b.Append(OwnPage(source, m) is { } own ? $" · <a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("see them", "vedi quali")}</a>" : "");
         }
 
-        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(IsCalendar(source) && !HasNoYear(source) ? L.T("for", "per il") : list.DataDate is null || IsCalendar(source) ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{(IsCalendar(source) ? L.T("The page of the company", "La pagina del gestore") : L.T("The official list", "L'elenco ufficiale"))}</a>");
+        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {(IsCalendar(source) && !HasNoYear(source) ? L.T("for", "per il") : list.DataDate is null || IsCalendar(source) ? L.T("read on", "letto il") : L.T("data of", "dati del"))} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{(IsCalendar(source) || !IsTheData(source) ? L.T("The page of the company", "La pagina del gestore") : L.T("The official list", "L'elenco ufficiale"))}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
             var format = source.Counts[0].Kind is NationalReaders.Parking or NationalReaders.Charging ? "JSON" : Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";

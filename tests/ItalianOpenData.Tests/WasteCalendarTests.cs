@@ -105,7 +105,7 @@ public class WasteCalendarTests
     {
         var rules = Rules("example/(?<code>veneto/(?:[a-z-]+/)?(?<name>[a-z-]+))/ ", "026", "029") with
         {
-            Sections = [new("recycling_centre", "#centre", new("example/(?<name>[a-z-]+)/ ")), new("waste_notices", "#notices", new("example/avvisi/(?<name>[a-z-]+)/[^/]+/ "))],
+            Sections = [new("recycling_centre", "#centre", new("example/(?<name>[a-z-]+)/ ")), new("waste_notices", "#notices", new("example/avvisi/(?<name>[a-z-]+)/[^/]+/ ")) { Also = ["zero-branco", "rosolina"] }],
         };
         var (counts, elsewhere) = Read(rules, Map + Others);
 
@@ -121,7 +121,7 @@ public class WasteCalendarTests
             counts); // and nothing for who has a centre but no page
 
         (counts, _) = Read(rules with { Without = ["zero-branco"] }, Map + Others);
-        Assert.Equal(["waste_page", "waste_notices"], counts.Where(c => c.IstatCode == "026094").Select(c => c.Kind));
+        Assert.Equal(["waste_notices", "waste_page"], counts.Where(c => c.IstatCode == "026094").Select(c => c.Kind));
     }
 
     // ---- The catalog ----
@@ -225,6 +225,7 @@ public class WasteCalendarTests
         async Task<NationalSourceState> Run(NationalFile known) => Assert.Single(await new NationalIndexer(new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }), () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([source], known, () => false, CancellationToken.None));
 
         var state = await Run(new NationalFile());
+        Assert.Equal("https://company.example/", state.LandingPage);
         Assert.Equal((null, 3, 0, 5), (state.Problem, state.ItemCount, state.ItemsElsewhere, state.Municipalities.Count));
 
         pages.Remove("https://company.example/more.xml");

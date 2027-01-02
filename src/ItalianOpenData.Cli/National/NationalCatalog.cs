@@ -203,6 +203,7 @@ public sealed class NationalCatalog
         {
             var (kind, anchor) = (section.String("kind", required: true), section.String("anchor", required: true));
             var pattern = Pattern(section, section.String("link_pattern", required: true), "link_pattern");
+            var also = section.StringList("also");
             section.ReportUnknownKeys();
             if (kind is not null && !WasteCalendars.SectionKinds.Contains(kind))
             {
@@ -218,7 +219,7 @@ public sealed class NationalCatalog
             }
             else if (kind is not null && anchor is not null && pattern is not null)
             {
-                sections.Add(new CalendarSection(kind, anchor, pattern));
+                sections.Add(new CalendarSection(kind, anchor, pattern) { Also = also });
             }
         }
 

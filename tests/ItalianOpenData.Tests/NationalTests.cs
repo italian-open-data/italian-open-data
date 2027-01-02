@@ -543,7 +543,7 @@ public class NationalTests
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
         Assert.Empty(diagnostics.Items.Select(i => i.Message));
-        Assert.Equal((28, 17, "traffic-fines"), (national.Sources.Count(s => s.Calendars is null), national.Sources.Count(s => s.Calendars is not null), Assert.Single(national.Pages).Id));
+        Assert.Equal((28, 18, "traffic-fines"), (national.Sources.Count(s => s.Calendars is null), national.Sources.Count(s => s.Calendars is not null), Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

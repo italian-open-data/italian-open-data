@@ -26,7 +26,11 @@ public sealed record CalendarRules(Regex Link, IReadOnlyList<string> Provinces, 
 /// <param name="Kind">One of <see cref="WasteCalendars.SectionKinds"/>.</param>
 /// <param name="Anchor">What leads to it in the page: "#sez-centri-di-raccolta".</param>
 /// <param name="Link">Tried on every link, as the one of the calendars: the municipalities it finds, by the group "name", have it.</param>
-public sealed record CalendarSection(string Kind, string Anchor, Regex Link);
+public sealed record CalendarSection(string Kind, string Anchor, Regex Link)
+{
+    /// <summary>Who has it too, though no link says so: a notice for many municipalities is filed under one of them.</summary>
+    public IReadOnlyList<string> Also { get; init; } = [];
+}
 
 /// <summary>
 /// The calendars of the waste collection, from the pages where a company lists them all: one page for tens of municipalities.
@@ -93,9 +97,9 @@ public static partial class WasteCalendars
 
         // A section is a part of the page of the municipality: where there are more pages, or none, there is nowhere to lead.
         var own = counts.Where(c => c.Code is not null).Select(c => c.IstatCode).ToHashSet(StringComparer.Ordinal);
-        var sections = rules.Sections.SelectMany(s => lines.Select(l => s.Link.Match(l)).Where(m => m.Success).Select(m => Municipality(Name(m))).OfType<string>().Distinct(StringComparer.Ordinal)
+        var sections = rules.Sections.SelectMany(s => lines.Select(l => s.Link.Match(l)).Where(m => m.Success).Select(Name).Concat(s.Also).Select(Municipality).OfType<string>().Distinct(StringComparer.Ordinal)
             .Where(own.Contains).Select(istat => new NationalCount(istat, s.Kind, 1, Code: s.Anchor)));
-        return ([.. counts.Concat(sections).OrderBy(c => c.IstatCode, StringComparer.Ordinal)], elsewhere);
+        return ([.. counts.Concat(sections).OrderBy(c => c.IstatCode, StringComparer.Ordinal).ThenBy(c => c.Kind, StringComparer.Ordinal)], elsewhere);
 
         static string Name(Match match) => Uri.UnescapeDataString(match.Groups["name"].Value).Replace('_', ' ').Trim();
 
