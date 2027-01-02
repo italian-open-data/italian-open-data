@@ -290,6 +290,10 @@ giorni e conta che cosa elencano. Tabella `service_page`, una riga per ogni comu
   diversi; `year` è l'anno scritto nel titolo o nel link, vuoto quando non lo dicono; `item_count` quanti file di quell'anno ha la pagina. `no_link`
   vuol dire cercato e non trovato, `empty` una pagina con il titolo e niente dentro. Un calendario di quest'anno si riapre soltanto, una richiesta, fino
   a dicembre, quando esce il successivo. Un mese dopo la fine del suo anno conta come scaduto. Gli elenchi dei gestori («Calendari dei rifiuti», sopra) restano accanto.
+- **Il centro di raccolta e gli ingombranti** si cercano nello stesso giro, con al massimo cinque richieste in più (e tre della ricerca, nei siti WordPress): due righe di `service_place` con il
+  dataset B03, `recycling_centre` e `bulky_waste`, che ci sia o no il calendario. Una pagina vale se dice dov'è il centro o quando apre; chiusure, regolamenti e
+  inaugurazioni non valgono, e la pagina di qualcun altro deve nominare il comune. Non si conservano né gli orari né la via: `year` è l'anno di un avviso, null per una pagina
+  stabile, e dopo cinque anni un avviso si lascia. A ogni visita si riaprono quelli trovati prima. Regole e risultati: [lo studio](../../studies/waste-places/README.md), in inglese.
 
 ### Portali nazionali
 

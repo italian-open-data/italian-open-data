@@ -256,6 +256,11 @@ public static class SitePages
             }
 
             b.Append("</ul>");
+            if (theme.Places.Any(p => m.Datasets[p].Id == WasteCalendars.Dataset) && ServiceLists.Places(reading.Service(WasteCalendars.Dataset)).ToList() is { Count: > 0 } waste)
+            {
+                b.Append($"<p class=\"rest\"><b>{L.T("Waste, on its site", "Rifiuti, sul sito del comune")}</b>: {string.Join(", ", waste.Select(l => $"<a href=\"{E(l.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{E(l.Place?.Text ?? l.Text!)}</a>{(l.Year is { } of ? $" ({of})" : "")}"))}</p>");
+            }
+
             foreach (var group in rest.GroupBy(r => r.Label, StringComparer.Ordinal))
             {
                 b.Append($"<p class=\"rest\"><b>{E(char.ToUpper(group.Key[0], CultureInfo.InvariantCulture) + group.Key[1..])}</b>: {string.Join(", ", group.Select(r => r.Name))}</p>");

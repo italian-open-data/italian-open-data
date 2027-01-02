@@ -286,7 +286,7 @@ public class ServicePagesTests
     [InlineData("it/point-of-interests", false)]
     public void Only_the_two_platforms_are_read_once_more(string path, bool due)
     {
-        ServicePage Known(string dataset) => new() { IstatCode = "110099", Dataset = dataset, Outcome = "found", Url = dataset == "B04" ? Site + path : Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = dataset == "B04" ? 2 : 1 };
+        ServicePage Known(string dataset) => new() { IstatCode = "110099", Dataset = dataset, Outcome = "found", Url = dataset == "B04" ? Site + path : Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = dataset == "B07" ? 1 : 2 };
         var file = new ServiceFile { Pages = [Known("B03"), Known("B04"), Known("B07")] };
         Assert.Equal(due ? 1 : 0, ServicePageReader.Due([Surveyed], file, TimeSpan.FromDays(30), Now).Count);
     }
@@ -303,7 +303,7 @@ public class ServicePagesTests
 
         // Not where there was no page: there is nothing to add.
         ServicePage Old(string istat, string outcome, int daysAgo) => new() { IstatCode = istat, Dataset = "B04", Outcome = outcome, Url = Site + "luoghi", ReadAt = Now.AddDays(-daysAgo), AttemptedAt = Now.AddDays(-daysAgo), ReaderVersion = 1 };
-        ServicePage Other(string istat, string dataset) => new() { IstatCode = istat, Dataset = dataset, Outcome = "found", Url = Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1 };
+        ServicePage Other(string istat, string dataset) => new() { IstatCode = istat, Dataset = dataset, Outcome = "found", Url = Site + "x", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 2 };
         string[] towns = ["110001", "110002", "110003"];
         var known = new ServiceFile { Pages = [Old("110001", "found", 1), Old("110002", "found", 60), Old("110003", "empty", 1), .. towns.SelectMany(t => new[] { Other(t, "B03"), Other(t, "B07") })] };
         Assert.Equal(["110002", "110001"], ServicePageReader.Due(towns.Select(t => new SurveyEntry { IstatCode = t, Name = t, Result = "known_platform", Website = Site, WebsiteHttpStatus = 200, SurveyedAt = Now }), known, TimeSpan.FromDays(30), Now).Select(v => v.IstatCode));

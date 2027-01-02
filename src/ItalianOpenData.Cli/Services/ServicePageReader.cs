@@ -11,7 +11,7 @@ public sealed record ServiceVisit(string IstatCode, string Name, Uri Website, IR
 
 /// <summary>
 /// Reads the pages of the services of the municipalities: one request each, and the home page only when it must say where they are. The waste
-/// calendar has no fixed place: it is searched for (<see cref="WasteCalendarSearch"/>), with ten requests or so.
+/// calendar has no fixed place: it is searched for (<see cref="WasteCalendarSearch"/>), with ten requests or so, five more at most for the recycling centre and bulky waste.
 /// robots.txt is respected, and nothing of what the pages list is kept.
 /// </summary>
 public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> clock, TextWriter log, TimeSpan? slowPatience = null)
@@ -21,6 +21,9 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
 
     /// <summary>Since this one the page of the places also says where their sheets are: those found before are read again without waiting for their month.</summary>
     public const int PlacesVersion = 3;
+
+    /// <summary>Since this one the search of the calendar also looks for the recycling centre and bulky waste: who was read before is searched once more.</summary>
+    public const int CalendarVersion = 2;
 
     /// <summary>Those of the other sites were already read by this version; the next one is for OpenCity and ComWeb (<see cref="PlaceIndexes"/>).</summary>
     private const int SheetsVersion = 2;
@@ -52,8 +55,8 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
             .Select(v => v.Visit)
             .ToList();
 
-        // Those read again for the sheets come after the ones whose month is over.
-        DateTimeOffset DueAt(ServiceVisit visit, string dataset) => Page(visit, dataset) is { } known && LacksSheets(known) ? Earlier(now, MonthlyAt(visit, dataset)) : MonthlyAt(visit, dataset);
+        // Those read again for the sheets, or for the recycling centre, come after the ones whose month is over.
+        DateTimeOffset DueAt(ServiceVisit visit, string dataset) => Page(visit, dataset) is { } known && (LacksSheets(known) || LacksServices(known)) ? Earlier(now, MonthlyAt(visit, dataset)) : MonthlyAt(visit, dataset);
 
         DateTimeOffset MonthlyAt(ServiceVisit visit, string dataset) => Rotation.DueAt(Page(visit, dataset) is { } page && !IsOutdated(page) ? page.Attempt() : null, visit.IstatCode, age);
     }
@@ -65,9 +68,12 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
     private static bool LacksSheets(ServicePage page) =>
         page.Dataset == ServicePageFinder.Places && page.ReaderVersion < (PlaceIndexes.IsAddress(page.Url) ? PlacesVersion : SheetsVersion) && page.Reason is null && page.Outcome == EnumText.ToSnake(ServiceOutcome.Found);
 
+    private static bool LacksServices(ServicePage page) =>
+        page.Dataset == WasteCalendars.Dataset && page.ReaderVersion < CalendarVersion && page.Reason is null && page.Outcome is not null;
+
     private static DateTimeOffset Earlier(DateTimeOffset a, DateTimeOffset b) => a < b ? a : b;
 
-    private static int VersionOf(string dataset) => dataset == ServicePageFinder.Places ? PlacesVersion : Version;
+    private static int VersionOf(string dataset) => dataset switch { ServicePageFinder.Places => PlacesVersion, WasteCalendars.Dataset => CalendarVersion, _ => Version };
 
     internal static bool IsOpen(SurveyEntry entry) =>
         entry.WebsiteHttpStatus == 200 && Uri.TryCreate(entry.Website, UriKind.Absolute, out _) && entry.Problem?.StartsWith("website:", StringComparison.Ordinal) != true;
@@ -151,7 +157,7 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
         var known = Page(visit, WasteCalendars.Dataset);
         if (known is { Reason: null } && IsStillGood(known, now) && await StillOpensAsync() is { } same)
         {
-            return same;
+            return same with { Places = await StillThereAsync([]) };
         }
 
         var home = await homePage();
@@ -160,14 +166,15 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
             return Failed(visit, WasteCalendars.Dataset, known?.Url, home, null);
         }
 
-        var found = await new WasteCalendarSearch(web).FindAsync(home, now.Year, cancellationToken);
+        var found = await new WasteCalendarSearch(web).FindAsync(home, visit.Name, now.Year, cancellationToken);
+        var services = await StillThereAsync(found.Services);
         if (found.Outcome != ServiceOutcome.Found && await StillOpensAsync() is { } old)
         {
-            return old; // the map of the site can miss, one day, what it had the month before
+            return old with { Places = services }; // the map of the site can miss, one day, what it had the month before
         }
 
         return found.Failure is { } failure
-            ? Failed(visit, WasteCalendars.Dataset, known?.Url, failure, null)
+            ? Failed(visit, WasteCalendars.Dataset, known?.Url, failure, null) with { Places = services }
             : new ServicePage
             {
                 IstatCode = visit.IstatCode,
@@ -177,21 +184,37 @@ public sealed class ServicePageReader(PoliteFetcher web, Func<DateTimeOffset> cl
                 Items = found.Items,
                 IsTotal = found.Outcome == ServiceOutcome.Empty,
                 Year = found.Year,
+                Places = services,
                 ReadAt = now,
                 AttemptedAt = now,
-                ReaderVersion = Version,
+                ReaderVersion = CalendarVersion,
             };
 
         // The calendar found the last time, when its address still answers.
         async Task<ServicePage?> StillOpensAsync() =>
             known is { Url: { } url } && known.Outcome == EnumText.ToSnake(ServiceOutcome.Found) && await web.GetAsync(new Uri(url), cancellationToken) is { Ok: true }
-                ? known with { ReadAt = now, AttemptedAt = now, Reason = null, Problem = null, Failures = 0, ReaderVersion = Version }
+                ? known with { ReadAt = now, AttemptedAt = now, Reason = null, Problem = null, Failures = 0, ReaderVersion = CalendarVersion }
                 : null;
+
+        // What was found now, and of what was found the last time the pages that still open.
+        async Task<IReadOnlyList<PlaceSheet>> StillThereAsync(IReadOnlyList<PlaceSheet> found)
+        {
+            var all = found.ToList();
+            foreach (var old in (known?.Places ?? []).Where(o => !found.Any(f => f.Kind == o.Kind)))
+            {
+                if (await web.GetAsync(new Uri(old.Url), cancellationToken) is { Ok: true })
+                {
+                    all.Add(old);
+                }
+            }
+
+            return all.OrderBy(s => s.Kind != WasteCalendars.RecyclingCentre).ToList();
+        }
     }
 
     /// <summary>A calendar of this year is only opened again, one request, until December: then the next one comes out, and it is searched for.</summary>
     private static bool IsStillGood(ServicePage calendar, DateTimeOffset now) =>
-        calendar.Outcome == EnumText.ToSnake(ServiceOutcome.Found) && calendar.ReaderVersion == Version
+        calendar.Outcome == EnumText.ToSnake(ServiceOutcome.Found) && calendar.ReaderVersion == CalendarVersion
         && (calendar.Year is { } year ? year > now.Year || (year == now.Year && now.Month < 12) : now.Month is > 1 and < 12);
 
     private async Task<IReadOnlyList<ServicePage>> ReadListsAsync(ServiceVisit visit, Func<Task<WebPage>> homePage, CancellationToken cancellationToken)

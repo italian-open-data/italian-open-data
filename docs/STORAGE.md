@@ -290,6 +290,10 @@ pages every 30 days and counts what they list. Table `service_page`, a row for e
   several; `year` is the year in the title or in the link, null when they do not say; `item_count` how many files of that year the page has. `no_link`
   means searched in vain, `empty` a page with the title and nothing in it. A calendar of this year is only opened again, one request, until
   December, when the next one comes out. A month after its year it counts as expired. The operators' lists ("Waste calendars" above) stay beside it.
+- **The recycling centre and bulky waste** are looked for on the way, five requests more at most (and three of the search, on WordPress sites): two rows of `service_place` with
+  dataset B03, `recycling_centre` and `bulky_waste`, whether there is a calendar or not. A page counts when it says where the centre is or when it opens;
+  closures, regulations and inaugurations do not, and a page of somebody else must name the municipality. Neither its hours nor its street are kept: `year` is the year of a notice, null for a
+  page that lasts, and after five years a notice is dropped. At each visit the ones found before are opened again. Rules and results: [the study](../studies/waste-places/README.md).
 
 ### National portals
 

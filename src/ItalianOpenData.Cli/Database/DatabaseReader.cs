@@ -370,9 +370,9 @@ public static class DatabaseReader
     /// <summary>Empty for a database made before the pages of services.</summary>
     public static ServiceFile Services(SqliteConnection connection)
     {
-        var order = PlaceSheets.Kinds.ToList();
-        var places = !HasTable(connection, "service_place") ? [] : Rows(connection, "SELECT istat_code, dataset_id, kind, url, item_count FROM service_place")
-            .GroupBy(r => (r.Text(0), r.Text(1)), r => new PlaceSheet(r.Text(2), r.Text(3), r.IntOrNull(4)))
+        List<string> order = [.. PlaceSheets.Kinds, .. WasteServices.Kinds];
+        var places = !HasTable(connection, "service_place") ? [] : Rows(connection, $"SELECT istat_code, dataset_id, kind, url, item_count, {(HasColumn(connection, "service_place", "year") ? "year" : "NULL")} FROM service_place")
+            .GroupBy(r => (r.Text(0), r.Text(1)), r => new PlaceSheet(r.Text(2), r.Text(3), r.IntOrNull(4), r.IntOrNull(5)))
             .ToDictionary(g => g.Key, g => (IReadOnlyList<PlaceSheet>)g.OrderBy(s => order.IndexOf(s.Kind)).ToList());
         return new ServiceFile
         {

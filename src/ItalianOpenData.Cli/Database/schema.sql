@@ -393,9 +393,10 @@ CREATE TABLE service_page (
 CREATE TABLE service_place (
   istat_code      TEXT NOT NULL,
   dataset_id      TEXT NOT NULL,
-  kind            TEXT NOT NULL,                -- cemetery, library, town_hall, recycling_centre, sports, museum, theatre, park
+  kind            TEXT NOT NULL,                -- cemetery, library, town_hall, recycling_centre, sports, museum, theatre, park; with the waste calendar (B03), recycling_centre and bulky_waste
   url             TEXT NOT NULL,                -- the sheet when there is one; with several, the page of the kind, or the list
   item_count      INTEGER,                      -- null: the site shows only some
+  year            INTEGER,                      -- of a notice about the waste; null for a page that lasts
   PRIMARY KEY (istat_code, dataset_id, kind),
   FOREIGN KEY (istat_code, dataset_id) REFERENCES service_page ON DELETE CASCADE
 ) WITHOUT ROWID;

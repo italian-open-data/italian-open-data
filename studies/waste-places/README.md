@@ -56,3 +56,8 @@ and four wrong ones: two pages of somebody else that do not speak of this munici
    municipality. About 1,000 more municipalities expected (between 700 and 1,500) of the 5,600 whose site opens.
 2. **Bulky waste as a link too, not as a calendar:** "how it is collected here", with the year when the title says it. 18 of 100.
 3. **No calendar of bulky waste by district:** there is nothing to read. It could be proposed to the municipalities and operators as a thing to publish.
+
+**Built on 2 January 2027** in `iod services` (`Services/WasteServices.cs`): points 1 and 2. On the same 100 municipalities it finds 23 centres: 21 of the 24 above,
+Foglianise (on the operator's page, which the study had missed) and one wrong, Signa, where the site calls the operator's counter "Centro di raccolta". For
+bulky waste, 11 municipalities. It makes about eight requests for each site, the home page aside, instead of the six of the calendar alone. It misses what is only mentioned inside a
+news item, and a centre with no link and no map that leads to it.

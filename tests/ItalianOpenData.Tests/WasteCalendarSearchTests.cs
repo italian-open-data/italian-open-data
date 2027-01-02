@@ -137,6 +137,78 @@ public class WasteCalendarSearchTests
         Assert.Equal((2026, first.Url), ((await Visit(pages, first, October.AddDays(50))).Page is var kept ? kept.Year : 0, kept.Url));
     }
 
+    // ---- The recycling centre and bulky waste ----
+
+    private const string Centre = """<h1>Isola ecologica</h1><p>Via dei Mille 4. Martedì 9:00 - 12:00, sabato 9:00 - 13:00</p>""";
+
+    private static (string Kind, string Path, int? Year)[] Services(ServicePage page) => page.Places.Select(p => (p.Kind, p.Url.Replace(Site, "", StringComparison.Ordinal), p.Year)).ToArray();
+
+    [Fact]
+    public async Task The_recycling_centre_and_bulky_waste_are_looked_for_beside_the_calendar()
+    {
+        var pages = new Dictionary<string, string>
+        {
+            ["/"] = "<p>Benvenuti</p>",
+            ["/sitemap.xml"] = Map("/news/calendario-raccolta-rifiuti-2026", "/luoghi/isola-ecologica", "/news/chiusura-isola-ecologica", "/news/rifiuti-ingombranti", "/news/regolamento-ecocentro", "/giovani/ccr"),
+            ["/news/calendario-raccolta-rifiuti-2026"] = Calendar,
+            ["/luoghi/isola-ecologica"] = Centre,
+            ["/news/rifiuti-ingombranti"] = "<h1>Rifiuti ingombranti</h1><p>Data: 3 marzo 2026</p><p>Si ritirano il primo giovedì del mese</p>",
+        };
+        var (page, asked) = await Visit(pages);
+        Assert.Equal(("found", 2026), (page.Outcome, page.Year));
+        Assert.Equal([("recycling_centre", "/luoghi/isola-ecologica", null), ("bulky_waste", "/news/rifiuti-ingombranti", 2026)], Services(page));
+        Assert.DoesNotContain("/news/chiusura-isola-ecologica", asked); // a closure is not where it is
+        Assert.Equal(5, asked.Count);
+
+        // A calendar of this year is only opened again, with them; one that is gone is left out.
+        pages.Remove("/news/rifiuti-ingombranti");
+        var (again, reopened) = await Visit(pages, page, October.AddDays(30));
+        Assert.Equal(["/news/calendario-raccolta-rifiuti-2026", "/luoghi/isola-ecologica", "/news/rifiuti-ingombranti"], reopened);
+        Assert.Equal([("recycling_centre", "/luoghi/isola-ecologica", null)], Services(again));
+    }
+
+    [Fact]
+    public async Task Without_a_calendar_they_are_kept_all_the_same()
+    {
+        var (page, _) = await Visit(new()
+        {
+            ["/"] = """<a href="/rifiuti">Raccolta differenziata</a>""",
+            ["/rifiuti"] = """<h1>Raccolta differenziata</h1><a href="/eco">Ecocentro</a>""",
+            ["/eco"] = Centre,
+        });
+        Assert.Equal("no_link", page.Outcome);
+        Assert.Equal([("recycling_centre", "/eco", null)], Services(page));
+    }
+
+    [Theory]
+    [InlineData("<h1>Ecocentro</h1><p>In aggiornamento</p>")] // neither where nor when
+    [InlineData("<h1>Inaugurazione dell'ecocentro</h1><p>Via Roma, sabato ore 10</p>")]
+    [InlineData("<h1>Nuovi orari dell'ecocentro</h1><p>Data: 4 maggio 2019</p><p>Via Roma, sabato 9:00 - 12:00</p>")] // too old
+    public async Task A_page_that_does_not_say_where_or_when_is_not_the_centre(string html) =>
+        Assert.Empty((await Visit(new() { ["/"] = """<a href="/eco">Ecocentro</a>""", ["/eco"] = html })).Page.Places);
+
+    [Fact]
+    public async Task A_page_of_somebody_else_must_name_the_municipality()
+    {
+        var pages = new Dictionary<string, string>
+        {
+            ["/"] = """<a href="https://gestore.example/centro-di-raccolta">Centro di raccolta</a>""",
+            ["https://gestore.example/centro-di-raccolta"] = Centre,
+        };
+        Assert.Empty((await Visit(pages)).Page.Places);
+        pages["/"] = """<a href="https://gestore.example/comuni/esempio/centro-di-raccolta">Centro di raccolta</a>""";
+        pages["https://gestore.example/comuni/esempio/centro-di-raccolta"] = Centre;
+        Assert.Equal("recycling_centre", Assert.Single((await Visit(pages)).Page.Places).Kind);
+    }
+
+    [Fact]
+    public void Their_links_are_in_the_file_of_the_municipality()
+    {
+        var page = new ServicePage { IstatCode = "110099", Dataset = "B03", Outcome = "no_link", AttemptedAt = October, Places = [new("recycling_centre", Site + "/eco", null), new("bulky_waste", Site + "/ingombranti", null, 2026)] };
+        Assert.Equal([("place", null), ("bulky_waste", 2026)], ServiceLists.Places(page).Select(l => (l.Kind, l.Year)));
+        Assert.Equal(DatasetState.SectionNotFound, ServiceLists.StateOf(page, new DateOnly(2027, 1, 2))); // they are not the calendar
+    }
+
     [Fact]
     public void It_is_over_a_month_after_its_year()
     {

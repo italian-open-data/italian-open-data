@@ -44,9 +44,15 @@ public sealed record DataSource(string Name, string Kind, string Publisher, stri
     };
 }
 
-/// <param name="Kind">file, page (of this municipality), timetable, place, notices, json, list (the page of a list of all of them), live.</param>
+/// <param name="Kind">file, page (of this municipality), timetable, place, notices, bulky_waste, json, list (the page of a list of all of them), live.</param>
 public sealed record SourceLink(string Kind, string Url)
 {
+    /// <summary>The word for it, when the kind is not enough.</summary>
+    public string? Text { get; init; }
+
+    /// <summary>Of a notice about the collection of the waste.</summary>
+    public int? Year { get; init; }
+
     /// <summary>Of a place: its kind (<see cref="PlaceSheets.Kinds"/>), the word for it, and how many there are, when we know.</summary>
     public (string Kind, string Text, int? Items)? Place { get; init; }
 }
@@ -194,6 +200,7 @@ public static class Sources
                     }
                 }
 
+                WriteNotice(w, link);
                 w.WriteEndObject();
             }
 
@@ -209,6 +216,20 @@ public static class Sources
             {
                 w.WriteString(name, value);
             }
+        }
+    }
+
+    /// <summary>The word for a link that is no place, and the year of a notice.</summary>
+    internal static void WriteNotice(Utf8JsonWriter w, SourceLink link)
+    {
+        if (link is { Place: null, Text: { } text })
+        {
+            w.WriteString("text", text);
+        }
+
+        if (link.Year is { } year)
+        {
+            w.WriteNumber("year", year);
         }
     }
 

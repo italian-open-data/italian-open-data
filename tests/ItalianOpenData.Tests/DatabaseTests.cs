@@ -313,7 +313,7 @@ public sealed class DatabaseTests : IDisposable
     [Fact]
     public void Pages_of_services_are_read_back_and_a_database_without_them_still_opens()
     {
-        PlaceSheet[] sheets = [new("library", "https://example.it/luoghi/biblioteca", 1), new("park", "https://example.it/luoghi", null)];
+        PlaceSheet[] sheets = [new("library", "https://example.it/luoghi/biblioteca", 1), new("park", "https://example.it/luoghi", null), new("bulky_waste", "https://example.it/avviso", null, 2026)];
         var places = new ServicePage { IstatCode = "071020", Dataset = "A01", Places = sheets, Url = "https://example.it/luoghi", Outcome = "found", Items = 16, IsTotal = true, ReadAt = Now.AddDays(-7), AttemptedAt = Now, Reason = "unreachable", Problem = "no answer", Failures = 1, ReaderVersion = 1 };
         var events = new ServicePage { IstatCode = "071020", Dataset = "C01", Outcome = "no_link", ReadAt = Now, AttemptedAt = Now, ReaderVersion = 1, Year = 2027 };
 
@@ -324,6 +324,9 @@ public sealed class DatabaseTests : IDisposable
         {
             Assert.Equal([places, events], DatabaseReader.Services(connection).Pages.Select(p => p with { Places = p.Places.Count == 0 ? p.Places : sheets }));
             Assert.Equal(sheets, DatabaseReader.Services(connection).Pages[0].Places);
+            using var undated = new SqliteCommand("ALTER TABLE service_place DROP COLUMN year", connection);
+            undated.ExecuteNonQuery();
+            Assert.All(DatabaseReader.Services(connection).Pages[0].Places, s => Assert.Null(s.Year));
             using var older0 = new SqliteCommand("DROP TABLE service_place", connection);
             older0.ExecuteNonQuery();
             Assert.Empty(DatabaseReader.Services(connection).Pages[0].Places);

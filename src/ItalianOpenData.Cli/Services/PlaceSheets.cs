@@ -5,10 +5,11 @@ using ItalianOpenData.Survey;
 namespace ItalianOpenData.Services;
 
 /// <summary>A kind of place a municipality has, and where its site speaks of it. Never the name of the place, nor its opening hours: who opens the page reads them.</summary>
-/// <param name="Kind">One of <see cref="PlaceSheets.Kinds"/>.</param>
+/// <param name="Kind">One of <see cref="PlaceSheets.Kinds"/>, or of <see cref="WasteServices.Kinds"/>.</param>
 /// <param name="Url">The sheet of the place when there is one; with several, the page of the kind, or the whole list.</param>
 /// <param name="Items">How many; null when the page shows only some.</param>
-public sealed record PlaceSheet(string Kind, string Url, int? Items);
+/// <param name="Year">Of a notice about the collection of the waste (<see cref="WasteServices"/>); null for a page that lasts, and for the places.</param>
+public sealed record PlaceSheet(string Kind, string Url, int? Items, int? Year = null);
 
 /// <summary>
 /// The sheets of the places that people look for, among the links of the page of the places. That page is opened anyway; only a WordPress site,

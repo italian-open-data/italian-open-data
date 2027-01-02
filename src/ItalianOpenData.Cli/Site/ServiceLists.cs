@@ -26,10 +26,12 @@ public static class ServiceLists
         ? page.IsTotal ? L.N(items, "#,0") : L.T($"at least {L.N(items, "#,0")}", $"almeno {L.N(items, "#,0")}")
         : null;
 
-    /// <summary>The places that people look for, each with the page that speaks of it.</summary>
+    /// <summary>The places that people look for, each with the page that speaks of it; for the waste, the recycling centre and how bulky waste is collected.</summary>
     public static IEnumerable<SourceLink> Places(ServicePage? page) => (page?.Places ?? [])
         .Where(p => DirectLink.IsWeb(p.Url))
-        .Select(p => new SourceLink("place", p.Url) { Place = (p.Kind, PlaceName(p.Kind), p.Items) });
+        .Select(p => p.Kind == WasteServices.BulkyWaste
+            ? new SourceLink(p.Kind, p.Url) { Text = L.T("Bulky waste", "Rifiuti ingombranti"), Year = p.Year }
+            : new SourceLink("place", p.Url) { Place = (p.Kind, PlaceName(p.Kind), p.Items), Year = p.Year });
 
     internal static string PlaceName(string kind) => kind switch
     {
